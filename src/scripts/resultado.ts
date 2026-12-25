@@ -15,7 +15,7 @@ function bloque(ts: Tramo[], solo: boolean) {
   const s = el('div', 'tramo');
   if (!solo) s.append(el('h3', '', enumerar(ts.flatMap((x) => x.anios))));
   s.append(el('p', `estado ${t.estado}`, ETIQUETA[t.estado]));
-  if (t.maximo) s.append(el('p', 'cuantia', t.maximo));
+  if (t.maximo) s.append(el('p', `cuantia${t.maximo.length > 70 ? ' larga' : ''}`, t.maximo));
   if (t.estado !== 'podria' && t.motivo) s.append(el('p', '', t.motivo));
   if (t.nota) s.append(el('p', '', t.nota));
   const porques = [...new Set(ts.flatMap((x) => x.porque ?? []))];
@@ -318,18 +318,17 @@ async function copiar(texto: string, boton: HTMLButtonElement) {
   }
 }
 
-/** Una hoja por declaración: cuánto queda, cuántas hay que mirar y cómo se corrige. */
-function hoja(a: ResultadoAnio, hoy: string) {
+/** Una hoja por declaración: cuánto queda, cuántas hay que mirar y cómo se corrige. La del plazo más próximo se destaca. */
+function hoja(a: ResultadoAnio, hoy: string, proxima: boolean) {
   const n = a.resultados.filter((r) => r.estado !== 'no').length;
-  const s = el('li', `hoja copia-${a.anio}`,
-    el('p', 'renta', `Renta ${a.anio}`),
-    el('p', 'cuantas', n ? `${n} ${n === 1 ? 'deducción' : 'deducciones'}` : 'Nada que mirar'));
-  if (!n) { if (a.aviso) s.append(el('p', '', a.aviso)); return s; }
+  const s = el('div', 'cuerpo', el('p', 'cuantas', n ? `${n} ${n === 1 ? 'deducción' : 'deducciones'}` : 'Nada que mirar'));
+  const li = el('li', `hoja copia-${a.anio}${proxima ? ' proxima' : ''}`, el('p', 'renta', `Renta ${a.anio}`), s);
+  if (!n) { if (a.aviso) s.append(el('p', '', a.aviso)); return li; }
   const como = el('p', '', enlace(`Cómo se pide: ${COMO[a.anio].nombre}`, COMO[a.anio].url));
   como.append(' · ', enlace('Guía paso a paso', GUIA[a.anio]));
   if (!a.abierto) {
     s.append(el('p', '', el('strong', '', 'El plazo general ha terminado'), `, el ${fechaLarga(a.caduca)}. ${VENCIDO}`), como);
-    return s;
+    return li;
   }
   const calendario = el('button', 'enlace', 'Avisarme en mi calendario');
   calendario.type = 'button';
@@ -337,7 +336,7 @@ function hoja(a: ResultadoAnio, hoy: string) {
   calendario.addEventListener('click', () => descargarRecordatorio(a.anio, a.caduca));
   s.append(el('p', '', el('strong', '', quedan(hoy, a.caduca)), `, hasta el ${fechaLarga(a.caduca)}`),
     como, calendario);
-  return s;
+  return li;
 }
 
 let ultimos: ResultadoAnio[] = [];
@@ -395,7 +394,8 @@ export function pintar(anios: ResultadoAnio[], notas: Anotaciones, ds: Declaraci
     ? `En ${conAlgo.length === 1 ? 'la Renta' : 'las Rentas'} de ${enumerar(conAlgo)}. ${n === 1 ? 'Tiene' : 'Tienen'} que ver con lo que has contado, pero puede que ya ${n === 1 ? 'la' : 'las'} aplicaras o que falte algún requisito.`
     : 'Con lo que has marcado no encaja ninguna. En Comunidades y en Reglas puedes ver todas las que miramos.';
   porId('con-resultado').hidden = !n;
-  porId('hojas').replaceChildren(...anios.map((a) => hoja(a, hoyLocal())));
+  const proxima = conAlgo.find((a) => anios.some((x) => x.anio === a && x.abierto));
+  porId('hojas').replaceChildren(...anios.map((a) => hoja(a, hoyLocal(), a.anio === proxima)));
   porId('deducciones').replaceChildren(...mirar.map(tarjeta));
   recuento();
   porId('descartadas').hidden = !descartadas.length;
