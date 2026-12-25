@@ -49,6 +49,7 @@ Las catorce comunidades siguen otro camino: un modelo resume la ficha, otro revi
 ## Dónde está cada cosa
 
 - `src/data/`: reglas (`estatales.ts`, `madrid.ts`, `otras.ts`), las otras comunidades (`comunidades.ts` y `comunidades/*.json`), preguntas (`situaciones.ts`) y resultado de los controles (`huellas*.json`, `segunda-lectura.json`).
+- `src/data/casillas-2022.json`: casilla de cada deducción en la Renta 2022, según el modelo del BOE (BOE-A-2023-8118). Los números cambian cada año.
 - `src/lib/`: lógica sin pantalla. `motor.ts` decide, `autonomicas.ts` añade las de otras comunidades, `respuestas.ts` traduce lo marcado, `informe.ts` redacta el resumen y el recordatorio.
 - `src/scripts/`: el asistente y el resultado en pantalla.
 - `tests/`: pruebas de `src/lib` y de los datos.

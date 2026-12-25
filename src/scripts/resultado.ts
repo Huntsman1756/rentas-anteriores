@@ -1,5 +1,5 @@
 import { ANIOS, type Anio } from '../data/madrid.ts';
-import { COMO, ETIQUETA, GUIA, fechaLarga, nombreAmbito, porDeduccion, quedan, recordatorio, resumen, utiles, VENCIDO, type Deduccion, type Tramo } from '../lib/informe.ts';
+import { casilla, COMO, ETIQUETA, GUIA, fechaLarga, nombreAmbito, porDeduccion, quedan, recordatorio, resumen, utiles, VENCIDO, type Deduccion, type Tramo } from '../lib/informe.ts';
 import { enumerar, type ResultadoAnio } from '../lib/motor.ts';
 import { el, enlace, hoyLocal, porId } from './dom.ts';
 
@@ -40,6 +40,10 @@ function tarjeta(d: Deduccion) {
     el('p', 'ambito', nombreAmbito(d.ambito)), el('h2', '', d.nombre),
     el('p', 'anios-de', ...d.tramos.flatMap((t) => t.anios).sort().map(anioDe)),
     ...bloques.map((b) => bloque(b, bloques.length === 1)));
+  for (const anio of d.tramos.flatMap((t) => t.anios).sort()) {
+    const c = casilla(d.regla, anio);
+    if (c) li.append(el('p', '', `¿Ya la aplicaste en ${anio}? Mira si hay un importe en `, el('strong', '', `${c.startsWith('casillas') ? 'las' : 'la'} ${c}`), ' de aquella declaración.'));
+  }
   if (d.fichas.length) {
     const p = el('p', 'fichas', d.fichas.length === 1 ? 'Ficha oficial: ' : 'Fichas oficiales: ');
     d.fichas.forEach(([anio, url], i) => {

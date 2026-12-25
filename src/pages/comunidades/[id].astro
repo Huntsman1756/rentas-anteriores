@@ -5,7 +5,7 @@ import huellasOtras from '../../data/huellas-comunidades.json';
 import { COMUNIDADES, cargar, contenido, tributa, type DeduccionAutonomica } from '../../data/comunidades.ts';
 import { ANIOS, REGLAS, type Anio, type Fuente } from '../../data/madrid.ts';
 import { OTRAS } from '../../data/otras.ts';
-import { COMO, fechaLarga } from '../../lib/informe.ts';
+import { casilla, COMO, fechaLarga } from '../../lib/informe.ts';
 import { caducidad, enumerar } from '../../lib/motor.ts';
 
 export const getStaticPaths = () =>
@@ -50,6 +50,7 @@ if (id === 'madrid') {
   }));
 }
 entradas.sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+const casilla2022 = (e: Entrada) => casilla(id === 'madrid' ? e.id : `${id}/${e.id}`, 2022);
 const fechas = (id === 'madrid' ? Object.values(huellasMadrid) : Object.entries(huellasOtras).filter(([k]) => k.startsWith(`${id}/`)).map(([, v]) => v)) as { fecha: string }[];
 const ultima = fechas.map((f) => f.fecha).sort().at(-1)!;
 ---
@@ -81,6 +82,7 @@ const ultima = fechas.map((f) => f.fecha).sort().at(-1)!;
               : <p class="ayuda">No hemos confirmado qué pedía. Míralo en la ficha oficial.</p>}
           </section>
         ))}
+        {casilla2022(e) && <p>En la declaración de 2022 iba en {casilla2022(e)!.startsWith('casillas') ? 'las' : 'la'} {casilla2022(e)}.</p>}
         <p>Fichas oficiales: {e.fichas.map(([a, url], i) => <>{i > 0 && ', '}<a href={url} target="_blank" rel="noopener noreferrer" aria-label={`Ficha oficial de ${e.nombre}, ${a}`}>{a}</a></>)}</p>
       </details>
     ))}

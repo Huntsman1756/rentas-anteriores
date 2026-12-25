@@ -1,7 +1,8 @@
 // Textos del resultado que no dependen de la pantalla: resumen para copiar y recordatorio de calendario.
+import casillas2022 from '../data/casillas-2022.json';
 import { nombreComunidad } from '../data/comunidades.ts';
 import type { Anio } from '../data/madrid.ts';
-import type { Estado, Resultado, ResultadoAnio } from './motor.ts';
+import { enumerar, type Estado, type Resultado, type ResultadoAnio } from './motor.ts';
 
 const AYUDA = 'https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/renta-ayuda-tecnica/';
 export const COMO: Record<Anio, { nombre: string; url: string }> = {
@@ -12,6 +13,12 @@ export const COMO: Record<Anio, { nombre: string; url: string }> = {
 };
 /** Guías propias, por ejercicio. */
 export const GUIA: Partial<Record<Anio, string>> = { 2022: '/rectificar-renta/2022/' };
+/** Dónde se declara cada deducción. Los números cambian cada año: por ahora, solo 2022 (anexo de la Orden HFP/310/2023, BOE-A-2023-8118). */
+const CASILLAS: Partial<Record<Anio, Record<string, string[]>>> = { 2022: casillas2022 };
+export function casilla(regla: string, anio: Anio): string | null {
+  const c = CASILLAS[anio]?.[regla];
+  return c ? `${c.length > 1 ? 'casillas' : 'casilla'} ${enumerar(c)}` : null;
+}
 export const nombreAmbito = (id: string) => (id === 'estatal' ? 'Estatal' : nombreComunidad(id));
 export const ETIQUETA: Record<Estado, string> = {
   podria: 'Podría corresponderte',
@@ -92,6 +99,8 @@ export function resumen(anios: ResultadoAnio[]): string {
       const mismos = mismosRequisitos(r, anios);
       if (mismos) lineas.push(`  [ ] Los mismos requisitos que en la Renta ${mismos}.`);
       else for (const c of r.comprobar) lineas.push(`  [ ] ${c}`);
+      const c = casilla(r.regla, r.anio);
+      if (c) lineas.push(`  Para saber si ya la aplicaste en ${r.anio}: ${c} de aquella declaración.`);
       if (r.url) lineas.push(`  Ficha oficial: ${r.url}`);
     }
     lineas.push('');
