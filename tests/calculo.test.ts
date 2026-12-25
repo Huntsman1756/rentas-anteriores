@@ -1,6 +1,6 @@
 // Las cuentas con varios hijos, varios porcentajes, meses y topes de la declaración.
 import { describe, expect, test } from 'vitest';
-import { CALCULO, INCOMPATIBLES } from '../src/data/calculo.ts';
+import { CALCULO, chocan, INCOMPATIBLES } from '../src/data/calculo.ts';
 import type { Anio } from '../src/data/madrid.ts';
 import { avisosCuota, calcular, frases, revisar, type Declaracion } from '../src/lib/ahorro.ts';
 import type { Resultado } from '../src/lib/motor.ts';
@@ -107,6 +107,20 @@ describe('vivienda, obras y otras de un solo dato', () => {
   test('Galicia: el 20 % más es solo para el año del nacimiento, y se reparte entre los dos', () => {
     const g = (c: string, entre = 1) => bruto('galicia/nacimiento-adopcion-hijos', 2024, { caso: c, entre });
     expect([g('h2'), g('h2', 2), g('r2'), g('ralta'), g('discapacidad')]).toEqual([1200, 600, 1440, 360, null]);
+  });
+  test('lo que señaló el segundo cotejo', () => {
+    const p = (c: string, entre = 1) => bruto('castilla-y-leon/partos-adopciones-multiples', 2023, { caso: c, entre });
+    expect([p('despues'), p('despues', 2), p('mitad'), p('mitad', 2)]).toEqual([901, 450.5, 450.5, 450.5]);
+    const as = (a: Anio, c: string) => bruto('asturias/adquisicion-adecuacion-vivienda-habitual-contribuyentes-discapacidad', a, { caso: c, gasto: 20000, entre: 2 });
+    expect([as(2022, 'unico'), as(2023, 'propia'), as(2023, 'familiar')]).toEqual([409.92, 450, 225]);
+    expect([1, 2].map((entre) => bruto('canarias/cesion-uso-temporal-gratuita-inmuebles-palma', 2022, { unidades: 12, entre }))).toEqual([1500, 750]);
+    expect(bruto('extremadura/inversiones-rehabilitacion-viviendas-zonas-rurales-alquiler', 2024, { gasto: 5000 })).toBeNull();
+    expect([1, 2].map((entre) => bruto('comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___', 2025, { caso: 'general', gasto: 5000, entre }))).toEqual([1000, 550]);
+    expect(bruto('cantabria/obras-mejora', 2025, { caso: 'd3', gasto: 20000 })).toBe(2500);
+    const aldea = 'galicia/adquisicion-rehabilitacion-viviendas-proyectos-aldeas-modelo';
+    for (const a of TODOS) expect(chocan(aldea, 'galicia/obras-mejora-eficiencia-energetica-edificios-viviendas', a)).toBe(true);
+    const clm = 'castilla-la-mancha/adquisicion-rehabilitacion-vivienda-habitual-zonas-rurales';
+    expect(TODOS.map((a) => chocan(clm, 'castilla-la-mancha/gastos-intereses-financiacion-ajena', a))).toEqual([false, false, false, true]);
   });
   test('coche en Murcia y bici en Valencia', () => {
     const m = (c: string, gasto: number, entre = 1) => bruto('murcia/gastos-adquisicion-vehiculos-electricos', 2025, { caso: c, gasto, entre });

@@ -38,9 +38,11 @@ const cifrasDe = (c: Caso): number[] => [c.pct, c.max, c.base, c.importe, c.glob
 const DERIVADAS: Record<string, number[]> = {
   'canarias/contribuyentes-discapacidad-mayores-65-anos': [360 + 144, 400 + 160],
   'canarias/gasto-enfermedad': [600 + 100, 500 + 100],
-  'cantabria/obras-mejora': [1500 + 500],
+  'cantabria/obras-mejora': [1500 + 500, 1500 + 1000],
+  // La mitad.
+  'castilla-y-leon/partos-adopciones-multiples': [901 / 2],
   // El 20 % más de los municipios pequeños.
-  'galicia/nacimiento-adopcion-hijos': [360 * 1.2, 1200 * 1.2, 2400 * 1.2],
+  'galicia/nacimiento-adopcion-hijos': [360 * 1.2, 1200 * 1.2, 2400 * 1.2] /* 432 también en el parto múltiple */,
   // El 15 % de 45.000 €.
   'murcia/gastos-adquisicion-vehiculos-electricos': [6750],
   'canarias/gastos-enfermedad-residentes-isla-palma': [500 + 100],

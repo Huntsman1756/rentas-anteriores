@@ -745,11 +745,18 @@
    "anios": {
     "2022": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/obras-mejora.html",
-     "como": 2025
+     "cuantia": "15 % de lo pagado, hasta 1.000 € al año (1.500 € en conjunta), más 500 € por cada contribuyente con discapacidad del 65 % o más. Lo que exceda se deduce en los dos años siguientes",
+     "requisitos": [
+      "Que la vivienda sea de tu propiedad y esté en Cantabria (valen obras en su edificio).",
+      "Que las obras sean: rehabilitación calificada por Vivienda de Cantabria; eficiencia energética, higiene, salud, medio ambiente o accesibilidad; renovables, seguridad o estanqueidad (instalaciones de luz, agua, gas, calefacción); o telecomunicaciones para internet y televisión digital.",
+      "Que no sean en inmuebles afectos a una actividad económica, garajes, jardines, parques, piscinas, instalaciones deportivas o similares.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que por esas cantidades no tengas derecho a la deducción estatal por vivienda habitual (la anterior a 2013)."
+     ]
     },
     "2023": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/obras-mejora.html",
-     "como": 2025
+     "como": 2022
     },
     "2024": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/obras-mejora.html",

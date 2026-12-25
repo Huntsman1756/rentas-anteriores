@@ -12,7 +12,7 @@ Qué hemos decidido donde la ficha oficial no lo deja claro o donde la cuenta es
 ## Cómo se ha comprobado
 
 1. Un programa buscó cada cifra de las reglas en la ficha oficial de su año.
-2. Un segundo lector (modelos de IA, sin ver el razonamiento del primero) cotejó 234 reglas con sus textos. Las 44 de vivienda, obras, sueldo y vehículos se añadieron después: han pasado el primer control y las pruebas, no este segundo cotejo. Los porcentajes y las cantidades coincidían. Señaló repartos, límites por persona, arrastres y avisos que faltaban, que se han corregido tras mirar la ficha.
+2. Un segundo lector (modelos de IA, sin ver el razonamiento del primero) cotejó las 278 reglas con sus textos: primero 234 y después las 44 de vivienda, obras, sueldo y vehículos, estas también con la ley autonómica (salvo Canarias). Los porcentajes y las cantidades coincidían. Señaló repartos, límites por persona, arrastres y avisos que faltaban, que se han corregido tras mirar la ficha.
 3. El ejemplo de donativos del manual sale igual: 867,50 € en 2022 y 1.000 € en 2024.
 
 ## Cuota
@@ -36,6 +36,12 @@ Qué hemos decidido donde la ficha oficial no lo deja claro o donde la cuenta es
 - Se calcula lo pagado ese año con el porcentaje y el máximo anual de la ficha. Los límites que suman varios años (180.000 € en Castilla-La Mancha y Extremadura, 5.500 € por vivienda en la Comunitat Valenciana) se avisan, no se descuentan.
 - Canarias, vivienda y obras por discapacidad de 2022 y 2023: la ficha no da el máximo y remite a la norma estatal. No se calculan esos años.
 - El 15 % de la cuota íntegra que comparten en Canarias las deducciones de vivienda, obras y restauración se aplica a cada una por separado y se avisa.
+- Castilla-La Mancha, compra en zonas rurales e intereses de la hipoteca: incompatibles solo en 2025. No lo dice la ficha; sí el artículo 13.3.g de la Ley 8/2013, añadido por la Ley 1/2026 con efectos desde 2025.
+- Murcia, vivienda de jóvenes y de familias numerosas: la ficha de 2023 no dice que choquen y las de 2024 y 2025 sí. Se tratan como incompatibles también en 2023, para no prometer de más.
+- Canarias (obras energéticas y restauración, 2022 y 2023), La Rioja (obras) y Galicia (centros históricos): la ficha no habla de las ayudas recibidas. Se pide restarlas, para no prometer de más.
+- Cuando el máximo se reparte según la parte de cada dueño, se divide a partes iguales y se avisa.
+- Comunitat Valenciana, 2022: las personas fallecidas antes del 28 de octubre tienen límites más bajos. No se contemplan.
+- Extremadura, obras para alquilar: en 2024 solo vale para personas fallecidas unas semanas concretas. Ese año no se calcula.
 - Galicia, eficiencia energética: no se suman los 150 € del certificado.
 - Hace falta que el patrimonio haya crecido al menos en lo invertido en muchas de vivienda. Sale en los requisitos, no se comprueba.
 

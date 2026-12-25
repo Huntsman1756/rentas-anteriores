@@ -17,12 +17,12 @@ Cada casilla cuenta deducciones de ese ejercicio: las que se calculan (enteras o
 | Castilla y León | 15/17 (88 %) | 15/17 (88 %) | 15/17 (88 %) | 15/17 (88 %) | 60/68 (88 %) |
 | Cataluña | 8/11 (73 %) | 8/11 (73 %) | 8/11 (73 %) | 9/13 (69 %) | 33/46 (72 %) |
 | Comunitat Valenciana | 31/35 (89 %) | 33/37 (89 %) | 34/39 (87 %) | 35/40 (88 %) | 133/151 (88 %) |
-| Extremadura | 12/13 (92 %) | 12/13 (92 %) | 13/15 (87 %) | 17/19 (89 %) | 54/60 (90 %) |
+| Extremadura | 12/13 (92 %) | 12/13 (92 %) | 12/15 (80 %) | 17/19 (89 %) | 53/60 (88 %) |
 | Galicia | 12/19 (63 %) | 13/20 (65 %) | 13/21 (62 %) | 16/25 (64 %) | 54/85 (64 %) |
 | Illes Balears | 17/19 (89 %) | 17/20 (85 %) | 22/25 (88 %) | 22/24 (92 %) | 78/88 (89 %) |
 | La Rioja | 22/22 (100 %) | 23/23 (100 %) | 24/24 (100 %) | 27/27 (100 %) | 96/96 (100 %) |
 | Región de Murcia | 13/16 (81 %) | 15/18 (83 %) | 18/21 (86 %) | 24/28 (86 %) | 70/83 (84 %) |
-| **Todas** | 261/301 (87 %) | 271/310 (87 %) | 298/340 (88 %) | 323/369 (88 %) | **1153/1320 (87 %)** |
+| **Todas** | 261/301 (87 %) | 271/310 (87 %) | 297/340 (87 %) | 323/369 (88 %) | **1152/1320 (87 %)** |
 
 ## Sin calcular, y por qué
 
@@ -66,6 +66,7 @@ Cada casilla cuenta deducciones de ese ejercicio: las que se calculan (enteras o
 | Extremadura | Alquilar una vivienda vacía en Extremadura | 2024 | la ficha de ese año solo la reconoce para personas fallecidas |
 | Extremadura | Ayudas por esclerosis lateral amiotrófica | 2025 | compensa el impuesto que pagaste por una ayuda, y para saberlo hay que rehacer la declaración sin ella |
 | Extremadura | Inversión en empresas nuevas de Extremadura | 2022, 2023, 2024, 2025 | depende de lo que invertiste, de cuánto la mantienes y de límites que comparte con otras deducciones |
+| Extremadura | Rehabilitación de viviendas rurales para alquilar | 2024 | la ficha de ese año solo la reconoce para personas fallecidas |
 | Galicia | Ayudas por esclerosis lateral amiotrófica | 2025 | compensa el impuesto que pagaste por una ayuda, y para saberlo hay que rehacer la declaración sin ella |
 | Galicia | Ayudas por la talidomida | 2025 | compensa el impuesto que pagaste por una ayuda, y para saberlo hay que rehacer la declaración sin ella |
 | Galicia | Ayudas por los incendios de Galicia de 2017 | 2022, 2023, 2024 | compensa el impuesto que pagaste por una ayuda, y para saberlo hay que rehacer la declaración sin ella |

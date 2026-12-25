@@ -164,7 +164,8 @@
       "Que las cantidades sean por la adquisición de la vivienda o por obras e instalaciones de adecuación, excluyendo la parte de intereses.",
       "Que las obras o instalaciones sean estrictamente necesarias para la accesibilidad y la comunicación sensorial de las personas con discapacidad.",
       "Que lo acredites con una resolución o certificado de la consejería competente en materia de valoración de discapacidad.",
-      "Que la persona con discapacidad no aplique la deducción por adquisición o adecuación de vivienda habitual para contribuyentes con discapacidad, porque es incompatible."
+      "Que la persona con discapacidad no aplique la deducción por adquisición o adecuación de vivienda habitual para contribuyentes con discapacidad, porque es incompatible.",
+      "Si es por un ascendiente o descendiente y hay familiares de distinto grado: solo la aplican los más cercanos."
      ]
     }
    }
@@ -422,7 +423,8 @@
       "Que lo acredites con una resolución o certificado de la consejería competente en valoración de discapacidad.",
       "Si la discapacidad es de un familiar: que conviva contigo más de 183 días al año.",
       "Si la discapacidad es de un familiar: que sus rentas anuales, incluidas las exentas, no superen 35.000 €.",
-      "Si la discapacidad es de un familiar: que él no aplique esta deducción por la misma inversión."
+      "Si la discapacidad es de un familiar: que él no aplique esta deducción por la misma inversión.",
+      "Si es por un ascendiente o descendiente y hay familiares de distinto grado: solo la aplican los más cercanos."
      ]
     }
    }

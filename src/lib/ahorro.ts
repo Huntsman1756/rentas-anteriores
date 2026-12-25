@@ -119,7 +119,7 @@ function porSueldo(caso: Caso, a: Anotacion): Parcial | Falta {
   const { desde, pct: p, hasta } = caso.baja!;
   if (a.gasto >= hasta) return { bruto: 0, texto: `con un sueldo de ${euros(hasta)} o más no corresponde` };
   const quita = Math.max(0, a.gasto - desde) * p / 100;
-  return { bruto: caso.importe! - quita, texto: quita ? `${euros(caso.importe!)} menos el ${pct(p)} de lo que tu sueldo pasa de ${euros(desde)}` : euros(caso.importe!) };
+  return { bruto: Math.max(0, caso.importe! - quita), texto: quita ? `${euros(caso.importe!)} menos el ${pct(p)} de lo que tu sueldo pasa de ${euros(desde)}` : euros(caso.importe!) };
 }
 
 function porCuota(regla: ReglaCalculo, caso: Caso, a: Anotacion, d: Declaracion): Parcial | Falta {
