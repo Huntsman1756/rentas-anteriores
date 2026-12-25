@@ -37,14 +37,16 @@ export interface Caso {
   /** Tipo «escala»: porcentajes según lo pagado; los primeros euros, con otro porcentaje, se cuentan en el orden de `conceptos`. */
   conceptos?: Concepto[];
   tramo?: { hasta: number; pct: Record<string, number> };
+  /** Tipo «sueldo»: desde ahí la cantidad baja ese % de lo que se pase; al llegar a `hasta` no hay nada. */
+  baja?: { desde: number; pct: number; hasta: number };
   /** Este caso no se reparte aunque la regla sí. */
   sinReparto?: true;
   /** Ese caso existe, pero su cuenta no se ha podido confirmar o necesita más datos. */
   sinCalcular?: true;
 }
 export interface ReglaCalculo {
-  /** porcentaje de un gasto · cantidad fija · gastos de cada hijo · varios porcentajes a la vez · porcentaje de la cuota */
-  tipo: 'porcentaje' | 'fija' | 'hijos' | 'escala' | 'cuota';
+  /** porcentaje de un gasto · cantidad fija · gastos de cada hijo · varios porcentajes a la vez · porcentaje de la cuota · cantidad que baja según el sueldo */
+  tipo: 'porcentaje' | 'fija' | 'hijos' | 'escala' | 'cuota' | 'sueldo';
   /** Qué hay que sumar, en las de porcentaje. */
   gasto?: string;
   /** Qué hay que contar, en las fijas que son por cada hijo, y hasta cuántos. */
@@ -64,8 +66,8 @@ export interface ReglaCalculo {
   topeBase?: number;
   /** De qué cuota se calcula, en las de tipo «cuota». */
   de?: 'integra' | 'liquida';
-  /** De qué cuota se descuenta. Sin decirlo, de la autonómica. «ninguna»: puede salir a devolver. */
-  imputa?: 'mitad' | 'estatal' | 'ninguna';
+  /** De qué cuota se descuenta. Sin decirlo, de la autonómica. «ninguna»: puede salir a devolver. «total»: de las dos juntas, al final. */
+  imputa?: 'mitad' | 'estatal' | 'ninguna' | 'total';
   /** Qué pasa con lo que no cabe en la cuota, si la ficha de ese año lo dice. */
   arrastre?: Partial<Record<Anio, string>>;
   /** Lo que puede bajar el resultado y no se pregunta: la estimación queda condicionada. Puede ser solo de algunos años. */
@@ -126,6 +128,22 @@ const TRABAJO_CUOTA = 'No puede pasar de la parte autonómica de la cuota que co
 
 const CYL_2022 = 'Lo que no cupiera en la cuota de 2022 se podía aplicar en los tres años siguientes y, si aún sobra, pedir a la Junta de Castilla y León que lo abone.';
 const ARRASTRE_CYL = { 2022: CYL_2022 };
+
+const COMPRA = 'Lo que pagaste ese año por la vivienda, con los gastos y la hipoteca';
+const SIN_AYUDAS = `${COMPRA}, menos las ayudas`;
+const SIN_INTERESES = 'Lo que pagaste ese año por la vivienda, sin los intereses de la hipoteca';
+const OBRAS = 'Lo que pagaste ese año por las obras, menos las ayudas';
+const INSTALACION = 'Lo que pagaste ese año por la instalación, sin intereses ni ayudas';
+/** La ficha remite el máximo a la norma estatal sin dar la cifra. */
+const SOLO_REMITE: Caso[] = [no('unico', '')];
+const CONCEJOS: Caso[] = [pb('general', 'Caso general', 5, 10000), pb('mas', 'Hasta 35 años, o familia numerosa o monoparental', 10, 10000)];
+const AUTOCONSUMO: Caso[] = [pb('habitual', 'En tu vivienda habitual o su edificio', 40, 8800), pb('segunda', 'En una segunda residencia', 20, 8800)];
+const bicis = (familiar: number): Caso[] => [pb('urbana', 'Bicicleta urbana', 10, 550), pb('familiar', 'Bicicleta familiar para llevar niños', 10, familiar), pb('electrica', 'Bicicleta eléctrica', 10, 1540), pb('kit', 'Kit para hacerla eléctrica', 10, 660), pb('vmp', 'Patinete u otro vehículo de movilidad personal', 10, 495)];
+const CANARIAS_15 = 'No puede pasar del 15 % de tu cuota íntegra autonómica junto con las demás deducciones canarias por vivienda, obras y restauración.';
+const TOTAL_180 = 'Entre todos los años solo cuentan 180.000 € por vivienda, o lo que costó si fue menos.';
+const VARIOS_DUENOS = 'El máximo es por vivienda: si la pagasteis entre varios, se reparte.';
+const RESTA_ESTATAL = 'Si aplicas la deducción estatal por vivienda anterior a 2013, el máximo es menor.';
+const RIOJA_JUNTAS = 'El máximo de 9.040 € es para las obras de rehabilitación y las de adaptación por discapacidad juntas.';
 
 const pago = (gasto: string, anios: ReglaCalculo['anios'], mas: Partial<ReglaCalculo> = {}): ReglaCalculo => ({ tipo: 'porcentaje', gasto, anios, ...mas });
 const fija = (anios: ReglaCalculo['anios'], mas: Partial<ReglaCalculo> = {}): ReglaCalculo => ({ tipo: 'fija', anios, ...mas });
@@ -576,6 +594,63 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'murcia/inversion-instalaciones-recursos-energeticos-renovables': pago('Lo que pagaste por la instalación, menos las ayudas', en(
     [HASTA23, uno(10, 1000)],
     [DESDE24, [pc('r1', 'Base imponible de hasta 35.000 € en individual', 50, 7000), pc('r2', 'De hasta 45.000 € en individual', 37.5, 7000), pc('r3', 'De hasta 60.000 € en individual', 25, 7000)]]), { reparto: 'importe', arrastre: { 2024: 'Lo que no quepa en tu cuota se puede aplicar en los dos años siguientes.', 2025: 'Lo que no quepa en tu cuota se puede aplicar en los dos años siguientes.' }, condiciones: ['Si la pagasteis entre varios, os la repartís según lo que puso cada uno.', { anios: DESDE24, texto: 'En conjunta los tramos de renta son otros: míralos en la ficha.' }] }),
+  // ---------------------------------------------------------------- Vivienda, obras y otras de un solo dato
+  sueldoBajo: { tipo: 'sueldo', gasto: 'Tu sueldo bruto de 2025, sin lo exento', anios: { 2025: [{ id: 'unico', nombre: '', importe: 340, baja: { desde: 16576, pct: 20, hasta: 18276 } }] }, imputa: 'total', condiciones: ['No puede pasar de la parte de tus cuotas íntegras que corresponde a tu sueldo.'] },
+  'andalucia/inversion-vivienda-habitual-protegida-personas-jovenes': pago(COMPRA, en([HASTA24, sobre(5, 9040)], [[2025], sobre(6, 9040)])),
+  'asturias/adq-adecuacion-vivienda-habitual-ctbytes-discapacidad': pago(SIN_INTERESES, en([[2022], sobre(3, 13664)]), { reparto: 'importe' }),
+  'asturias/adquisicion-adecuacion-vivienda-habitual-contribuyentes-discapacidad': pago('Lo que pagaste ese año por comprar o adaptar la vivienda (en 2022, sin los intereses)', en([[2022], sobre(3, 13664)], [DESDE23, sobre(3, 15000)]), { reparto: 'importe' }),
+  'asturias/adqu-rehabilit-vivienda-habitual-determinados-colectivos': pago(COMPRA, en([DESDE24, [pb('rural', 'Concejo en riesgo de despoblación, caso general', 5, 10000), pb('mas', 'Ese mismo concejo, joven o familia numerosa o monoparental', 10, 10000), pb('resto', 'Otro concejo', 5, 10000)]]), { reparto: 'limite' }),
+  'asturias/adqu-rehabilit-vivienda-habitual-concejos-despoblamiento': pago(COMPRA, en([[2023], CONCEJOS]), { reparto: 'limite' }),
+  'asturias/adqu-rehabilit-vivienda-habitual-zonas-despoblamiento': pago(COMPRA, en([[2022], CONCEJOS]), { reparto: 'limite' }),
+  'asturias/inversion-vivienda-habitual-que-tenga-protegida': pago(COMPRA, en([HASTA24, uno(100, 5000)], [[2025], [pc('compra', 'La compraste o rehabilitaste ese año', 100, 5000), pc('despues', 'Fue antes de ese año y sigues pagando', 100, 1000)]]), { reparto: 'limite', arrastre: Object.fromEntries(TODOS.map((a) => [a, 'Lo que no quepa en tu cuota se puede aplicar en los tres años siguientes.'])) }),
+  'canarias/inversion-vivienda-habitual': pago(SIN_AYUDAS, en([HASTA23, SOLO_REMITE],
+    [[2024], [pb('baja', 'Renta de menos de 25.500 €', 5, 6000), pb('alta', 'Renta desde 25.500 €', 3.5, 6000), pb('jbaja', 'Menos de 40 años y renta de menos de 25.500 €', 5.5, 6000), pb('jalta', 'Menos de 40 años y renta desde 25.500 €', 4, 6000)]],
+    [[2025], [pb('baja', 'Renta de menos de 26.035 €', 5, 6000), pb('alta', 'Renta desde 26.035 €', 3.5, 6000), pb('jbaja', 'Menos de 40 años y renta de menos de 26.035 €', 5.5, 6000), pb('jalta', 'Menos de 40 años y renta desde 26.035 €', 4, 6000)]]), { topeCuota: 15, condiciones: [CANARIAS_15], nota: CADA_UNO }),
+  'canarias/obras-adecuacion-vivienda-habitual-personas-discapacidad': pago(OBRAS, en([HASTA23, SOLO_REMITE], [DESDE24, [pb('general', 'Caso general', 14, 15000), pb('mayor', 'La persona con discapacidad tiene más de 65 años', 18, 15000)]]), { reparto: 'limite', topeCuota: 15, condiciones: [CANARIAS_15] }),
+  'canarias/obras-rehabilitacion-energetica-reforma-vivienda-habitual': pago(OBRAS, en([HASTA23, sobre(12, 7000)]), { topeCuota: 10, condiciones: [CANARIAS_15], nota: CADA_UNO }),
+  'canarias/obras-rehabilitacion-energetica-vivienda-habitual': pago(OBRAS, en([DESDE24, sobre(12, 7000)]), { topeCuota: 10, condiciones: [CANARIAS_15], nota: CADA_UNO }),
+  'canarias/cantidades-restaur-rehabilitacion-rep-inmuebles-cultural': pago(OBRAS, en([TODOS, uno(10)]), { topeCuota: 10, condiciones: [CANARIAS_15] }),
+  'canarias/cesion-uso-temporal-gratuita-inmuebles-palma': fija(en([[2022], [{ id: 'unico', nombre: '', importe: 200, max: 1500 }]]), { unidad: 'Meses completos que lo cediste', maxUnidades: 12, topeCuota: 35, nota: 'La cuenta es por un solo inmueble.' }),
+  'cantabria/obras-mejora': pago(OBRAS, en([TODOS, [pc('individual', 'Declaración individual', 15, 1000), pc('conjunta', 'Declaración conjunta', 15, 1500), pc('d1', 'Individual, con discapacidad del 65 % o más', 15, 1500), pc('d2', 'Conjunta, y uno tiene discapacidad del 65 % o más', 15, 2000)]]), { condiciones: [
+    'Si te quedaba deducción de los dos años anteriores, va primero y ocupa el mismo máximo.',
+    { anios: HASTA23, texto: 'No cuentan los pagos por los que apliques la deducción estatal por vivienda anterior a 2013.' },
+    { anios: DESDE24, texto: 'No cuentan los pagos por los que tengas derecho a la deducción estatal por vivienda anterior a 2013 o por obras de eficiencia energética.' }], nota: 'Lo que pase del máximo se puede deducir en los dos años siguientes.' }),
+  'castilla-la-mancha/adquisicion-rehabilitacion-vivienda-habitual-zonas-rurales': pago(COMPRA, en([TODOS, sobre(15, 12000)]), { nota: TOTAL_180 }),
+  'castilla-y-leon/adquisicion-vivienda-nueva-construccion-residencia-habitual': pago(COMPRA, en([TODOS, sobre(7.5, 9040)])),
+  'castilla-y-leon/adquisicion-rehabilitacion-vivienda-jovenes-nucleos-rurales': pago(COMPRA, en([[2022], sobre(15, 9040)], [DESDE23, sobre(15, 10000)])),
+  'castilla-y-leon/inversion-instalaciones-medioambientales-adaptacion': pago(OBRAS, en([TODOS, sobre(15, 20000)])),
+  'castilla-y-leon/inversion-rehabilitacion-viviendas-destinadas-alquiler-rurales': pago(OBRAS, en([TODOS, sobre(15, 20000)])),
+  'castilla-y-leon/partos-adopciones-multiples': fija(en([TODOS, [fx('despues', 'Fue en uno de los dos años anteriores', 901), no('mismo', 'Fue ese mismo año')]]), { reparto: 'importe', arrastre: ARRASTRE_CYL }),
+  'comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos': pago(SIN_INTERESES, en([TODOS, uno(5)]), { condiciones: [RENTA_CV] }),
+  'comunitat-valenciana/adquisicion-vivienda-habitual-personas-discapacidad': pago(SIN_INTERESES, en([TODOS, uno(5)]), { condiciones: [RENTA_CV] }),
+  'comunitat-valenciana/cantidades-invertidas-instalaciones-autoconsumo-generacion-termica': pago(INSTALACION, en([DESDE23, AUTOCONSUMO]), { condiciones: [VARIOS_DUENOS], arrastre: { 2023: CUATRO, 2024: CUATRO, 2025: CUATRO } }),
+  'comunitat-valenciana/inversiones-instalaciones-autoconsumo-energia-electrica': pago(INSTALACION, en([[2022], AUTOCONSUMO]), { condiciones: [VARIOS_DUENOS] }),
+  'comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___': pago(OBRAS, en([TODOS, [pb('general', 'Obras en general', 20, 5500), pb('accesibilidad', 'Accesibilidad de una persona con discapacidad', 50, 5500)]]), { condiciones: [RENTA_CV, 'El máximo es por vivienda: cuentan también las obras de otros años y la parte de los demás dueños.'] }),
+  'comunitat-valenciana/adquisicion-vehiculos-nuevos-pertenecientes-categorias-2020': pago('Precio que pagaste por el vehículo, menos las ayudas', en([HASTA24, bicis(750)], [[2025], bicis(770)]), { reparto: 'limite', condiciones: [RENTA_CV] }),
+  'extremadura/adquisicion-rehabilitacion-vivienda-zonas-rurales': pago(SIN_AYUDAS, en([TODOS, sobre(10, 9040)]), { nota: TOTAL_180 }),
+  'extremadura/adquisicion-rehabilitacion-vivienda-habitual-jovenes': pago(SIN_INTERESES, en([TODOS, [pb('general', 'Caso general', 3, 9040), pb('rural', 'Municipio de menos de 3.000 habitantes', 5, 9040)]])),
+  'extremadura/inversiones-rehabilitacion-viviendas-zonas-rurales-alquiler': pago(OBRAS, en([DESDE24, sobre(15, 9040)]), { condiciones: ['Si la vivienda es de varios, a ti te toca según tu parte.'], nota: TOTAL_180 }),
+  'galicia/nacimiento-adopcion-hijos': fija(en([TODOS, [
+    fx('h1', 'Primer hijo, renta de hasta 22.000 €', 360), fx('h2', 'Segundo hijo, renta de hasta 22.000 €', 1200), fx('h3', 'Tercer hijo o posterior, renta de hasta 22.000 €', 2400),
+    fx('alta', 'Renta de más de 22.000 € (hasta 31.000 € si nació en los dos años anteriores)', 300), fx('multiple', 'Parto múltiple ese año, renta de más de 22.000 €', 360),
+    fx('r1', 'Municipio pequeño y nacido ese año: primer hijo, renta de hasta 22.000 €', 432), fx('r2', 'Municipio pequeño y nacido ese año: segundo hijo, renta de hasta 22.000 €', 1440), fx('r3', 'Municipio pequeño y nacido ese año: tercero o posterior, renta de hasta 22.000 €', 2880),
+    fx('ralta', 'Municipio pequeño y nacido ese año: renta de más de 22.000 €', 360), no('discapacidad', 'El hijo tiene una discapacidad del 33 % o más')]]), { reparto: 'importe', nota: 'La renta es la suma de las casillas 0435 y 0460, menos la 0520. La cuenta es por un solo hijo: si hay varios de ese año o de los dos anteriores, será más.' }),
+  'galicia/adquisicion-rehabilitacion-viviendas-proyectos-aldeas-modelo': pago(COMPRA, en([TODOS, [pb('habitual', 'Es tu vivienda habitual', 15, 9000), pb('otra', 'Es otra vivienda', 15, 4500)]])),
+  'galicia/gastos-derivados-adecuacion-inmueble-vacio-vivienda': pago('Lo que pagaste ese año para poder alquilarla', en([[2025], [pb('una', 'Una vivienda', 15, 3000), pb('varias', 'Dos o tres viviendas', 15, 6000)]]), { condiciones: [VARIOS_DUENOS, 'Cada vivienda tiene un máximo de 3.000 € al año.'], arrastre: { 2025: 'Lo que no quepa en tu cuota se puede aplicar en los cuatro años siguientes, si la vivienda sigue alquilada.' } }),
+  'galicia/obras-mejora-eficiencia-energetica-edificios-viviendas': pago('Lo que pagaste por las obras, contadas el año en que terminaron', en([TODOS, sobre(15, 9000)]), { condiciones: ['Si la vivienda es de varios, solo cuenta tu parte.'], nota: 'Falta sumar el coste del certificado y su registro, hasta 150 €. No lo contamos.' }),
+  'galicia/rehabilitacion-bienes-inmuebles-situados-centros-historicos': pago(OBRAS, en([TODOS, uno(15, 9000)])),
+  'la-rioja/cantidades-invertidas-adquisicion-construccion___': pago(COMPRA, en([TODOS, [pb('general', 'Caso general', 3, 9040), pb('baja', 'Ingresos bajos', 5, 9040)]]), { condiciones: [RESTA_ESTATAL] }),
+  'la-rioja/inversion-vivienda-habitual-jovenes-menores-anos': pago(COMPRA, en([TODOS, sobre(15, 9000)])),
+  'la-rioja/adquisicion-rehabilitacion-segunda-vivienda-medio-rural': pago(COMPRA, en([TODOS, uno(8, 450.76)]), { condiciones: [RESTA_ESTATAL] }),
+  'la-rioja/adquisicion-construccion-rehabilitacion-vivienda-habitual': pago(COMPRA, en([TODOS, sobre(5, 9040)])),
+  'la-rioja/obras-adecuacion-vivienda-habitual-discapacidad': pago(OBRAS, en([TODOS, sobre(15, 9040)]), { condiciones: [RIOJA_JUNTAS] }),
+  'la-rioja/cantidades-invertidas-obras-rehabilitacion': pago(OBRAS, en([TODOS, [pb('joven', 'Menos de 36 años', 5, 9040), pb('jovenbaja', 'Menos de 36 años e ingresos bajos', 7, 9040), pb('resto', '36 años o más', 2, 9040)]]), { condiciones: [RIOJA_JUNTAS] }),
+  'murcia/adquisicion-ampliacion-vivienda-habitual-familias-numerosas': pago(COMPRA, en([[2023], sobre(10, 5000)], [DESDE24, [pb('general', 'Categoría general', 10, 5000), pb('especial', 'Categoría especial', 15, 5000)]])),
+  'murcia/inversion-vivienda-habitual-jovenes-edad-anos': pago(COMPRA, en([TODOS, uno(5, 300)]), { condiciones: [RESTA_ESTATAL] }),
+  'murcia/gastos-adquisicion-vehiculos-electricos': pago('Precio de compra con impuestos y gastos, menos las ayudas', en([[2025], [
+    pc('t30', 'Turismo, menos de 35.000 € de renta (50.000 € en conjunta)', 30, 7000), pc('t22', 'Turismo, menos de 45.000 € (75.000 € en conjunta)', 22.5, 7000), pc('t15', 'Turismo, menos de 60.000 € (95.000 € en conjunta)', 15, 6750), pc('g15', 'Eléctrico de 8 o 9 plazas, menos de 60.000 € (95.000 € en conjunta)', 15, 7000),
+    pb('m30', 'Moto, menos de 35.000 € de renta (50.000 € en conjunta)', 30, 10000), pb('m22', 'Moto, menos de 45.000 € (75.000 € en conjunta)', 22.5, 10000), pb('m15', 'Moto, menos de 60.000 € (95.000 € en conjunta)', 15, 10000),
+    pb('c30', 'Ciclomotor, menos de 35.000 € de renta (50.000 € en conjunta)', 30, 3000), pb('c22', 'Ciclomotor, menos de 45.000 € (75.000 € en conjunta)', 22.5, 3000), pb('c15', 'Ciclomotor, menos de 60.000 € (95.000 € en conjunta)', 15, 3000)]]), { reparto: 'importe', nota: 'La renta es la suma de las casillas 0435 y 0460. Solo cuenta un vehículo al año.' }),
 };
 
 const CLM = ['menores-36-anos', 'vinculado-dacion-pago', 'familias-numerosas', 'familias-monoparentales', 'personas-discapacidad'].map((x) => `castilla-la-mancha/arrendamiento-vivienda-habitual-${x}`);
@@ -627,6 +702,24 @@ export const INCOMPATIBLES: readonly (readonly string[])[] = [
   ['compraPueblo', 'viviendaPorHijo'],
   ['familiaNumerosa', 'dosHijosSinPension'],
   ['canarias/gasto-enfermedad', 'canarias/gastos-enfermedad-residentes-isla-palma'],
+  // Vivienda y obras
+  ['la-rioja/paliar-subida-intereses-prestamos-destinados-habitual', 'la-rioja/inversion-vivienda-habitual-jovenes-menores-anos'],
+  ['canarias/obras-rehabilitacion-energetica-reforma-vivienda-habitual', 'canarias/cantidades-restaur-rehabilitacion-rep-inmuebles-cultural'],
+  ['canarias/obras-rehabilitacion-energetica-reforma-vivienda-habitual', 'canarias/inversion-vivienda-habitual'],
+  ['comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___', 'comunitat-valenciana/cantidades-invertidas-instalaciones-autoconsumo-generacion-termica'],
+  ['comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___', 'comunitat-valenciana/inversiones-instalaciones-autoconsumo-energia-electrica'],
+  ['asturias/adq-adecuacion-vivienda-habitual-ctbytes-discapacidad', 'asturias/adquisicion-adecuacion-vivienda-habitual-contribuyentes-discapacidad'],
+  ['asturias/inversion-vivienda-habitual-que-tenga-protegida', 'asturias/adqu-rehabilit-vivienda-habitual-concejos-despoblamiento'],
+  ['asturias/inversion-vivienda-habitual-que-tenga-protegida', 'asturias/adqu-rehabilit-vivienda-habitual-zonas-despoblamiento'],
+  ['canarias/obras-rehabilitacion-energetica-vivienda-habitual', 'canarias/cantidades-restaur-rehabilitacion-rep-inmuebles-cultural'],
+  ['canarias/obras-rehabilitacion-energetica-vivienda-habitual', 'canarias/inversion-vivienda-habitual'],
+  ['comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos', 'comunitat-valenciana/cantidades-destinadas-adquisicion-rehabilitacion-vivienda'],
+  ['comunitat-valenciana/adquisicion-vivienda-habitual-personas-discapacidad', 'comunitat-valenciana/cantidades-destinadas-adquisicion-rehabilitacion-vivienda'],
+  ['extremadura/adquisicion-rehabilitacion-vivienda-zonas-rurales', 'extremadura/adquisicion-rehabilitacion-vivienda-habitual-jovenes'],
+  ['galicia/adquisicion-rehabilitacion-viviendas-proyectos-aldeas-modelo', 'galicia/obras-mejora-eficiencia-energetica-edificios-viviendas'],
+  ['la-rioja/inversion-vivienda-habitual-jovenes-menores-anos', 'la-rioja/cantidades-invertidas-adquisicion-construccion___'],
+  ['la-rioja/inversion-vivienda-habitual-jovenes-menores-anos', 'la-rioja/cantidades-invertidas-obras-rehabilitacion'],
+  ['murcia/adquisicion-ampliacion-vivienda-habitual-familias-numerosas', 'murcia/inversion-vivienda-habitual-jovenes-edad-anos'],
 ];
 /** Chocan en unos años y en otros no. */
 export const SOLO_EN: Record<string, readonly Anio[]> = {

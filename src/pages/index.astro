@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import { COMUNIDADES } from '../data/comunidades.ts';
 import { ANIOS } from '../data/madrid.ts';
 import { GRUPOS } from '../data/situaciones.ts';
+import { VER } from '../lib/informe.ts';
 import { caducidad } from '../lib/motor.ts';
 
 ---
@@ -112,9 +113,15 @@ import { caducidad } from '../lib/motor.ts';
               <details id="limites">
                 <summary>Comprobar los límites con tu declaración</summary>
                 <p class="ayuda">Casi todas las deducciones bajan tu cuota hasta cero y no más. Copia estas casillas de la declaración que presentaste y descontaremos lo que no quepa. Rellena solo los años que te interesen.</p>
+                <ol class="pasos">
+                  <li>Abre el PDF de tu declaración. <a href={VER} target="_blank" rel="noopener noreferrer">Descárgalo de Hacienda</a> si no lo tienes.</li>
+                  <li>Pulsa <kbd>Ctrl</kbd> + <kbd>F</kbd> (en Mac, <kbd>⌘</kbd> + <kbd>F</kbd>) y busca el número, por ejemplo <strong>0571</strong>. En el móvil, usa «Buscar» o la lupa.</li>
+                  <li>Copia el importe que tiene al lado. Si el número sale más veces, es el de la línea que empieza por el nombre de la casilla. Si está vacío, escribe 0.</li>
+                </ol>
                 {ANIOS.map((a) => (
                   <fieldset class="declaracion" data-anio={a}>
                     <legend>Renta {a}</legend>
+                    <p class="ayuda">En el modelo oficial, las cuotas están en la página {a === 2025 ? 22 : 21}, «Cálculo del impuesto y resultado de la declaración», y las bases en la {a === 2025 ? 21 : 20}, «Base liquidable general y base liquidable del ahorro».</p>
                     {[['0571', 'Cuota líquida autonómica'], ['0570', 'Cuota líquida estatal'], ['0546', 'Cuota íntegra autonómica'], ['0500', 'Base liquidable general'], ['0510', 'Base liquidable del ahorro']].map(([n, t]) => (
                       <label>{t}, casilla {n}<input name={`c${n}`} id={`c${n}-${a}`} type="text" inputmode="decimal" placeholder="1.850,00" autocomplete="off" /><em>Escríbelo así: 1.850,75</em></label>
                     ))}
@@ -122,7 +129,7 @@ import { caducidad } from '../lib/motor.ts';
                 ))}
               </details>
             </div>
-            <p class="ayuda">Con tu declaración delante, di en cada deducción si ya la aplicaste. En la mayoría de las pendientes, como el alquiler, la guardería o los donativos, puedes dar algún dato más para calcular el ahorro posible. Que esté pendiente no quiere decir que te toque: depende de los requisitos.</p>
+            <p class="ayuda">Con tu declaración delante, di en cada deducción si ya la aplicaste. En el PDF, busca el número de su casilla con Ctrl + F. En la mayoría de las pendientes, como el alquiler, la guardería o los donativos, puedes dar algún dato más para calcular el ahorro posible. Que esté pendiente no quiere decir que te toque: depende de los requisitos.</p>
             <label class="casilla"><input type="checkbox" id="guardar" aria-describedby="ayuda-guardar" /><span>Guardar en este dispositivo para seguir otro día</span></label>
             <p class="ayuda" id="ayuda-guardar">Tus respuestas se guardan en este navegador y no salen de él. No lo marques si el dispositivo es compartido. Para borrarlas, desmárcalo.</p>
           </section>

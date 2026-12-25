@@ -82,6 +82,42 @@ describe('guarderías y libros en otras comunidades', () => {
   });
 });
 
+describe('vivienda, obras y otras de un solo dato', () => {
+  test('el sueldo bajo de 2025: entero, bajando y nada', () => {
+    const s = (gasto: number) => bruto('sueldoBajo', 2025, { gasto });
+    expect([s(12000), s(16576), s(16577), s(17426), s(18275.99), s(18276), s(30000)]).toEqual([340, 340, 339.8, 170, 0, 0, 0]);
+    expect(bruto('sueldoBajo', 2025, {})).toBeNull();
+  });
+  test('el sueldo bajo aprovecha lo que quede de las dos cuotas, después de las demás', () => {
+    const r = (d: Declaracion) => caso(2025, { sueldoBajo: { marca: 'no', gasto: 15000 }, partidos: { marca: 'no', gasto: 600 } }, d);
+    expect(r({ estatal: 1000, autonomica: 1000 }).fila).toMatchObject({ teorico: 460, sinCuota: false });
+    expect(r({ estatal: 160, autonomica: 100 }).total).toEqual({ calculada: 120, condicionada: 140 });
+    expect(r({ estatal: 0, autonomica: 0 }).total).toEqual({ calculada: 0, condicionada: 0 });
+    expect(r({ autonomica: 1000 }).fila.sinCuota).toBe(true);
+  });
+  test('la compra de vivienda, con el máximo de cada año', () => {
+    const v = (k: string, a: Anio, gasto: number, mas = {}) => bruto(k, a, { gasto, ...mas });
+    expect(TODOS.map((a) => v('andalucia/inversion-vivienda-habitual-protegida-personas-jovenes', a, 20000))).toEqual([452, 452, 452, 542.4]);
+    expect(TODOS.map((a) => v('castilla-y-leon/adquisicion-rehabilitacion-vivienda-jovenes-nucleos-rurales', a, 20000))).toEqual([1356, 1500, 1500, 1500]);
+    expect(TODOS.map((a) => v('comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos', a, 20000))).toEqual([1000, 1000, 1000, 1000]);
+    expect([5999, 6000, 6001].map((g) => v('murcia/inversion-vivienda-habitual-jovenes-edad-anos', 2024, g))).toEqual([299.95, 300, 300]);
+    expect(TODOS.map((a) => v('canarias/inversion-vivienda-habitual', a, 9000, { caso: 'jbaja' }))).toEqual([null, null, 330, 330]);
+    expect(v('asturias/adqu-rehabilit-vivienda-habitual-determinados-colectivos', 2025, 8000, { caso: 'mas', entre: 2 })).toBe(500);
+  });
+  test('Galicia: el 20 % más es solo para el año del nacimiento, y se reparte entre los dos', () => {
+    const g = (c: string, entre = 1) => bruto('galicia/nacimiento-adopcion-hijos', 2024, { caso: c, entre });
+    expect([g('h2'), g('h2', 2), g('r2'), g('ralta'), g('discapacidad')]).toEqual([1200, 600, 1440, 360, null]);
+  });
+  test('coche en Murcia y bici en Valencia', () => {
+    const m = (c: string, gasto: number, entre = 1) => bruto('murcia/gastos-adquisicion-vehiculos-electricos', 2025, { caso: c, gasto, entre });
+    expect([m('t30', 20000), m('t30', 45000), m('t30', 45000, 2), m('t15', 90000), m('g15', 53000), m('m22', 12000)]).toEqual([6000, 7000, 3500, 6750, 7000, 2250]);
+    const b = 'comunitat-valenciana/adquisicion-vehiculos-nuevos-pertenecientes-categorias-2020';
+    // El ejemplo de la ficha: 1.600 € por una eléctrica, 154 € por cada una.
+    expect(bruto(b, 2025, { caso: 'electrica', gasto: 1600, entre: 1 })).toBe(154);
+    expect(TODOS.map((a) => bruto(b, a, { caso: 'familiar', gasto: 900, entre: 1 }))).toEqual([75, 75, 75, 77]);
+  });
+});
+
 describe('donativos', () => {
   const ong = (anio: Anio, gastos: Record<string, number>, d?: Declaracion) => bruto('donativosOng', anio, { gastos }, d);
   test('el ejemplo del manual: 867,50 € en 2022 y 1.000 € en 2024', () => {

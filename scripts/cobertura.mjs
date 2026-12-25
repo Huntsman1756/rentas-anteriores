@@ -31,7 +31,7 @@ const cuenta = (filas, anio) => {
 };
 const tabla = (cabecera, filas) => [`| ${cabecera.join(' | ')} |`, `|${cabecera.map(() => '---').join('|')}|`, ...filas.map((f) => `| ${f.join(' | ')} |`)].join('\n');
 const todas = ambitos.flatMap((a) => a.filas);
-const motivoDe = (f) => MOTIVO[PENDIENTES[f.clave]] ?? 'la ficha de ese año solo la reconoce para personas fallecidas';
+const motivoDe = (f) => MOTIVO[PENDIENTES[f.clave]] ?? (f.clave.startsWith('canarias/') ? 'la ficha de esos años no dice el máximo: remite a la norma estatal' : 'la ficha de ese año solo la reconoce para personas fallecidas');
 const pendientes = ambitos.flatMap((a) => a.filas.flatMap((f) => {
   const anios = f.anios.filter((x) => estado(f.clave, x) === 'no');
   return anios.length ? [[a.nombre, f.nombre, anios.join(', '), motivoDe(f)]] : [];

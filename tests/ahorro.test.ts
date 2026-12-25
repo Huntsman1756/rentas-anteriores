@@ -38,6 +38,11 @@ const cifrasDe = (c: Caso): number[] => [c.pct, c.max, c.base, c.importe, c.glob
 const DERIVADAS: Record<string, number[]> = {
   'canarias/contribuyentes-discapacidad-mayores-65-anos': [360 + 144, 400 + 160],
   'canarias/gasto-enfermedad': [600 + 100, 500 + 100],
+  'cantabria/obras-mejora': [1500 + 500],
+  // El 20 % más de los municipios pequeños.
+  'galicia/nacimiento-adopcion-hijos': [360 * 1.2, 1200 * 1.2, 2400 * 1.2],
+  // El 15 % de 45.000 €.
+  'murcia/gastos-adquisicion-vehiculos-electricos': [6750],
   'canarias/gastos-enfermedad-residentes-isla-palma': [500 + 100],
 };
 /** Están en la ficha oficial, pero el resumen que enseñamos no las detalla. */
@@ -75,7 +80,7 @@ describe('las reglas', () => {
       if (casos.length > 1) for (const c of casos) expect(c.nombre, k).not.toBe('');
       for (const c of casos) {
         if (c.sinCalcular) continue;
-        expect({ fija: c.importe, porcentaje: c.pct, cuota: c.pct, hijos: c.etapas?.length, escala: c.conceptos?.length }[r.tipo], k).toBeGreaterThan(0);
+        expect({ fija: c.importe, porcentaje: c.pct, cuota: c.pct, hijos: c.etapas?.length, escala: c.conceptos?.length, sueldo: c.importe }[r.tipo], k).toBeGreaterThan(0);
         for (const e of c.etapas ?? []) {
           expect(e.max ?? c.global?.primero, k).toBeGreaterThan(0);
           for (const x of e.sub?.de ?? []) expect(e.conceptos.map((y) => y.id), k).toContain(x);

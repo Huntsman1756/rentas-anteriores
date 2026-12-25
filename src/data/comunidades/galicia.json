@@ -751,26 +751,26 @@
    "anios": {
     "2022": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/nacimiento-adopcion-hijos.html",
-     "cuantia": "Hasta 360 € por el primer hijo, 1.200 € por el segundo y 2.400 € por el tercero y siguientes si tu base imponible menos el mínimo personal y familiar es de 22.000 € o menos; a partir de 22.000,01 € son 300 € por hijo (360 € en caso de parto múltiple). En los dos años siguientes: 360 €, 1.200 € y 2.400 € hasta 22.000 €; 300 € por hijo entre 22.000,01 y 31.000 €; y 0 € por encima de 31.000 €. Las cuantías suben un 20 % en municipios de menos de 5.000 habitantes y se duplican si el hijo tiene un grado de discapacidad igual o superior al 33 %",
+     "cuantia": "Hasta 360 € por el primer hijo, 1.200 € por el segundo y 2.400 € por el tercero y siguientes si tu base imponible menos el mínimo personal y familiar es de 22.000 € o menos; a partir de 22.000,01 € son 300 € por hijo (360 € en caso de parto múltiple). En los dos años siguientes: 360 €, 1.200 € y 2.400 € hasta 22.000 €; 300 € por hijo entre 22.000,01 y 31.000 €; y 0 € por encima de 31.000 €. El año del nacimiento suben un 20 % en municipios de menos de 5.000 habitantes. Todas se duplican si el hijo tiene un grado de discapacidad igual o superior al 33 %",
      "requisitos": [
       "Que hayas tenido o adoptado un hijo ese año, o en 2020 o 2021.",
       "Que el hijo conviva contigo al final de cada año en que apliques la deducción.",
       "Para los dos años siguientes: que tus bases imponibles, restado el mínimo personal y familiar, no pasen de 31.000 € (el año del nacimiento no hay tope de renta).",
       "Para las cuantías mayores del primero, segundo o tercer hijo: que esa renta no pase de 22.000 €.",
-      "Para el 20 % más: que residas en un municipio de menos de 5.000 habitantes o resultante de una fusión o incorporación.",
+      "Para el 20 % más, solo el año del nacimiento o la adopción: que residas en un municipio de menos de 5.000 habitantes o resultante de una fusión o incorporación.",
       "Para el doble: que el hijo tenga reconocida una discapacidad del 33 % o más."
      ],
      "sigue": 2
     },
     "2023": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/nacimiento-adopcion-hijos.html",
-     "cuantia": "Hasta 360 € por el primer hijo, 1.200 € por el segundo y 2.400 € por el tercero y siguientes si tu base imponible menos el mínimo personal y familiar es de 22.000 € o menos; a partir de 22.000,01 € son 300 € por hijo (360 € en caso de parto múltiple). En los dos años siguientes: 360 €, 1.200 € y 2.400 € hasta 22.000 €; 300 € por hijo entre 22.000,01 y 31.000 €; y 0 € por encima de 31.000 €. Las cuantías suben un 20 % en municipios de menos de 5.000 habitantes y se duplican si el hijo tiene un grado de discapacidad igual o superior al 33 %",
+     "cuantia": "Hasta 360 € por el primer hijo, 1.200 € por el segundo y 2.400 € por el tercero y siguientes si tu base imponible menos el mínimo personal y familiar es de 22.000 € o menos; a partir de 22.000,01 € son 300 € por hijo (360 € en caso de parto múltiple). En los dos años siguientes: 360 €, 1.200 € y 2.400 € hasta 22.000 €; 300 € por hijo entre 22.000,01 y 31.000 €; y 0 € por encima de 31.000 €. El año del nacimiento suben un 20 % en municipios de menos de 5.000 habitantes. Todas se duplican si el hijo tiene un grado de discapacidad igual o superior al 33 %",
      "requisitos": [
       "Que hayas tenido o adoptado un hijo ese año, o en 2021 o 2022.",
       "Que el hijo conviva contigo al final de cada año en que apliques la deducción.",
       "Para los dos años siguientes: que tus bases imponibles, restado el mínimo personal y familiar, no pasen de 31.000 € (el año del nacimiento no hay tope de renta).",
       "Para las cuantías mayores del primero, segundo o tercer hijo: que esa renta no pase de 22.000 €.",
-      "Para el 20 % más: que residas en un municipio de menos de 5.000 habitantes o resultante de una fusión o incorporación.",
+      "Para el 20 % más, solo el año del nacimiento o la adopción: que residas en un municipio de menos de 5.000 habitantes o resultante de una fusión o incorporación.",
       "Para el doble: que el hijo tenga reconocida una discapacidad del 33 % o más."
      ],
      "sigue": 2
@@ -782,13 +782,13 @@
     },
     "2025": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/nacimiento-adopcion-hijos.html",
-     "cuantia": "Hasta 360 € por el primer hijo, 1.200 € por el segundo y 2.400 € por el tercero y siguientes si tu base imponible menos el mínimo personal y familiar es de 22.000 € o menos; a partir de 22.000,01 € son 300 € por hijo (360 € en caso de parto múltiple). En los dos años siguientes: 360 €, 1.200 € y 2.400 € hasta 22.000 €; 300 € por hijo entre 22.000,01 y 31.000 €; y 0 € por encima de 31.000 €. Las cuantías suben un 20 % en municipios de menos de 5.000 habitantes y se duplican si el hijo tiene un grado de discapacidad igual o superior al 33 %",
+     "cuantia": "Hasta 360 € por el primer hijo, 1.200 € por el segundo y 2.400 € por el tercero y siguientes si tu base imponible menos el mínimo personal y familiar es de 22.000 € o menos; a partir de 22.000,01 € son 300 € por hijo (360 € en caso de parto múltiple). En los dos años siguientes: 360 €, 1.200 € y 2.400 € hasta 22.000 €; 300 € por hijo entre 22.000,01 y 31.000 €; y 0 € por encima de 31.000 €. El año del nacimiento suben un 20 % en municipios de menos de 5.000 habitantes. Todas se duplican si el hijo tiene un grado de discapacidad igual o superior al 33 %",
      "requisitos": [
       "Que hayas tenido o adoptado un hijo ese año, o en 2023 o 2024.",
       "Que el hijo conviva contigo al final de cada año en que apliques la deducción.",
       "Para los dos años siguientes: que tus bases imponibles, restado el mínimo personal y familiar, no pasen de 31.000 € (el año del nacimiento no hay tope de renta).",
       "Para las cuantías mayores del primero, segundo o tercer hijo: que esa renta no pase de 22.000 €.",
-      "Para el 20 % más: que residas en un municipio de menos de 5.000 habitantes o resultante de una fusión o incorporación.",
+      "Para el 20 % más, solo el año del nacimiento o la adopción: que residas en un municipio de menos de 5.000 habitantes o resultante de una fusión o incorporación.",
       "Para el doble: que el hijo tenga reconocida una discapacidad del 33 % o más."
      ],
      "sigue": 2

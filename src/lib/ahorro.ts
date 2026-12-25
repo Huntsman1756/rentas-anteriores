@@ -114,6 +114,14 @@ function porFija(regla: ReglaCalculo, caso: Caso, a: Anotacion): Parcial | Falta
   return { bruto: Math.min(v, max), texto: `${n > 1 ? `${n} × ` : ''}${euros(caso.importe!)}${regla.meses ? ` al año, por ${a.meses} ${a.meses === 1 ? 'mes' : 'meses'}` : ''}${v > max ? `, con el máximo de ${euros(max)}` : ''}` };
 }
 
+function porSueldo(caso: Caso, a: Anotacion): Parcial | Falta {
+  if (a.gasto === undefined) return { falta: 'Para calcularla, escribe tu sueldo.' };
+  const { desde, pct: p, hasta } = caso.baja!;
+  if (a.gasto >= hasta) return { bruto: 0, texto: `con un sueldo de ${euros(hasta)} o más no corresponde` };
+  const quita = Math.max(0, a.gasto - desde) * p / 100;
+  return { bruto: caso.importe! - quita, texto: quita ? `${euros(caso.importe!)} menos el ${pct(p)} de lo que tu sueldo pasa de ${euros(desde)}` : euros(caso.importe!) };
+}
+
 function porCuota(regla: ReglaCalculo, caso: Caso, a: Anotacion, d: Declaracion): Parcial | Falta {
   // La líquida ya lleva restado lo que se declaró de esta misma deducción.
   const de = regla.de === 'integra' ? d.integra : d.autonomica === undefined ? undefined : d.autonomica + (a.marca === 'parte' ? a.importe ?? 0 : 0);
@@ -138,6 +146,7 @@ export function calcular(r: Pick<Resultado, 'regla' | 'fijo' | 'estado'>, anio: 
     : regla.tipo === 'escala' ? porEscala(regla, caso, a, d)
     : regla.tipo === 'cuota' ? porCuota(regla, caso, a, d)
     : regla.tipo === 'fija' ? porFija(regla, caso, a)
+    : regla.tipo === 'sueldo' ? porSueldo(caso, a)
     : porPorcentaje(regla, caso, a, d, entre);
   if ('falta' in p) return p;
   let { bruto, texto } = p;
@@ -196,7 +205,14 @@ function caben(gs: Ganancia[], d: Declaracion) {
       t[k] = centimos(t[k] + cabe);
     }
   }
-  const falta = (i: Imputa) => (i !== 'ninguna' && i !== 'estatal' && d.autonomica === undefined) || ((i === 'estatal' || i === 'mitad') && d.estatal === undefined);
+  // Las que bajan las dos cuotas juntas van al final, con lo que quede de ambas.
+  let resto = queda.autonomica + queda.estatal;
+  for (const k of ['calculada', 'condicionada'] as const) {
+    const cabe = Math.min(resto, gs.filter((g) => g.imputa === 'total' && g.condicionada === (k === 'condicionada')).reduce((s, g) => s + g.gana, 0));
+    resto -= cabe;
+    t[k] = centimos(t[k] + cabe);
+  }
+  const falta = (i: Imputa) => (i !== 'ninguna' && i !== 'estatal' && d.autonomica === undefined) || ((i === 'estatal' || i === 'mitad' || i === 'total') && d.estatal === undefined);
   return {
     ...t, teorico: centimos(gs.reduce((s, g) => s + g.gana, 0)), sinCuota: gs.some((g) => g.gana > 0 && falta(g.imputa)),
     arrastre: centimos(recorte.autonomica) > 0 ? [...new Set(gs.flatMap((g) => (g.gana > 0 ? g.arrastres : [])))] : [],

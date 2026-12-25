@@ -28,9 +28,11 @@ export function casilla(regla: string, anio: Anio): string | null {
 export function documentos(regla: string): string {
   const r = Object.hasOwn(CALCULO, regla) ? CALCULO[regla]! : null;
   if (/dona|partidos/.test(regla)) return 'el certificado de la entidad con lo que donaste';
+  if (r?.tipo === 'sueldo') return 'el certificado de retenciones de tu empresa';
   if (r?.tipo === 'hijos') return 'las facturas, los justificantes de pago y lo que recibiste en becas o ayudas';
   if (r?.tipo === 'cuota') return 'el certificado de empadronamiento o el documento que demuestre tu situación';
   if (r?.tipo === 'fija') return 'los documentos que demuestren tu situación, como el libro de familia, el título de familia numerosa o el certificado de discapacidad';
+  if (/obras|rehabilitacion-vivienda|adquisicion|inversion-vivienda/.test(regla)) return 'las facturas, los justificantes de pago y, si compraste, la escritura y el certificado del banco';
   if (/alquiler|arrendamiento-vivienda/i.test(regla)) return 'el contrato y los justificantes de pago del alquiler';
   if (/interes|hipoteca|prestamo/i.test(regla)) return 'el certificado del banco con lo que pagaste';
   return 'las facturas y los justificantes de pago';

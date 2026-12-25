@@ -211,7 +211,7 @@ function revision(d: Deduccion, anio: Anio) {
   /** Solo se pregunta lo que esta regla necesita. */
   const datos = el('div', 'datos',
     ...(x && x.casos.length > 1 ? [el('label', 'importe', 'Tu caso', caso)] : []),
-    ...(x?.regla.tipo === 'porcentaje' ? [el('label', 'importe', `${x.regla.gasto}, en euros`, gasto)] : []),
+    ...(x?.regla.gasto ? [el('label', 'importe', `${x.regla.gasto}, en euros`, gasto)] : []),
     ...(hijos ? [hijos.nodo] : []),
     ...(x?.regla.tipo === 'escala' ? [conceptos] : []),
     ...(x?.regla.unidad ? [el('label', 'importe', x.regla.unidad, unidades)] : []),

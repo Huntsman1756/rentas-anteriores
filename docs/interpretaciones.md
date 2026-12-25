@@ -12,7 +12,7 @@ Qué hemos decidido donde la ficha oficial no lo deja claro o donde la cuenta es
 ## Cómo se ha comprobado
 
 1. Un programa buscó cada cifra de las reglas en la ficha oficial de su año.
-2. Un segundo lector (modelos de IA, sin ver el razonamiento del primero) cotejó las 234 reglas nuevas con sus textos. Los porcentajes y las cantidades coincidían. Señaló repartos, límites por persona, arrastres y avisos que faltaban, que se han corregido tras mirar la ficha.
+2. Un segundo lector (modelos de IA, sin ver el razonamiento del primero) cotejó 234 reglas con sus textos. Las 44 de vivienda, obras, sueldo y vehículos se añadieron después: han pasado el primer control y las pruebas, no este segundo cotejo. Los porcentajes y las cantidades coincidían. Señaló repartos, límites por persona, arrastres y avisos que faltaban, que se han corregido tras mirar la ficha.
 3. El ejemplo de donativos del manual sale igual: 867,50 € en 2022 y 1.000 € en 2024.
 
 ## Cuota
@@ -31,7 +31,23 @@ Qué hemos decidido donde la ficha oficial no lo deja claro o donde la cuenta es
 - Si se compensaron bases negativas, el manual parte de la casilla 0505 y no de la 0500. No se pregunta.
 - Donar a la misma entidad varios años: 2022 y 2023 exigen tres años anteriores; desde 2024, dos.
 
+## Vivienda y obras
+
+- Se calcula lo pagado ese año con el porcentaje y el máximo anual de la ficha. Los límites que suman varios años (180.000 € en Castilla-La Mancha y Extremadura, 5.500 € por vivienda en la Comunitat Valenciana) se avisan, no se descuentan.
+- Canarias, vivienda y obras por discapacidad de 2022 y 2023: la ficha no da el máximo y remite a la norma estatal. No se calculan esos años.
+- El 15 % de la cuota íntegra que comparten en Canarias las deducciones de vivienda, obras y restauración se aplica a cada una por separado y se avisa.
+- Galicia, eficiencia energética: no se suman los 150 € del certificado.
+- Hace falta que el patrimonio haya crecido al menos en lo invertido en muchas de vivienda. Sale en los requisitos, no se comprueba.
+
+## Sueldos de menos de 18.276 € (2025)
+
+- 340 € hasta 16.576 €; desde ahí, 340 menos el 20 % de lo que se pase. Baja la cuota líquida total, así que usa lo que quede de la estatal y la autonómica después de las demás.
+- No puede pasar de la parte de las cuotas íntegras que toca a ese sueldo. Se avisa, no se calcula.
+
 ## Hijos
+
+- Galicia, nacimiento: el 20 % más de los municipios pequeños es solo para el año del nacimiento o la adopción. La ficha no lo deja claro; sí el artículo 5.Dos del Decreto Legislativo 1/2011 (BOE-A-2011-18161), que lo pone en el apartado de ese año y no en el de los dos siguientes.
+- Castilla y León, partos múltiples: se calculan los 901 € de los dos años siguientes. El año del parto depende de lo que salga en la deducción por nacimiento y no se calcula.
 
 - Madrid, año en que se pasa del primer al segundo ciclo de infantil: el máximo es el del primer ciclo, porque la ficha lo fija para quien lo curse «durante el ejercicio».
 - Castilla-La Mancha, libros: el máximo es el de cada hijo por el número de hijos con derecho, aplicado al total. Lo dice expresamente la ficha. Un hijo sin gastos no suma máximo.
