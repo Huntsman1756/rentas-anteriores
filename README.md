@@ -1,0 +1,62 @@
+# Rentas anteriores
+
+¿Te dejaste dinero en la Renta? Unas preguntas para saber qué deducciones estatales y autonómicas pudiste olvidar en 2022, 2023, 2024 y 2025, hasta cuándo puedes corregirlo y dónde está la ficha oficial.
+
+## Qué hace y qué no
+
+- Cubre 15 deducciones estatales, las más comunes, las 23 autonómicas de Madrid y 381 de las otras catorce comunidades de régimen común. País Vasco y Navarra tienen su propio IRPF y quedan fuera.
+- En las estatales y las de Madrid comprueba parte de los requisitos. En las demás solo señala que la deducción existe y enumera lo que pide cada año.
+- De las estatales faltan las de actividades económicas, patrimonio histórico, Ceuta, Melilla y La Palma, y la de familias con miembros en otros países europeos.
+- Señala lo que **podría** encajar y enumera lo que falta por comprobar. No calcula cuánto te devolverán ni mira reducciones, como la de planes de pensiones.
+- Incluir una deducción lo decide cada persona, por su cuenta o con su asesor. Esto no es asesoramiento fiscal ni una web de la Agencia Tributaria.
+- No pide documentos ni datos identificativos. Las respuestas no salen del navegador: la política de seguridad de la página (`connect-src 'none'`) impide enviarlas.
+
+## Uso
+
+Hace falta Node 22.18 o posterior.
+
+```bash
+npm install
+npm run dev      # desarrollo, http://127.0.0.1:4377
+npm test         # motor y datos
+npm run tipos    # TypeScript
+npm run fuentes  # compara las reglas con la web de la AEAT
+npm run fuentes -- comunidades  # lo mismo con las otras comunidades
+npm run segunda-lectura  # dos modelos contrastan reglas y fichas (necesita NAN_API_KEY)
+npm run build    # web estática en dist/
+node scripts/servir.mjs  # abre la web compilada en http://127.0.0.1:4377
+```
+
+## Publicación
+
+`bash deploy/publicar.sh <alias ssh>` pasa los tipos y las pruebas, compila y levanta la web en el servidor como contenedor de Caddy detrás de Traefik. El dominio está en `astro.config.mjs` y en `deploy/compose.production.yml`: si cambia, hay que cambiarlo en los dos.
+
+## Cómo se mantiene fiable
+
+| Riesgo | Control |
+|---|---|
+| Aplicar a un año la regla de otro | Una regla por deducción y año, con la ficha de ese año. Lo que solo aclara una ficha posterior se dice |
+| Una cifra mal copiada | Una prueba exige que cada cifra aparezca en una cita literal |
+| Una cita inventada o que ya no está | `npm run fuentes` la busca en la página oficial |
+| La AEAT cambia una ficha | Se compara la huella de su texto cada semana. Avisa, pero no cambia nada |
+| Fallos en los límites | Pruebas a ambos lados: 34/35, 39/40 años, un céntimo por encima |
+| Una regla mal entendida o incompleta | `npm run segunda-lectura`: dos modelos contrastan por separado cada texto con su ficha |
+
+La segunda lectura mete en cada consulta una afirmación falsa para saber si el modelo la detecta, y descarta las citas que no están en la ficha. Los modelos también se equivocan: lo que señalan se comprueba en la ficha antes de cambiar nada. Ningún asesor fiscal ha revisado las reglas.
+
+Las catorce comunidades siguen otro camino: un modelo resume la ficha, otro revisa el resumen con la ficha delante y un programa rechaza cualquier cifra que no esté en ella. Por eso la web no evalúa sus requisitos, solo los enumera.
+
+## Dónde está cada cosa
+
+- `src/data/`: reglas (`estatales.ts`, `madrid.ts`, `otras.ts`), las otras comunidades (`comunidades.ts` y `comunidades/*.json`), preguntas (`situaciones.ts`) y resultado de los controles (`huellas*.json`, `segunda-lectura.json`).
+- `src/lib/`: lógica sin pantalla. `motor.ts` decide, `autonomicas.ts` añade las de otras comunidades, `respuestas.ts` traduce lo marcado, `informe.ts` redacta el resumen y el recordatorio.
+- `src/scripts/`: el asistente y el resultado en pantalla.
+- `tests/`: pruebas de `src/lib` y de los datos.
+
+## Fuentes y licencia
+
+Reglas elaboradas a partir de los manuales prácticos de Renta de la [Agencia Tributaria](https://sede.agenciatributaria.gob.es/), que [permite reutilizar su información](https://sede.agenciatributaria.gob.es/Sede/condiciones-uso-sede-electronica/aviso-legal/utilizacion-informacion-contenida-web-aeat.html) citando la fuente y sin desvirtuarla. La Agencia Tributaria no participa en este proyecto.
+
+La idea parte de [larenta.es](https://www.larenta.es/) ([código](https://github.com/paumrch/larenta)). No se ha copiado su código ni sus datos.
+
+Código con licencia [MIT](LICENSE).

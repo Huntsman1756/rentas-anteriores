@@ -1,0 +1,696 @@
+{
+ "id": "extremadura",
+ "nombre": "Extremadura",
+ "deducciones": [
+  {
+   "id": "acogimiento-menores",
+   "nombre": "Acogimiento familiar de menores",
+   "situaciones": [
+    "acogerMenores"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/acogimiento-menores.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/acogimiento-menores.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-extremadura/acogimiento-menores.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/acogimiento-menores.html",
+     "cuantia": "250 € por cada menor acogido si conviviste con él 183 días o más en el año; 125 € si conviviste más de 90 días pero menos de 183 días",
+     "requisitos": [
+      "Que hayas acogido a un menor en régimen de acogimiento familiar temporal, permanente o de urgencia.",
+      "Que hayas convivido con el menor más de 90 días durante el año."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendadores-viviendas-vacias",
+   "nombre": "Alquilar una vivienda vacía en Extremadura",
+   "situaciones": [
+    "vacia"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-extremadura/arrendadores-viviendas-vacias.html",
+     "cuantia": "30 % del rendimiento neto reducido obtenido por el arrendamiento, con un máximo de 1.200 € por contribuyente",
+     "requisitos": [
+      "Que la declaración sea de una persona fallecida entre el 26 de octubre y el 21 de noviembre de 2024: en 2024 la deducción solo se aplica en ese caso.",
+      "Que la vivienda esté en Extremadura.",
+      "Que haya estado vacía y en desuso al menos un año antes del contrato.",
+      "Que sea la vivienda habitual del inquilino.",
+      "Que el contrato dure tres años o más (valen las prórrogas obligatorias).",
+      "Que no tengas en propiedad o usufructo más de tres viviendas, sin contar garajes ni trasteros.",
+      "Que declares el alquiler como rendimiento del capital inmobiliario."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/arrendadores-viviendas-vacias.html",
+     "cuantia": "100 % del rendimiento neto reducido obtenido por el arrendamiento, con un máximo de 1.200 € por contribuyente",
+     "requisitos": [
+      "Que la vivienda esté en Extremadura.",
+      "Que haya estado vacía y en desuso al menos un año antes del contrato.",
+      "Que sea la vivienda habitual del inquilino.",
+      "Que el contrato dure tres años o más (valen las prórrogas obligatorias).",
+      "Que no tengas en propiedad o usufructo más de tres viviendas, sin contar garajes ni trasteros.",
+      "Que declares el alquiler como rendimiento del capital inmobiliario."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-habitual",
+   "nombre": "Alquiler de la vivienda habitual en Extremadura",
+   "situaciones": [
+    "alquiler"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/arrendamiento-vivienda-habitual.html",
+     "cuantia": "5 % de lo que pagaste por el alquiler, con un máximo de 300 € al año; si la vivienda está en el medio rural (menos de 3.000 habitantes), 10 % con un máximo de 400 € al año",
+     "requisitos": [
+      "Que cumplas una de estas: menos de 36 años (en conjunta basta un cónyuge); familia numerosa; discapacidad del 65 % o más (también si está declarada judicialmente).",
+      "Que la suma de tus bases general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta).",
+      "Que, si vives en un pueblo de menos de 3.000 habitantes, el límite sube a 28.000 € (individual) o 45.000 € (conjunta), y no hay límite si eres familia numerosa.",
+      "Que sea tu vivienda habitual, la ocupes y esté en Extremadura.",
+      "Que figures como arrendatario en el contrato.",
+      "Que hayas pagado el Impuesto de Transmisiones por el alquiler o presentado su autoliquidación.",
+      "Que se haya depositado la fianza obligatoria del alquiler a favor de la Comunidad Autónoma de Extremadura.",
+      "Que ni tú ni tu unidad familiar tengáis otra vivienda (propiedad, uso o disfrute) a menos de 75 kilómetros.",
+      "Que no tengas derecho ese año a deducción por inversión en vivienda habitual."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/arrendamiento-vivienda-habitual.html",
+     "cuantia": "30 % de lo que pagaste por el alquiler, con un máximo de 1.000 € al año; si la vivienda está en el medio rural, el máximo es de 1.500 € al año",
+     "requisitos": [
+      "Que cumplas una de estas: menos de 36 años (en conjunta basta un cónyuge); familia numerosa; separado o sin vínculo matrimonial con dos hijos sin anualidades y todo su mínimo; discapacidad del 65 % o más; incapacitación o curatela representativa.",
+      "Que la suma de tus bases general y del ahorro no supere 28.000 € (individual) o 45.000 € (conjunta).",
+      "Que, en un pueblo de menos de 3.000 habitantes, no hay límite de renta si eres familia numerosa.",
+      "Que sea tu vivienda habitual, la ocupes y esté en Extremadura.",
+      "Que figures como arrendatario en el contrato.",
+      "Que hayas pagado el Impuesto de Transmisiones por el alquiler o justifiques la exención.",
+      "Que ni tú ni tu unidad familiar tengáis otra vivienda (propiedad, uso o disfrute) a menos de 75 kilómetros.",
+      "Que no tengas derecho ese año a deducción por inversión en vivienda habitual."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-extremadura/arrendamiento-vivienda-habitual.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/arrendamiento-vivienda-habitual.html",
+     "cuantia": "30 % de lo que pagaste por el alquiler, con un máximo de 1.000 € al año; si la vivienda está en el medio rural, el máximo es de 1.500 € al año",
+     "requisitos": [
+      "Que cumplas una de estas: menos de 36 años (en conjunta basta un cónyuge); familia numerosa; separado o sin vínculo matrimonial con dos hijos sin anualidades y todo su mínimo; discapacidad del 65 % o más; incapacitación o curatela representativa.",
+      "Que la suma de tus bases general y del ahorro no supere 28.000 € (individual) o 45.000 € (conjunta).",
+      "Que, en un pueblo de menos de 3.000 habitantes, no hay límite de renta si eres familia numerosa o padre o madre separado o sin vínculo con dos hijos, sin anualidades y con todo su mínimo.",
+      "Que sea tu vivienda habitual, la ocupes y esté en Extremadura.",
+      "Que figures como arrendatario en el contrato.",
+      "Que hayas pagado el Impuesto de Transmisiones por el alquiler o justifiques la exención.",
+      "Que ni tú ni tu unidad familiar tengáis otra vivienda (propiedad, uso o disfrute) a menos de 75 kilómetros.",
+      "Que no tengas derecho ese año a deducción por inversión en vivienda habitual."
+     ]
+    }
+   }
+  },
+  {
+   "id": "obtencion-ayudas-subvenciones-personas-enfermedad-amiotrofica",
+   "nombre": "Ayudas por esclerosis lateral amiotrófica",
+   "situaciones": [
+    "ayuda"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/obtencion-ayudas-subvenciones-personas-enfermedad-amiotrofica.html",
+     "cuantia": "Compensa el impuesto que pagaste por esa ayuda",
+     "requisitos": [
+      "Que la ayuda o subvención te la haya otorgado la comunidad autónoma de Extremadura.",
+      "Que la ayuda sea para enfermos de esclerosis lateral amiotrófica.",
+      "Que hayas integrado esa ayuda en la base imponible general."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adquisicion-rehabilitacion-vivienda-zonas-rurales",
+   "nombre": "Compra o rehabilitación de tu vivienda habitual en zonas rurales de Extremadura",
+   "situaciones": [
+    "compraPueblo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/adquisicion-rehabilitacion-vivienda-zonas-rurales.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/adquisicion-rehabilitacion-vivienda-zonas-rurales.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-extremadura/adquisicion-rehabilitacion-vivienda-zonas-rurales.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/adquisicion-rehabilitacion-vivienda-zonas-rurales.html",
+     "cuantia": "10 % de lo pagado por la adquisición o rehabilitación, con una base máxima de 9.040 € cada año y 180.000 € en total",
+     "requisitos": [
+      "Que la vivienda esté en un municipio o entidad local menor de Extremadura con menos de 3.000 habitantes.",
+      "Que la compra o rehabilitación se haya hecho a partir del 1 de enero de 2022.",
+      "Que la vivienda sea tu residencia habitual y la ocupes de forma efectiva y permanente en un plazo de doce meses desde la compra o el fin de las obras.",
+      "Que seas titular del derecho de propiedad o pleno dominio de la vivienda, aunque sea compartido; también vale construir o ampliarla.",
+      "Que, si es rehabilitación, el coste supere el 25 % del precio de adquisición (si la compraste en los dos años anteriores) o del valor de mercado.",
+      "Que tu patrimonio al final del año haya crecido al menos en el importe de la inversión.",
+      "Que no apliques las deducciones autonómicas por adquisición o rehabilitación de vivienda habitual para jóvenes y para víctimas del terrorismo ni por intereses de financiación ajena para la inversión en vivienda habitual para jóvenes."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adquisicion-rehabilitacion-vivienda-habitual-jovenes",
+   "nombre": "Compra o rehabilitación de vivienda habitual para jóvenes y víctimas del terrorismo",
+   "situaciones": [
+    "compraCasa",
+    "compraPueblo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/adquisicion-rehabilitacion-vivienda-habitual-jovenes.html",
+     "cuantia": "3 % de lo pagado, sin contar los intereses, con una base máxima de 9.040 €; 5 % si la vivienda está en un municipio de menos de 3.000 habitantes",
+     "requisitos": [
+      "Que tengas menos de 36 años al 31 de diciembre; las víctimas del terrorismo (o en su defecto su cónyuge, pareja o hijos convivientes), cualquier edad.",
+      "Que sea tu primera vivienda y primera residencia habitual, en Extremadura.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa.",
+      "Que sea vivienda nueva: primera transmisión tras la obra nueva y sin que hayan pasado 3 años.",
+      "Que sea protegida (oficial o de promoción pública), salvo si aplicas el 5 %.",
+      "Para el 5 %: que esté en un pueblo de menos de 3.000 habitantes y la compres o rehabilites desde 2015.",
+      "Que cumplas los requisitos de la antigua deducción estatal por vivienda (2012), incluido el aumento o comprobación de patrimonio.",
+      "Que no apliques la deducción por vivienda en zonas rurales."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/adquisicion-rehabilitacion-vivienda-habitual-jovenes.html",
+     "cuantia": "3 % de lo pagado, sin contar los intereses, con una base máxima de 9.040 €; 5 % si la vivienda está en un municipio de menos de 3.000 habitantes",
+     "requisitos": [
+      "Que tengas menos de 36 años al 31 de diciembre; las víctimas del terrorismo (o en su defecto su cónyuge, pareja o hijos convivientes), cualquier edad.",
+      "Que sea tu primera vivienda y primera residencia habitual, en Extremadura.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa.",
+      "Que sea vivienda nueva: primera transmisión tras la obra nueva y sin que hayan pasado 3 años.",
+      "Que sea protegida (oficial o de promoción pública), salvo si aplicas el 5 %.",
+      "Para el 5 %: que esté en un pueblo de menos de 3.000 habitantes y la compres o rehabilites desde 2015.",
+      "Que cumplas los requisitos de la antigua deducción estatal por vivienda (2012), incluido el aumento o comprobación de patrimonio.",
+      "Que no apliques la deducción por vivienda en zonas rurales."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-extremadura/adquisicion-rehabilitacion-vivienda-habitual-jovenes.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/adquisicion-rehabilitacion-vivienda-habitual-jovenes.html",
+     "cuantia": "3 % de lo pagado, sin contar los intereses, con una base máxima de 9.040 €; 5 % si la vivienda está en un municipio de menos de 3.000 habitantes",
+     "requisitos": [
+      "Que tengas menos de 36 años al 31 de diciembre; las víctimas del terrorismo (o en su defecto su cónyuge, pareja o hijos convivientes), cualquier edad.",
+      "Que sea tu primera vivienda y primera residencia habitual, en Extremadura.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa o padre o madre separado o sin vínculo matrimonial con dos hijos, sin anualidades y con todo su mínimo.",
+      "Que sea vivienda nueva: primera transmisión tras la obra nueva y sin que hayan pasado 3 años.",
+      "Que sea protegida (oficial o de promoción pública), salvo si aplicas el 5 %.",
+      "Para el 5 %: que esté en un pueblo de menos de 3.000 habitantes y la compres o rehabilites desde 2015.",
+      "Que cumplas los requisitos de la antigua deducción estatal por vivienda (2012), incluido el aumento o comprobación de patrimonio.",
+      "Que no apliques la deducción por vivienda en zonas rurales."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cuidado-familiares-discapacidad",
+   "nombre": "Cuidado de familiares con discapacidad",
+   "situaciones": [
+    "discapacidad",
+    "ascendientes"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/cuidado-familiares-discapacidad.html",
+     "cuantia": "150 € con carácter general por cada ascendiente o descendiente con discapacidad. Sube a 220 € si se le reconoció el derecho a una ayuda a la dependencia pero a 31 de diciembre aún no la percibe",
+     "requisitos": [
+      "Que tu ascendiente o descendiente tenga una discapacidad del 65 % o más, o incapacitación judicial o curatela representativa.",
+      "Que conviva contigo sin interrupción al menos medio año, acreditado por los servicios sociales u otro organismo público.",
+      "Que sus rentas, incluidas las exentas, no superen 16.212,56 € y no esté obligado a declarar Patrimonio.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/cuidado-familiares-discapacidad.html",
+     "cuantia": "150 € con carácter general por cada ascendiente o descendiente con discapacidad. Sube a 220 € si se le reconoció el derecho a una ayuda a la dependencia pero a 31 de diciembre aún no la percibe",
+     "requisitos": [
+      "Que tu ascendiente o descendiente tenga una discapacidad del 65 % o más, o incapacitación judicial o curatela representativa.",
+      "Que conviva contigo sin interrupción al menos medio año, acreditado por los servicios sociales u otro organismo público.",
+      "Que sus rentas, incluidas las exentas, no superen 16.800 € y no esté obligado a declarar Patrimonio.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-extremadura/cuidado-familiares-discapacidad.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/cuidado-familiares-discapacidad.html",
+     "cuantia": "150 € con carácter general por cada ascendiente o descendiente con discapacidad. Sube a 220 € si se le reconoció el derecho a una ayuda a la dependencia pero a 31 de diciembre aún no la percibe",
+     "requisitos": [
+      "Que tu ascendiente o descendiente tenga una discapacidad del 65 % o más, o incapacitación judicial o curatela representativa.",
+      "Que conviva contigo sin interrupción al menos medio año, acreditado por los servicios sociales u otro organismo público.",
+      "Que sus rentas, incluidas las exentas, no superen 16.800 € y no esté obligado a declarar Patrimonio.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa o padre o madre separado o sin vínculo matrimonial con dos hijos, sin anualidades y con todo su mínimo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cuidado-hijos-menores-hasta-14-inclusive",
+   "nombre": "Cuidado de hijos menores de 14 años",
+   "situaciones": [
+    "guarderia",
+    "empleada"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/cuidado-hijos-menores-hasta-14-inclusive.html",
+     "cuantia": "10 % de lo pagado por el cuidado de los hijos, con un máximo de 400 € al año por unidad familiar",
+     "requisitos": [
+      "Que tus hijos tengan 14 años o menos a fin de año y te den derecho al mínimo por descendientes.",
+      "Que tengas que dejarlos al cuidado de otros por motivos de trabajo.",
+      "Que ambos padres tengan una actividad remunerada, dados de alta en la Seguridad Social o mutualidad.",
+      "Que los cuide una empleada del hogar dada de alta, o una guardería, ludoteca, campamento urbano, centro de ocio o deportivo o similar autorizado.",
+      "Que tengas factura si es un centro.",
+      "Que la suma de tus bases general y del ahorro no supere 28.000 € (individual) o 45.000 € (conjunta).",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite de bases si eres familia numerosa."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/cuidado-hijos-menores-hasta-14-inclusive.html",
+     "cuantia": "10 % de lo pagado por el cuidado de los hijos, con un máximo de 400 € al año por unidad familiar",
+     "requisitos": [
+      "Que tus hijos tengan 14 años o menos a fin de año y te den derecho al mínimo por descendientes.",
+      "Que tengas que dejarlos al cuidado de otros por motivos de trabajo.",
+      "Que ambos padres tengan una actividad remunerada, dados de alta en la Seguridad Social o mutualidad.",
+      "Que los cuide una empleada del hogar dada de alta, o una guardería, ludoteca, campamento urbano, centro de ocio o deportivo o similar autorizado.",
+      "Que tengas factura si es un centro.",
+      "Que la suma de tus bases general y del ahorro no supere 28.000 € (individual) o 45.000 € (conjunta).",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no se aplique ese límite de renta si eres familia numerosa."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-extremadura/cuidado-hijos-menores-hasta-14-inclusive.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/cuidado-hijos-menores-hasta-14-inclusive.html",
+     "cuantia": "10 % de lo pagado por el cuidado de los hijos, con un máximo de 400 € al año por unidad familiar",
+     "requisitos": [
+      "Que tus hijos tengan 14 años o menos a fin de año y te den derecho al mínimo por descendientes.",
+      "Que tengas que dejarlos al cuidado de otros por motivos de trabajo.",
+      "Que ambos padres tengan una actividad remunerada, dados de alta en la Seguridad Social o mutualidad.",
+      "Que los cuide una empleada del hogar dada de alta, o una guardería, ludoteca, campamento urbano, centro de ocio o deportivo o similar autorizado.",
+      "Que tengas factura si es un centro.",
+      "Que la suma de tus bases general y del ahorro no supere 28.000 € (individual) o 45.000 € (conjunta).",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa o padre o madre separado o sin vínculo matrimonial con dos hijos, sin anualidades y con todo su mínimo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-dinero-entidades-culturales-artisticas-deportistas",
+   "nombre": "Donaciones a entidades culturales y patrocinio a deportistas",
+   "situaciones": [
+    "cultura",
+    "deporte"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/donaciones-dinero-entidades-culturales-artisticas-deportistas.html",
+     "cuantia": "20 % de las cantidades donadas, con un máximo de 500 € anuales por contribuyente (límite conjunto para las dos deducciones)",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Extremadura.",
+      "Que cumplas al menos una de estas: que la entidad donataria tenga su domicilio fiscal en Extremadura y desarrolle allí alguna de estas actividades (cinematografía, artes audiovisuales y multimedia; artes escénicas, música, danza, teatro y circo; artes plásticas o bellas artes, fotografía y diseño; ediciones literarias, fonográficas y cinematográficas; investigación, conservación, restauración, difusión y promoción del patrimonio cultural material e inmaterial de Extremadura; folclore y tradiciones populares; artes aplicadas como la orfebrería y cerámica artesanal); o que el deportista tenga su domicilio fiscal en Extremadura y se dedique voluntariamente y de manera habitual a la práctica deportiva.",
+      "Que la donación sea pura, simple e irrevocable y se formalice por escrito, dejando constancia expresa de ese carácter en el documento.",
+      "Que no tengas la condición de socio, asociado o partícipe de la entidad beneficiaria.",
+      "Que no seas cónyuge, pareja de hecho, ascendiente o descendiente de alguien con una cuota de participación en el capital de la entidad igual o superior al 50 %, computada de forma individual o conjunta con su cónyuge, ascendiente o descendiente.",
+      "Que no seas cónyuge, pareja de hecho, ascendiente o descendiente del deportista beneficiario."
+     ]
+    }
+   }
+  },
+  {
+   "id": "destinada-enfermos-esclerosis-lateral-amiotrofica-familiares",
+   "nombre": "Esclerosis lateral amiotrófica (ELA)",
+   "situaciones": [
+    "salud"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/destinada-enfermos-esclerosis-lateral-amiotrofica-familiares.html",
+     "cuantia": "2.000 € al año. El enfermo los cobra enteros; los familiares con derecho por la misma persona se reparten otros 2.000 €",
+     "requisitos": [
+      "Que cumplas una de estas: tener diagnosticada ELA; que la tenga tu cónyuge o pareja de hecho y conviváis o esté a tu cargo; o que la tenga un descendiente o ascendiente que te dé derecho al mínimo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "intereses-financiacion-ajena",
+   "nombre": "Intereses de la hipoteca de tu vivienda habitual para jóvenes",
+   "situaciones": [
+    "hipoteca",
+    "compraCasa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/intereses-financiacion-ajena.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/intereses-financiacion-ajena.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-extremadura/intereses-financiacion-ajena.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/intereses-financiacion-ajena.html",
+     "cuantia": "El 25 % de los intereses pagados ese año, con una base máxima de 1.000 € al año",
+     "requisitos": [
+      "Que tengas tu residencia habitual en la comunidad autónoma de Extremadura.",
+      "Que a la fecha de devengo del impuesto tengas menos de 36 años.",
+      "Que sea tu primera vivienda.",
+      "Que los intereses sean de un préstamo hipotecario para comprar esa vivienda habitual.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 28.000 € en tributación individual, ni 45.000 € en tributación conjunta.",
+      "Que te comprueben la situación patrimonial según la normativa estatal vigente a 31 de diciembre de 2012.",
+      "Que no apliques la deducción autonómica por adquisición o rehabilitación de la vivienda habitual en zonas rurales."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-adquisicion-acciones-participaciones-sociales",
+   "nombre": "Inversión en empresas nuevas de Extremadura",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-extremadura/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "cuantia": "20 % de las cantidades invertidas, con un límite máximo de 4.000 € al año",
+     "requisitos": [
+      "Que inviertas al constituirse, o al ampliar capital, una sociedad anónima, limitada, laboral o cooperativa.",
+      "Que tenga domicilio social y fiscal en Extremadura y actividad económica (no gestionar patrimonio).",
+      "Que tú, con tu cónyuge y familiares hasta tercer grado, no superéis ningún día del año el 40 % del capital o de los votos.",
+      "Que mantengas las participaciones al menos tres años.",
+      "Que no ejerzas funciones ejecutivas ni de dirección en ella.",
+      "Para una constitución: que desde el primer ejercicio tenga una persona a jornada completa (o dos parciales que la sumen), durante veinticuatro meses.",
+      "Para una ampliación: que tenga como mucho tres años y suba su plantilla media en una persona los dos ejercicios siguientes, y veinticuatro meses más.",
+      "Que se formalice en escritura pública con tu identidad y el importe."
+     ]
+    }
+   }
+  },
+  {
+   "id": "compra-material-escolar",
+   "nombre": "Material escolar",
+   "situaciones": [
+    "libros"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/compra-material-escolar.html",
+     "cuantia": "15 € por cada hijo o descendiente a cargo",
+     "requisitos": [
+      "Que tus hijos o descendientes tengan entre 6 y 15 años a fin de año.",
+      "Que te den derecho al mínimo por descendientes.",
+      "Que convivas con ellos.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/compra-material-escolar.html",
+     "cuantia": "15 € por cada hijo o descendiente a cargo",
+     "requisitos": [
+      "Que tus hijos o descendientes tengan entre 6 y 15 años a fin de año.",
+      "Que te den derecho al mínimo por descendientes.",
+      "Que convivas con ellos.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-extremadura/compra-material-escolar.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/compra-material-escolar.html",
+     "cuantia": "15 € por cada hijo o descendiente a cargo",
+     "requisitos": [
+      "Que tus hijos o descendientes tengan entre 6 y 15 años a fin de año.",
+      "Que te den derecho al mínimo por descendientes.",
+      "Que convivas con ellos.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa o padre o madre separado o sin vínculo matrimonial con dos hijos, sin anualidades y con todo su mínimo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "partos-multiples",
+   "nombre": "Nacimiento de hijos por parto múltiple",
+   "situaciones": [
+    "nacimiento"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/partos-multiples.html",
+     "cuantia": "300 € por cada hijo nacido en el período impositivo",
+     "requisitos": [
+      "Que tus hijos nacidos en el año sean de un parto múltiple.",
+      "Que convivan contigo al 31 de diciembre.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes y siendo familia numerosa, no hay límite."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/partos-multiples.html",
+     "cuantia": "300 € por cada hijo nacido en el período impositivo",
+     "requisitos": [
+      "Que tus hijos nacidos en el año sean de un parto múltiple.",
+      "Que convivan contigo al 31 de diciembre.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes y siendo familia numerosa, no hay límite."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-extremadura/partos-multiples.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/partos-multiples.html",
+     "cuantia": "300 € por cada hijo nacido en el período impositivo",
+     "requisitos": [
+      "Que tus hijos nacidos en el año sean de un parto múltiple.",
+      "Que convivan contigo al 31 de diciembre.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa o padre o madre separado o sin vínculo matrimonial con dos hijos, sin anualidades y con todo su mínimo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversiones-rehabilitacion-viviendas-zonas-rurales-alquiler",
+   "nombre": "Rehabilitación de viviendas rurales para alquilar",
+   "situaciones": [
+    "casero&reforma"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-extremadura/inversiones-rehabilitacion-viviendas-zonas-rurales-alquiler.html",
+     "cuantia": "15 % de lo invertido en la rehabilitación, sin contar ayudas públicas, con una base máxima de 9.040 € al año por declaración y 180.000 € en total por contribuyente y vivienda",
+     "requisitos": [
+      "Que la declaración sea de una persona fallecida entre el 26 de octubre y el 21 de noviembre de 2024: en 2024 la deducción solo se aplica en ese caso.",
+      "Que la vivienda esté en un pueblo de menos de 3.000 habitantes o en un núcleo diferenciado del censo de Extremadura.",
+      "Que las obras sean rehabilitación según la Ley del IVA.",
+      "Que el inmueble se destine a ser la vivienda habitual del inquilino.",
+      "Que durante los cinco años siguientes a las obras esté alquilada a personas que no sean tu cónyuge ni familiares hasta el tercer grado.",
+      "Que no te dediques a la promoción ni al alquiler de viviendas como actividad.",
+      "Para los periodos sin alquilar por causas ajenas: que esté desocupada, disponible y anunciada en agencias o portales inmobiliarios; la deducción se calcula por días."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/inversiones-rehabilitacion-viviendas-zonas-rurales-alquiler.html",
+     "cuantia": "15 % de lo invertido en la rehabilitación, restando ayudas, con una base máxima de 9.040 € al año y 180.000 € en total por vivienda",
+     "requisitos": [
+      "Que la vivienda esté en un pueblo de menos de 3.000 habitantes o en un núcleo diferenciado del censo de Extremadura.",
+      "Que las obras sean rehabilitación según la Ley del IVA.",
+      "Que durante los cinco años siguientes esté alquilada como vivienda habitual del inquilino.",
+      "Que el inquilino no sea tu cónyuge ni familiar hasta tercer grado.",
+      "Que declares el alquiler como rendimiento del capital inmobiliario.",
+      "Que no te dediques a la promoción ni al alquiler de viviendas como actividad.",
+      "Para los periodos sin alquilar por causas ajenas: que la anuncies, sin pedir de renta anual más del 30 % de la renta media de los hogares del municipio."
+     ]
+    }
+   }
+  },
+  {
+   "id": "trabajo-dependiente",
+   "nombre": "Rendimientos del trabajo dependiente",
+   "situaciones": [
+    "pocosIngresos"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/trabajo-dependiente.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/trabajo-dependiente.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-extremadura/trabajo-dependiente.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/trabajo-dependiente.html",
+     "cuantia": "75 € por cada contribuyente",
+     "requisitos": [
+      "Que tus rendimientos del trabajo íntegros no superen 12.000 € al año.",
+      "Que la suma de tus otros rendimientos netos, ganancias y pérdidas patrimoniales e imputaciones de renta no exceda de 300 €.",
+      "Que no estés en viudedad pidiendo también la deducción autonómica \"para contribuyentes viudos\", porque no se pueden juntar."
+     ]
+    }
+   }
+  },
+  {
+   "id": "contribuyentes-que-trasladen-residencia-habitual-extremadura",
+   "nombre": "Traslado de la residencia habitual a Extremadura",
+   "situaciones": [
+    "otra"
+   ],
+   "otra": "Me mudé a vivir a Extremadura",
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/contribuyentes-que-trasladen-residencia-habitual-extremadura.html",
+     "cuantia": "50 % de tu cuota autonómica (75 % si tienes menos de 36 años), el año del traslado y los dos siguientes",
+     "requisitos": [
+      "Que traslades tu residencia habitual a Extremadura a partir del 1 de enero de 2025.",
+      "Que la mantengas al menos tres años seguidos.",
+      "Para declaración conjunta viviendo en comunidades distintas: que se traslade quien tenga mayor base liquidable."
+     ],
+     "sigue": 2
+    }
+   }
+  },
+  {
+   "id": "contribuyentes-viudos",
+   "nombre": "Viudedad",
+   "situaciones": [
+    "viudedad"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/contribuyentes-viudos.html",
+     "cuantia": "100 € en general. 200 € si tienes a tu cargo uno o más descendientes que computan en el mínimo por descendientes",
+     "requisitos": [
+      "Que seas viudo o viuda.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa.",
+      "Para los 200 €: que algún descendiente te dé derecho al mínimo por descendientes y no perciba ningún tipo de renta.",
+      "Que no te hayan condenado en firme por violencia de género contra tu cónyuge fallecido.",
+      "Que no apliques la deducción por trabajo dependiente (puedes elegir la mayor)."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/contribuyentes-viudos.html",
+     "cuantia": "100 € en general. 200 € si tienes a tu cargo uno o más descendientes que computan en el mínimo por descendientes",
+     "requisitos": [
+      "Que seas viudo o viuda.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa.",
+      "Para los 200 €: que algún descendiente te dé derecho al mínimo por descendientes y no perciba ningún tipo de renta.",
+      "Que no te hayan condenado en firme por violencia de género contra tu cónyuge fallecido.",
+      "Que no apliques la deducción por trabajo dependiente (puedes elegir la mayor)."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-extremadura/contribuyentes-viudos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/contribuyentes-viudos.html",
+     "cuantia": "100 € en general. 200 € si tienes a tu cargo uno o más descendientes que computan en el mínimo por descendientes",
+     "requisitos": [
+      "Que seas viudo o viuda.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa o padre o madre separado o sin vínculo matrimonial con dos hijos, sin anualidades y con todo su mínimo.",
+      "Para los 200 €: que algún descendiente te dé derecho al mínimo por descendientes y no perciba ningún tipo de renta.",
+      "Que no te hayan condenado en firme por violencia de género contra tu cónyuge fallecido.",
+      "Que no apliques la deducción por trabajo dependiente (puedes elegir la mayor)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "residir-habitualmente-municipios-menos-3000-habitantes",
+   "nombre": "Vivir en municipios extremeños de menos de 3.000 habitantes",
+   "situaciones": [
+    "vivirPueblo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/residir-habitualmente-municipios-menos-3000-habitantes.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-extremadura/residir-habitualmente-municipios-menos-3000-habitantes.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-extremadura/residir-habitualmente-municipios-menos-3000-habitantes.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-extremadura/residir-habitualmente-municipios-menos-3000-habitantes.html",
+     "cuantia": "15 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que residas habitualmente en un municipio o entidad local menor de Extremadura con población inferior a 3.000 habitantes.",
+      "Que la suma de tu base imponible general y del ahorro no supere 28.000 € en tributación individual ni 45.000 € en tributación conjunta."
+     ]
+    }
+   }
+  }
+ ]
+}

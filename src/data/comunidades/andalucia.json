@@ -1,0 +1,647 @@
+{
+ "id": "andalucia",
+ "nombre": "Andalucía",
+ "deducciones": [
+  {
+   "id": "adopcion-hijos-ambito-internacional",
+   "nombre": "Adopción internacional de hijos",
+   "situaciones": [
+    "adopcionInternacional"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/adopcion-hijos-ambito-internacional.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/adopcion-hijos-ambito-internacional.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-andalucia/adopcion-hijos-ambito-internacional.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/adopcion-hijos-ambito-internacional.html",
+     "cuantia": "600 € por cada hijo adoptado en el período en que se inscribió la adopción en el registro civil",
+     "requisitos": [
+      "Que la adopción sea de carácter internacional.",
+      "Que la adopción se inscriba en el registro civil en ese período impositivo.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 80.000 € si tributas individual, o 100.000 € si tributas en conjunto.",
+      "Que no apliques la deducción autonómica por nacimiento o adopción de hijos o acogimiento familiar de menores respecto de esos mismos hijos."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cantidades-invertidas-alquiler-vivienda-habitual",
+   "nombre": "Alquiler de la vivienda habitual",
+   "situaciones": [
+    "alquiler"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/cantidades-invertidas-alquiler-vivienda-habitual.html",
+     "cuantia": "15 % de lo pagado por el alquiler, con un máximo de 600 € al año, o de 900 € si tienes la consideración de persona con discapacidad",
+     "requisitos": [
+      "Que cumplas al menos una: tener menos de 35 años o más de 65, o ser víctima de violencia doméstica, del terrorismo o persona afectada (en conjunta basta que la cumpla uno de los cónyuges).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
+      "Que el contrato de alquiler esté a tu nombre; si estás casado, solo cuenta lo que paga quien firma.",
+      "Que la vivienda haya sido o vaya a ser tu residencia al menos tres años seguidos.",
+      "Que pongas el NIF del casero en la declaración."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/cantidades-invertidas-alquiler-vivienda-habitual.html",
+     "cuantia": "15 % de lo pagado por el alquiler, con un máximo de 600 € al año, o de 900 € si tienes la consideración de persona con discapacidad",
+     "requisitos": [
+      "Que cumplas al menos una: tener menos de 35 años o más de 65, o ser víctima de violencia doméstica, del terrorismo o persona afectada (en conjunta basta que la cumpla uno de los cónyuges).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
+      "Que el contrato de alquiler esté a tu nombre; si estás casado, solo cuenta lo que paga quien firma.",
+      "Que la vivienda haya sido o vaya a ser tu residencia al menos tres años seguidos.",
+      "Que pongas el NIF del casero en la declaración."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-andalucia/cantidades-invertidas-alquiler-vivienda-habitual.html",
+     "cuantia": "15 % de lo pagado por el alquiler, con un máximo de 600 € al año, o de 900 € si tienes la consideración de persona con discapacidad",
+     "requisitos": [
+      "Que cumplas al menos una: tener menos de 35 años o más de 65, o ser víctima de violencia doméstica, del terrorismo o persona afectada (en conjunta basta que la cumpla uno de los cónyuges).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
+      "Que el contrato de alquiler esté a tu nombre; si estás casado, solo cuenta lo que paga quien firma.",
+      "Que la vivienda haya sido o vaya a ser tu residencia al menos tres años seguidos.",
+      "Que pongas el NIF del casero en la declaración."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/cantidades-invertidas-alquiler-vivienda-habitual.html",
+     "cuantia": "15 % de lo pagado por el alquiler, con un máximo de 1.200 € al año, o de 1.500 € si tienes la consideración de persona con discapacidad",
+     "requisitos": [
+      "Que cumplas al menos una: tener menos de 35 años o más de 65, tener discapacidad, o ser víctima de violencia doméstica, del terrorismo o persona afectada (en conjunta basta que la cumpla uno de los cónyuges).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
+      "Que el contrato de alquiler esté a tu nombre; si estás casado, solo cuenta lo que paga quien firma.",
+      "Que la vivienda haya sido o vaya a ser tu residencia al menos tres años seguidos.",
+      "Que pongas el NIF del casero en la declaración."
+     ]
+    }
+   }
+  },
+  {
+   "id": "asistencia-personas-discapacidad",
+   "nombre": "Asistencia a personas con discapacidad",
+   "situaciones": [
+    "discapacidad"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/asistencia-personas-discapacidad.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/asistencia-personas-discapacidad.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-andalucia/asistencia-personas-discapacidad.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/asistencia-personas-discapacidad.html",
+     "cuantia": "100 € por cada persona con discapacidad. Si además necesita ayuda de terceras personas, el 20 % de la cuota fija que pagas a la Seguridad Social por la empleada del hogar, con un máximo de 500 € al año",
+     "requisitos": [
+      "Que un ascendiente o descendiente tuyo con discapacidad te dé derecho al mínimo por discapacidad.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 80.000 € en individual o 100.000 € en conjunta.",
+      "Para el 20 %: que esa persona necesite ayuda de terceros y genere el mínimo por gastos de asistencia.",
+      "Para el 20 %: que seas el titular del hogar familiar en la Seguridad Social, con la empleada afiliada en Andalucía al sistema de empleados del hogar.",
+      "Para el 20 %: que no apliques la deducción por ayuda doméstica por esa misma empleada."
+     ]
+    }
+   }
+  },
+  {
+   "id": "contribuyentes-discapacidad",
+   "nombre": "Contribuyentes con discapacidad",
+   "situaciones": [
+    "discapacidadPropia"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/contribuyentes-discapacidad.html",
+     "cuantia": "150 € por cada contribuyente con discapacidad",
+     "requisitos": [
+      "Que tengas una discapacidad del 33 % o más, o una pensión de la Seguridad Social por incapacidad permanente total, absoluta o gran invalidez, o de clases pasivas por incapacidad o inutilidad, o una incapacidad declarada por un juez antes de 2022.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
+      "Que tengas en cuenta que, en declaración conjunta por un hijo con discapacidad, las fichas posteriores ya no la admiten: Hacienda puede aplicar ese criterio también a años anteriores."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/contribuyentes-discapacidad.html",
+     "cuantia": "150 € por cada contribuyente con discapacidad",
+     "requisitos": [
+      "Que tengas una discapacidad del 33 % o más, o una pensión de la Seguridad Social por incapacidad permanente total, absoluta o gran invalidez, o de clases pasivas por incapacidad o inutilidad, o una incapacidad declarada por un juez antes de 2022.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
+      "Que tengas en cuenta que, en declaración conjunta por un hijo con discapacidad, las fichas posteriores ya no la admiten: Hacienda puede aplicar ese criterio también a años anteriores."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-andalucia/contribuyentes-discapacidad.html",
+     "cuantia": "150 € por cada contribuyente con discapacidad",
+     "requisitos": [
+      "Que tengas una discapacidad del 33 % o más, o una pensión de la Seguridad Social por incapacidad permanente total, absoluta o gran invalidez, o de clases pasivas por incapacidad o inutilidad, o una incapacidad declarada por un juez antes de 2022.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
+      "Que tengas en cuenta que, en declaración conjunta por un hijo con discapacidad, las fichas posteriores ya no la admiten: Hacienda puede aplicar ese criterio también a años anteriores."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/contribuyentes-discapacidad.html",
+     "cuantia": "150 € por cada contribuyente con discapacidad",
+     "requisitos": [
+      "Que tengas una discapacidad del 33 % o más, o una pensión de la Seguridad Social por incapacidad permanente total, absoluta o gran invalidez, o de clases pasivas por incapacidad o inutilidad, o una incapacidad declarada por un juez antes de 2022.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
+      "Que, si tributáis en conjunta, no sea por un hijo con discapacidad: por él solo vale la deducción por asistencia a personas con discapacidad."
+     ]
+    }
+   }
+  },
+  {
+   "id": "contribuyentes-conyuges-parejas-hecho-discapacidad",
+   "nombre": "Cónyuge o pareja de hecho con discapacidad",
+   "situaciones": [
+    "discapacidad"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/contribuyentes-conyuges-parejas-hecho-discapacidad.html",
+     "cuantia": "100 € por tu cónyuge o pareja de hecho con discapacidad",
+     "requisitos": [
+      "Que tu cónyuge o pareja de hecho tenga una discapacidad del 65 % o más (o incapacidad declarada por un juez antes de 2022).",
+      "Que no presente declaración individual ese año.",
+      "Que, si sois pareja de hecho, estéis inscritos en el registro de Andalucía o uno análogo.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
+      "Que tu cónyuge o pareja no haya aplicado la deducción para contribuyentes con discapacidad.",
+      "Que tengas en cuenta que la ficha de este año dice que tu cónyuge o pareja no puede ser «declarante del IRPF», sin aclarar si eso excluye también la declaración conjunta."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/contribuyentes-conyuges-parejas-hecho-discapacidad.html",
+     "cuantia": "100 € por tu cónyuge o pareja de hecho con discapacidad",
+     "requisitos": [
+      "Que tu cónyuge o pareja de hecho tenga una discapacidad del 65 % o más (o incapacidad declarada por un juez antes de 2022).",
+      "Que no presente declaración individual ese año.",
+      "Que, si sois pareja de hecho, estéis inscritos en el registro de Andalucía o uno análogo.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
+      "Que tu cónyuge o pareja no haya aplicado la deducción para contribuyentes con discapacidad.",
+      "Que tengas en cuenta que la ficha de este año dice que tu cónyuge o pareja no puede ser «declarante del IRPF», sin aclarar si eso excluye también la declaración conjunta."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-andalucia/contribuyentes-conyuges-parejas-hecho-discapacidad.html",
+     "cuantia": "100 € por tu cónyuge o pareja de hecho con discapacidad",
+     "requisitos": [
+      "Que tu cónyuge o pareja de hecho tenga una discapacidad del 65 % o más (o incapacidad declarada por un juez antes de 2022).",
+      "Que no presente declaración individual ese año.",
+      "Que, si sois pareja de hecho, estéis inscritos en el registro de Andalucía o uno análogo.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
+      "Que tu cónyuge o pareja no haya aplicado la deducción para contribuyentes con discapacidad.",
+      "Que tengas en cuenta que la ficha de este año dice que tu cónyuge o pareja no puede ser «declarante del IRPF», sin aclarar si eso excluye también la declaración conjunta."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/contribuyentes-conyuges-parejas-hecho-discapacidad.html",
+     "cuantia": "100 € por tu cónyuge o pareja de hecho con discapacidad",
+     "requisitos": [
+      "Que tu cónyuge o pareja de hecho tenga una discapacidad del 65 % o más (o incapacidad declarada por un juez antes de 2022).",
+      "Que no presente declaración individual ese año.",
+      "Que, si sois pareja de hecho, estéis inscritos en el registro de Andalucía o uno análogo.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
+      "Que tu cónyuge o pareja no haya aplicado la deducción para contribuyentes con discapacidad."
+     ]
+    }
+   }
+  },
+  {
+   "id": "fomentar-ejercicio-fisico-practica-deportiva",
+   "nombre": "Cuotas de gimnasio y deporte",
+   "situaciones": [
+    "deporte"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/fomentar-ejercicio-fisico-practica-deportiva.html",
+     "cuantia": "15 % de lo pagado, con un máximo de 100 € anuales por contribuyente",
+     "requisitos": [
+      "Que hayas pagado cuotas de gimnasio, centros deportivos, clubes deportivos, federaciones deportivas o secciones deportivas de entidades no deportivas.",
+      "Que la actividad sea de ejercicio físico o práctica deportiva por ti, por tu cónyuge o pareja inscrita en el registro de parejas de hecho de Andalucía o en registros análogos de otras administraciones públicas, o por personas que den derecho a los mínimos por descendientes y ascendientes del IRPF.",
+      "Que hayas satisfecho esas cantidades de forma efectiva, total o parcialmente.",
+      "Que conserves los justificantes y documentos que acrediten el derecho a la deducción durante el plazo máximo de prescripción."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donativos-finalidad-ecologica-nueva",
+   "nombre": "Donativos con finalidad ecológica",
+   "situaciones": [
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/donativos-finalidad-ecologica-nueva.html",
+     "cuantia": "10 % de las cantidades donadas, con un límite de 150 €",
+     "requisitos": [
+      "Que dones a una de estas: una entidad pública de la Junta o de un ayuntamiento o diputación de Andalucía dedicada al medio ambiente; o una entidad sin fines lucrativos o del mecenazgo (ley 49/2002), solo de defensa del medio ambiente e inscrita en Andalucía.",
+      "Que tengas la certificación de la entidad que acredite la donación."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donativos-finalidad-ecologica",
+   "nombre": "Donativos con finalidad ecológica",
+   "situaciones": [
+    "ong"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/donativos-finalidad-ecologica.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-andalucia/donativos-finalidad-ecologica.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/donativos-finalidad-ecologica.html",
+     "cuantia": "10 % de las cantidades donadas, con un máximo de 150 €",
+     "requisitos": [
+      "Que dones a una de estas: una entidad pública de la Junta o de un ayuntamiento o diputación de Andalucía dedicada al medio ambiente; o una entidad sin fines lucrativos o del mecenazgo (ley 49/2002), solo de defensa del medio ambiente e inscrita en Andalucía.",
+      "Que tengas la certificación de la entidad que acredite la donación."
+     ]
+    }
+   }
+  },
+  {
+   "id": "ayuda-domestica",
+   "nombre": "Empleada del hogar",
+   "situaciones": [
+    "empleada"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/ayuda-domestica.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/ayuda-domestica.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-andalucia/ayuda-domestica.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/ayuda-domestica.html",
+     "cuantia": "20 % de lo que pagaste a la Seguridad Social por tu empleada del hogar, con un máximo de 500 €",
+     "requisitos": [
+      "Que seas titular del hogar familiar en la Seguridad Social, o su cónyuge o pareja de hecho inscrita.",
+      "Que la empleada del hogar trabaje en la vivienda habitual y esté afiliada en Andalucía al sistema de empleados del hogar.",
+      "Que cumplas al menos una: tener hijos que den derecho al mínimo por descendientes; o que tú, tu cónyuge o pareja tengáis 75 años o más.",
+      "Si es por los hijos y tienes cónyuge o pareja: que los dos cobréis del trabajo o de actividades económicas.",
+      "Que no apliques por la misma empleada la deducción por asistencia a personas con discapacidad."
+     ]
+    }
+   }
+  },
+  {
+   "id": "familias-enfermedad-celiaca-diagnosticada",
+   "nombre": "Enfermedad celíaca en la familia",
+   "situaciones": [
+    "salud"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/familias-enfermedad-celiaca-diagnosticada.html",
+     "cuantia": "100 € por cada persona del núcleo familiar con enfermedad celíaca diagnosticada",
+     "requisitos": [
+      "Que tenga celiaquía diagnosticada alguien de tu casa: tú, tu cónyuge o pareja de hecho inscrita, o un ascendiente o descendiente que te dé derecho al mínimo.",
+      "Que tengas un informe médico oficial con el diagnóstico definitivo.",
+      "Que lo firme un médico de la sanidad pública o, si el paciente tiene seguro privado, uno de la aseguradora."
+     ]
+    }
+   }
+  },
+  {
+   "id": "padre-madre-familia-monoparental-ascendientes-anos",
+   "nombre": "Familia monoparental y ascendientes mayores de 75 años",
+   "situaciones": [
+    "sola"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/padre-madre-familia-monoparental-ascendientes-anos.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/padre-madre-familia-monoparental-ascendientes-anos.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-andalucia/padre-madre-familia-monoparental-ascendientes-anos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/padre-madre-familia-monoparental-ascendientes-anos.html",
+     "cuantia": "100 € si eres padre o madre de familia monoparental, y 100 € más por cada ascendiente mayor de 75 años que conviva contigo",
+     "requisitos": [
+      "Que a 31 de diciembre seas padre o madre de familia monoparental.",
+      "Que todos los hijos que convivan contigo sean menores (no independizados con tu permiso), o mayores incapacitados por un juez antes de 2022, o mayores con discapacidad y curador judicial.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 80.000 € en individual o 100.000 € en conjunta.",
+      "Para los 100 € extra: que el ascendiente conviva contigo y dé derecho al mínimo por ascendientes mayores de 75 años."
+     ]
+    }
+   }
+  },
+  {
+   "id": "familia-numerosa",
+   "nombre": "Familia numerosa",
+   "situaciones": [
+    "titulo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/familia-numerosa.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/familia-numerosa.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-andalucia/familia-numerosa.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/familia-numerosa.html",
+     "cuantia": "200 € al año si tu familia es de categoría general y 400 € si es de categoría especial",
+     "requisitos": [
+      "Que seas padre, madre u otro ascendiente de una familia numerosa, o hermano huérfano de padre y madre que forme una.",
+      "Que tengas el título de familia numerosa al cierre del año.",
+      "Que la suma de tus bases imponibles general y del ahorro no sea superior a 25.000 € en individual o 30.000 € en conjunta (si tu cónyuge la supera, tú puedes deducir el total).",
+      "Que no apliques la deducción por nacimiento, adopción o acogimiento, que es incompatible."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-defensa-juridica-relacion-laboral",
+   "nombre": "Gastos de defensa jurídica de tu relación laboral",
+   "situaciones": [
+    "otra"
+   ],
+   "otra": "Tuve un juicio contra mi empresa",
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/gastos-defensa-juridica-relacion-laboral.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/gastos-defensa-juridica-relacion-laboral.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-andalucia/gastos-defensa-juridica-relacion-laboral.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/gastos-defensa-juridica-relacion-laboral.html",
+     "cuantia": "Lo que pagaste por esos gastos, con un máximo de 200 €, tanto en tributación individual como conjunta",
+     "requisitos": [
+      "Que los gastos sean de defensa jurídica derivados de la relación laboral.",
+      "Que sean de procedimientos judiciales de despido, extinción de contrato o reclamación de cantidades.",
+      "Que conserves los justificantes y documentos que lo acrediten durante el plazo máximo de prescripción."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-educativos",
+   "nombre": "Gastos de enseñanza de idiomas o informática",
+   "situaciones": [
+    "idiomas"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/gastos-educativos.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-andalucia/gastos-educativos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/gastos-educativos.html",
+     "cuantia": "15 % de lo pagado, con un máximo de 150 € anuales por cada descendiente",
+     "requisitos": [
+      "Que tengas descendientes por los que se tenga derecho a la aplicación del mínimo por descendientes.",
+      "Que la suma de tus bases imponibles general y del ahorro no sea superior a 80.000 € en tributación individual o 100.000 € en tributación conjunta.",
+      "Que los gastos sean de enseñanza escolar o extraescolar de idiomas o de informática (centros docentes, academias, escuelas oficiales de idiomas o clases particulares de personas dadas de alta en el IAE).",
+      "Que pagues tú de forma efectiva esos gastos.",
+      "Que guardes las facturas, documentos sustitutivos, justificantes o recibos durante el plazo máximo de prescripción."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-educativos-nueva",
+   "nombre": "Gastos de idiomas e informática de tus hijos",
+   "situaciones": [
+    "idiomas"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/gastos-educativos-nueva.html",
+     "cuantia": "15 % de lo pagado por enseñanza escolar o extraescolar de idiomas o informática, con un máximo de 150 € anuales por cada descendiente",
+     "requisitos": [
+      "Que tengas descendientes por los que se tenga derecho al mínimo por descendiente.",
+      "Que la suma de tus bases imponibles general y del ahorro no sea superior a 80.000 € en tributación individual ni a 100.000 € en tributación conjunta.",
+      "Que pagues tú de forma efectiva esos gastos.",
+      "Que guardes las facturas, documentos sustitutivos, justificantes o recibos durante el plazo máximo de prescripción."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-veterinarios-derivados-adquisicion-animales-compania",
+   "nombre": "Gastos veterinarios de animales de compañía y perros de asistencia",
+   "situaciones": [
+    "mascota"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/gastos-veterinarios-derivados-adquisicion-animales-compania.html",
+     "cuantia": "30 % de los gastos veterinarios satisfechos, con un máximo de 100 € al año por contribuyente",
+     "requisitos": [
+      "Que tengas un animal de compañía o un perro de asistencia.",
+      "Que lo compraras, te lo cedieran o lo adoptaras desde el 1 de enero de 2025, cumpliendo la ley de bienestar animal (la fecha no se aplica a perros de asistencia).",
+      "Que pagues desde el 1 de enero de 2025 vacunas, desparasitación, otros tratamientos obligatorios o esterilización obligatoria.",
+      "Que sean gastos del año siguiente a tenerlo; de los tres años siguientes si lo adoptaste; o de cualquier año si es perro de asistencia.",
+      "Que la suma de tu base imponible general y del ahorro no supere 80.000 € en individual o 100.000 € en conjunta.",
+      "Que tengas factura de un veterinario o centro autorizado."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-adquisicion-acciones-participaciones-sociales",
+   "nombre": "Inversión en acciones de sociedades de Andalucía",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-andalucia/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "cuantia": "20 % de lo invertido, con un máximo de 4.000 € al año; y 50 % de lo invertido en sociedades creadas o participadas por universidades o centros de investigación, con un máximo de 12.000 € al año",
+     "requisitos": [
+      "Que inviertas al constituirse o ampliar capital una sociedad anónima, limitada, laboral o cooperativa (comprar acciones ya emitidas no vale).",
+      "Que la entidad tenga domicilio social y fiscal en Andalucía y una actividad económica (no solo gestionar patrimonio).",
+      "Que tú y tu familia hasta tercer grado no paséis del 40 % del capital o votos ningún día del año.",
+      "Que no tengas funciones ejecutivas o de dirección ni relación laboral con la entidad.",
+      "Que mantengas la participación al menos tres años.",
+      "Que la compra conste en escritura pública con tu identidad y el importe.",
+      "Si es al constituirse: que tenga desde el primer año alguien contratado a jornada completa, al menos veinticuatro meses.",
+      "Si es ampliación: que la sociedad tenga como mucho tres años y suba su plantilla en una persona los dos años siguientes, manteniéndolo veinticuatro meses más."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-vivienda-habitual-protegida-personas-jovenes",
+   "nombre": "Inversión en vivienda habitual protegida o de jóvenes",
+   "situaciones": [
+    "compraCasa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/inversion-vivienda-habitual-protegida-personas-jovenes.html",
+     "cuantia": "5 % de lo pagado por adquirir o rehabilitar la vivienda, con una base máxima de 9.040 €",
+     "requisitos": [
+      "Que compres o rehabilites la que es o va a ser tu vivienda habitual.",
+      "Que cumplas al menos una: que sea vivienda protegida según Andalucía, o que tengas menos de 35 años (en conjunta basta uno de los cónyuges).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
+      "Si ya dedujiste por otra vivienda: que lo invertido en la nueva supere lo de las anteriores.",
+      "Si vendiste la anterior con ganancia exenta por reinversión: que superes además esa ganancia, que se resta de la base.",
+      "Si es rehabilitación: que sean obras subvencionadas del plan de vivienda o de reconstrucción que superen el 25 % del valor."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/inversion-vivienda-habitual-protegida-personas-jovenes.html",
+     "cuantia": "5 % de lo pagado por adquirir o rehabilitar la vivienda, con una base máxima de 9.040 €",
+     "requisitos": [
+      "Que compres o rehabilites la que es o va a ser tu vivienda habitual.",
+      "Que cumplas al menos una: que sea vivienda protegida según Andalucía, o que tengas menos de 35 años (en conjunta basta uno de los cónyuges).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
+      "Si ya dedujiste por otra vivienda: que lo invertido en la nueva supere lo de las anteriores.",
+      "Si vendiste la anterior con ganancia exenta por reinversión: que superes además esa ganancia, que se resta de la base.",
+      "Si es rehabilitación: que sean obras subvencionadas del plan de vivienda o de reconstrucción que superen el 25 % del valor."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-andalucia/inversion-vivienda-habitual-protegida-personas-jovenes.html",
+     "cuantia": "5 % de lo pagado por adquirir o rehabilitar la vivienda, con una base máxima de 9.040 €",
+     "requisitos": [
+      "Que compres o rehabilites la que es o va a ser tu vivienda habitual.",
+      "Que cumplas al menos una: que sea vivienda protegida según Andalucía, o que tengas menos de 35 años (en conjunta basta uno de los cónyuges).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
+      "Si ya dedujiste por otra vivienda: que lo invertido en la nueva supere lo de las anteriores.",
+      "Si vendiste la anterior con ganancia exenta por reinversión: que superes además esa ganancia, que se resta de la base.",
+      "Si es rehabilitación: que sean obras subvencionadas del plan de vivienda o de reconstrucción que superen el 25 % del valor."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/inversion-vivienda-habitual-protegida-personas-jovenes.html",
+     "cuantia": "6 % de lo pagado por adquirir o rehabilitar la vivienda, con una base máxima de 9.040 €",
+     "requisitos": [
+      "Que compres o rehabilites la que es o va a ser tu vivienda habitual.",
+      "Que cumplas al menos una: que sea vivienda protegida según Andalucía, o que tengas menos de 35 años (en conjunta basta uno de los cónyuges).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
+      "Si ya dedujiste por otra vivienda: que lo invertido en la nueva supere lo de las anteriores.",
+      "Si vendiste la anterior con ganancia exenta por reinversión: que superes además esa ganancia, que se resta de la base.",
+      "Si es rehabilitación: que sean obras subvencionadas del plan de vivienda o de reconstrucción que superen el 25 % del valor."
+     ]
+    }
+   }
+  },
+  {
+   "id": "nacimiento-adopcion-acogimiento",
+   "nombre": "Nacimiento, adopción o acogimiento de hijos",
+   "situaciones": [
+    "nacimiento",
+    "acogerMenores"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/nacimiento-adopcion-acogimiento.html",
+     "cuantia": "200 € por cada hijo nacido o adoptado o por cada menor acogido; 400 € si vives en un municipio con problemas de despoblación (menos de 3.000 habitantes). En partos, adopciones o acogimientos múltiples, se suman 200 € más por cada hijo o menor",
+     "requisitos": [
+      "Que en el año hayas tenido o adoptado un hijo, o acogido a un menor (urgencia, temporal, permanente o preadoptivo).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en tributación individual o 30.000 € en conjunta.",
+      "Para acogimiento: que el menor conviva contigo al menos 90 días ese año.",
+      "Para acogimiento: que no hayas recibido ayudas de la Junta de Andalucía vinculadas a él.",
+      "Para acogimiento preadoptivo: que no lo adoptes ese mismo año.",
+      "Que no apliques por los mismos hijos la deducción por adopción internacional ni la de familia numerosa."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/nacimiento-adopcion-acogimiento.html",
+     "cuantia": "200 € por cada hijo nacido o adoptado o por cada menor acogido; 400 € si vives en un municipio con problemas de despoblación (menos de 3.000 habitantes). En partos, adopciones o acogimientos múltiples, se suman 200 € más por cada hijo o menor",
+     "requisitos": [
+      "Que en el año hayas tenido o adoptado un hijo, o acogido a un menor (urgencia, temporal, permanente o preadoptivo).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en tributación individual o 30.000 € en conjunta.",
+      "Para acogimiento: que el menor conviva contigo al menos 90 días ese año.",
+      "Para acogimiento: que no hayas recibido ayudas de la Junta de Andalucía vinculadas a él.",
+      "Para acogimiento preadoptivo: que no lo adoptes ese mismo año.",
+      "Que no apliques por los mismos hijos la deducción por adopción internacional.",
+      "Que no apliques la deducción para familia numerosa."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-andalucia/nacimiento-adopcion-acogimiento.html",
+     "cuantia": "200 € por cada hijo nacido o adoptado o por cada menor acogido; 400 € si vives en un municipio con problemas de despoblación (menos de 3.000 habitantes). En partos, adopciones o acogimientos múltiples, se suman 200 € más por cada hijo o menor",
+     "requisitos": [
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en tributación individual o 30.000 € en conjunta.",
+      "Que en el año hayas tenido o adoptado un hijo, o acogido a un menor (urgencia, temporal, permanente o preadoptivo).",
+      "Para acogimiento: que el menor conviva contigo al menos 90 días ese año.",
+      "Para acogimiento: que no hayas recibido ayudas de la Junta de Andalucía vinculadas a él.",
+      "Para acogimiento preadoptivo: que no lo adoptes ese mismo año.",
+      "Que no apliques por los mismos hijos la deducción por adopción internacional.",
+      "Que no apliques la deducción para familia numerosa."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/nacimiento-adopcion-acogimiento.html",
+     "cuantia": "200 € por cada hijo nacido o adoptado o por cada menor acogido; 400 € si vives en un municipio con problemas de despoblación (menos de 3.000 habitantes). En partos, adopciones o acogimientos múltiples, se suman 200 € más por cada hijo o menor",
+     "requisitos": [
+      "Que en el año hayas tenido o adoptado un hijo, o acogido a un menor (urgencia, temporal, permanente o preadoptivo).",
+      "Para acogimiento: que el menor conviva contigo al menos 90 días ese año.",
+      "Para acogimiento: que no hayas recibido ayudas de la Junta de Andalucía vinculadas a él.",
+      "Para acogimiento preadoptivo: que no lo adoptes ese mismo año.",
+      "Que no apliques por los mismos hijos la deducción por adopción internacional.",
+      "Que no apliques la deducción para familia numerosa."
+     ]
+    }
+   }
+  }
+ ]
+}

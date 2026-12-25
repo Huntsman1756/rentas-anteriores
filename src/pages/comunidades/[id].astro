@@ -1,0 +1,90 @@
+---
+import Base from '../../layouts/Base.astro';
+import huellasMadrid from '../../data/huellas.json';
+import huellasOtras from '../../data/huellas-comunidades.json';
+import { COMUNIDADES, cargar, contenido, tributa, type DeduccionAutonomica } from '../../data/comunidades.ts';
+import { ANIOS, REGLAS, type Anio, type Fuente } from '../../data/madrid.ts';
+import { OTRAS } from '../../data/otras.ts';
+import { COMO, fechaLarga } from '../../lib/informe.ts';
+import { caducidad, enumerar } from '../../lib/motor.ts';
+
+export const getStaticPaths = () =>
+  COMUNIDADES.filter(([id]) => tributa(id) && id !== 'ceuta-melilla').map(([id, nombre]) => ({ params: { id }, props: { nombre } }));
+
+interface Bloque { anios: Anio[]; cuantia: string | null; requisitos: string[]; literal: boolean }
+interface Entrada { id: string; nombre: string; bloques: Bloque[]; fichas: [Anio, string][] }
+const id = Astro.params.id!;
+const { nombre } = Astro.props;
+
+/** Junta los años que piden lo mismo. */
+function bloques(anios: Anio[], leer: (a: Anio) => Omit<Bloque, 'anios'>): Bloque[] {
+  const juntos: Bloque[] = [];
+  for (const a of anios) {
+    const c = leer(a);
+    const igual = juntos.find((b) => JSON.stringify([b.cuantia, b.requisitos]) === JSON.stringify([c.cuantia, c.requisitos]));
+    if (igual) igual.anios.push(a);
+    else juntos.push({ ...c, anios: [a] });
+  }
+  return juntos;
+}
+const aniosDe = (d: { anios: object }) => ANIOS.filter((a) => (d.anios as Record<number, unknown>)[a]);
+let entradas: Entrada[];
+if (id === 'madrid') {
+  type Regla = { nombre: string; anios: Partial<Record<Anio, (Fuente & { cuantia?: string; condiciones?: string[] }) | null>> };
+  entradas = (Object.entries({ ...REGLAS, ...OTRAS }) as unknown as [string, Regla][]).map(([rid, r]) => ({
+    id: rid,
+    nombre: r.nombre,
+    fichas: aniosDe(r).map((a) => [a, r.anios[a]!.url]),
+    bloques: bloques(aniosDe(r), (a) => {
+      const g = r.anios[a]!;
+      return g.condiciones?.length ? { cuantia: g.cuantia ?? null, requisitos: g.condiciones, literal: false } : { cuantia: null, requisitos: g.citas.map((c) => `«${c}»`), literal: true };
+    }),
+  }));
+} else {
+  const t = (await cargar([id]))[id]!;
+  entradas = t.deducciones.map((d: DeduccionAutonomica) => ({
+    id: d.id,
+    nombre: d.nombre,
+    fichas: aniosDe(d).map((a) => [a, d.anios[a]!.url]),
+    bloques: bloques(aniosDe(d), (a) => { const c = contenido(d, a); return { cuantia: c.cuantia, requisitos: c.requisitos, literal: false }; }),
+  }));
+}
+entradas.sort((a, b) => a.nombre.localeCompare(b.nombre, 'es'));
+const fechas = (id === 'madrid' ? Object.values(huellasMadrid) : Object.entries(huellasOtras).filter(([k]) => k.startsWith(`${id}/`)).map(([, v]) => v)) as { fecha: string }[];
+const ultima = fechas.map((f) => f.fecha).sort().at(-1)!;
+---
+<Base
+  titulo={`Deducciones de la Renta en ${nombre}, 2022 a 2025`}
+  descripcion={`Las ${entradas.length} deducciones autonómicas de ${nombre} en la Renta de 2022 a 2025: cuánto son, qué piden cada año y hasta cuándo puedes corregir tu declaración.`}
+>
+  <div class="ancho texto">
+    <p class="miga"><a href="/comunidades/">Comunidades</a></p>
+    <h1>Deducciones de la Renta en {nombre}, 2022 a 2025</h1>
+    <p class="guia">{entradas.length} deducciones autonómicas. Si te faltó alguna en tu declaración, puede que aún estés a tiempo de pedirla.</p>
+    <p><a class="boton" href={`/#${id}`}>Ver cuáles encajan conmigo</a></p>
+    <h2>Hasta cuándo puedes corregir</h2>
+    <ul class="plazos">
+      {ANIOS.map((a) => (
+        <li class={`copia-${a}`}><b>Renta {a}</b><span>{fechaLarga(caducidad(a))}</span><a href={COMO[a].url} target="_blank" rel="noopener noreferrer">Cómo se corrige<span class="oculto"> la Renta {a}</span></a></li>
+      ))}
+    </ul>
+    <h2>Las deducciones</h2>
+    {entradas.map((e) => (
+      <details class="tarjeta" id={e.id}>
+        <summary>{e.nombre}<small>{e.fichas.length === ANIOS.length ? 'De 2022 a 2025' : enumerar(e.fichas.map(([a]) => a))}</small></summary>
+        {e.bloques.map((b) => (
+          <section>
+            {e.bloques.length > 1 && <h3>{enumerar(b.anios)}</h3>}
+            {b.cuantia && <p class="cuantia">{b.cuantia}</p>}
+            {b.requisitos.length
+              ? <ul>{b.requisitos.map((r) => <li>{r}</li>)}</ul>
+              : <p class="ayuda">No hemos confirmado qué pedía. Míralo en la ficha oficial.</p>}
+          </section>
+        ))}
+        <p>Fichas oficiales: {e.fichas.map(([a, url], i) => <>{i > 0 && ', '}<a href={url} target="_blank" rel="noopener noreferrer" aria-label={`Ficha oficial de ${e.nombre}, ${a}`}>{a}</a></>)}</p>
+      </details>
+    ))}
+    <p class="ayuda">Resumen automático de las fichas de la Agencia Tributaria, la más reciente del {fechaLarga(ultima)}. Ningún asesor fiscal lo ha revisado. Si algo no coincide, vale la ficha oficial.</p>
+    <p>Además de estas, en {nombre} se aplican las <a href="/reglas/">deducciones estatales</a>.</p>
+  </div>
+</Base>

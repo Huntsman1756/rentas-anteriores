@@ -1,0 +1,1730 @@
+{
+ "id": "comunitat-valenciana",
+ "nombre": "Comunitat Valenciana",
+ "deducciones": [
+  {
+   "id": "cantidades-destinadas-abonos-culturales",
+   "nombre": "Abonos culturales valencianos",
+   "situaciones": [
+    "cultura"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/cantidades-destinadas-abonos-culturales.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/cantidades-destinadas-abonos-culturales.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/cantidades-destinadas-abonos-culturales.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/cantidades-destinadas-abonos-culturales.html",
+     "cuantia": "21 % de lo pagado por el abono cultural, con una base máxima de 165 € por periodo impositivo",
+     "requisitos": [
+      "Que la suma de tu base liquidable general y del ahorro sea inferior a 50.000 €.",
+      "Que el abono sea de empresas o instituciones adheridas al convenio del abono cultural valenciano con CulturArts Generalitat.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adquisicion-vivienda-habitual-personas-discapacidad",
+   "nombre": "Adquisición de la vivienda habitual por personas con discapacidad",
+   "situaciones": [
+    "compraCasa&discapacidadPropia"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/adquisicion-vivienda-habitual-personas-discapacidad.html",
+     "cuantia": "5 % de las cantidades satisfechas durante el año para adquirir la vivienda habitual, sin contar la parte de los intereses. No hay máximo. Si tu base liquidable general más la del ahorro supera 27.000 € (individual) o 44.000 € (conjunta), la deducción se reduce",
+     "requisitos": [
+      "Que tengas una discapacidad del 65 % o más, o una discapacidad psíquica del 33 % o más (la del 65 % es física o sensorial).",
+      "Que pagues para adquirir tu vivienda habitual (también cuenta construirla o ampliarla).",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que tu patrimonio al final del año haya crecido al menos en lo que invertiste.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que no uses para esta deducción las mismas cantidades que deduzcas como ayudas públicas para la vivienda."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/adquisicion-vivienda-habitual-personas-discapacidad.html",
+     "cuantia": "5 % de las cantidades satisfechas durante el año para adquirir la vivienda habitual, sin contar la parte de los intereses. No hay máximo. Si tu base liquidable general más la del ahorro supera 27.000 € (individual) o 44.000 € (conjunta), la deducción se reduce",
+     "requisitos": [
+      "Que tengas una discapacidad del 65 % o más, o una discapacidad psíquica del 33 % o más (la del 65 % es física o sensorial).",
+      "Que pagues para adquirir tu vivienda habitual (también cuenta construirla o ampliarla).",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que tu patrimonio al final del año haya crecido al menos en lo que invertiste.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que no uses para esta deducción las mismas cantidades que deduzcas como ayudas públicas para la vivienda."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/adquisicion-vivienda-habitual-personas-discapacidad.html",
+     "cuantia": "5 % de las cantidades satisfechas durante el año para adquirir la vivienda habitual, sin contar la parte de los intereses. No hay máximo. Si tu base liquidable general más la del ahorro supera 27.000 € (individual) o 44.000 € (conjunta), la deducción se reduce",
+     "requisitos": [
+      "Que tengas una discapacidad del 65 % o más, o una discapacidad psíquica del 33 % o más (la del 65 % es física o sensorial).",
+      "Que pagues para adquirir tu vivienda habitual (también cuenta construirla o ampliarla).",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que tu patrimonio al final del año haya crecido al menos en lo que invertiste.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que no uses para esta deducción las mismas cantidades que deduzcas como ayudas públicas para la vivienda."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/adquisicion-vivienda-habitual-personas-discapacidad.html",
+     "cuantia": "5 % de las cantidades satisfechas durante el año para adquirir la vivienda habitual, sin contar la parte de los intereses. No hay máximo. Si tu base liquidable general más la del ahorro supera 27.000 € (individual) o 44.000 € (conjunta), la deducción se reduce",
+     "requisitos": [
+      "Que tengas una discapacidad del 65 % o más, o una discapacidad intelectual o mental reconocida de manera permanente del 33 % o más.",
+      "Que pagues para adquirir tu vivienda habitual (también cuenta construirla o ampliarla).",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que tu patrimonio al final del año haya crecido al menos en lo que invertiste.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que no uses para esta deducción las mismas cantidades que deduzcas como ayudas públicas para la vivienda."
+     ]
+    }
+   }
+  },
+  {
+   "id": "obtencion-rentas-derivadas-arrendamientos-vivienda",
+   "nombre": "Alquilar una vivienda que es mía",
+   "situaciones": [
+    "casero"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/obtencion-rentas-derivadas-arrendamientos-vivienda.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/obtencion-rentas-derivadas-arrendamientos-vivienda.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/obtencion-rentas-derivadas-arrendamientos-vivienda.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/obtencion-rentas-derivadas-arrendamientos-vivienda.html",
+     "cuantia": "5 % de los rendimientos íntegros del alquiler, con una base máxima anual de 3.300 €",
+     "requisitos": [
+      "Que alquiles como vivienda habitual del inquilino (no de temporada) con un contrato iniciado durante el año.",
+      "Que la renta mensual, sumando gastos repercutidos como IBI o comunidad (no suministros), no supere el precio de referencia de la Comunitat Valenciana.",
+      "Que se haya depositado la fianza a favor de la Generalitat antes de acabar el año.",
+      "Que, si el contrato anterior duró menos de tres años, ningún inquilino nuevo coincida con los anteriores."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-habitual",
+   "nombre": "Alquiler de la vivienda habitual",
+   "situaciones": [
+    "alquiler"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/arrendamiento-vivienda-habitual.html",
+     "cuantia": "20 % del alquiler, hasta 800 €. Sube al 25 % (hasta 950 €) si cumples una de estas: tener 35 años o menos, discapacidad física o sensorial del 65 % o más o psíquica superior al 33 %, o ser víctima de violencia de género; y al 30 % (hasta 1.100 €) si cumples dos o más. El máximo se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que sea el alquiler de tu vivienda habitual, ocupada por ti, y lo pagues como arrendatario.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que el contrato sea posterior al 23 de abril de 1998 y dure un año o más.",
+      "Que durante al menos la mitad del año ni tú ni tu unidad familiar tengáis otra vivienda (en propiedad o usufructo) a menos de 50 km, salvo que una resolución os impida usarla.",
+      "Que no tengas derecho ese año a ninguna deducción por inversión en vivienda habitual.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-distinto-municipio",
+   "nombre": "Alquiler de la vivienda por tu trabajo en otro municipio",
+   "situaciones": [
+    "alquiler"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/arrendamiento-vivienda-distinto-municipio.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/arrendamiento-vivienda-distinto-municipio.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/arrendamiento-vivienda-distinto-municipio.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/arrendamiento-vivienda-distinto-municipio.html",
+     "cuantia": "10 % de lo que pagaste por el alquiler, con un máximo de 224 € al año (ese máximo se reduce si tu base liquidable general y del ahorro supera 27.000 € en individual o 44.000 € en conjunta)",
+     "requisitos": [
+      "Que la vivienda alquilada esté en la Comunitat Valenciana y diste más de 50 kilómetros de la vivienda en la que residías justo antes.",
+      "Que seas el titular del contrato de arrendamiento y residas en esa vivienda por razón de tu actividad.",
+      "Que las cantidades que pagaste por el alquiler no te las pague tu empleador.",
+      "Que tu base liquidable general y del ahorro no supere 30.000 € en declaración individual ni 47.000 € en declaración conjunta.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuenta de entidad de crédito."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-pago-cesion-uso-vivienda-habitual",
+   "nombre": "Alquiler de tu vivienda habitual",
+   "situaciones": [
+    "alquiler"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/arrendamiento-pago-cesion-uso-vivienda-habitual.html",
+     "cuantia": "20 % de lo pagado, hasta 800 €; 25 % hasta 950 € si cumples una condición (35 años o menos; discapacidad física o sensorial del 65 % o más, o psíquica superior al 33 %; víctima de violencia de género) y 30 % hasta 1.100 € si cumples dos o más. El máximo se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que pagues el alquiler (o cesión de uso en vivienda colaborativa) de tu vivienda habitual, ocupada por ti.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que el contrato sea posterior al 23 de abril de 1998 y dure un año o más.",
+      "Que durante al menos la mitad del año ni tú ni tu unidad familiar tengáis, solos o conjuntamente, la totalidad de la propiedad o de un derecho de uso o disfrute de otra vivienda a menos de 50 km, salvo que una resolución os impida usarla.",
+      "Que no tengas derecho ese año a ninguna deducción por inversión en vivienda habitual.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que, si es cesión de uso, el recibo detalle aparte lo que corresponde a ese concepto."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/arrendamiento-pago-cesion-uso-vivienda-habitual.html",
+     "cuantia": "20 % de lo pagado, hasta 800 €; 25 % hasta 950 € si cumples una condición (35 años o menos; discapacidad física o sensorial del 65 % o más, o psíquica superior al 33 %; víctima de violencia de género) y 30 % hasta 1.100 € si cumples dos o más. El máximo se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que pagues el alquiler (o cesión de uso en vivienda colaborativa) de tu vivienda habitual, ocupada por ti.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que el contrato sea posterior al 23 de abril de 1998 y dure un año o más.",
+      "Que durante al menos la mitad del año ni tú ni tu unidad familiar tengáis otra vivienda (en propiedad o usufructo) a menos de 50 km, salvo que una resolución os impida usarla.",
+      "Que no tengas derecho ese año a ninguna deducción por inversión en vivienda habitual.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que, si es cesión de uso, el recibo detalle aparte lo que corresponde a ese concepto."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/arrendamiento-pago-cesion-uso-vivienda-habitual.html",
+     "cuantia": "20 % de lo pagado, hasta 800 €; 25 % hasta 950 € si cumples una condición (35 años o menos; discapacidad del 65 % o más, o intelectual o mental permanente del 33 % o más; víctima de violencia de género) y 30 % hasta 1.100 € si cumples dos o más. El máximo se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que pagues el alquiler (o cesión de uso en vivienda colaborativa) de tu vivienda habitual, ocupada por ti.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que el contrato sea posterior al 23 de abril de 1998 y dure un año o más.",
+      "Que durante al menos la mitad del año ni tú ni tu unidad familiar tengáis otra vivienda (en propiedad o usufructo) a menos de 50 km, salvo que una resolución os impida usarla.",
+      "Que no tengas derecho ese año a ninguna deducción por inversión en vivienda habitual.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que, si es cesión de uso, el recibo detalle aparte lo que corresponde a ese concepto."
+     ]
+    }
+   }
+  },
+  {
+   "id": "ascendientes-mayores-75-anos-mayores-discapacidad",
+   "nombre": "Ascendientes mayores a tu cargo",
+   "situaciones": [
+    "ascendientes"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/ascendientes-mayores-75-anos-mayores-discapacidad.html",
+     "cuantia": "197 € por cada ascendiente que cumpla las condiciones. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que tu ascendiente (padre, abuelo, también por afinidad) tenga más de 75 años, o más de 65 con discapacidad física o sensorial acreditada del 65 % o más, o psíquica del 33 % o más; con discapacidad también vale la incapacidad declarada judicialmente o la curatela, aunque no llegue a ese grado.",
+      "Que haya convivido contigo al menos la mitad del año (cuenta si depende de ti y está internado en un centro especializado).",
+      "Que no tenga rentas anuales superiores a 8.000 €, sin contar las exentas.",
+      "Que no presente declaración del IRPF con rentas superiores a 1.800 €.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que no apliques la deducción por contratar de forma indefinida a un empleado de hogar para cuidados."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/ascendientes-mayores-75-anos-mayores-discapacidad.html",
+     "cuantia": "197 € por cada ascendiente que cumpla las condiciones. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que tu ascendiente (padre, abuelo, también por afinidad) tenga más de 75 años, o más de 65 con discapacidad física o sensorial acreditada del 65 % o más, o psíquica del 33 % o más; con discapacidad también vale la incapacidad declarada judicialmente o la curatela, aunque no llegue a ese grado.",
+      "Que haya convivido contigo al menos la mitad del año (cuenta si depende de ti y está internado en un centro especializado).",
+      "Que no tenga rentas anuales superiores a 8.000 €, sin contar las exentas.",
+      "Que no presente declaración del IRPF con rentas superiores a 1.800 €.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que no apliques la deducción por contratar de forma indefinida a un empleado de hogar para cuidados."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/ascendientes-mayores-75-anos-mayores-discapacidad.html",
+     "cuantia": "197 € por cada ascendiente que cumpla las condiciones. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que tu ascendiente (padre, abuelo, también por afinidad) tenga más de 75 años, o más de 65 con discapacidad física o sensorial acreditada del 65 % o más, o psíquica del 33 % o más; con discapacidad también vale la incapacidad declarada judicialmente o la curatela, aunque no llegue a ese grado.",
+      "Que haya convivido contigo al menos la mitad del año (cuenta si depende de ti y está internado en un centro especializado).",
+      "Que no tenga rentas anuales superiores a 8.000 €, sin contar las exentas.",
+      "Que no presente declaración del IRPF con rentas superiores a 1.800 €.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que no apliques la deducción por contratar de forma indefinida a un empleado de hogar para cuidados."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/ascendientes-mayores-75-anos-mayores-discapacidad.html",
+     "cuantia": "197 € por cada ascendiente que cumpla las condiciones. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que tu ascendiente (padre, abuelo, también por afinidad) tenga más de 75 años, o más de 65 con discapacidad acreditada del 65 % o más (33 % si es intelectual o mental permanente); con discapacidad también vale la incapacidad declarada judicialmente o la curatela con representación plena, aunque no llegue a ese grado.",
+      "Que haya convivido contigo al menos la mitad del año (cuenta si depende de ti y está internado en un centro especializado).",
+      "Que no tenga rentas anuales superiores a 8.000 €, sin contar las exentas.",
+      "Que no presente declaración del IRPF con rentas superiores a 1.800 €.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que no apliques la deducción por contratar de forma indefinida a un empleado de hogar para cuidados."
+     ]
+    }
+   }
+  },
+  {
+   "id": "ayudas-publicas-erte-reduccion-jornada-covid",
+   "nombre": "Ayudas por ERTE o reducción de jornada de la Generalitat",
+   "situaciones": [
+    "ayuda",
+    "paro"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/ayudas-publicas-erte-reduccion-jornada-covid.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/ayudas-publicas-erte-reduccion-jornada-covid.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/ayudas-publicas-erte-reduccion-jornada-covid.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/ayudas-publicas-erte-reduccion-jornada-covid.html",
+     "cuantia": "Compensa el impuesto autonómico que pagaste por esa ayuda (se aplica el tipo medio autonómico a lo cobrado)",
+     "requisitos": [
+      "Que hayas recibido ayudas públicas concedidas por la Generalitat en virtud del decreto ley 3/2020, de 10 de abril.",
+      "Que esas ayudas fueran para trabajadores afectados por un ERTE o que redujeran su jornada laboral por conciliación familiar con motivo de la declaración del estado de alarma por la crisis sanitaria provocada por la covid-19.",
+      "Que esas cantidades hayan sido integradas en tu base imponible."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cantidades-destinadas-adquisicion-rehabilitacion-vivienda",
+   "nombre": "Ayudas públicas para comprar o rehabilitar la vivienda habitual",
+   "situaciones": [
+    "ayuda"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/cantidades-destinadas-adquisicion-rehabilitacion-vivienda.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/cantidades-destinadas-adquisicion-rehabilitacion-vivienda.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/cantidades-destinadas-adquisicion-rehabilitacion-vivienda.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/cantidades-destinadas-adquisicion-rehabilitacion-vivienda.html",
+     "cuantia": "112 € por contribuyente, o bien lo que compense el impuesto autonómico que pagaste por la ayuda (tipo medio autonómico sobre su cuantía). Si puedes con ambas, eliges una",
+     "requisitos": [
+      "Que hayas cobrado una subvención de la Generalitat (con su presupuesto o el del Estado) para comprar o rehabilitar vivienda.",
+      "Que la hayas destinado ese año a comprar o rehabilitar la vivienda que es o va a ser tu residencia habitual.",
+      "Que, si la ayuda es para rehabilitar y aplicas el tipo medio, sea de rehabilitación de barrios o conjuntos de edificios que precisen demolición, reurbanización o revisión de dotaciones.",
+      "Que tu patrimonio al final del año haya crecido al menos en lo que invertiste.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que no uses las mismas cantidades en las deducciones por primera vivienda (35 años o menos) o por vivienda de persona con discapacidad."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adquisicion-vehiculos-nuevos-pertenecientes-categorias-2020",
+   "nombre": "Bicicletas y vehículos de movilidad personal nuevos",
+   "situaciones": [
+    "bici"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/adquisicion-vehiculos-nuevos-pertenecientes-categorias-2020.html",
+     "cuantia": "10 % de lo destinado a la compra, con base máxima por vehículo: 550 € (750 € si es familiar con carga infantil), 1.540 € en bicicletas eléctricas, 660 € en kits de electrificación y 495 € en vehículos de movilidad personal. Si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta), la deducción se reduce poco a poco",
+     "requisitos": [
+      "Que compres un vehículo nuevo: bicicleta urbana convencional o eléctrica, kit para electrificar una bicicleta urbana o vehículo de movilidad personal (VMP).",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que figures tú en la factura de compra.",
+      "Que, si es una bicicleta eléctrica o un kit, cumpla sus límites: motor de hasta 250 W, corte a 25 km/hora y batería de ion litio de 36 V.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que solo deduzcas un vehículo por año.",
+      "Que descuentes la parte pagada con subvenciones o ayudas públicas."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/adquisicion-vehiculos-nuevos-pertenecientes-categorias-2020.html",
+     "cuantia": "10 % de lo destinado a la compra, con base máxima por vehículo: 550 € (750 € si es familiar con carga infantil), 1.540 € en bicicletas eléctricas, 660 € en kits de electrificación y 495 € en vehículos de movilidad personal. Si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta), la deducción se reduce poco a poco",
+     "requisitos": [
+      "Que compres un vehículo nuevo: bicicleta urbana convencional o eléctrica, kit para electrificar una bicicleta urbana o vehículo de movilidad personal (VMP).",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que figures tú en la factura de compra.",
+      "Que, si es una bicicleta eléctrica o un kit, cumpla sus límites: motor de hasta 250 W, corte a 25 km/hora y batería de ion litio de 36 V.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que solo deduzcas un vehículo por año.",
+      "Que descuentes la parte pagada con subvenciones o ayudas públicas."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/adquisicion-vehiculos-nuevos-pertenecientes-categorias-2020.html",
+     "cuantia": "10 % de lo destinado a la compra, con base máxima por vehículo: 550 € (750 € si es familiar con carga infantil), 1.540 € en bicicletas eléctricas, 660 € en kits de electrificación y 495 € en vehículos de movilidad personal. Si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta), la deducción se reduce poco a poco",
+     "requisitos": [
+      "Que compres un vehículo nuevo: bicicleta urbana convencional o eléctrica, kit para electrificar una bicicleta urbana o vehículo de movilidad personal (VMP).",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que figures tú en la factura de compra.",
+      "Que, si es una bicicleta eléctrica o un kit, cumpla sus límites: motor de hasta 250 W, corte a 25 km/hora y batería de ion litio de 36 V.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que solo deduzcas un vehículo por año.",
+      "Que descuentes la parte pagada con subvenciones o ayudas públicas."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/adquisicion-vehiculos-nuevos-pertenecientes-categorias-2020.html",
+     "cuantia": "10 % de lo destinado a la compra, con base máxima por vehículo: 550 € (770 € si es familiar con carga infantil), 1.540 € en bicicletas eléctricas, 660 € en kits de electrificación y 495 € en vehículos de movilidad personal. Si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta), la deducción se reduce poco a poco",
+     "requisitos": [
+      "Que compres un vehículo nuevo: bicicleta urbana convencional o eléctrica, kit para electrificar una bicicleta urbana o vehículo de movilidad personal (VMP).",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que figures tú en la factura de compra.",
+      "Que, si es una bicicleta eléctrica o un kit, cumpla sus límites: motor de hasta 250 W, corte a 25 km/hora y batería de ion litio de 36 V.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que solo deduzcas un vehículo por año.",
+      "Que descuentes la parte pagada con subvenciones o ayudas públicas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "primera-adquisicion-vivienda-habitual-igual-anos",
+   "nombre": "Compra de tu primera vivienda habitual, con 35 años o menos",
+   "situaciones": [
+    "compraCasa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos.html",
+     "cuantia": "5 % de lo pagado durante el año por la primera adquisición de tu vivienda habitual, sin contar la parte de intereses. Se aplica al completo si tu base liquidable suma menos de 27.000 € (individual) o 44.000 € (conjunta), y se reduce poco a poco hasta desaparecer en 30.000 € o 47.000 €. No hay un máximo en €",
+     "requisitos": [
+      "Que sea la primera adquisición de tu vivienda habitual (también cuenta la construcción o la ampliación).",
+      "Que tengas 35 años o menos a la fecha de devengo del impuesto, normalmente el 31 de diciembre.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuentas de entidades de crédito.",
+      "Que tu patrimonio no haya bajado: el importe comprobado al final del período debe superar al del principio, al menos en la cuantía de las inversiones.",
+      "Que la suma de tu base liquidable general y de la base liquidable del ahorro no supere 30.000 € si declaras solo, o 47.000 € si declaras en conjunto.",
+      "Que no apliques la deducción por cantidades destinadas a la adquisición o rehabilitación de vivienda habitual procedentes de ayudas públicas, por las mismas cantidades."
+     ],
+     "menorDe": 36
+    }
+   }
+  },
+  {
+   "id": "conciliacion-trabajo-vida-familiar",
+   "nombre": "Conciliación del trabajo con la vida familiar",
+   "situaciones": [
+    "hijosACargo",
+    "acogerMenores"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/conciliacion-trabajo-vida-familiar.html",
+     "cuantia": "460 € por cada hijo o menor en acogimiento permanente, mayor de tres años y menor de cinco, en proporción a los meses; para cada hijo o acogido no puede superar lo cotizado a la Seguridad Social entre que cumple tres años y el día antes de cumplir cinco. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que seas la madre o acogedora (el padre o acogedor solo en casos como fallecimiento de la madre, custodia exclusiva, no haber acogedora o dos padres varones).",
+      "Que trabajes por cuenta propia o ajena, dada de alta en la Seguridad Social o mutualidad.",
+      "Que el menor tenga más de tres años y menos de cinco; en adopción o acogimiento vale el cuarto y quinto año desde su inscripción o resolución, sea cual sea su edad.",
+      "Que te dé derecho al mínimo por descendientes del IRPF.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que no apliques la deducción por contratar de forma indefinida a un empleado de hogar para cuidados."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/conciliacion-trabajo-vida-familiar.html",
+     "cuantia": "460 € por cada hijo o menor en acogimiento permanente, mayor de tres años y menor de cinco, en proporción a los meses; para cada hijo o acogido no puede superar lo cotizado a la Seguridad Social entre que cumple tres años y el día antes de cumplir cinco. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que seas la madre o acogedora (el padre o acogedor solo en casos como fallecimiento de la madre, custodia exclusiva, no haber acogedora o dos padres varones).",
+      "Que trabajes por cuenta propia o ajena, dada de alta en la Seguridad Social o mutualidad.",
+      "Que el menor tenga más de tres años y menos de cinco; en adopción o acogimiento vale el cuarto y quinto año desde su inscripción o resolución, sea cual sea su edad.",
+      "Que te dé derecho al mínimo por descendientes del IRPF.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que no apliques la deducción por contratar de forma indefinida a un empleado de hogar para cuidados."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/conciliacion-trabajo-vida-familiar.html",
+     "cuantia": "460 € por cada hijo o menor en acogimiento permanente, mayor de tres años y menor de cinco, en proporción a los meses; para cada hijo o acogido no puede superar lo cotizado a la Seguridad Social entre que cumple tres años y el día antes de cumplir cinco. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que seas la madre o acogedora (el padre o acogedor solo en casos como fallecimiento de la madre, custodia exclusiva, no haber acogedora o dos padres varones).",
+      "Que trabajes por cuenta propia o ajena, dada de alta en la Seguridad Social o mutualidad.",
+      "Que el menor tenga más de tres años y menos de cinco; en adopción o acogimiento vale el cuarto y quinto año desde su inscripción o resolución, sea cual sea su edad.",
+      "Que te dé derecho al mínimo por descendientes del IRPF.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que no apliques la deducción por contratar de forma indefinida a un empleado de hogar para cuidados."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/conciliacion-trabajo-vida-familiar.html",
+     "cuantia": "460 € por cada hijo o menor acogido de entre tres y cinco años, en proporción a los meses; el total no puede superar lo cotizado a la Seguridad Social. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que seas la madre, acogedora o guardadora (el padre, acogedor o guardador solo en casos como fallecimiento de la madre, custodia exclusiva, no haber acogedora o dos padres varones).",
+      "Que trabajes por cuenta propia o ajena, dada de alta en la Seguridad Social o mutualidad.",
+      "Que el menor tenga más de tres años y menos de cinco; en adopción o acogimiento vale el cuarto y quinto año desde su inscripción o resolución, sea cual sea su edad.",
+      "Que te dé derecho al mínimo por descendientes del IRPF.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que no apliques la deducción por contratar de forma indefinida a un empleado de hogar para cuidados."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cantidades-destinadas-titulares-conservacion___",
+   "nombre": "Conservación del patrimonio cultural valenciano",
+   "situaciones": [
+    "cultura"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/cantidades-destinadas-titulares-conservacion___.html",
+     "cuantia": "20 % de los primeros 150 € y 25 % del resto de lo que destines",
+     "requisitos": [
+      "Que seas titular de un bien del patrimonio cultural valenciano.",
+      "Que el bien esté inscrito en el inventario general de ese patrimonio.",
+      "Que el dinero sea para conservarlo, repararlo o restaurarlo.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/cantidades-destinadas-titulares-conservacion___.html",
+     "cuantia": "20 % de los primeros 150 € y 25 % del resto de lo que destines",
+     "requisitos": [
+      "Que seas titular de un bien del patrimonio cultural valenciano.",
+      "Que el bien esté inscrito en el inventario general de ese patrimonio.",
+      "Que el dinero sea para conservarlo, repararlo o restaurarlo.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/cantidades-destinadas-titulares-conservacion___.html",
+     "cuantia": "20 % de los primeros 150 € y 25 % del resto de lo que destines",
+     "requisitos": [
+      "Que seas titular de un bien del patrimonio cultural valenciano.",
+      "Que el bien esté inscrito en el inventario general de ese patrimonio.",
+      "Que el dinero sea para conservarlo, repararlo o restaurarlo.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/cantidades-destinadas-titulares-conservacion___.html",
+     "cuantia": "20 % de los primeros 250 € y 25 % del resto de lo que destines",
+     "requisitos": [
+      "Que seas titular de un bien del patrimonio cultural valenciano.",
+      "Que el bien esté inscrito en el inventario general de ese patrimonio.",
+      "Que el dinero sea para conservarlo, repararlo o restaurarlo.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "contratar-manera-indefinida-personas-afiliadas",
+   "nombre": "Contratar a una persona de hogar para el cuidado de familiares",
+   "situaciones": [
+    "empleada"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/contratar-manera-indefinida-personas-afiliadas.html",
+     "cuantia": "50 % de las cuotas por cotizaciones satisfechas, con un máximo de 660 € por un menor de 5 años, 1.100 € con dos o más menores o en familia monoparental, 330 € por un ascendiente y 550 € con dos o más ascendientes. Esos máximos se reducen si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que hayas contratado de forma indefinida a una persona del sistema de empleados de hogar para cuidar a tus descendientes o ascendientes.",
+      "Que tengas a cargo menores de 5 años (nacidos, adoptados o acogidos) o ascendientes mayores de 75, o de 65 con discapacidad física, orgánica o sensorial del 65 % o más, o cognitiva, psicosocial, intelectual o del desarrollo del 33 % o más.",
+      "Que trabajes por cuenta propia o ajena.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que, si es por un ascendiente, conviva contigo al menos medio año, no tenga rentas superiores a 8.000 € (sin las exentas) ni declare rentas superiores a 1.800 €.",
+      "Que no apliques las deducciones por guardería, conciliación o ascendientes mayores."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/contratar-manera-indefinida-personas-afiliadas.html",
+     "cuantia": "50 % de las cuotas por cotizaciones satisfechas, con un máximo de 660 € por un menor de 5 años, 1.100 € con dos o más menores o en familia monoparental, 330 € por un ascendiente y 550 € con dos o más ascendientes. Esos máximos se reducen si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que hayas contratado de forma indefinida a una persona del sistema de empleados de hogar para cuidar a tus descendientes o ascendientes.",
+      "Que tengas a cargo menores de 5 años (nacidos, adoptados o acogidos) o ascendientes mayores de 75, o de 65 con discapacidad física, orgánica o sensorial del 65 % o más, o cognitiva, psicosocial, intelectual o del desarrollo del 33 % o más.",
+      "Que trabajes por cuenta propia o ajena.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que, si es por un ascendiente, conviva contigo al menos medio año, no tenga rentas superiores a 8.000 € (sin las exentas) ni declare rentas superiores a 1.800 €.",
+      "Que no apliques las deducciones por guardería, conciliación o ascendientes mayores."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/contratar-manera-indefinida-personas-afiliadas.html",
+     "cuantia": "50 % de las cuotas por cotizaciones satisfechas, con un máximo de 660 € por un menor de 5 años, 1.100 € con dos o más menores o en familia monoparental, 330 € por un ascendiente y 550 € con dos o más ascendientes. Esos máximos se reducen si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que hayas contratado de forma indefinida a una persona del sistema de empleados de hogar para cuidar a tus descendientes o ascendientes.",
+      "Que tengas a cargo menores de 5 años (nacidos, adoptados o acogidos) o ascendientes mayores de 75, o de 65 con discapacidad física, orgánica o sensorial del 65 % o más, o cognitiva, psicosocial, intelectual o del desarrollo del 33 % o más.",
+      "Que trabajes por cuenta propia o ajena.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que, si es por un ascendiente, conviva contigo al menos medio año, no tenga rentas superiores a 8.000 € (sin las exentas) ni declare rentas superiores a 1.800 €.",
+      "Que no apliques las deducciones por guardería, conciliación o ascendientes mayores."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/contratar-manera-indefinida-personas-afiliadas.html",
+     "cuantia": "50 % de las cuotas por cotizaciones satisfechas, con un máximo de 660 € por un menor de 5 años, 1.100 € con dos o más menores o en familia monoparental, 330 € por un ascendiente y 550 € con dos o más ascendientes. Esos máximos se reducen si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que hayas contratado de forma indefinida a una persona del sistema de empleados de hogar para cuidar a tus descendientes o ascendientes.",
+      "Que tengas a cargo menores de 5 años (nacidos, adoptados o acogidos) o ascendientes mayores de 75, o de 65 con discapacidad del 65 % o más (33 % si es intelectual o mental permanente).",
+      "Que trabajes por cuenta propia o ajena.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que, si es por un ascendiente, conviva contigo al menos medio año, no tenga rentas superiores a 8.000 € (sin las exentas) ni declare rentas superiores a 1.800 €.",
+      "Que no apliques las deducciones por guardería, conciliación o ascendientes mayores."
+     ]
+    }
+   }
+  },
+  {
+   "id": "contribuyentes-discapacidad-grado-igual-superior",
+   "nombre": "Discapacidad reconocida a partir de 65 años",
+   "situaciones": [
+    "discapacidadPropia",
+    "mayor"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/contribuyentes-discapacidad-grado-igual-superior.html",
+     "cuantia": "197 € por cada persona con discapacidad de edad igual o superior a 65 años. Se aplica íntegro si la base liquidable es inferior a 27.000 € (individual) o 44.000 € (conjunta), y se reduce poco a poco hasta desaparecer al llegar a 30.000 € o 47.000 €",
+     "requisitos": [
+      "Que tengas 65 años o más a 31 de diciembre.",
+      "Que tengas una discapacidad del 33 % o más con certificado (también vale la incapacidad declarada judicialmente o la curatela representativa).",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que no cobres por esa discapacidad ninguna prestación exenta del IRPF."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/contribuyentes-discapacidad-grado-igual-superior.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/contribuyentes-discapacidad-grado-igual-superior.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/contribuyentes-discapacidad-grado-igual-superior.html",
+     "cuantia": "197 € por cada persona con discapacidad de edad igual o superior a 65 años. Se aplica íntegro si la base liquidable es inferior a 27.000 € (individual) o 44.000 € (conjunta), y se reduce poco a poco hasta desaparecer al llegar a 30.000 € o 47.000 €",
+     "requisitos": [
+      "Que tengas 65 años o más a 31 de diciembre.",
+      "Que tengas una discapacidad del 33 % o más con certificado (vale también cobrar una pensión de incapacidad permanente total, absoluta o gran invalidez).",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que no cobres por esa discapacidad ninguna prestación exenta del IRPF."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-finalidad-ecologica",
+   "nombre": "Donaciones con finalidad ecológica",
+   "situaciones": [
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/donaciones-finalidad-ecologica.html",
+     "cuantia": "20 % de los primeros 150 € donados y 25 % del resto del importe",
+     "requisitos": [
+      "Que la donación se hiciera durante el período impositivo.",
+      "Que la donación fuera a alguna de estas: la Generalitat o corporaciones locales de la Comunidad Valenciana; entidades públicas dependientes de esas administraciones cuyo objeto social sea la defensa y conservación del medio ambiente; fundaciones o asociaciones declaradas de utilidad pública y sin fines lucrativos.",
+      "Que la entidad sin fines lucrativos tuviera como fin exclusivo la defensa del medio ambiente.",
+      "Que la entidad sin fines lucrativos estuviera inscrita en los registros de la Comunidad Valenciana.",
+      "Que pagaras con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuentas en entidades de crédito."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/donaciones-finalidad-ecologica.html",
+     "cuantia": "20 % de los primeros 150 € donados y 25 % del resto del importe",
+     "requisitos": [
+      "Que la donación se hiciera durante el período impositivo.",
+      "Que la donación fuera a alguna de estas: la Generalitat o corporaciones locales de la Comunidad Valenciana; entidades públicas dependientes de esas administraciones cuyo objeto social sea la defensa y conservación del medio ambiente; fundaciones o asociaciones declaradas de utilidad pública y sin fines lucrativos.",
+      "Que la entidad sin fines lucrativos tuviera como fin exclusivo la defensa del medio ambiente.",
+      "Que la entidad sin fines lucrativos estuviera inscrita en los registros de la Comunidad Valenciana.",
+      "Que pagaras con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuentas en entidades de crédito."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/donaciones-finalidad-ecologica.html",
+     "cuantia": "20 % de los primeros 150 € donados y 25 % del resto del importe",
+     "requisitos": [
+      "Que la donación se hiciera durante el período impositivo.",
+      "Que la donación fuera a alguna de estas: la Generalitat o corporaciones locales de la Comunidad Valenciana; entidades públicas dependientes de esas administraciones cuyo objeto social sea la defensa y conservación del medio ambiente; fundaciones o asociaciones declaradas de utilidad pública y sin fines lucrativos.",
+      "Que la entidad sin fines lucrativos tuviera como fin exclusivo la defensa del medio ambiente.",
+      "Que la entidad sin fines lucrativos estuviera inscrita en los registros de la Comunidad Valenciana.",
+      "Que pagaras con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuentas en entidades de crédito."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/donaciones-finalidad-ecologica.html",
+     "cuantia": "20 % de los primeros 250 € donados y 25 % del resto del importe",
+     "requisitos": [
+      "Que la donación se hiciera durante el período impositivo.",
+      "Que la donación fuera a alguna de estas: la Generalitat o corporaciones locales de la Comunidad Valenciana; entidades públicas dependientes de esas administraciones cuyo objeto social sea la defensa y conservación del medio ambiente; fundaciones o asociaciones declaradas de utilidad pública y sin fines lucrativos.",
+      "Que la entidad sin fines lucrativos tuviera como fin exclusivo la defensa del medio ambiente.",
+      "Que la entidad sin fines lucrativos estuviera inscrita en los registros de la Comunidad Valenciana.",
+      "Que pagaras con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuentas en entidades de crédito."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-bienes-integrantes-patrimonio-cultural-valenciano",
+   "nombre": "Donaciones de bienes del patrimonio cultural valenciano",
+   "situaciones": [
+    "cultura"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/donaciones-bienes-integrantes-patrimonio-cultural-valenciano.html",
+     "cuantia": "El 20 % sobre los primeros 150 € y el 25 % sobre el resto del valor donado",
+     "requisitos": [
+      "Que dones, de forma pura y simple, un bien del patrimonio cultural valenciano inscrito en su inventario general.",
+      "Que lo dones a una de estas: entidades sin ánimo de lucro culturales, científicas o deportivas con domicilio fiscal en la Comunitat Valenciana (fundaciones, asociaciones de utilidad pública, federaciones y asociaciones deportivas); la Generalitat o entes locales valencianos y sus organismos; universidades, institutos de investigación o centros superiores artísticos valencianos; o entidades comparables de otras comunidades, la UE o el EEE con proyectos de interés social."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/donaciones-bienes-integrantes-patrimonio-cultural-valenciano.html",
+     "cuantia": "El 20 % sobre los primeros 150 € y el 25 % sobre el resto del valor donado",
+     "requisitos": [
+      "Que dones, de forma pura y simple, un bien del patrimonio cultural valenciano inscrito en su inventario general.",
+      "Que lo dones a una de estas: entidades sin ánimo de lucro culturales, científicas o deportivas con domicilio fiscal en la Comunitat Valenciana (fundaciones, asociaciones de utilidad pública, federaciones y asociaciones deportivas); la Generalitat o entes locales valencianos y sus organismos; universidades, institutos de investigación o centros superiores artísticos valencianos; o entidades comparables de otras comunidades, la UE o el EEE con proyectos de interés social."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/donaciones-bienes-integrantes-patrimonio-cultural-valenciano.html",
+     "cuantia": "El 20 % sobre los primeros 150 € y el 25 % sobre el resto del valor donado",
+     "requisitos": [
+      "Que dones, de forma pura y simple, un bien del patrimonio cultural valenciano inscrito en su inventario general.",
+      "Que lo dones a una de estas: entidades sin ánimo de lucro culturales, científicas o deportivas con domicilio fiscal en la Comunitat Valenciana (fundaciones, asociaciones de utilidad pública, federaciones y asociaciones deportivas); la Generalitat o entes locales valencianos y sus organismos; universidades, institutos de investigación o centros superiores artísticos valencianos; o entidades comparables de otras comunidades, la UE o el EEE con proyectos de interés social."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/donaciones-bienes-integrantes-patrimonio-cultural-valenciano.html",
+     "cuantia": "El 20 % sobre los primeros 250 € y el 25 % sobre el resto del valor donado. Si la persona falleció antes del 1 de junio de 2025, ese 20 % solo se aplica a los primeros 150 €",
+     "requisitos": [
+      "Que dones, de forma pura y simple, un bien del patrimonio cultural valenciano inscrito en su inventario general.",
+      "Que lo dones a una de estas: entidades sin ánimo de lucro culturales, científicas o deportivas con domicilio fiscal en la Comunitat Valenciana (fundaciones, asociaciones de utilidad pública, federaciones y asociaciones deportivas); la Generalitat o entes locales valencianos y sus organismos; universidades, institutos de investigación o centros superiores artísticos valencianos; o entidades comparables de otras comunidades, la UE o el EEE con proyectos de interés social."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-cesiones-uso-comodatos-otros-fines",
+   "nombre": "Donaciones o cesiones de uso para fines culturales, científicos o deportivos",
+   "situaciones": [
+    "cultura",
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/donaciones-cesiones-uso-comodatos-otros-fines.html",
+     "cuantia": "25 % del valor de las donaciones y de los préstamos de uso o comodato; si además aplicas la deducción por donativos a entidades de la ley 49/2002, los primeros 150 € donados tienen un 20 %",
+     "requisitos": [
+      "Que dones o cedas en préstamo de uso a proyectos o actividades culturales, científicas o deportivas no profesionales de interés social.",
+      "Que no sea para el patrimonio cultural valenciano ni para fomentar el valenciano (tienen su propia deducción).",
+      "Que el beneficiario sea de los de la ley de mecenazgo: entidades sin ánimo de lucro, Generalitat, entes locales, universidades, centros de investigación o artísticos, museos, archivos, empresas culturales o particulares residentes, en la Comunitat Valenciana.",
+      "Que, si está fuera de la Comunitat Valenciana, sea una entidad comparable de otra comunidad, la UE o el EEE.",
+      "Que, si es un particular, no sea tu cónyuge, pareja, ascendiente, descendiente o pariente hasta tercer grado, ni comparta contigo una entidad en atribución de rentas.",
+      "Que, si donas dinero, lo entregues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/donaciones-cesiones-uso-comodatos-otros-fines.html",
+     "cuantia": "25 % del valor de las donaciones y de los préstamos de uso o comodato; si además aplicas la deducción por donativos a entidades de la ley 49/2002, los primeros 150 € donados tienen un 20 %",
+     "requisitos": [
+      "Que dones o cedas en préstamo de uso a proyectos o actividades culturales, científicas o deportivas no profesionales de interés social.",
+      "Que no sea para el patrimonio cultural valenciano ni para fomentar el valenciano (tienen su propia deducción).",
+      "Que el beneficiario sea de los de la ley de mecenazgo: entidades sin ánimo de lucro, Generalitat, entes locales, universidades, centros de investigación o artísticos, museos, archivos, empresas culturales o particulares residentes, en la Comunitat Valenciana.",
+      "Que, si está fuera de la Comunitat Valenciana, sea una entidad comparable de otra comunidad, la UE o el EEE.",
+      "Que, si es un particular, no sea tu cónyuge, pareja, ascendiente, descendiente o pariente hasta tercer grado, ni comparta contigo una entidad en atribución de rentas.",
+      "Que, si donas dinero, lo entregues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/donaciones-cesiones-uso-comodatos-otros-fines.html",
+     "cuantia": "25 % del valor de las donaciones y de los préstamos de uso o comodato; si además aplicas la deducción por donativos a entidades de la ley 49/2002, los primeros 150 € donados tienen un 20 %",
+     "requisitos": [
+      "Que dones o cedas en préstamo de uso a proyectos o actividades culturales, científicas o deportivas no profesionales de interés social.",
+      "Que no sea para el patrimonio cultural valenciano ni para fomentar el valenciano (tienen su propia deducción).",
+      "Que el beneficiario sea de los de la ley de mecenazgo: entidades sin ánimo de lucro, Generalitat, entes locales, universidades, centros de investigación o artísticos, museos, archivos, empresas culturales o particulares residentes, en la Comunitat Valenciana.",
+      "Que, si está fuera de la Comunitat Valenciana, sea una entidad comparable de otra comunidad, la UE o el EEE.",
+      "Que, si es un particular, no sea tu cónyuge, pareja, ascendiente, descendiente o pariente hasta tercer grado, ni comparta contigo una entidad en atribución de rentas.",
+      "Que, si donas dinero, lo entregues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/donaciones-cesiones-uso-comodatos-otros-fines.html",
+     "cuantia": "25 % del valor de las donaciones y de los préstamos de uso o comodato; si además aplicas la deducción por donativos a entidades de la ley 49/2002, los primeros 250 € donados tienen un 20 %",
+     "requisitos": [
+      "Que dones o cedas en préstamo de uso a proyectos o actividades culturales, científicas o deportivas no profesionales de interés social.",
+      "Que no sea para el patrimonio cultural valenciano ni para fomentar el valenciano (tienen su propia deducción).",
+      "Que el beneficiario sea de los de la ley de mecenazgo: entidades sin ánimo de lucro, Generalitat, entes locales, universidades, centros de investigación o artísticos, museos, archivos, empresas culturales o particulares residentes, en la Comunitat Valenciana.",
+      "Que, si está fuera de la Comunitat Valenciana, sea una entidad comparable de otra comunidad, la UE o el EEE.",
+      "Que, si es un particular, no sea tu cónyuge, pareja, ascendiente, descendiente o pariente hasta tercer grado, ni comparta contigo una entidad en atribución de rentas.",
+      "Que, si donas dinero, lo entregues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-destinadas-fomento-lengua-valenciana",
+   "nombre": "Donaciones para fomentar la lengua valenciana",
+   "situaciones": [
+    "cultura"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/donaciones-destinadas-fomento-lengua-valenciana.html",
+     "cuantia": "20 % de los primeros 150 € y 25 % del resto del valor de la donación",
+     "requisitos": [
+      "Que la donación sea en dinero.",
+      "Que cumplas al menos una de estas: que la entidad sea la Generalitat, sus organismos públicos o el sector público instrumental; que sea una entidad local de la Comunitat Valenciana, un organismo, fundación o consorcio suyo; que sea una universidad pública o privada establecida en la Comunitat Valenciana; que sea un centro superior de enseñanzas artísticas de la Comunitat Valenciana; que esté inscrita el último día del periodo impositivo en el censo de entidades de fomento del valenciano.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en una cuenta de entidad de crédito."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/donaciones-destinadas-fomento-lengua-valenciana.html",
+     "cuantia": "20 % de los primeros 150 € y 25 % del resto del valor de la donación",
+     "requisitos": [
+      "Que la donación sea en dinero.",
+      "Que cumplas al menos una de estas: que la entidad sea la Generalitat, sus organismos públicos o el sector público instrumental; que sea una entidad local de la Comunitat Valenciana, un organismo, fundación o consorcio suyo; que sea una universidad pública o privada establecida en la Comunitat Valenciana; que sea un centro superior de enseñanzas artísticas de la Comunitat Valenciana; que esté inscrita el último día del periodo impositivo en el censo de entidades de fomento del valenciano.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en una cuenta de entidad de crédito."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/donaciones-destinadas-fomento-lengua-valenciana.html",
+     "cuantia": "20 % de los primeros 150 € y 25 % del resto del valor de la donación",
+     "requisitos": [
+      "Que la donación sea en dinero.",
+      "Que cumplas al menos una de estas: que la entidad sea la Generalitat, sus organismos públicos o el sector público instrumental; que sea una entidad local de la Comunitat Valenciana, un organismo, fundación o consorcio suyo; que sea una universidad pública o privada establecida en la Comunitat Valenciana; que sea un centro superior de enseñanzas artísticas de la Comunitat Valenciana; que esté inscrita el último día del periodo impositivo en el censo de entidades de fomento del valenciano.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en una cuenta de entidad de crédito."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/donaciones-destinadas-fomento-lengua-valenciana.html",
+     "cuantia": "20 % de los primeros 250 € y 25 % del resto del valor de la donación (si el donante falleció antes del 1 de junio de 2025, el 20 % solo se aplica a los primeros 150 €)",
+     "requisitos": [
+      "Que la donación sea en dinero.",
+      "Que cumplas al menos una de estas: que la entidad sea la Generalitat, sus organismos públicos o el sector público instrumental; que sea una entidad local de la Comunitat Valenciana, un organismo, fundación o consorcio suyo; que sea una universidad pública o privada establecida en la Comunitat Valenciana; que sea un centro superior de enseñanzas artísticas de la Comunitat Valenciana; que esté inscrita el último día del periodo impositivo en el censo de entidades de fomento del valenciano.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en una cuenta de entidad de crédito."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-contribuir-financiacion-gastos-covid-19",
+   "nombre": "Donaciones para la crisis sanitaria por la covid-19",
+   "situaciones": [
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/donaciones-contribuir-financiacion-gastos-covid-19.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/donaciones-contribuir-financiacion-gastos-covid-19.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/donaciones-contribuir-financiacion-gastos-covid-19.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/donaciones-contribuir-financiacion-gastos-covid-19.html",
+     "cuantia": "20 % de lo donado hasta 150 € y 25 % del resto",
+     "requisitos": [
+      "Que donaras para financiar los gastos de la crisis sanitaria de la covid-19, según el decreto ley 4/2020.",
+      "Que, si donaste dinero, acabara en la cuenta del Tesoro de la Generalitat prevista para ello (directamente o transferido desde otra cuenta designada).",
+      "Que, si donaste material, fueran bienes muebles contra la covid-19.",
+      "Que, si donaste un inmueble, lo aceptara la conselleria de patrimonio."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-programas-id-cientifico-tecnologico-19",
+   "nombre": "Donaciones para la investigación contra el covid-19",
+   "situaciones": [
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/donaciones-programas-id-cientifico-tecnologico-19.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/donaciones-programas-id-cientifico-tecnologico-19.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/donaciones-programas-id-cientifico-tecnologico-19.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/donaciones-programas-id-cientifico-tecnologico-19.html",
+     "cuantia": "20 % de las donaciones hasta 150 € y 25 % del resto de la base de deducción",
+     "requisitos": [
+      "Que la donación sea dineraria.",
+      "Que la hagas en el periodo impositivo.",
+      "Que se dirija a financiar programas de investigación, innovación y desarrollo científico o tecnológico en el tratamiento y prevención de las infecciones producidas por el covid-19.",
+      "Que cumplas al menos una de estas: que sea a favor de la Administració de la Generalitat Valenciana o de entidades instrumentales que dependen de ella; que sea a una entidad sin finalidad lucrativa de los artículos 2 y 3 de la ley 49/2002 cuyo fin exclusivo o principal sea la investigación, el desarrollo científico o tecnológico o la innovación en el territorio de la Comunidad Valenciana; que sea a universidades públicas, institutos públicos de investigación o centros tecnológicos situados en la Comunidad Valenciana."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donativos-conservacion-reparacion-restauracion-bienes",
+   "nombre": "Donativos para la conservación del patrimonio cultural valenciano",
+   "situaciones": [
+    "cultura"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/donativos-conservacion-reparacion-restauracion-bienes.html",
+     "cuantia": "20 % de los primeros 150 € donados y 25 % del resto del valor de las cantidades dinerarias donadas",
+     "requisitos": [
+      "Que la donación sea para financiar la conservación, reparación o restauración de bienes del patrimonio cultural valenciano inscritos en su inventario general.",
+      "Que cumplas al menos una de estas: que la entidad sea una fundación, una asociación declarada de utilidad pública o una federación o asociación deportiva sin ánimo de lucro, con objeto cultural, científico o deportivo no profesional y domiciliada fiscalmente en la Comunitat Valenciana; que sea la Generalitat, sus organismos públicos o su sector público instrumental; que sean entidades locales de la Comunitat Valenciana, sus organismos públicos, fundaciones o consorcios; que sea una universidad pública o privada de la Comunitat Valenciana, sus fundaciones o colegios mayores adscritos; que sea un instituto o centro de investigación de la Comunitat Valenciana o con sede en ella; que sea un centro superior de enseñanzas artísticas de la Comunitat Valenciana; o que sea una persona o entidad comparable con sede en otra comunidad autónoma, un estado miembro de la Unión Europea o un estado asociado del espacio económico europeo, con proyectos o actividades declarados de interés social en la Comunitat Valenciana.",
+      "Que entregues el dinero con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuentas en entidades de crédito."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/donativos-conservacion-reparacion-restauracion-bienes.html",
+     "cuantia": "20 % de los primeros 150 € donados y 25 % del resto del valor de las cantidades dinerarias donadas",
+     "requisitos": [
+      "Que la donación sea para financiar la conservación, reparación o restauración de bienes del patrimonio cultural valenciano inscritos en su inventario general.",
+      "Que cumplas al menos una de estas: que la entidad sea una fundación, una asociación declarada de utilidad pública o una federación o asociación deportiva sin ánimo de lucro, con objeto cultural, científico o deportivo no profesional y domiciliada fiscalmente en la Comunitat Valenciana; que sea la Generalitat, sus organismos públicos o su sector público instrumental; que sean entidades locales de la Comunitat Valenciana, sus organismos públicos, fundaciones o consorcios; que sea una universidad pública o privada de la Comunitat Valenciana, sus fundaciones o colegios mayores adscritos; que sea un instituto o centro de investigación de la Comunitat Valenciana o con sede en ella; que sea un centro superior de enseñanzas artísticas de la Comunitat Valenciana; o que sea una persona o entidad comparable con sede en otra comunidad autónoma, un estado miembro de la Unión Europea o un estado asociado del espacio económico europeo, con proyectos o actividades declarados de interés social en la Comunitat Valenciana.",
+      "Que entregues el dinero con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuentas en entidades de crédito."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/donativos-conservacion-reparacion-restauracion-bienes.html",
+     "cuantia": "20 % de los primeros 150 € donados y 25 % del resto del valor de las cantidades dinerarias donadas",
+     "requisitos": [
+      "Que la donación sea para financiar la conservación, reparación o restauración de bienes del patrimonio cultural valenciano inscritos en su inventario general.",
+      "Que cumplas al menos una de estas: que la entidad sea una fundación, una asociación declarada de utilidad pública o una federación o asociación deportiva sin ánimo de lucro, con objeto cultural, científico o deportivo no profesional y domiciliada fiscalmente en la Comunitat Valenciana; que sea la Generalitat, sus organismos públicos o su sector público instrumental; que sean entidades locales de la Comunitat Valenciana, sus organismos públicos, fundaciones o consorcios; que sea una universidad pública o privada de la Comunitat Valenciana, sus fundaciones o colegios mayores adscritos; que sea un instituto o centro de investigación de la Comunitat Valenciana o con sede en ella; que sea un centro superior de enseñanzas artísticas de la Comunitat Valenciana; o que sea una persona o entidad comparable con sede en otra comunidad autónoma, un estado miembro de la Unión Europea o un estado asociado del espacio económico europeo, con proyectos o actividades declarados de interés social en la Comunitat Valenciana.",
+      "Que entregues el dinero con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuentas en entidades de crédito."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/donativos-conservacion-reparacion-restauracion-bienes.html",
+     "cuantia": "20 % de los primeros 250 € donados y 25 % del resto del valor de las cantidades dinerarias donadas",
+     "requisitos": [
+      "Que la donación sea para financiar la conservación, reparación o restauración de bienes del patrimonio cultural valenciano inscritos en su inventario general.",
+      "Que cumplas al menos una de estas: que la entidad sea una fundación, una asociación declarada de utilidad pública o una federación o asociación deportiva sin ánimo de lucro, con objeto cultural, científico o deportivo no profesional y domiciliada fiscalmente en la Comunitat Valenciana; que sea la Generalitat, sus organismos públicos o su sector público instrumental; que sean entidades locales de la Comunitat Valenciana, sus organismos públicos, fundaciones o consorcios; que sea una universidad pública o privada de la Comunitat Valenciana, sus fundaciones o colegios mayores adscritos; que sea un instituto o centro de investigación de la Comunitat Valenciana o con sede en ella; que sea un centro superior de enseñanzas artísticas de la Comunitat Valenciana; o que sea una persona o entidad comparable con sede en otra comunidad autónoma, un estado miembro de la Unión Europea o un estado asociado del espacio económico europeo, con proyectos o actividades declarados de interés social en la Comunitat Valenciana.",
+      "Que entregues el dinero con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuentas en entidades de crédito."
+     ]
+    }
+   }
+  },
+  {
+   "id": "contribuyentes-dos-descendientes",
+   "nombre": "Familia con dos o más descendientes",
+   "situaciones": [
+    "hijosACargo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/contribuyentes-dos-descendientes.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/contribuyentes-dos-descendientes.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/contribuyentes-dos-descendientes.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/contribuyentes-dos-descendientes.html",
+     "cuantia": "10 % de tu cuota autonómica, calculada después de restar las demás deducciones",
+     "requisitos": [
+      "Que tengas dos o más descendientes que te den derecho al mínimo por descendientes del IRPF.",
+      "Que no superen 30.000 € las bases imponibles general y del ahorro sumadas de: quienes aplican el mínimo por esos descendientes, los propios descendientes y el resto de tu unidad familiar que declare contigo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "familia-numerosa-monoparental",
+   "nombre": "Familia numerosa o monoparental",
+   "situaciones": [
+    "titulo",
+    "sola"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/familia-numerosa-monoparental.html",
+     "cuantia": "330 € al año si eres familia numerosa o monoparental de categoría general, y 660 € si es de categoría especial. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta) en la categoría general, y 31.000 € o 54.000 € en la especial",
+     "requisitos": [
+      "Que ostentes la condición de familia numerosa o de familia monoparental en la fecha de devengo del impuesto (normalmente el 31 de diciembre).",
+      "Que la suma de tu base liquidable general y de la base liquidable del ahorro no supere 30.000 € en declaración individual ni 47.000 € en conjunta si eres de categoría general.",
+      "Que esa suma no supere 35.000 € en declaración individual ni 58.000 € en conjunta si eres de categoría especial.",
+      "Que convivan contigo los restantes miembros de la familia, porque la deducción la pide quien vive con ellos."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/familia-numerosa-monoparental.html",
+     "cuantia": "330 € al año si eres familia numerosa o monoparental de categoría general, y 660 € si es de categoría especial. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta) en la categoría general, y 31.000 € o 54.000 € en la especial",
+     "requisitos": [
+      "Que ostentes la condición de familia numerosa o de familia monoparental en la fecha de devengo del impuesto (normalmente el 31 de diciembre).",
+      "Que la suma de tu base liquidable general y de la base liquidable del ahorro no supere 30.000 € en declaración individual ni 47.000 € en conjunta si eres de categoría general.",
+      "Que esa suma no supere 35.000 € en declaración individual ni 58.000 € en conjunta si eres de categoría especial.",
+      "Que convivan contigo los restantes miembros de la familia, porque la deducción la pide quien vive con ellos."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/familia-numerosa-monoparental.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/familia-numerosa-monoparental.html",
+     "cuantia": "330 € al año si eres familia numerosa o monoparental de categoría general, y 660 € si es de categoría especial. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta) en la categoría general, y 31.000 € o 54.000 € en la especial",
+     "requisitos": [
+      "Que ostentes la condición de familia numerosa o de familia monoparental en la fecha de devengo del impuesto (normalmente el 31 de diciembre).",
+      "Que la suma de tu base liquidable general y de la base liquidable del ahorro no supere 30.000 € en declaración individual ni 47.000 € en conjunta si eres de categoría general.",
+      "Que esa suma no supere 35.000 € en declaración individual ni 58.000 € en conjunta si eres de categoría especial.",
+      "Que convivan contigo los restantes miembros de la familia, porque la deducción la pide quien vive con ellos."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cantidades-satisfechas-gastos-asociados-practica-saludables",
+   "nombre": "Gastos de deporte y actividades saludables",
+   "situaciones": [
+    "deporte"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/cantidades-satisfechas-gastos-asociados-practica-saludables.html",
+     "cuantia": "30 % de lo pagado, con un máximo de 150 € al año por contribuyente; sube al 50 % si tienes más de 65 años o una discapacidad igual o superior al 33 %, y al 100 % si tienes más de 75 años o una discapacidad igual o superior al 65 %",
+     "requisitos": [
+      "Que pagues cuotas de gimnasios, clubes o federaciones deportivas, equipamiento obligatorio de deporte federado, o servicios de entrenadores, traumatólogos, dietistas-nutricionistas, fisioterapeutas, podólogos o técnicos en dietética.",
+      "Que el gasto sea para ti, tu cónyuge o quienes te den derecho al mínimo por descendientes o ascendientes.",
+      "Que tu base liquidable general más la del ahorro no supere 32.000 € en individual o 48.000 € en conjunta.",
+      "Que, si tu base liquidable general más la del ahorro está entre 29.000 y 32.000 € en individual o entre 45.000 y 48.000 € en conjunta, el máximo de 150 € se reduzca proporcionalmente.",
+      "Que tengas factura y pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/cantidades-satisfechas-gastos-asociados-practica-saludables.html",
+     "cuantia": "30 % de lo pagado, con un máximo de 150 € al año por contribuyente; sube al 50 % si tienes más de 65 años o una discapacidad igual o superior al 33 %, y al 100 % si tienes más de 75 años o una discapacidad igual o superior al 65 %",
+     "requisitos": [
+      "Que pagues cuotas de gimnasios, clubes o federaciones deportivas, equipamiento obligatorio de deporte federado, o servicios de entrenadores, traumatólogos, dietistas-nutricionistas, fisioterapeutas, podólogos o técnicos en dietética.",
+      "Que el gasto sea para ti, tu cónyuge o quienes te den derecho al mínimo por descendientes o ascendientes.",
+      "Que tu base liquidable general más la del ahorro no supere 32.000 € en individual o 48.000 € en conjunta; entre 29.000 y 32.000 € en individual, o entre 45.000 y 48.000 € en conjunta, el máximo se reduce de forma progresiva.",
+      "Que tengas factura y pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/cantidades-satisfechas-gastos-asociados-practica-saludables.html",
+     "cuantia": "30 % de lo pagado, con un máximo de 150 € al año por contribuyente; sube al 50 % si tienes más de 65 años o una discapacidad igual o superior al 33 %, y al 100 % si tienes más de 75 años o una discapacidad igual o superior al 65 %. El máximo se reduce si tu base liquidable supera 54.000 € (individual) o 72.000 € (conjunta)",
+     "requisitos": [
+      "Que pagues cuotas de gimnasios, clubes o federaciones deportivas, equipamiento obligatorio de deporte federado, o servicios de entrenadores, traumatólogos, dietistas-nutricionistas, fisioterapeutas, podólogos o técnicos en dietética.",
+      "Que el gasto sea para ti, tu cónyuge o quienes te den derecho al mínimo por descendientes o ascendientes.",
+      "Que tu base liquidable general más la del ahorro no supere 60.000 € en individual o 78.000 € en conjunta.",
+      "Que tengas factura y pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cantidades-satisfechas-gastos-vinculados-fomento-musicales",
+   "nombre": "Gastos de formación y enseñanza musical",
+   "situaciones": [
+    "otra"
+   ],
+   "otra": "Pagué clases de música, instrumentos o conciertos",
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/cantidades-satisfechas-gastos-vinculados-fomento-musicales.html",
+     "cuantia": "El 100 % de lo pagado, con un máximo de 150 € al año por contribuyente. El máximo se reduce si tu base liquidable supera 54.000 € (individual) o 72.000 € (conjunta)",
+     "requisitos": [
+      "Que pagues al menos uno de estos: conservatorio o escuela de música registrada en la Comunitat Valenciana; cuota de una sociedad musical federada; másteres o cursos de música en centros oficiales; instrumentos y partituras para esa formación; o entradas a conciertos de esos centros o sociedades.",
+      "Que sea un gasto para ti, tu cónyuge o quienes te den derecho al mínimo por descendientes.",
+      "Que tu base liquidable general más la del ahorro no supere 60.000 € en individual o 78.000 € en conjunta.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que descuentes la parte pagada con subvenciones públicas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cantidades-satisfechas-determinados-gastos-salud",
+   "nombre": "Gastos de salud",
+   "situaciones": [
+    "salud"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/cantidades-satisfechas-determinados-gastos-salud.html",
+     "cuantia": "Hasta 100 € por los gastos en enfermedades crónicas de alta complejidad y raras, daño cerebral adquirido o alzhéimer (150 € si eres familia numerosa o monoparental). Además, el 30 % de lo pagado en salud bucodental no estética (máx. 150 €), salud mental (máx. 150 €) y lentes graduadas o de contacto (máx. 100 €)",
+     "requisitos": [
+      "Que el gasto sea de enfermedad rara o crónica compleja, daño cerebral adquirido, alzhéimer, salud dental no estética, salud mental, gafas o lentillas.",
+      "Que sea para ti, tu cónyuge o quienes te den derecho al mínimo por descendientes o ascendientes.",
+      "Que tu base liquidable general más la del ahorro no supere 32.000 € en individual o 48.000 € en conjunta.",
+      "Que, si tu base liquidable supera 29.000 € en individual o 45.000 € en conjunta pero no los límites anteriores, los límites se reduzcan proporcionalmente hasta desaparecer.",
+      "Que los tratamientos los presten centros o profesionales sanitarios registrados.",
+      "Que tengas factura con el concepto y pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que tengas un informe de un facultativo que permita clasificar el gasto.",
+      "Que no cuentes seguros médicos, prestaciones reintegrables por la Seguridad Social ni pagos a asociaciones que ya desgraves como donativo."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/cantidades-satisfechas-determinados-gastos-salud.html",
+     "cuantia": "Hasta 100 € por los gastos en enfermedades crónicas de alta complejidad y raras, daño cerebral adquirido o alzhéimer (150 € si eres familia numerosa o monoparental). Además, el 30 % de lo pagado en salud bucodental no estética (máx. 150 €), salud mental (máx. 150 €) y lentes graduadas o de contacto (máx. 100 €)",
+     "requisitos": [
+      "Que el gasto sea de enfermedad rara o crónica compleja, daño cerebral adquirido, alzhéimer, salud dental no estética, salud mental, gafas o lentillas.",
+      "Que sea para ti, tu cónyuge o quienes te den derecho al mínimo por descendientes o ascendientes.",
+      "Que tu base liquidable general más la del ahorro no supere 32.000 € en individual o 48.000 € en conjunta; entre 29.000 y 32.000 € en individual, o entre 45.000 y 48.000 € en conjunta, los límites se reducen de forma progresiva.",
+      "Que los tratamientos los presten centros o profesionales sanitarios registrados.",
+      "Que tengas factura con el concepto y pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que tengas un informe de un facultativo que permita clasificar el gasto.",
+      "Que no cuentes seguros médicos, prestaciones reintegrables por la Seguridad Social ni pagos a asociaciones que ya desgraves como donativo."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/cantidades-satisfechas-determinados-gastos-salud.html",
+     "cuantia": "Hasta 100 € por los gastos en enfermedades crónicas de alta complejidad y raras, daño cerebral adquirido o alzhéimer (150 € si eres familia numerosa o monoparental). Además, el 30 % de lo pagado en salud bucodental no estética (máx. 150 €), salud mental (máx. 150 €) y lentes graduadas o de contacto (máx. 100 €). Los máximos se reducen si tu base liquidable supera 54.000 € (individual) o 72.000 € (conjunta)",
+     "requisitos": [
+      "Que el gasto sea de enfermedad rara o crónica compleja, daño cerebral adquirido, alzhéimer, salud dental no estética, salud mental, gafas o lentillas.",
+      "Que sea para ti, tu cónyuge o quienes te den derecho al mínimo por descendientes o ascendientes.",
+      "Que tu base liquidable general más la del ahorro no supere 60.000 € en individual o 78.000 € en conjunta.",
+      "Que los tratamientos los presten centros o profesionales sanitarios registrados.",
+      "Que tengas factura con el concepto y pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que tengas un informe de un facultativo que permita clasificar el gasto.",
+      "Que no cuentes seguros médicos, prestaciones reintegrables por la Seguridad Social ni pagos a asociaciones que ya desgraves como donativo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cantidades-destinadas-custodia-no-ocasional-guarderias",
+   "nombre": "Guardería o escuela infantil para menores de tres años",
+   "situaciones": [
+    "guarderia"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/cantidades-destinadas-custodia-no-ocasional-guarderias.html",
+     "cuantia": "15 % de lo pagado, con un máximo de 297 € por cada menor. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que sea tu hijo o un menor en acogimiento permanente, con menos de tres años.",
+      "Que esté inscrito en una guardería o en un centro de primer ciclo de educación infantil.",
+      "Que los padres o acogedores que conviven con el menor trabajen por cuenta propia o ajena y tengan rendimientos del trabajo o de actividades económicas.",
+      "Que la suma de tu base liquidable general y de la base liquidable del ahorro no sea superior a 30.000 € en declaración individual o a 47.000 € en declaración conjunta.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuentas en entidades de crédito.",
+      "Que no apliques la deducción por contratar de manera indefinida a personas afiliadas en el sistema especial de empleados de hogar para el cuidado de personas."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/cantidades-destinadas-custodia-no-ocasional-guarderias.html",
+     "cuantia": "15 % de lo pagado, con un máximo de 297 € por cada menor. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que sea tu hijo o un menor en acogimiento permanente, con menos de tres años.",
+      "Que esté inscrito en una guardería o en un centro de primer ciclo de educación infantil.",
+      "Que los padres o acogedores que conviven con el menor trabajen por cuenta propia o ajena y tengan rendimientos del trabajo o de actividades económicas.",
+      "Que la suma de tu base liquidable general y de la base liquidable del ahorro no sea superior a 30.000 € en declaración individual o a 47.000 € en declaración conjunta.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuentas en entidades de crédito.",
+      "Que no apliques la deducción por contratar de manera indefinida a personas afiliadas en el sistema especial de empleados de hogar para el cuidado de personas."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/cantidades-destinadas-custodia-no-ocasional-guarderias.html",
+     "cuantia": "15 % de lo pagado, con un máximo de 297 € por cada menor. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que sea tu hijo o un menor en acogimiento permanente, con menos de tres años.",
+      "Que esté inscrito en una guardería o en un centro de primer ciclo de educación infantil.",
+      "Que los padres o acogedores que conviven con el menor trabajen por cuenta propia o ajena y tengan rendimientos del trabajo o de actividades económicas.",
+      "Que la suma de tu base liquidable general y de la base liquidable del ahorro no sea superior a 30.000 € en declaración individual o a 47.000 € en declaración conjunta.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuentas en entidades de crédito.",
+      "Que no apliques la deducción por contratar de manera indefinida a personas afiliadas en el sistema especial de empleados de hogar para el cuidado de personas."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/cantidades-destinadas-custodia-no-ocasional-guarderias.html",
+     "cuantia": "15 % de lo pagado, con un máximo de 297 € por cada menor. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que el hijo, la persona adoptada, acogida o con delegación de guarda tenga menos de tres años.",
+      "Que esté inscrito en una guardería o en un centro de primer ciclo de educación infantil.",
+      "Que tú (padre, acogedor o guardador) trabajes por cuenta propia o ajena y tengas rendimientos del trabajo o de actividades económicas.",
+      "Que la suma de tu base liquidable general y de la base liquidable del ahorro no sea superior a 30.000 € en declaración individual o a 47.000 € en declaración conjunta.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuentas en entidades de crédito.",
+      "Que no apliques la deducción por contratar de manera indefinida a personas afiliadas en el sistema especial de empleados de hogar para el cuidado de personas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "nacimiento-adopcion-acogimiento-delegacion-guarda-discapacidad",
+   "nombre": "Hijo con discapacidad nacido, adoptado o acogido",
+   "situaciones": [
+    "nacimiento&discapacidad"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/nacimiento-adopcion-acogimiento-delegacion-guarda-discapacidad.html",
+     "cuantia": "246 € si es tu único hijo con discapacidad, y 303 € si convive contigo otra persona que también dé derecho a la deducción. Si tu base liquidable queda entre 27.000 y 30.000 € (individual) o entre 44.000 y 47.000 € (conjunta), la cuantía se reduce",
+     "requisitos": [
+      "Que en el año haya nacido o adoptado tu hijo, o se haya constituido el acogimiento o la guarda con fines de adopción.",
+      "Que el menor tenga una discapacidad física o sensorial del 65 % o más, o intelectual o mental permanente del 33 % o más, con certificado (vale también curatela con representación plena o incapacidad judicial).",
+      "Que te dé derecho al mínimo por descendientes del IRPF.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que no apliques por esa persona el importe adicional por vivir en un municipio en riesgo de despoblamiento."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cantidades-invertidas-instalaciones-autoconsumo-generacion-termica",
+   "nombre": "Instalaciones de autoconsumo o energías renovables",
+   "situaciones": [
+    "obras"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/cantidades-invertidas-instalaciones-autoconsumo-generacion-termica.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/cantidades-invertidas-instalaciones-autoconsumo-generacion-termica.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/cantidades-invertidas-instalaciones-autoconsumo-generacion-termica.html",
+     "cuantia": "40 % de lo invertido en tu vivienda habitual (o instalación colectiva de su edificio) y 20 % en segundas residencias, sobre una base máxima de 8.800 € por vivienda y año. Lo que no quepa en tu cuota se aplica en los cuatro años siguientes",
+     "requisitos": [
+      "Que la vivienda esté en la Comunitat Valenciana (no hace falta que sea tuya).",
+      "Que la instalación sea de autoconsumo eléctrico inscrito, de energía térmica solar, biomasa o geotérmica, o solar o eólica en viviendas aisladas de la red.",
+      "Que no sea obligatoria por el código técnico de la edificación.",
+      "Que, si es segunda residencia, no esté ligada a una actividad económica.",
+      "Que, cuando sea preceptivo, esté dada de alta en el registro de certificados de instalación valenciano.",
+      "Que tu patrimonio al final del año haya crecido al menos en lo que invertiste.",
+      "Que conserves facturas y justificantes de pago.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que, si la financias con leasing, ejerzas la opción de compra."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversiones-instalaciones-autoconsumo-energia-electrica",
+   "nombre": "Instalaciones de autoconsumo y energías renovables en viviendas",
+   "situaciones": [
+    "obras"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/inversiones-instalaciones-autoconsumo-energia-electrica.html",
+     "cuantia": "40 % de lo invertido en la vivienda habitual y en instalaciones colectivas del edificio, y 20 % en segundas residencias, con una base máxima anual de 8.800 € por vivienda y ejercicio",
+     "requisitos": [
+      "Que inviertas en una vivienda situada en la Comunitat Valenciana (habitual o segunda residencia).",
+      "Que la instalación sea de autoconsumo eléctrico inscrito, de energía térmica solar, biomasa o geotérmica, o solar o eólica en viviendas aisladas de la red.",
+      "Que no sea obligatoria por el código técnico de la edificación.",
+      "Que tengas la certificación previa del IVACE, pedida a tu nombre (en gananciales vale la de un cónyuge), y la haga una empresa instaladora habilitada.",
+      "Que, si es segunda residencia, no esté ligada a una actividad económica.",
+      "Que tu patrimonio al final del año haya crecido al menos en lo que invertiste.",
+      "Que conserves facturas y justificantes de pago.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que descuentes la parte cubierta con subvenciones públicas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "incremento-costes-financiacion-ajena",
+   "nombre": "Intereses de la hipoteca de la vivienda habitual",
+   "situaciones": [
+    "hipoteca"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/incremento-costes-financiacion-ajena.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/incremento-costes-financiacion-ajena.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/incremento-costes-financiacion-ajena.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/incremento-costes-financiacion-ajena.html",
+     "cuantia": "50 % de lo que pagaste de más en intereses respecto al año anterior, con un máximo de 100 € al año (que se reduce si tu base liquidable supera 27.000 € o 44.000 €)",
+     "requisitos": [
+      "Que tengas un préstamo para comprar o rehabilitar la que es o será tu vivienda habitual, o para adaptarla por discapacidad.",
+      "Que hayas pagado durante el año más que el año anterior por ese préstamo.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que no hayas aplicado la deducción estatal por inversión en vivienda habitual."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-adquisicion-acciones-participaciones-entidades",
+   "nombre": "Inversión en acciones de entidades nuevas o de reciente creación",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/inversion-adquisicion-acciones-participaciones-entidades.html",
+     "cuantia": "30 % de lo invertido, hasta 6.600 €. Sube un 15 % más, con límite de 9.900 €, si la empresa es pyme innovadora o participada por universidades u organismos de investigación o tiene domicilio fiscal en un municipio en riesgo de despoblamiento. Lo que no quepa en tu cuota puedes aplicarlo en los tres años siguientes",
+     "requisitos": [
+      "Que suscribas acciones o participaciones al constituirse una sociedad o ampliar capital, o hagas aportaciones a una cooperativa.",
+      "Que la entidad tenga domicilio social y fiscal en la Comunitat Valenciana y actividad económica (no gestionar patrimonio) durante tres años.",
+      "Que tenga al menos una persona contratada a jornada completa durante tres años (no se exige a sociedades laborales ni cooperativas de trabajo asociado).",
+      "Que, si es una ampliación, la sociedad se haya constituido en los tres años anteriores y suba su plantilla media en una persona y la mantenga (no se exige a laborales ni cooperativas de trabajo asociado).",
+      "Que no sea la misma actividad que ya ejercías con otra titularidad.",
+      "Que conste en escritura pública (en cooperativas ya constituidas basta una certificación).",
+      "Que mantengas las participaciones al menos tres años.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/inversion-adquisicion-acciones-participaciones-entidades.html",
+     "cuantia": "30 % de lo invertido, hasta 6.600 €. Sube un 15 % más, con límite de 9.900 €, si la empresa es pyme innovadora o participada por universidades u organismos de investigación, o tiene domicilio fiscal en un municipio en riesgo de despoblamiento. Lo que no quepa en tu cuota puedes aplicarlo en los tres años siguientes",
+     "requisitos": [
+      "Que suscribas acciones o participaciones al constituirse una sociedad o ampliar capital, o hagas aportaciones a una cooperativa.",
+      "Que la entidad tenga domicilio social y fiscal en la Comunitat Valenciana y actividad económica (no gestionar patrimonio) durante tres años.",
+      "Que tenga al menos una persona contratada a jornada completa durante tres años (no se exige a sociedades laborales ni cooperativas de trabajo asociado).",
+      "Que, si es una ampliación, la sociedad se haya constituido en los tres años anteriores y suba su plantilla media en una persona y la mantenga (no se exige a laborales ni cooperativas de trabajo asociado).",
+      "Que no sea la misma actividad que ya ejercías con otra titularidad.",
+      "Que conste en escritura pública (en cooperativas ya constituidas basta una certificación).",
+      "Que mantengas las participaciones al menos tres años.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/inversion-adquisicion-acciones-participaciones-entidades.html",
+     "cuantia": "30 % de lo invertido, hasta 6.600 €. Sube un 15 % más, con límite de 9.900 €, si la empresa es pyme innovadora o está participada por universidades u organismos de investigación, o tiene domicilio fiscal en un municipio en riesgo de despoblamiento. Lo que no quepa en tu cuota puedes aplicarlo en los tres años siguientes",
+     "requisitos": [
+      "Que suscribas acciones o participaciones al constituirse una sociedad o ampliar capital, o hagas aportaciones a una cooperativa.",
+      "Que la entidad tenga domicilio social y fiscal en la Comunitat Valenciana y actividad económica (no gestionar patrimonio) durante tres años.",
+      "Que tenga al menos una persona contratada a jornada completa durante tres años (no se exige a sociedades laborales ni cooperativas de trabajo asociado).",
+      "Que, si es una ampliación, la sociedad se haya constituido en los tres años anteriores y suba su plantilla media en una persona y la mantenga (no se exige a laborales ni cooperativas de trabajo asociado).",
+      "Que no sea la misma actividad que ya ejercías con otra titularidad.",
+      "Que conste en escritura pública (en cooperativas ya constituidas basta una certificación).",
+      "Que mantengas las participaciones al menos tres años.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/inversion-adquisicion-acciones-participaciones-entidades.html",
+     "cuantia": "30 % de lo invertido, hasta 6.600 €. Sube un 15 % más, con límite de 15.000 €, si la empresa es pyme innovadora o participada por universidades o centros de investigación, tiene domicilio fiscal en un municipio en riesgo de despoblamiento o es empresa emergente valenciana. Lo que no quepa en tu cuota puedes aplicarlo en los tres años siguientes",
+     "requisitos": [
+      "Que suscribas acciones o participaciones al constituirse una sociedad o ampliar capital, o hagas aportaciones a una cooperativa.",
+      "Que la entidad tenga domicilio social y fiscal en la Comunitat Valenciana y actividad económica (no gestionar patrimonio) durante tres años.",
+      "Que tenga al menos una persona contratada a jornada completa durante tres años (no se exige a sociedades laborales ni cooperativas de trabajo asociado).",
+      "Que, si es una ampliación, la sociedad tenga como mucho cinco años (siete si es emergente de sectores estratégicos) y suba su plantilla media en una persona y la mantenga (no se exige a laborales ni cooperativas de trabajo asociado).",
+      "Que no sea la misma actividad que ya ejercías con otra titularidad.",
+      "Que conste en escritura pública (en cooperativas ya constituidas basta una certificación).",
+      "Que mantengas las participaciones al menos tres años.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "aportaciones-fondos-propios-entidades-que-economicas",
+   "nombre": "Invertir en empresas de la zona afectada por la dana",
+   "situaciones": [
+    "empresa&catastrofe"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/dirigidas-personas-afectadas-dana/aportaciones-fondos-propios-entidades-que-economicas.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/dirigidas-personas-afectadas-dana/aportaciones-fondos-propios-entidades-que-economicas.html",
+     "cuantia": "45 % de lo invertido, con un máximo de 9.900 €",
+     "requisitos": [
+      "Que invirtieras entre el 13 de noviembre de 2024 y el 31 de diciembre de 2025, al crear la entidad, en una ampliación de capital o como aportación a una cooperativa.",
+      "Que la entidad tenga su domicilio social y fiscal en la zona afectada y lo mantenga tres años.",
+      "Si ya existía el 13 de noviembre de 2024: que pidiera un ERTE por el temporal.",
+      "Si es nueva: que no sea para seguir la misma actividad que ya hacías con otra titularidad.",
+      "Que tenga actividad económica real y al menos una persona contratada a jornada completa, salvo sociedades laborales y cooperativas de trabajo.",
+      "Que mantengas las participaciones al menos tres años.",
+      "Que solo cuentes lo invertido hasta el 30 % de tu base liquidable.",
+      "Que conste en escritura pública o, en las cooperativas, en una certificación.",
+      "Que no apliques por la misma entidad la deducción por empresas nuevas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cantidades-destinadas-adquisicion-material-escolar",
+   "nombre": "Material escolar",
+   "situaciones": [
+    "libros"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/cantidades-destinadas-adquisicion-material-escolar.html",
+     "cuantia": "110 € por cada hijo o menor acogido, en proporción a los días del año en paro; se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que estés en paro e inscrito como demandante de empleo (si vivís juntos, basta con que lo esté tu pareja, el otro padre o acogedor).",
+      "Que tu hijo o menor en acogimiento permanente esté a 31 de diciembre en primaria, ESO o educación especial en un centro público o concertado de la Comunitat Valenciana.",
+      "Que te dé derecho al mínimo por descendientes del IRPF.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/cantidades-destinadas-adquisicion-material-escolar.html",
+     "cuantia": "110 € por cada hijo o menor acogido, en proporción a los días del año en paro; se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que estés en paro e inscrito como demandante de empleo (si vivís juntos, basta con que lo esté tu pareja, el otro padre o acogedor).",
+      "Que tu hijo o menor en acogimiento permanente esté a 31 de diciembre en primaria, ESO o educación especial en un centro público o concertado de la Comunitat Valenciana.",
+      "Que te dé derecho al mínimo por descendientes del IRPF.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/cantidades-destinadas-adquisicion-material-escolar.html",
+     "cuantia": "110 € por cada hijo o menor acogido, en proporción a los días del año en paro; se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que estés en paro e inscrito como demandante de empleo (si vivís juntos, basta con que lo esté tu pareja, el otro padre o acogedor).",
+      "Que tu hijo o menor en acogimiento permanente esté a 31 de diciembre en primaria, ESO o educación especial en un centro público o concertado de la Comunitat Valenciana.",
+      "Que te dé derecho al mínimo por descendientes del IRPF.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/cantidades-destinadas-adquisicion-material-escolar.html",
+     "cuantia": "110 € por cada hijo o menor acogido, en proporción a los días del año en paro; se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que estés en paro e inscrito como demandante de empleo (si vivís juntos, basta con que lo esté tu pareja, el otro padre o acogedor).",
+      "Que tu hijo, menor acogido o en guarda con fines de adopción esté a 31 de diciembre en primaria, ESO o educación especial en un centro público o concertado de la Comunitat Valenciana.",
+      "Que te dé derecho al mínimo por descendientes del IRPF.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "nacimiento-adopcion-hijos-discapacidad",
+   "nombre": "Nacimiento o adopción de hijos con discapacidad",
+   "situaciones": [
+    "nacimiento&discapacidad"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/nacimiento-adopcion-hijos-discapacidad.html",
+     "cuantia": "246 € si es el único hijo con discapacidad, y 303 € si además tiene un hermano con discapacidad. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que tu hijo haya nacido o sido adoptado durante el año.",
+      "Que tenga una discapacidad física o sensorial del 65 % o más, o psíquica superior al 33 % (vale también incapacidad declarada judicialmente o curatela con representación plena).",
+      "Que te dé derecho al mínimo por descendientes del IRPF.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/nacimiento-adopcion-hijos-discapacidad.html",
+     "cuantia": "246 € si es el único hijo con discapacidad, y 303 € si además tiene un hermano con discapacidad. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que tu hijo haya nacido o sido adoptado durante el año.",
+      "Que tenga una discapacidad física o sensorial del 65 % o más, o psíquica superior al 33 % (vale también incapacidad declarada judicialmente o curatela con representación plena).",
+      "Que te dé derecho al mínimo por descendientes del IRPF.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/nacimiento-adopcion-hijos-discapacidad.html",
+     "cuantia": "246 € si es el único hijo con discapacidad, y 303 € si además tiene un hermano con discapacidad. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que tu hijo haya nacido o sido adoptado durante el año.",
+      "Que tenga una discapacidad física o sensorial del 65 % o más, o psíquica superior al 33 % (vale también incapacidad declarada judicialmente o curatela con representación plena).",
+      "Que te dé derecho al mínimo por descendientes del IRPF.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "nacimiento-adopcion-multiples",
+   "nombre": "Nacimiento o adopción múltiple",
+   "situaciones": [
+    "nacimiento"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/nacimiento-adopcion-multiples.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/nacimiento-adopcion-multiples.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/nacimiento-adopcion-multiples.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/nacimiento-adopcion-multiples.html",
+     "cuantia": "246 € por parto múltiple o por dos o más adopciones a la vez; se reduce por tramos si tu base liquidable supera 27.000 € en tributación individual o 44.000 € en conjunta",
+     "requisitos": [
+      "Que hayas tenido un parto múltiple o dos o más adopciones en la misma fecha.",
+      "Que los hijos te den derecho al mínimo por descendientes del IRPF.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que no apliques por el mismo hijo el importe adicional por vivir en un municipio en riesgo de despoblamiento."
+     ]
+    }
+   }
+  },
+  {
+   "id": "nacimiento-adopcion-acogimiento-familiar",
+   "nombre": "Nacimiento, adopción o acogimiento familiar",
+   "situaciones": [
+    "nacimiento",
+    "acogerMenores"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/nacimiento-adopcion-acogimiento-familiar.html",
+     "como": 2024,
+     "sigue": 2
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/nacimiento-adopcion-acogimiento-familiar.html",
+     "como": 2024,
+     "sigue": 2
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/nacimiento-adopcion-acogimiento-familiar.html",
+     "cuantia": "300 € por cada hijo nacido o adoptado (también en los dos años siguientes) y por cada menor acogido, prorrateados por los días de acogimiento. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que hayas tenido o adoptado un hijo ese año o en los dos anteriores, o tengas un menor en acogimiento familiar de urgencia, temporal o permanente.",
+      "Que te dé derecho al mínimo por descendientes del IRPF.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta."
+     ],
+     "sigue": 2
+    }
+   }
+  },
+  {
+   "id": "nacimiento-adopcion-delegacion-guarda-acogimiento-familiar",
+   "nombre": "Nacimiento, adopción o acogimiento familiar",
+   "situaciones": [
+    "nacimiento",
+    "acogerMenores"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/nacimiento-adopcion-delegacion-guarda-acogimiento-familiar.html",
+     "cuantia": "600 € por el primer hijo nacido o adoptado (o menor acogido), 750 € por el segundo y 900 € desde el tercero. Por hijos nacidos o adoptados antes de 2025, 300 €. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
+     "requisitos": [
+      "Que hayas tenido o adoptado un hijo ese año o en los dos anteriores, o tengas un menor en acogimiento familiar o en guarda con fines de adopción.",
+      "Que te dé derecho al mínimo por descendientes del IRPF.",
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Para acogimiento o guarda: que la persona haya estado contigo más de ciento ochenta y tres días del año.",
+      "Que no apliques por el mismo hijo o menor el importe adicional por vivir en un municipio en riesgo de despoblamiento."
+     ],
+     "sigue": 2
+    }
+   }
+  },
+  {
+   "id": "obras-conservacion-mejora-calidad-2014-2015",
+   "nombre": "Obras de conservación y mejora de la vivienda habitual",
+   "situaciones": [
+    "reforma"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/obras-conservacion-mejora-calidad-2014-2015.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/obras-conservacion-mejora-calidad-2014-2015.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/obras-conservacion-mejora-calidad-2014-2015.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/obras-conservacion-mejora-calidad-2014-2015.html",
+     "cuantia": "10 % de lo pagado por obras de 2014 y 25 % por obras de 2015, con base máxima de 4.500 € al año (menor si tu base liquidable supera 23.000 € en individual o 37.000 € en conjunta) y 5.000 € acumulados por vivienda",
+     "requisitos": [
+      "Que las obras se hicieran en 2014 o 2015.",
+      "Que fueran en tu vivienda habitual o su edificio, siendo propietario o usufructuario.",
+      "Que tu base liquidable general más la del ahorro no supere 25.000 € en individual o 40.000 € en conjunta.",
+      "Que fueran de conservación o de mejora de calidad, sostenibilidad o accesibilidad.",
+      "Que no fueran en garajes, jardines, piscinas o instalaciones deportivas.",
+      "Que no apliques la deducción de energías renovables por esa inversión.",
+      "Que pagaras con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que identifiques con su NIF a quien hizo las obras.",
+      "Que descuentes la parte subvencionada."
+     ]
+    }
+   }
+  },
+  {
+   "id": "obras-conservacion-mejora-calidad-sostenibilidad___",
+   "nombre": "Obras de conservación, sostenibilidad y accesibilidad en tu vivienda habitual",
+   "situaciones": [
+    "reforma",
+    "obras"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___.html",
+     "cuantia": "20 % de lo pagado por las obras, y 50 % si las obras mejoran la accesibilidad de personas con discapacidad igual o superior al 33 %, con una base máxima anual de 5.500 €",
+     "requisitos": [
+      "Que las obras sean en tu vivienda habitual y seas propietario o titular de un derecho real de uso y disfrute, o en el edificio donde esté esa vivienda.",
+      "Que las obras se hagan a partir de 1 de enero de 2017 (y a partir de 1 de enero de 2022 si quieres el 50 % por accesibilidad).",
+      "Que las obras tengan la condición de subvencionables por los planes estatales vigentes: el plan de recuperación, transformación y resiliencia y el plan estatal para el acceso a la vivienda 2022-2025.",
+      "Que tu suma de base liquidable general y base liquidable del ahorro no supere 30.000 € en declaración individual o 47.000 € en conjunta; por debajo de 27.000 € o 44.000 €, la deducción es íntegra, y por encima se reduce.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuenta; nunca en efectivo.",
+      "Que identifiques con su NIF a las personas o entidades que realizan materialmente las obras.",
+      "Que las obras no sean en plazas de garaje, jardines, parques, piscinas o instalaciones deportivas, salvo si mejoran la accesibilidad de personas con discapacidad igual o superior al 33 %.",
+      "Que no apliques por la misma inversión la deducción por aprovechamiento de fuentes de energía renovables en la vivienda habitual.",
+      "Que excluyas de la deducción la parte de la inversión financiada con subvenciones públicas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "destinar-cantidades-paliar-danos-materiales-habitual",
+   "nombre": "Reparar la vivienda habitual tras la dana",
+   "situaciones": [
+    "catastrofe"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/dirigidas-personas-afectadas-dana/destinar-cantidades-paliar-danos-materiales-habitual.html",
+     "cuantia": "100 % de lo pagado por la reparación, con un máximo de 2.000 €. Baja poco a poco si tu base liquidable pasa de 40.000 € (individual) o 55.000 € (conjunta)",
+     "requisitos": [
+      "Que tu vivienda habitual esté en la zona afectada y los daños los causara el temporal.",
+      "Que la suma de tus bases liquidables general y del ahorro no supere 45.000 € en individual o 60.000 € en conjunta.",
+      "Que pagaras con tarjeta, transferencia, cheque nominativo o ingreso en cuenta; nunca en efectivo.",
+      "Que descuentes lo que cubrió el seguro y las ayudas públicas recibidas.",
+      "Que no cuentes enseres domésticos ni partes de la casa usadas para una actividad económica.",
+      "Que los gastos de reparación se hayan realizado entre el 29 de octubre de 2024 y el 31 de diciembre de 2025."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/dirigidas-personas-afectadas-dana/destinar-cantidades-paliar-danos-materiales-habitual.html",
+     "cuantia": "100 % de lo pagado por la reparación, con un máximo de 2.000 €. Baja poco a poco si tu base liquidable pasa de 40.000 € (individual) o 55.000 € (conjunta)",
+     "requisitos": [
+      "Que tu vivienda habitual esté en la zona afectada y los daños los causara el temporal.",
+      "Que la suma de tus bases liquidables general y del ahorro no supere 45.000 € en individual o 60.000 € en conjunta.",
+      "Que pagaras con tarjeta, transferencia, cheque nominativo o ingreso en cuenta; nunca en efectivo.",
+      "Que descuentes lo que cubrió el seguro y las ayudas públicas recibidas.",
+      "Que no cuentes enseres domésticos ni partes de la casa usadas para una actividad económica."
+     ]
+    }
+   }
+  },
+  {
+   "id": "residir-habitualmente-municipio-riesgo-despoblamiento",
+   "nombre": "Residir en un municipio en riesgo de despoblamiento",
+   "situaciones": [
+    "vivirPueblo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/residir-habitualmente-municipio-riesgo-despoblamiento.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/residir-habitualmente-municipio-riesgo-despoblamiento.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/residir-habitualmente-municipio-riesgo-despoblamiento.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/residir-habitualmente-municipio-riesgo-despoblamiento.html",
+     "cuantia": "330 €, más 132 € si tienes un descendiente, 198 € con dos o 264 € con tres o más",
+     "requisitos": [
+      "Que tu residencia habitual esté en un municipio valenciano en riesgo de despoblamiento (con fondo de cooperación ese año o el anterior).",
+      "Para el incremento: que te den derecho al mínimo por descendientes.",
+      "Para el incremento: que por ese descendiente no tengas derecho a las deducciones por nacimiento, adopción o acogimiento (incluidas las de parto múltiple y discapacidad)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cantidades-satisfechas-tratamientos-fertilidad",
+   "nombre": "Tratamientos de fertilidad",
+   "situaciones": [
+    "salud"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/cantidades-satisfechas-tratamientos-fertilidad.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/cantidades-satisfechas-tratamientos-fertilidad.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/cantidades-satisfechas-tratamientos-fertilidad.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/cantidades-satisfechas-tratamientos-fertilidad.html",
+     "cuantia": "100 €, que se reducen de forma progresiva si la suma de tu base liquidable general y la del ahorro supera 27.000 € en tributación individual o 44.000 € en conjunta",
+     "requisitos": [
+      "Que seas mujer.",
+      "Que tengas una edad comprendida entre 40 y 45 años, ambos inclusive, a la fecha de devengo del IRPF.",
+      "Que seas la que reciba el tratamiento de fertilidad.",
+      "Que hayas satisfecho cantidades por tratamientos de fertilidad realizados en clínicas o centros autorizados en el periodo impositivo.",
+      "Que la suma de tu base liquidable general y de la base liquidable del ahorro no sea superior a 30.000 € en declaración individual o a 47.000 € en declaración conjunta."
+     ],
+     "menorDe": 46
+    }
+   }
+  }
+ ]
+}

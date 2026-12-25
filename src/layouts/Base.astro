@@ -1,0 +1,49 @@
+---
+import '@fontsource-variable/archivo/wdth.css';
+import '../styles/global.css';
+
+interface Props { titulo: string; descripcion: string; indexar?: boolean }
+const { titulo, descripcion, indexar = true } = Astro.props;
+const direccion = new URL(Astro.url.pathname, Astro.site).href;
+
+// `connect-src 'none'` y `form-action 'none'`: el navegador impide que la página envíe datos.
+// En desarrollo se omite porque la recarga en caliente necesita conexión.
+const csp = [
+  "default-src 'none'", "script-src 'self'", "style-src 'self'", "img-src 'self'", "font-src 'self'",
+  "connect-src 'none'", "form-action 'none'", "base-uri 'none'",
+].join('; ');
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    {import.meta.env.PROD && <meta http-equiv="Content-Security-Policy" content={csp} />}
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="referrer" content="no-referrer" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#262a83" />
+    <title>{titulo}</title>
+    <meta name="description" content={descripcion} />
+    {indexar ? <link rel="canonical" href={direccion} /> : <meta name="robots" content="noindex" />}
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:title" content={titulo} />
+    <meta property="og:description" content={descripcion} />
+    <meta property="og:url" content={direccion} />
+    <link rel="icon" href="/icono.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <a class="saltar" href="#contenido">Saltar al contenido</a>
+    <header class="cabecera">
+      <a class="marca" href="/">Rentas anteriores</a>
+      <nav aria-label="Principal"><a href="/comunidades/">Comunidades</a><a href="/reglas/">Reglas</a><a href="/aviso/">Aviso</a></nav>
+    </header>
+    <main id="contenido"><slot /></main>
+    <footer class="pie">
+      <div>
+        <p>Orientación automática y gratuita. No es asesoramiento fiscal ni una web de la Agencia Tributaria. Incluir o no una deducción lo decides tú, por tu cuenta o con tu asesor.</p>
+        <p>Elaborado a partir de los manuales prácticos de Renta publicados por la Agencia Tributaria. La fecha de cada ficha está en <a href="/reglas/">Reglas</a>.</p>
+      </div>
+    </footer>
+  </body>
+</html>

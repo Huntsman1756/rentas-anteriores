@@ -1,0 +1,17 @@
+name: Error en una regla
+description: Una deducción, un límite o un año que no coincide con la ficha oficial
+body:
+  - type: markdown
+    attributes: { value: '**No incluyas datos de tu declaración** (capturas, importes, NIF). Usa un ejemplo inventado.' }
+  - type: input
+    id: regla
+    attributes: { label: Deducción y año, placeholder: "Alquiler, 2023" }
+    validations: { required: true }
+  - type: textarea
+    id: fallo
+    attributes: { label: Qué dice la web y qué debería decir }
+    validations: { required: true }
+  - type: textarea
+    id: fuente
+    attributes: { label: Enlace y frase de la ficha oficial }
+    validations: { required: true }

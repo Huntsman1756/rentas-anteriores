@@ -1,0 +1,113 @@
+// Textos del resultado que no dependen de la pantalla: resumen para copiar y recordatorio de calendario.
+import { nombreComunidad } from '../data/comunidades.ts';
+import type { Anio } from '../data/madrid.ts';
+import type { Estado, Resultado, ResultadoAnio } from './motor.ts';
+
+const AYUDA = 'https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/renta-ayuda-tecnica/';
+export const COMO: Record<Anio, { nombre: string; url: string }> = {
+  2022: { nombre: 'solicitud de rectificación', url: `${AYUDA}renta-2022/modificacion-declaracion-presentada-renta-2022.html` },
+  2023: { nombre: 'solicitud de rectificación', url: `${AYUDA}renta-2023/modificacion-declaracion-presentada-renta-2023.html` },
+  2024: { nombre: 'autoliquidación rectificativa', url: `${AYUDA}renta-2024/modificacion-declaracion-presentada-renta-2024.html` },
+  2025: { nombre: 'autoliquidación rectificativa', url: `${AYUDA}supuestos-habituales-modificacion-renta-web.html` },
+};
+export const nombreAmbito = (id: string) => (id === 'estatal' ? 'Estatal' : nombreComunidad(id));
+export const ETIQUETA: Record<Estado, string> = {
+  podria: 'Podría corresponderte',
+  comprobar: 'Depende de un dato',
+  mirar: 'Mira si cumples los requisitos',
+  no: 'No parece',
+};
+const MESES = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+export const fechaLarga = (iso: string) => {
+  const [a, m, d] = iso.split('-').map(Number) as [number, number, number];
+  return `${d} de ${MESES[m - 1]} de ${a}`;
+};
+export const diasHasta = (hoy: string, fin: string) => Math.round((Date.parse(fin) - Date.parse(hoy)) / 86_400_000);
+export function quedan(hoy: string, fin: string) {
+  const dias = diasHasta(hoy, fin);
+  if (dias < 0) return 'Plazo terminado';
+  if (dias === 0) return 'Último día';
+  if (dias < 60) return `Queda${dias === 1 ? '' : 'n'} ${dias} día${dias === 1 ? '' : 's'}`;
+  const meses = Math.floor(dias / 30.44);
+  if (meses < 24) return `Quedan ${meses} meses`;
+  return `Quedan ${Math.floor(meses / 12)} años${meses % 12 >= 6 ? ' y medio' : ''}`;
+}
+
+/** Pasado el plazo general no se da el año por perdido: art. 67.1 y 68 de la Ley General Tributaria. */
+export const VENCIDO = 'Puede que aún estés a tiempo si presentaste tarde o si algún trámite con Hacienda interrumpió el plazo. Compruébalo antes de descartarlo.';
+
+export const utiles = (anios: ResultadoAnio[]) => anios.flatMap((a) => a.resultados).filter((r) => r.estado !== 'no');
+
+export interface Tramo extends Pick<Resultado, 'estado' | 'motivo' | 'maximo' | 'porque' | 'comprobar' | 'nota'> { anios: Anio[] }
+export interface Deduccion { regla: string; nombre: string; ambito: string; tramos: Tramo[]; fichas: [Anio, string][] }
+export interface Descartada { nombre: string; anios: Anio[]; motivo: string }
+const ORDEN: Record<Estado, number> = { podria: 0, comprobar: 1, mirar: 2, no: 3 };
+
+/** Cada deducción una sola vez, juntando los años en los que dice exactamente lo mismo. */
+export function porDeduccion(anios: ResultadoAnio[]): { mirar: Deduccion[]; descartadas: Descartada[] } {
+  const mirar = new Map<string, Deduccion>();
+  const descartadas = new Map<string, Descartada>();
+  for (const r of anios.flatMap((a) => a.resultados)) {
+    if (r.estado === 'no') {
+      const k = r.regla + r.motivo;
+      const d = descartadas.get(k) ?? { nombre: r.nombre, anios: [], motivo: r.motivo };
+      d.anios.push(r.anio);
+      descartadas.set(k, d);
+      continue;
+    }
+    const d = mirar.get(r.regla) ?? { regla: r.regla, nombre: r.nombre, ambito: r.ambito, tramos: [], fichas: [] };
+    mirar.set(r.regla, d);
+    if (r.url) d.fichas.push([r.anio, r.url]);
+    const { estado, motivo, maximo, porque, comprobar, nota } = r;
+    const nuevo = { estado, motivo, maximo, porque, comprobar, nota };
+    const igual = d.tramos.find(({ anios: _, ...t }) => JSON.stringify(t) === JSON.stringify(nuevo));
+    if (igual) igual.anios.push(r.anio);
+    else d.tramos.push({ ...nuevo, anios: [r.anio] });
+  }
+  const mejor = (d: Deduccion) => Math.min(...d.tramos.map((t) => ORDEN[t.estado]));
+  return { mirar: [...mirar.values()].sort((a, b) => mejor(a) - mejor(b)), descartadas: [...descartadas.values()] };
+}
+
+/** Primer año, anterior al de `r`, en el que ya se piden exactamente los mismos requisitos. */
+export function mismosRequisitos(r: Resultado, anios: ResultadoAnio[]): Anio | null {
+  const igual = utiles(anios).find((x) => x.regla === r.regla && x.comprobar.join() === r.comprobar.join());
+  return igual && igual.anio < r.anio && r.comprobar.length ? igual.anio : null;
+}
+
+export function resumen(anios: ResultadoAnio[]): string {
+  const lineas = ['Deducciones de la Renta para revisar', 'Orientación automática: hay que comprobar cada una antes de pedirla.', ''];
+  for (const a of anios) {
+    const rs = a.resultados.filter((r) => r.estado !== 'no');
+    if (!rs.length) continue;
+    lineas.push(`RENTA ${a.anio} (${a.abierto ? 'hasta el' : 'el plazo general terminó el'} ${fechaLarga(a.caduca)}, con una ${COMO[a.anio].nombre})`);
+    if (!a.abierto) lineas.push(VENCIDO);
+    for (const r of rs) {
+      lineas.push(`- ${r.nombre} (${nombreAmbito(r.ambito)}). ${ETIQUETA[r.estado]}.`);
+      if (r.estado !== 'podria' && r.motivo) lineas.push(`  ${r.motivo}`);
+      if (r.porque) lineas.push(`  ${r.porque}`);
+      if (r.maximo) lineas.push(`  Cuantía: ${r.maximo}.`);
+      if (r.nota) lineas.push(`  ${r.nota}`);
+      const mismos = mismosRequisitos(r, anios);
+      if (mismos) lineas.push(`  [ ] Los mismos requisitos que en la Renta ${mismos}.`);
+      else for (const c of r.comprobar) lineas.push(`  [ ] ${c}`);
+      if (r.url) lineas.push(`  Ficha oficial: ${r.url}`);
+    }
+    lineas.push('');
+  }
+  return lineas.join('\n').trim();
+}
+
+/** Aviso de calendario 30 días antes del fin del plazo. No incluye ninguna respuesta. */
+export function recordatorio(anio: Anio, caduca: string, ahora: Date): string {
+  const dia = caduca.replace(/-/g, '');
+  const siguiente = new Date(Date.parse(caduca) + 86_400_000).toISOString().slice(0, 10).replace(/-/g, '');
+  const sello = `${ahora.toISOString().replace(/[-:]/g, '').slice(0, 15)}Z`;
+  return [
+    'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//rentas-anteriores//ES', 'BEGIN:VEVENT',
+    `UID:renta-${anio}-${sello}@rentas-anteriores`, `DTSTAMP:${sello}`,
+    `DTSTART;VALUE=DATE:${dia}`, `DTEND;VALUE=DATE:${siguiente}`,
+    `SUMMARY:Último día para corregir la Renta ${anio}`,
+    'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:Queda un mes para corregir la Renta ${anio}`, 'TRIGGER:-P30D', 'END:VALARM',
+    'END:VEVENT', 'END:VCALENDAR', '',
+  ].join('\r\n');
+}

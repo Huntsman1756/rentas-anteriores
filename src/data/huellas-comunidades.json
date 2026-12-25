@@ -1,0 +1,4622 @@
+{
+ "andalucia/adopcion-hijos-ambito-internacional-2022": {
+  "huella": "29e05101285b4171",
+  "fecha": "2023-03-16"
+ },
+ "andalucia/adopcion-hijos-ambito-internacional-2023": {
+  "huella": "fff3af90eb458a26",
+  "fecha": "2024-03-18"
+ },
+ "andalucia/adopcion-hijos-ambito-internacional-2024": {
+  "huella": "defc8085041c9b00",
+  "fecha": "2025-04-10"
+ },
+ "andalucia/adopcion-hijos-ambito-internacional-2025": {
+  "huella": "defc8085041c9b00",
+  "fecha": "2026-03-17"
+ },
+ "andalucia/asistencia-personas-discapacidad-2022": {
+  "huella": "6ecdd915d62524b7",
+  "fecha": "2023-03-16"
+ },
+ "andalucia/asistencia-personas-discapacidad-2023": {
+  "huella": "38ff766523bfae84",
+  "fecha": "2024-04-15"
+ },
+ "andalucia/asistencia-personas-discapacidad-2024": {
+  "huella": "3e79a9129c28bcac",
+  "fecha": "2025-04-10"
+ },
+ "andalucia/asistencia-personas-discapacidad-2025": {
+  "huella": "1ab1ba1830f65fc2",
+  "fecha": "2026-09-29"
+ },
+ "andalucia/ayuda-domestica-2022": {
+  "huella": "410e11d43af7853b",
+  "fecha": "2023-03-16"
+ },
+ "andalucia/ayuda-domestica-2023": {
+  "huella": "30a4f5f5f1c01de7",
+  "fecha": "2024-04-15"
+ },
+ "andalucia/ayuda-domestica-2024": {
+  "huella": "6aed91fd5dcdf64c",
+  "fecha": "2025-04-10"
+ },
+ "andalucia/ayuda-domestica-2025": {
+  "huella": "b038f37b79f32237",
+  "fecha": "2026-09-29"
+ },
+ "andalucia/cantidades-invertidas-alquiler-vivienda-habitual-2022": {
+  "huella": "9cea7ab72576994d",
+  "fecha": "2023-03-16"
+ },
+ "andalucia/cantidades-invertidas-alquiler-vivienda-habitual-2023": {
+  "huella": "94c212291673fa2a",
+  "fecha": "2024-03-18"
+ },
+ "andalucia/cantidades-invertidas-alquiler-vivienda-habitual-2024": {
+  "huella": "41b23ab5c0454ac0",
+  "fecha": "2025-04-10"
+ },
+ "andalucia/cantidades-invertidas-alquiler-vivienda-habitual-2025": {
+  "huella": "31c16ba9b6d84166",
+  "fecha": "2026-05-12"
+ },
+ "andalucia/contribuyentes-conyuges-parejas-hecho-discapacidad-2022": {
+  "huella": "b27d6a83914dc399",
+  "fecha": "2023-03-16"
+ },
+ "andalucia/contribuyentes-conyuges-parejas-hecho-discapacidad-2023": {
+  "huella": "77af52e0f6dd2958",
+  "fecha": "2024-03-18"
+ },
+ "andalucia/contribuyentes-conyuges-parejas-hecho-discapacidad-2024": {
+  "huella": "22eb58efcb294796",
+  "fecha": "2025-04-10"
+ },
+ "andalucia/contribuyentes-conyuges-parejas-hecho-discapacidad-2025": {
+  "huella": "7fcf3dfee0fe67d3",
+  "fecha": "2026-03-17"
+ },
+ "andalucia/contribuyentes-discapacidad-2022": {
+  "huella": "d5b4a45c7130e2f9",
+  "fecha": "2023-03-16"
+ },
+ "andalucia/contribuyentes-discapacidad-2023": {
+  "huella": "532bbae2a9d974b6",
+  "fecha": "2024-03-18"
+ },
+ "andalucia/contribuyentes-discapacidad-2024": {
+  "huella": "532bbae2a9d974b6",
+  "fecha": "2025-04-10"
+ },
+ "andalucia/contribuyentes-discapacidad-2025": {
+  "huella": "7db9e49102475c82",
+  "fecha": "2026-03-17"
+ },
+ "andalucia/donativos-finalidad-ecologica-2023": {
+  "huella": "3570e9412027e736",
+  "fecha": "2024-03-18"
+ },
+ "andalucia/donativos-finalidad-ecologica-2024": {
+  "huella": "3570e9412027e736",
+  "fecha": "2025-04-10"
+ },
+ "andalucia/donativos-finalidad-ecologica-2025": {
+  "huella": "3570e9412027e736",
+  "fecha": "2026-03-17"
+ },
+ "andalucia/donativos-finalidad-ecologica-nueva-2022": {
+  "huella": "17d2e2888446d11a",
+  "fecha": "2023-03-16"
+ },
+ "andalucia/familia-numerosa-2022": {
+  "huella": "b064557acd64299e",
+  "fecha": "2023-03-16"
+ },
+ "andalucia/familia-numerosa-2023": {
+  "huella": "e6c4bc9d2501eb37",
+  "fecha": "2024-05-20"
+ },
+ "andalucia/familia-numerosa-2024": {
+  "huella": "b43b018d051703f6",
+  "fecha": "2025-04-10"
+ },
+ "andalucia/familia-numerosa-2025": {
+  "huella": "b43b018d051703f6",
+  "fecha": "2026-03-17"
+ },
+ "andalucia/familias-enfermedad-celiaca-diagnosticada-2025": {
+  "huella": "276b36c20e5bc960",
+  "fecha": "2026-03-17"
+ },
+ "andalucia/fomentar-ejercicio-fisico-practica-deportiva-2025": {
+  "huella": "94eb02a1a23e6cda",
+  "fecha": "2026-03-17"
+ },
+ "andalucia/gastos-defensa-juridica-relacion-laboral-2022": {
+  "huella": "63479e860f5e085f",
+  "fecha": "2023-03-16"
+ },
+ "andalucia/gastos-defensa-juridica-relacion-laboral-2023": {
+  "huella": "c024922883088f12",
+  "fecha": "2024-03-18"
+ },
+ "andalucia/gastos-defensa-juridica-relacion-laboral-2024": {
+  "huella": "d9d4ffa0fef13abe",
+  "fecha": "2025-04-10"
+ },
+ "andalucia/gastos-defensa-juridica-relacion-laboral-2025": {
+  "huella": "5722c96f0fc1fe62",
+  "fecha": "2026-03-17"
+ },
+ "andalucia/gastos-educativos-2023": {
+  "huella": "b4ad55cb6c5b7499",
+  "fecha": "2024-03-18"
+ },
+ "andalucia/gastos-educativos-2024": {
+  "huella": "cfb07ca01d0a3d6e",
+  "fecha": "2025-04-10"
+ },
+ "andalucia/gastos-educativos-2025": {
+  "huella": "a14fedcc35755980",
+  "fecha": "2026-09-29"
+ },
+ "andalucia/gastos-educativos-nueva-2022": {
+  "huella": "f344633f6382f9e0",
+  "fecha": "2023-03-16"
+ },
+ "andalucia/gastos-veterinarios-derivados-adquisicion-animales-compania-2025": {
+  "huella": "ca0238bcdc202a4b",
+  "fecha": "2026-03-17"
+ },
+ "andalucia/inversion-adquisicion-acciones-participaciones-sociales-2022": {
+  "huella": "15637149b836c337",
+  "fecha": "2023-03-16"
+ },
+ "andalucia/inversion-adquisicion-acciones-participaciones-sociales-2023": {
+  "huella": "d3e8109d4d07c81c",
+  "fecha": "2024-04-15"
+ },
+ "andalucia/inversion-adquisicion-acciones-participaciones-sociales-2024": {
+  "huella": "ac3c1bbb5cb3b6f2",
+  "fecha": "2025-04-10"
+ },
+ "andalucia/inversion-adquisicion-acciones-participaciones-sociales-2025": {
+  "huella": "de10d2f4a730158b",
+  "fecha": "2026-03-17"
+ },
+ "andalucia/inversion-vivienda-habitual-protegida-personas-jovenes-2022": {
+  "huella": "e98bb579c4e8393e",
+  "fecha": "2023-04-27"
+ },
+ "andalucia/inversion-vivienda-habitual-protegida-personas-jovenes-2023": {
+  "huella": "92e9a58980936095",
+  "fecha": "2024-03-18"
+ },
+ "andalucia/inversion-vivienda-habitual-protegida-personas-jovenes-2024": {
+  "huella": "ad335da80c8fac46",
+  "fecha": "2025-04-10"
+ },
+ "andalucia/inversion-vivienda-habitual-protegida-personas-jovenes-2025": {
+  "huella": "43fd298e480c15f9",
+  "fecha": "2026-09-29"
+ },
+ "andalucia/nacimiento-adopcion-acogimiento-2022": {
+  "huella": "7919746666dd93c5",
+  "fecha": "2023-03-16"
+ },
+ "andalucia/nacimiento-adopcion-acogimiento-2023": {
+  "huella": "cef468841b1679b5",
+  "fecha": "2024-05-22"
+ },
+ "andalucia/nacimiento-adopcion-acogimiento-2024": {
+  "huella": "40a0fe2b108516e3",
+  "fecha": "2025-04-10"
+ },
+ "andalucia/nacimiento-adopcion-acogimiento-2025": {
+  "huella": "bb24582f6c6a08b5",
+  "fecha": "2026-09-29"
+ },
+ "andalucia/padre-madre-familia-monoparental-ascendientes-anos-2022": {
+  "huella": "032bd27cb63f82d8",
+  "fecha": "2023-03-16"
+ },
+ "andalucia/padre-madre-familia-monoparental-ascendientes-anos-2023": {
+  "huella": "74aee5bd9de82d91",
+  "fecha": "2024-03-18"
+ },
+ "andalucia/padre-madre-familia-monoparental-ascendientes-anos-2024": {
+  "huella": "e397ce5423315cb7",
+  "fecha": "2025-04-10"
+ },
+ "andalucia/padre-madre-familia-monoparental-ascendientes-anos-2025": {
+  "huella": "4ce582ba2139105a",
+  "fecha": "2026-09-29"
+ },
+ "aragon/acogimiento-personas-familias-ucranianas-desplazadas-conflicto-2022": {
+  "huella": "5ff8e2a375654ea3",
+  "fecha": "2023-03-16"
+ },
+ "aragon/acogimiento-personas-familias-ucranianas-desplazadas-conflicto-2023": {
+  "huella": "99751ae17cb05e21",
+  "fecha": "2024-03-18"
+ },
+ "aragon/acogimiento-personas-familias-ucranianas-desplazadas-conflicto-2024": {
+  "huella": "93e58cb15fc333ce",
+  "fecha": "2025-04-10"
+ },
+ "aragon/adopcion-internacional-ninos-2022": {
+  "huella": "2c979354f47edb42",
+  "fecha": "2023-03-16"
+ },
+ "aragon/adopcion-internacional-ninos-2023": {
+  "huella": "fe1b259c4f04c63e",
+  "fecha": "2024-03-25"
+ },
+ "aragon/adopcion-internacional-ninos-2024": {
+  "huella": "d839e752fd14cc0a",
+  "fecha": "2025-04-10"
+ },
+ "aragon/adopcion-internacional-ninos-2025": {
+  "huella": "be4528e50b33af89",
+  "fecha": "2026-03-17"
+ },
+ "aragon/adquisicion-libros-texto-material-escolar-2022": {
+  "huella": "fc8ef01c62845a88",
+  "fecha": "2023-03-16"
+ },
+ "aragon/adquisicion-libros-texto-material-escolar-2023": {
+  "huella": "5edf7fa18e89f4b4",
+  "fecha": "2024-04-15"
+ },
+ "aragon/adquisicion-libros-texto-material-escolar-2024": {
+  "huella": "de916305f4412e19",
+  "fecha": "2025-04-10"
+ },
+ "aragon/adquisicion-libros-texto-material-escolar-2025": {
+  "huella": "8f35eb7031b38a78",
+  "fecha": "2026-09-29"
+ },
+ "aragon/adquisicion-rehabilitacion-vivienda-habitual-nucleos-analogos-2022": {
+  "huella": "184a1acd6e0dd9ce",
+  "fecha": "2023-10-04"
+ },
+ "aragon/adquisicion-rehabilitacion-vivienda-habitual-nucleos-analogos-2023": {
+  "huella": "689e58584ee34b7b",
+  "fecha": "2024-03-25"
+ },
+ "aragon/adquisicion-rehabilitacion-vivienda-habitual-nucleos-analogos-2024": {
+  "huella": "0945149aac65da93",
+  "fecha": "2025-04-10"
+ },
+ "aragon/adquisicion-rehabilitacion-vivienda-habitual-nucleos-analogos-2025": {
+  "huella": "e42bbc1891fd1494",
+  "fecha": "2026-09-29"
+ },
+ "aragon/adquisicion-vivienda-habitual-victimas-terrorismo-2022": {
+  "huella": "a8a5671ec7f1f9b5",
+  "fecha": "2023-03-29"
+ },
+ "aragon/adquisicion-vivienda-habitual-victimas-terrorismo-2023": {
+  "huella": "544740010593561a",
+  "fecha": "2024-04-15"
+ },
+ "aragon/adquisicion-vivienda-habitual-victimas-terrorismo-2024": {
+  "huella": "eec4ff53b01f957f",
+  "fecha": "2025-04-10"
+ },
+ "aragon/adquisicion-vivienda-habitual-victimas-terrorismo-2025": {
+  "huella": "eec4ff53b01f957f",
+  "fecha": "2026-09-29"
+ },
+ "aragon/arrendamiento-vivienda-habitual-vinculado-operaciones-pago-2022": {
+  "huella": "936b872aa95f2cf7",
+  "fecha": "2023-03-16"
+ },
+ "aragon/arrendamiento-vivienda-habitual-vinculado-operaciones-pago-2023": {
+  "huella": "3b93d8c21937630b",
+  "fecha": "2024-03-18"
+ },
+ "aragon/arrendamiento-vivienda-habitual-vinculado-operaciones-pago-2024": {
+  "huella": "2d3e39852a8712aa",
+  "fecha": "2025-04-10"
+ },
+ "aragon/arrendamiento-vivienda-habitual-vinculado-operaciones-pago-2025": {
+  "huella": "71e81e16a83ec5cd",
+  "fecha": "2026-03-17"
+ },
+ "aragon/arrendamiento-vivienda-social-2022": {
+  "huella": "054198d32ba840ec",
+  "fecha": "2023-03-16"
+ },
+ "aragon/arrendamiento-vivienda-social-2023": {
+  "huella": "054198d32ba840ec",
+  "fecha": "2024-03-18"
+ },
+ "aragon/arrendamiento-vivienda-social-2024": {
+  "huella": "c0c00bbe52f4881f",
+  "fecha": "2025-04-10"
+ },
+ "aragon/arrendamiento-vivienda-social-2025": {
+  "huella": "c0c00bbe52f4881f",
+  "fecha": "2026-03-17"
+ },
+ "aragon/ayudas-caracter-humanitario-pueblo-ucraniano-2022": {
+  "huella": "9eb10bb857fe9ab6",
+  "fecha": "2023-03-16"
+ },
+ "aragon/ayudas-caracter-humanitario-pueblo-ucraniano-2023": {
+  "huella": "e610ba5c251c2672",
+  "fecha": "2024-03-18"
+ },
+ "aragon/ayudas-caracter-humanitario-pueblo-ucraniano-2024": {
+  "huella": "5fe494872b1213cb",
+  "fecha": "2025-04-10"
+ },
+ "aragon/cuidado-personas-dependientes-2022": {
+  "huella": "280d534df96b5b16",
+  "fecha": "2023-03-16"
+ },
+ "aragon/cuidado-personas-dependientes-2023": {
+  "huella": "f0bf0c8b26d860ca",
+  "fecha": "2024-03-25"
+ },
+ "aragon/cuidado-personas-dependientes-2024": {
+  "huella": "8a3997dbb5a1f0a3",
+  "fecha": "2025-04-10"
+ },
+ "aragon/cuidado-personas-dependientes-2025": {
+  "huella": "dc9346af3ea9e7bf",
+  "fecha": "2026-03-17"
+ },
+ "aragon/donaciones-finalidad-ecologica-investi-desarrollo-tecnico-2022": {
+  "huella": "392bbe934927a12e",
+  "fecha": "2023-03-16"
+ },
+ "aragon/donaciones-finalidad-ecologica-investi-desarrollo-tecnico-2023": {
+  "huella": "392bbe934927a12e",
+  "fecha": "2024-03-18"
+ },
+ "aragon/donaciones-finalidad-ecologica-investi-desarrollo-tecnico-2024": {
+  "huella": "392bbe934927a12e",
+  "fecha": "2025-04-10"
+ },
+ "aragon/donaciones-finalidad-ecologica-investi-desarrollo-tecnico-2025": {
+  "huella": "392bbe934927a12e",
+  "fecha": "2026-03-17"
+ },
+ "aragon/gastos-clases-apoyo-refuerzo-2024": {
+  "huella": "826946a30397851d",
+  "fecha": "2025-04-10"
+ },
+ "aragon/gastos-clases-apoyo-refuerzo-2025": {
+  "huella": "9d77a7eaa89c25e8",
+  "fecha": "2026-09-29"
+ },
+ "aragon/gastos-formacion-autonomia-vida-independiente-2024": {
+  "huella": "83b2f6d5391fd479",
+  "fecha": "2025-04-10"
+ },
+ "aragon/gastos-formacion-autonomia-vida-independiente-2025": {
+  "huella": "de87a6a0b0a336ad",
+  "fecha": "2026-09-29"
+ },
+ "aragon/gastos-guarderia-hijos-menores-3-anos-2022": {
+  "huella": "22bf787c68c5526b",
+  "fecha": "2023-03-16"
+ },
+ "aragon/gastos-guarderia-hijos-menores-3-anos-2023": {
+  "huella": "808322838d777a33",
+  "fecha": "2024-04-15"
+ },
+ "aragon/gastos-guarderia-hijos-menores-3-anos-2024": {
+  "huella": "4c2921b3c4651c5d",
+  "fecha": "2025-04-10"
+ },
+ "aragon/gastos-guarderia-hijos-menores-3-anos-2025": {
+  "huella": "95121fe8118eb258",
+  "fecha": "2026-09-29"
+ },
+ "aragon/inversion-acciones-entidades-cotizan-mercado-bursatil-2022": {
+  "huella": "2654da84a5f8ec3b",
+  "fecha": "2023-03-16"
+ },
+ "aragon/inversion-acciones-entidades-cotizan-mercado-bursatil-2023": {
+  "huella": "405c8c2341c39bfa",
+  "fecha": "2024-03-18"
+ },
+ "aragon/inversion-acciones-entidades-cotizan-mercado-bursatil-2024": {
+  "huella": "379d09535c34a07b",
+  "fecha": "2025-04-10"
+ },
+ "aragon/inversion-acciones-entidades-cotizan-mercado-bursatil-2025": {
+  "huella": "c01a9d1a01bc0d3e",
+  "fecha": "2026-03-17"
+ },
+ "aragon/inversion-acciones-participaciones-entidades-nuevas-creacion-2022": {
+  "huella": "b86984fc8cd33d8c",
+  "fecha": "2023-03-16"
+ },
+ "aragon/inversion-acciones-participaciones-entidades-nuevas-creacion-2023": {
+  "huella": "7a7462b18e447d54",
+  "fecha": "2024-04-15"
+ },
+ "aragon/inversion-acciones-participaciones-entidades-nuevas-creacion-2024": {
+  "huella": "37084f5856884743",
+  "fecha": "2025-04-10"
+ },
+ "aragon/inversion-acciones-participaciones-entidades-nuevas-creacion-2025": {
+  "huella": "a9fcf6a05c27c919",
+  "fecha": "2026-09-29"
+ },
+ "aragon/inversion-entidades-economia-social-2022": {
+  "huella": "9051c744c0388f1c",
+  "fecha": "2023-03-16"
+ },
+ "aragon/inversion-entidades-economia-social-2023": {
+  "huella": "37bc42541d5de219",
+  "fecha": "2024-03-18"
+ },
+ "aragon/inversion-entidades-economia-social-2024": {
+  "huella": "6fe5943b01cecce2",
+  "fecha": "2025-04-10"
+ },
+ "aragon/inversion-entidades-economia-social-2025": {
+  "huella": "d2105961c5298d58",
+  "fecha": "2026-03-17"
+ },
+ "aragon/mayores-70-anos-2022": {
+  "huella": "05a40b14e2f96c37",
+  "fecha": "2023-03-16"
+ },
+ "aragon/mayores-70-anos-2023": {
+  "huella": "9db512a1ee3ef99c",
+  "fecha": "2024-04-15"
+ },
+ "aragon/mayores-70-anos-2024": {
+  "huella": "507970a3a0fe60bb",
+  "fecha": "2025-04-10"
+ },
+ "aragon/mayores-70-anos-2025": {
+  "huella": "507970a3a0fe60bb",
+  "fecha": "2026-03-17"
+ },
+ "aragon/nacimiento-adopcion-atencion-grado-discapacidad-alguno-2022": {
+  "huella": "4ffb4aef18fd2a14",
+  "fecha": "2023-03-16"
+ },
+ "aragon/nacimiento-adopcion-atencion-grado-discapacidad-alguno-2023": {
+  "huella": "3d5b736d692f30b2",
+  "fecha": "2024-03-25"
+ },
+ "aragon/nacimiento-adopcion-atencion-grado-discapacidad-alguno-2024": {
+  "huella": "8437a76624287435",
+  "fecha": "2025-04-10"
+ },
+ "aragon/nacimiento-adopcion-atencion-grado-discapacidad-alguno-2025": {
+  "huella": "c2e9b72cc3ecf741",
+  "fecha": "2026-03-17"
+ },
+ "aragon/nacimiento-adopcion-primer-segundo-hijo-10_000-2022": {
+  "huella": "4d2ac53dbf867321",
+  "fecha": "2023-03-16"
+ },
+ "aragon/nacimiento-adopcion-primer-segundo-hijo-10_000-2023": {
+  "huella": "b4c6fad2ee7551f0",
+  "fecha": "2024-03-25"
+ },
+ "aragon/nacimiento-adopcion-primer-segundo-hijo-10_000-2024": {
+  "huella": "1f9a4923197b4058",
+  "fecha": "2025-04-10"
+ },
+ "aragon/nacimiento-adopcion-primer-segundo-hijo-10_000-2025": {
+  "huella": "a9154c08a8ce63cf",
+  "fecha": "2026-03-17"
+ },
+ "aragon/nacimiento-adopcion-tercer-hijo-sucesivos-2022": {
+  "huella": "8f21de07d512f9b9",
+  "fecha": "2023-03-16"
+ },
+ "aragon/nacimiento-adopcion-tercer-hijo-sucesivos-2023": {
+  "huella": "bf55c031eff3db51",
+  "fecha": "2024-03-25"
+ },
+ "aragon/nacimiento-adopcion-tercer-hijo-sucesivos-2024": {
+  "huella": "b0de7450828796bc",
+  "fecha": "2025-04-10"
+ },
+ "aragon/nacimiento-adopcion-tercer-hijo-sucesivos-2025": {
+  "huella": "612506a458f807a8",
+  "fecha": "2026-03-17"
+ },
+ "aragon/residencia-determinados-municipios-2023": {
+  "huella": "aaca20af5f2b0f19",
+  "fecha": "2025-02-06"
+ },
+ "aragon/residencia-determinados-municipios-2024": {
+  "huella": "d503424e6cc924ef",
+  "fecha": "2025-04-10"
+ },
+ "aragon/residencia-determinados-municipios-2025": {
+  "huella": "de57f7ffd787df77",
+  "fecha": "2026-03-17"
+ },
+ "asturias/acogimiento-familiar-menores-2022": {
+  "huella": "4b125d66eca348df",
+  "fecha": "2023-03-16"
+ },
+ "asturias/acogimiento-familiar-menores-2023": {
+  "huella": "4b125d66eca348df",
+  "fecha": "2024-03-18"
+ },
+ "asturias/acogimiento-familiar-menores-2024": {
+  "huella": "f8d79d52150f14e2",
+  "fecha": "2025-04-10"
+ },
+ "asturias/acogimiento-familiar-menores-2025": {
+  "huella": "f8d79d52150f14e2",
+  "fecha": "2026-03-17"
+ },
+ "asturias/acogimiento-no-remunerado-mayores-65-anos-2022": {
+  "huella": "4880680953973205",
+  "fecha": "2023-03-16"
+ },
+ "asturias/acogimiento-no-remunerado-mayores-65-anos-2023": {
+  "huella": "dd54129c8636a471",
+  "fecha": "2024-03-18"
+ },
+ "asturias/acogimiento-no-remunerado-mayores-65-anos-2024": {
+  "huella": "dd54129c8636a471",
+  "fecha": "2025-04-10"
+ },
+ "asturias/acogimiento-no-remunerado-mayores-65-anos-2025": {
+  "huella": "dd54129c8636a471",
+  "fecha": "2026-03-17"
+ },
+ "asturias/adopcion-internacional-menores-2022": {
+  "huella": "a4c1a3cda7bbd4ca",
+  "fecha": "2023-03-16"
+ },
+ "asturias/adopcion-internacional-menores-2023": {
+  "huella": "a4c1a3cda7bbd4ca",
+  "fecha": "2024-04-16"
+ },
+ "asturias/adopcion-internacional-menores-2024": {
+  "huella": "a4c1a3cda7bbd4ca",
+  "fecha": "2025-04-10"
+ },
+ "asturias/adopcion-internacional-menores-2025": {
+  "huella": "a4c1a3cda7bbd4ca",
+  "fecha": "2026-03-17"
+ },
+ "asturias/adq-adecuacion-vivienda-habitual-ctbytes-discapacidad-2022": {
+  "huella": "f81ad5cbbb4e1072",
+  "fecha": "2023-03-29"
+ },
+ "asturias/adqu-rehabilit-vivienda-habitual-concejos-despoblamiento-2023": {
+  "huella": "fcd46c0359e9530b",
+  "fecha": "2024-04-16"
+ },
+ "asturias/adqu-rehabilit-vivienda-habitual-determinados-colectivos-2024": {
+  "huella": "623c18b13418890d",
+  "fecha": "2025-04-10"
+ },
+ "asturias/adqu-rehabilit-vivienda-habitual-determinados-colectivos-2025": {
+  "huella": "43d3fb6201f700dc",
+  "fecha": "2026-09-29"
+ },
+ "asturias/adqu-rehabilit-vivienda-habitual-zonas-despoblamiento-2022": {
+  "huella": "524a9079049a6eba",
+  "fecha": "2023-03-16"
+ },
+ "asturias/adquisicion-adecuacion-vivienda-habitual-contribuyentes-discapacidad-2022": {
+  "huella": "d636d99733499682",
+  "fecha": "2023-03-29"
+ },
+ "asturias/adquisicion-adecuacion-vivienda-habitual-contribuyentes-discapacidad-2023": {
+  "huella": "10ee2e07cba2bd1b",
+  "fecha": "2024-03-18"
+ },
+ "asturias/adquisicion-adecuacion-vivienda-habitual-contribuyentes-discapacidad-2024": {
+  "huella": "b759e9deac9d2e83",
+  "fecha": "2025-04-10"
+ },
+ "asturias/adquisicion-adecuacion-vivienda-habitual-contribuyentes-discapacidad-2025": {
+  "huella": "f432667c70046a23",
+  "fecha": "2026-09-29"
+ },
+ "asturias/adquisicion-libros-texto-material-escolar-2022": {
+  "huella": "01bbbe1b34b9de29",
+  "fecha": "2023-03-16"
+ },
+ "asturias/adquisicion-libros-texto-material-escolar-2023": {
+  "huella": "90c79bdabb89171f",
+  "fecha": "2024-04-16"
+ },
+ "asturias/adquisicion-libros-texto-material-escolar-2024": {
+  "huella": "b9ac7226bcd33c6e",
+  "fecha": "2025-04-10"
+ },
+ "asturias/adquisicion-libros-texto-material-escolar-2025": {
+  "huella": "b9ac7226bcd33c6e",
+  "fecha": "2026-03-17"
+ },
+ "asturias/adquisicion-vehiculos-electricos-2022": {
+  "huella": "3af6a7e330c02495",
+  "fecha": "2023-03-16"
+ },
+ "asturias/adquisicion-vehiculos-electricos-2023": {
+  "huella": "9684a00b2f18a633",
+  "fecha": "2024-03-18"
+ },
+ "asturias/adquisicion-vehiculos-electricos-2024": {
+  "huella": "5c7ec57ddefe76da",
+  "fecha": "2025-04-10"
+ },
+ "asturias/adquisicion-vehiculos-electricos-2025": {
+  "huella": "5c7ec57ddefe76da",
+  "fecha": "2026-03-17"
+ },
+ "asturias/arrendamiento-vivienda-habitual-2022": {
+  "huella": "5833bfa054dc7002",
+  "fecha": "2023-03-16"
+ },
+ "asturias/arrendamiento-vivienda-habitual-2023": {
+  "huella": "a25aca20804e7626",
+  "fecha": "2024-04-16"
+ },
+ "asturias/arrendamiento-vivienda-habitual-2024": {
+  "huella": "47354a950035aa63",
+  "fecha": "2025-04-10"
+ },
+ "asturias/arrendamiento-vivienda-habitual-2025": {
+  "huella": "6f875186b8497aed",
+  "fecha": "2026-09-29"
+ },
+ "asturias/certificacion-gestion-forestal-sostenible-2022": {
+  "huella": "53f314aea028a0a3",
+  "fecha": "2023-03-16"
+ },
+ "asturias/certificacion-gestion-forestal-sostenible-2023": {
+  "huella": "53f314aea028a0a3",
+  "fecha": "2024-03-18"
+ },
+ "asturias/certificacion-gestion-forestal-sostenible-2024": {
+  "huella": "13ac6641ed064533",
+  "fecha": "2025-04-10"
+ },
+ "asturias/certificacion-gestion-forestal-sostenible-2025": {
+  "huella": "13ac6641ed064533",
+  "fecha": "2026-03-17"
+ },
+ "asturias/contbuytes-trasladen-domlio-fiscal-motivos-cientifico-2022": {
+  "huella": "3e7dda032c90a05c",
+  "fecha": "2023-03-16"
+ },
+ "asturias/contbuytes-trasladen-domlio-fiscal-motivos-cientifico-2023": {
+  "huella": "d3c86c6acd94487f",
+  "fecha": "2024-03-18"
+ },
+ "asturias/contbuytes-trasladen-domlio-fiscal-motivos-laborales-2024": {
+  "huella": "d3c86c6acd94487f",
+  "fecha": "2025-04-10"
+ },
+ "asturias/contbuytes-trasladen-domlio-fiscal-motivos-laborales-2025": {
+  "huella": "d3c86c6acd94487f",
+  "fecha": "2026-03-17"
+ },
+ "asturias/contribuyentes-que-se-establezcan-autonomos-despoblamiento-2025": {
+  "huella": "ff42f49ec2d7628a",
+  "fecha": "2026-03-17"
+ },
+ "asturias/contribuyentes-que-se-establezcan-autonomos-riesgo-2022": {
+  "huella": "ff1769d55a7c7a7e",
+  "fecha": "2023-03-16"
+ },
+ "asturias/contribuyentes-que-se-establezcan-autonomos-riesgo-2023": {
+  "huella": "9bad85b4d8dc9284",
+  "fecha": "2024-04-16"
+ },
+ "asturias/contribuyentes-que-se-establezcan-autonomos-riesgo-2024": {
+  "huella": "6ee62b7e3dbb6bad",
+  "fecha": "2025-04-10"
+ },
+ "asturias/cuidado-descendientes-adoptados-hasta-25-edad-2022": {
+  "huella": "fb49b7ca3878ba4b",
+  "fecha": "2023-03-16"
+ },
+ "asturias/cuidado-descendientes-adoptados-hasta-25-edad-2023": {
+  "huella": "4f5652af57d83eb2",
+  "fecha": "2024-03-18"
+ },
+ "asturias/cuidado-descendientes-adoptados-hasta-25-edad-2024": {
+  "huella": "60f5ad85e1ab508c",
+  "fecha": "2025-04-10"
+ },
+ "asturias/cuidado-descendientes-adoptados-hasta-25-edad-2025": {
+  "huella": "2abec7c1b6643382",
+  "fecha": "2026-09-29"
+ },
+ "asturias/descendientes-caso-fallecimiento-progenitor-consecuencia-laborales-2024": {
+  "huella": "ff74978b74d3c79d",
+  "fecha": "2025-04-10"
+ },
+ "asturias/descendientes-caso-fallecimiento-progenitor-consecuencia-laborales-2025": {
+  "huella": "53179d7b1395e3ad",
+  "fecha": "2026-09-29"
+ },
+ "asturias/donaciones-fincas-rusticas-favor-principado-asturias-2022": {
+  "huella": "db6ee17991d6f57c",
+  "fecha": "2023-03-16"
+ },
+ "asturias/emancipacion-jovenes-hasta-35-anos-edad-2022": {
+  "huella": "cbfb5b9be980ed3a",
+  "fecha": "2023-03-16"
+ },
+ "asturias/emancipacion-jovenes-hasta-35-anos-edad-2023": {
+  "huella": "2a4f1ceb59bb044f",
+  "fecha": "2024-03-18"
+ },
+ "asturias/emancipacion-jovenes-hasta-35-anos-edad-2024": {
+  "huella": "2a4f1ceb59bb044f",
+  "fecha": "2025-04-10"
+ },
+ "asturias/emancipacion-jovenes-hasta-35-anos-edad-2025": {
+  "huella": "2a4f1ceb59bb044f",
+  "fecha": "2026-03-17"
+ },
+ "asturias/familias-monoparentales-2022": {
+  "huella": "7d1bdfe835ab37fa",
+  "fecha": "2023-03-16"
+ },
+ "asturias/familias-monoparentales-2023": {
+  "huella": "1e8cbf47b37e04ae",
+  "fecha": "2024-04-16"
+ },
+ "asturias/familias-monoparentales-2024": {
+  "huella": "c9cc5d4eacfd177f",
+  "fecha": "2025-04-10"
+ },
+ "asturias/familias-monoparentales-2025": {
+  "huella": "5967223d1aa9f9bb",
+  "fecha": "2026-09-29"
+ },
+ "asturias/familias-numerosas-2022": {
+  "huella": "7a894ac5c92dea2e",
+  "fecha": "2023-03-16"
+ },
+ "asturias/familias-numerosas-2023": {
+  "huella": "3f440abca15be1c6",
+  "fecha": "2024-03-18"
+ },
+ "asturias/familias-numerosas-2024": {
+  "huella": "3f440abca15be1c6",
+  "fecha": "2025-04-10"
+ },
+ "asturias/familias-numerosas-2025": {
+  "huella": "3f440abca15be1c6",
+  "fecha": "2026-03-17"
+ },
+ "asturias/gastos-derivados-arrendamiento-viviendas-2024": {
+  "huella": "9e0219ac74382886",
+  "fecha": "2025-04-10"
+ },
+ "asturias/gastos-derivados-arrendamiento-viviendas-2025": {
+  "huella": "10ae24b7af609a79",
+  "fecha": "2026-03-17"
+ },
+ "asturias/gastos-derivados-enfermedad-celiaca-diagnosticada-2025": {
+  "huella": "0e4b08941b3c834f",
+  "fecha": "2026-04-15"
+ },
+ "asturias/gastos-descendientes-centros-cero-tres-anos-2022": {
+  "huella": "775aecc776703e52",
+  "fecha": "2023-03-16"
+ },
+ "asturias/gastos-descendientes-centros-cero-tres-anos-2023": {
+  "huella": "d276e60b6f9e7b00",
+  "fecha": "2024-04-16"
+ },
+ "asturias/gastos-descendientes-centros-cero-tres-anos-2024": {
+  "huella": "601c564297bf9dd2",
+  "fecha": "2025-04-10"
+ },
+ "asturias/gastos-descendientes-centros-cero-tres-anos-2025": {
+  "huella": "28838c8b107ddeb2",
+  "fecha": "2026-03-17"
+ },
+ "asturias/gastos-formacion-trabajos-id-cientificas-tecnicas-2022": {
+  "huella": "ea597dec2112aaed",
+  "fecha": "2023-03-16"
+ },
+ "asturias/gastos-formacion-trabajos-id-cientificas-tecnicas-2023": {
+  "huella": "4f3dee0d4df58ab3",
+  "fecha": "2024-04-16"
+ },
+ "asturias/gastos-formacion-trabajos-id-cientificas-tecnicas-2024": {
+  "huella": "5f13a3707e8c9de7",
+  "fecha": "2025-04-10"
+ },
+ "asturias/gastos-formacion-trabajos-id-cientificas-tecnicas-2025": {
+  "huella": "5f13a3707e8c9de7",
+  "fecha": "2026-03-17"
+ },
+ "asturias/gastos-transporte-publico-residentes-concejos-despoblamiento-2025": {
+  "huella": "b1eaa4918a3e4437",
+  "fecha": "2026-09-29"
+ },
+ "asturias/gastos-transporte-publico-residentes-zonas-riesgo-2022": {
+  "huella": "00f7e4d02f261ac8",
+  "fecha": "2023-03-16"
+ },
+ "asturias/gastos-transporte-publico-residentes-zonas-riesgo-2023": {
+  "huella": "1a51d9f5bb47a7e1",
+  "fecha": "2024-04-16"
+ },
+ "asturias/gastos-transporte-publico-residentes-zonas-riesgo-2024": {
+  "huella": "b60842a5d02eb9a8",
+  "fecha": "2025-04-10"
+ },
+ "asturias/gastos-vitales-que-incurran-contribuyentes-anos-2024": {
+  "huella": "554d5b3e8e1a0786",
+  "fecha": "2025-04-10"
+ },
+ "asturias/gastos-vitales-que-incurran-contribuyentes-anos-2025": {
+  "huella": "554d5b3e8e1a0786",
+  "fecha": "2026-03-17"
+ },
+ "asturias/inversion-adquisicion-acciones-participaciones-sociales-creacion-2024": {
+  "huella": "2ee8e09f7bb0f396",
+  "fecha": "2025-04-10"
+ },
+ "asturias/inversion-adquisicion-acciones-participaciones-sociales-creacion-2025": {
+  "huella": "0e18b905a6c487a9",
+  "fecha": "2026-03-17"
+ },
+ "asturias/inversion-vivienda-habitual-que-tenga-protegida-2022": {
+  "huella": "b34940f5c4879929",
+  "fecha": "2023-03-16"
+ },
+ "asturias/inversion-vivienda-habitual-que-tenga-protegida-2023": {
+  "huella": "680ce9a6a16a29bf",
+  "fecha": "2024-03-18"
+ },
+ "asturias/inversion-vivienda-habitual-que-tenga-protegida-2024": {
+  "huella": "eb1af516e1017478",
+  "fecha": "2025-04-10"
+ },
+ "asturias/inversion-vivienda-habitual-que-tenga-protegida-2025": {
+  "huella": "14a7e2ff78c91fc2",
+  "fecha": "2026-03-27"
+ },
+ "asturias/nacimiento-adopcion-segundo-ss-hijos-riesgo-2022": {
+  "huella": "eec7255de4b8a0c7",
+  "fecha": "2023-03-16"
+ },
+ "asturias/nacimiento-adopcion-segundo-ss-hijos-riesgo-2023": {
+  "huella": "889db237d04fb002",
+  "fecha": "2024-04-16"
+ },
+ "asturias/nacimiento-adopcion-segundo-ss-hijos-riesgo-2024": {
+  "huella": "2ed267fe2a971876",
+  "fecha": "2025-04-10"
+ },
+ "asturias/nacimiento-adopcion-segundo-sucesivos-hijos-demografica-2025": {
+  "huella": "b0a0e899b0273626",
+  "fecha": "2026-03-17"
+ },
+ "asturias/obtencion-ayudas-subvenciones-otorgadas-enfermos-2023": {
+  "huella": "6d3da83bd161dba9",
+  "fecha": "2024-03-18"
+ },
+ "asturias/obtencion-ayudas-subvenciones-otorgadas-enfermos-2024": {
+  "huella": "cb2f785bcebc49e2",
+  "fecha": "2025-04-10"
+ },
+ "asturias/obtencion-ayudas-subvenciones-otorgadas-enfermos-2025": {
+  "huella": "cb2f785bcebc49e2",
+  "fecha": "2026-03-17"
+ },
+ "asturias/partos-multiples-dos-adopciones-constituidas-fecha-2022": {
+  "huella": "f7a377387de05fc3",
+  "fecha": "2023-03-16"
+ },
+ "asturias/partos-multiples-dos-adopciones-constituidas-fecha-2023": {
+  "huella": "7965637b828e6613",
+  "fecha": "2024-04-16"
+ },
+ "asturias/partos-multiples-dos-adopciones-constituidas-fecha-2024": {
+  "huella": "7965637b828e6613",
+  "fecha": "2025-04-10"
+ },
+ "asturias/partos-multiples-dos-adopciones-constituidas-fecha-2025": {
+  "huella": "7965637b828e6613",
+  "fecha": "2026-03-17"
+ },
+ "canarias/acogimiento-menores-2022": {
+  "huella": "9b01fd5b2493cb2d",
+  "fecha": "2023-03-16"
+ },
+ "canarias/acogimiento-menores-2023": {
+  "huella": "5aa04984b832eb70",
+  "fecha": "2024-03-18"
+ },
+ "canarias/acogimiento-menores-2024": {
+  "huella": "adba876ef553037c",
+  "fecha": "2025-04-10"
+ },
+ "canarias/acogimiento-menores-2025": {
+  "huella": "adba876ef553037c",
+  "fecha": "2026-03-17"
+ },
+ "canarias/alquiler-vivienda-habitual-2022": {
+  "huella": "a658c8484e0ab9c8",
+  "fecha": "2023-03-16"
+ },
+ "canarias/alquiler-vivienda-habitual-2023": {
+  "huella": "ca361b76d2aaea84",
+  "fecha": "2024-03-18"
+ },
+ "canarias/alquiler-vivienda-habitual-2024": {
+  "huella": "65df1a376f29f421",
+  "fecha": "2025-04-10"
+ },
+ "canarias/alquiler-vivienda-habitual-2025": {
+  "huella": "98939332d8e26d59",
+  "fecha": "2026-03-17"
+ },
+ "canarias/alza-precios-2022": {
+  "huella": "893c8f4359263746",
+  "fecha": "2023-03-16"
+ },
+ "canarias/alza-precios-2023": {
+  "huella": "083a1dff5d2a8b52",
+  "fecha": "2024-04-18"
+ },
+ "canarias/arrendamiento-vivienda-habitual-vinculado-operaciones-pago-2022": {
+  "huella": "03d1e1c7c752343b",
+  "fecha": "2023-03-16"
+ },
+ "canarias/arrendamiento-vivienda-habitual-vinculado-operaciones-pago-2023": {
+  "huella": "03d1e1c7c752343b",
+  "fecha": "2024-03-18"
+ },
+ "canarias/arrendamiento-vivienda-habitual-vinculado-operaciones-pago-2024": {
+  "huella": "ca4ff8f5ac61daa7",
+  "fecha": "2025-04-10"
+ },
+ "canarias/arrendamiento-vivienda-habitual-vinculado-operaciones-pago-2025": {
+  "huella": "4ce0e03ab3e50dc0",
+  "fecha": "2026-03-17"
+ },
+ "canarias/cantidades-restaur-rehabilitacion-rep-inmuebles-cultural-2022": {
+  "huella": "83025751f28b5bd6",
+  "fecha": "2023-03-16"
+ },
+ "canarias/cantidades-restaur-rehabilitacion-rep-inmuebles-cultural-2023": {
+  "huella": "2949ec071d254c60",
+  "fecha": "2024-03-18"
+ },
+ "canarias/cantidades-restaur-rehabilitacion-rep-inmuebles-cultural-2024": {
+  "huella": "6ba20cad0fa91a26",
+  "fecha": "2025-04-10"
+ },
+ "canarias/cantidades-restaur-rehabilitacion-rep-inmuebles-cultural-2025": {
+  "huella": "31978cfe4fb07fa0",
+  "fecha": "2026-03-17"
+ },
+ "canarias/cesion-uso-temporal-gratuita-inmuebles-palma-2022": {
+  "huella": "baa9377077d7c730",
+  "fecha": "2023-03-16"
+ },
+ "canarias/contribuyentes-desempleados-2022": {
+  "huella": "346de2ea2c0a7255",
+  "fecha": "2025-10-06"
+ },
+ "canarias/contribuyentes-desempleados-2023": {
+  "huella": "95de40da91136d97",
+  "fecha": "2025-10-06"
+ },
+ "canarias/contribuyentes-desempleados-2024": {
+  "huella": "2439ffd3a62a6f6e",
+  "fecha": "2025-10-06"
+ },
+ "canarias/contribuyentes-desempleados-2025": {
+  "huella": "7c2b0e022edf9845",
+  "fecha": "2026-03-17"
+ },
+ "canarias/contribuyentes-discapacidad-mayores-65-anos-2022": {
+  "huella": "a27a936e8200666f",
+  "fecha": "2023-03-16"
+ },
+ "canarias/contribuyentes-discapacidad-mayores-65-anos-2023": {
+  "huella": "efcf46d25ee5022c",
+  "fecha": "2024-03-18"
+ },
+ "canarias/contribuyentes-discapacidad-mayores-65-anos-2024": {
+  "huella": "3b199677104f16fe",
+  "fecha": "2025-04-10"
+ },
+ "canarias/contribuyentes-discapacidad-mayores-65-anos-2025": {
+  "huella": "feeda8cbba1e8b32",
+  "fecha": "2026-03-17"
+ },
+ "canarias/cuotas-satisfechas-seguridad-social-contratacion-hogar-2024": {
+  "huella": "faf799087770fba4",
+  "fecha": "2025-04-10"
+ },
+ "canarias/cuotas-satisfechas-seguridad-social-contratacion-hogar-2025": {
+  "huella": "b0839b46222144fc",
+  "fecha": "2026-09-29"
+ },
+ "canarias/desarraigo-2022": {
+  "huella": "c21fcc1981fdcace",
+  "fecha": "2023-03-16"
+ },
+ "canarias/donaciones-entidades-sin-animo-lucro-2022": {
+  "huella": "76f0d0d9093e6b4a",
+  "fecha": "2023-03-16"
+ },
+ "canarias/donaciones-entidades-sin-animo-lucro-2023": {
+  "huella": "dc016de785aa1dc7",
+  "fecha": "2024-04-18"
+ },
+ "canarias/donaciones-entidades-sin-animo-lucro-2024": {
+  "huella": "6dbda6c392dd5c78",
+  "fecha": "2025-04-10"
+ },
+ "canarias/donaciones-entidades-sin-animo-lucro-2025": {
+  "huella": "6dbda6c392dd5c78",
+  "fecha": "2026-09-29"
+ },
+ "canarias/donaciones-finalidad-ecologica-2022": {
+  "huella": "5efe1f5b26dc6780",
+  "fecha": "2023-03-16"
+ },
+ "canarias/donaciones-finalidad-ecologica-2023": {
+  "huella": "6e336c9031f745e9",
+  "fecha": "2024-04-18"
+ },
+ "canarias/donaciones-finalidad-ecologica-2024": {
+  "huella": "f0a73ce97c82a8b4",
+  "fecha": "2025-04-10"
+ },
+ "canarias/donaciones-finalidad-ecologica-2025": {
+  "huella": "41f7c5b53411a7b4",
+  "fecha": "2026-09-29"
+ },
+ "canarias/donaciones-fines-culturales-deportivos-investigacion-docencia-2022": {
+  "huella": "104a61de3edf8cfa",
+  "fecha": "2023-03-16"
+ },
+ "canarias/donaciones-fines-culturales-deportivos-investigacion-docencia-2023": {
+  "huella": "c723940a4bec96c1",
+  "fecha": "2024-04-18"
+ },
+ "canarias/donaciones-fines-culturales-deportivos-investigacion-docencia-2024": {
+  "huella": "80808d2a79d6133f",
+  "fecha": "2025-04-10"
+ },
+ "canarias/donaciones-fines-culturales-deportivos-investigacion-docencia-2025": {
+  "huella": "e8c20c4758e9adb5",
+  "fecha": "2026-09-29"
+ },
+ "canarias/donaciones-metalico-descend-35-anos-habi-2022": {
+  "huella": "e0cc9b93be566ac8",
+  "fecha": "2023-03-29"
+ },
+ "canarias/donaciones-metalico-descend-35-anos-habi-2023": {
+  "huella": "2bdf1f3828c0ee25",
+  "fecha": "2024-04-18"
+ },
+ "canarias/donaciones-metalico-descendientes-adoptados-adquisicion-habitual-2024": {
+  "huella": "19cb760a3168fe2a",
+  "fecha": "2025-04-10"
+ },
+ "canarias/donaciones-rehabilitacion-conservacion-patrimonio-historico-canarias-2022": {
+  "huella": "1603fd8212765598",
+  "fecha": "2023-03-16"
+ },
+ "canarias/donaciones-rehabilitacion-conservacion-patrimonio-historico-canarias-2023": {
+  "huella": "580608b7b7c9e3ae",
+  "fecha": "2024-04-18"
+ },
+ "canarias/donaciones-rehabilitacion-conservacion-patrimonio-historico-canarias-2024": {
+  "huella": "07486ef4045872f6",
+  "fecha": "2025-04-10"
+ },
+ "canarias/donaciones-rehabilitacion-conservacion-patrimonio-historico-canarias-2025": {
+  "huella": "106361d33e570cd9",
+  "fecha": "2026-09-29"
+ },
+ "canarias/familia-numerosa-2022": {
+  "huella": "5395cf947fc1b71f",
+  "fecha": "2023-03-16"
+ },
+ "canarias/familia-numerosa-2023": {
+  "huella": "38ff9f3fa8fa6f93",
+  "fecha": "2024-03-18"
+ },
+ "canarias/familia-numerosa-2024": {
+  "huella": "c8109701efc258d0",
+  "fecha": "2025-04-10"
+ },
+ "canarias/familia-numerosa-2025": {
+  "huella": "ecdeb4f447465701",
+  "fecha": "2026-09-29"
+ },
+ "canarias/familiares-dependientes-discapacidad-2022": {
+  "huella": "3237c307f62cc1ac",
+  "fecha": "2023-03-16"
+ },
+ "canarias/familiares-dependientes-discapacidad-2023": {
+  "huella": "4a84fb68668e0fe2",
+  "fecha": "2024-03-18"
+ },
+ "canarias/familiares-dependientes-discapacidad-2024": {
+  "huella": "9b7954c80af7f7ca",
+  "fecha": "2025-04-10"
+ },
+ "canarias/familiares-dependientes-discapacidad-2025": {
+  "huella": "0d97b32e1f83f479",
+  "fecha": "2026-09-29"
+ },
+ "canarias/familias-monoparentales-2022": {
+  "huella": "3daace524926b3c2",
+  "fecha": "2023-03-16"
+ },
+ "canarias/familias-monoparentales-2023": {
+  "huella": "416ac7c50ce80009",
+  "fecha": "2024-03-18"
+ },
+ "canarias/familias-monoparentales-2024": {
+  "huella": "31f35858ba528e6e",
+  "fecha": "2025-04-10"
+ },
+ "canarias/familias-monoparentales-2025": {
+  "huella": "468a9f843a5b0664",
+  "fecha": "2026-09-29"
+ },
+ "canarias/gasto-enfermedad-2022": {
+  "huella": "5bc44db2b4a4589e",
+  "fecha": "2023-03-16"
+ },
+ "canarias/gasto-enfermedad-2023": {
+  "huella": "1eb6be8f05f387ab",
+  "fecha": "2024-03-18"
+ },
+ "canarias/gasto-enfermedad-2024": {
+  "huella": "192b19e667b31be9",
+  "fecha": "2025-04-10"
+ },
+ "canarias/gasto-enfermedad-2025": {
+  "huella": "84b9074610670884",
+  "fecha": "2026-03-17"
+ },
+ "canarias/gastos-custodia-guarderias-2024": {
+  "huella": "40e3ccd6bf2f6262",
+  "fecha": "2025-04-10"
+ },
+ "canarias/gastos-custodia-guarderias-2025": {
+  "huella": "62f0d3cb96cf9322",
+  "fecha": "2026-03-17"
+ },
+ "canarias/gastos-derivados-adecuacion-inmueble-destino-arrendamiento-2024": {
+  "huella": "3ba5867a7120488e",
+  "fecha": "2025-04-10"
+ },
+ "canarias/gastos-derivados-adecuacion-inmueble-destino-arrendamiento-2025": {
+  "huella": "4523472067c554aa",
+  "fecha": "2026-03-17"
+ },
+ "canarias/gastos-enfermedad-residentes-isla-palma-2022": {
+  "huella": "91a6d38b5df8d32a",
+  "fecha": "2023-03-16"
+ },
+ "canarias/gastos-estudios-2022": {
+  "huella": "ae3e32c4398f8d8b",
+  "fecha": "2023-03-16"
+ },
+ "canarias/gastos-estudios-2023": {
+  "huella": "eab72a5dce03b0ca",
+  "fecha": "2024-03-18"
+ },
+ "canarias/gastos-estudios-educacion-infantil-primaria-gm-2022": {
+  "huella": "bf3f8837ee933377",
+  "fecha": "2023-03-16"
+ },
+ "canarias/gastos-estudios-educacion-infantil-primaria-gm-2023": {
+  "huella": "4e6352ed55efbad4",
+  "fecha": "2024-03-18"
+ },
+ "canarias/gastos-estudios-educacion-superior-2024": {
+  "huella": "8909fcf0b1c1dd2b",
+  "fecha": "2025-04-10"
+ },
+ "canarias/gastos-estudios-educacion-superior-2025": {
+  "huella": "a4b92e18af56b53b",
+  "fecha": "2026-03-17"
+ },
+ "canarias/gastos-estudios-no-superiores-2024": {
+  "huella": "d45959e1d7737d1b",
+  "fecha": "2025-04-10"
+ },
+ "canarias/gastos-estudios-no-superiores-2025": {
+  "huella": "d2e8934c13d8cef4",
+  "fecha": "2026-09-29"
+ },
+ "canarias/gastos-guarderia-2022": {
+  "huella": "2f9ef31109af7069",
+  "fecha": "2023-03-16"
+ },
+ "canarias/gastos-guarderia-2023": {
+  "huella": "2272e4d5b4ce8c55",
+  "fecha": "2024-03-18"
+ },
+ "canarias/gastos-primas-seguros-credito-cubrir-impagos-2022": {
+  "huella": "432060bff02be902",
+  "fecha": "2023-03-16"
+ },
+ "canarias/gastos-primas-seguros-credito-cubrir-impagos-2023": {
+  "huella": "1ebb25709a6df1f3",
+  "fecha": "2024-03-18"
+ },
+ "canarias/gastos-primas-seguros-credito-cubrir-impagos-2024": {
+  "huella": "5663cd90c0df3155",
+  "fecha": "2025-04-10"
+ },
+ "canarias/gastos-primas-seguros-credito-cubrir-impagos-2025": {
+  "huella": "a152f0f73d6640ca",
+  "fecha": "2026-03-17"
+ },
+ "canarias/inversion-adquisicion-acciones-participaciones-sociales-2025": {
+  "huella": "1e0a53422db05cba",
+  "fecha": "2026-03-17"
+ },
+ "canarias/inversion-vivienda-habitual-2022": {
+  "huella": "770ba58f22207419",
+  "fecha": "2023-03-29"
+ },
+ "canarias/inversion-vivienda-habitual-2023": {
+  "huella": "7b1662c7c4bccde7",
+  "fecha": "2024-03-18"
+ },
+ "canarias/inversion-vivienda-habitual-2024": {
+  "huella": "16d9f258d2ca901e",
+  "fecha": "2025-04-10"
+ },
+ "canarias/inversion-vivienda-habitual-2025": {
+  "huella": "e5af8fe4329640aa",
+  "fecha": "2026-09-29"
+ },
+ "canarias/minimo-personal-familiar-discapacidad-residentes-palma-2022": {
+  "huella": "d5eb0fa61a493f47",
+  "fecha": "2023-03-16"
+ },
+ "canarias/nacimiento-adopcion-hijos-2022": {
+  "huella": "d85c0351cc9db53d",
+  "fecha": "2023-03-16"
+ },
+ "canarias/nacimiento-adopcion-hijos-2023": {
+  "huella": "fe0584c3b02108ba",
+  "fecha": "2024-03-18"
+ },
+ "canarias/nacimiento-adopcion-hijos-2024": {
+  "huella": "51fc5133dd69b40f",
+  "fecha": "2025-04-10"
+ },
+ "canarias/nacimiento-adopcion-hijos-2025": {
+  "huella": "cb26caa850dcf03d",
+  "fecha": "2026-03-17"
+ },
+ "canarias/obras-adecuacion-vivienda-habitual-personas-discapacidad-2022": {
+  "huella": "e2566778766f7028",
+  "fecha": "2023-03-16"
+ },
+ "canarias/obras-adecuacion-vivienda-habitual-personas-discapacidad-2023": {
+  "huella": "1995ad2a9b32c6fa",
+  "fecha": "2024-03-18"
+ },
+ "canarias/obras-adecuacion-vivienda-habitual-personas-discapacidad-2024": {
+  "huella": "1fe08fa855632e68",
+  "fecha": "2025-04-10"
+ },
+ "canarias/obras-adecuacion-vivienda-habitual-personas-discapacidad-2025": {
+  "huella": "2df295c7a3581338",
+  "fecha": "2026-03-17"
+ },
+ "canarias/obras-rehabilitacion-energetica-reforma-vivienda-habitual-2022": {
+  "huella": "61f6023a6d105f72",
+  "fecha": "2023-03-16"
+ },
+ "canarias/obras-rehabilitacion-energetica-reforma-vivienda-habitual-2023": {
+  "huella": "06b4a602c002a648",
+  "fecha": "2024-03-18"
+ },
+ "canarias/obras-rehabilitacion-energetica-vivienda-habitual-2024": {
+  "huella": "8f5cd80075f58376",
+  "fecha": "2025-04-10"
+ },
+ "canarias/obras-rehabilitacion-energetica-vivienda-habitual-2025": {
+  "huella": "48275fbbe5ba41d9",
+  "fecha": "2026-03-17"
+ },
+ "canarias/puesta-viviendas-mercado-arrendamiento-viviendas-habituales-2024": {
+  "huella": "b4aa87ecd99a58e1",
+  "fecha": "2025-04-10"
+ },
+ "canarias/puesta-viviendas-mercado-arrendamiento-viviendas-habituales-2025": {
+  "huella": "35f283431e747065",
+  "fecha": "2026-03-17"
+ },
+ "canarias/trasladar-residencia-habitual-otra-isla-ae-2022": {
+  "huella": "dd33b24447d346ed",
+  "fecha": "2023-03-16"
+ },
+ "canarias/trasladar-residencia-habitual-otra-isla-ae-2023": {
+  "huella": "75cfc5aa9794acb2",
+  "fecha": "2024-03-18"
+ },
+ "canarias/trasladar-residencia-habitual-otra-isla-ae-2024": {
+  "huella": "76112fc58e456485",
+  "fecha": "2025-04-10"
+ },
+ "canarias/trasladar-residencia-habitual-otra-isla-ae-2025": {
+  "huella": "d8210aee9609f7e9",
+  "fecha": "2026-03-17"
+ },
+ "cantabria/acogimiento-familiar-menores-2022": {
+  "huella": "790f1109d59d293a",
+  "fecha": "2023-03-16"
+ },
+ "cantabria/acogimiento-familiar-menores-2023": {
+  "huella": "c3f305f02a02281d",
+  "fecha": "2024-03-18"
+ },
+ "cantabria/acogimiento-familiar-menores-2024": {
+  "huella": "c3f305f02a02281d",
+  "fecha": "2025-04-10"
+ },
+ "cantabria/acogimiento-familiar-menores-2025": {
+  "huella": "c3f305f02a02281d",
+  "fecha": "2026-09-29"
+ },
+ "cantabria/arrendamiento-vivienda-habitual-jovenes-mayores-discapacidad-2022": {
+  "huella": "cd859df09ae76b33",
+  "fecha": "2023-03-16"
+ },
+ "cantabria/arrendamiento-vivienda-habitual-jovenes-mayores-discapacidad-2023": {
+  "huella": "9b55c229257545b6",
+  "fecha": "2024-03-18"
+ },
+ "cantabria/arrendamiento-vivienda-habitual-jovenes-mayores-discapacidad-2024": {
+  "huella": "9574d4f4dbb5030d",
+  "fecha": "2025-04-10"
+ },
+ "cantabria/arrendamiento-vivienda-habitual-jovenes-mayores-discapacidad-2025": {
+  "huella": "647cddd31548ae38",
+  "fecha": "2026-03-17"
+ },
+ "cantabria/arrendamiento-viviendas-situadas-municipios-afectados-despoblamiento-2025": {
+  "huella": "16c29b632ddd6fe4",
+  "fecha": "2026-09-29"
+ },
+ "cantabria/arrendamiento-viviendas-situadas-zonas-cantabria-demografico-2024": {
+  "huella": "c622d6c6eb0852c7",
+  "fecha": "2025-04-10"
+ },
+ "cantabria/arrendamiento-viviendas-situadas-zonas-cantabria-riesgo-2022": {
+  "huella": "8cbd3ecde3ad0a9d",
+  "fecha": "2023-03-16"
+ },
+ "cantabria/arrendamiento-viviendas-situadas-zonas-cantabria-riesgo-2023": {
+  "huella": "bc1b5f47a98fc3b7",
+  "fecha": "2024-06-06"
+ },
+ "cantabria/arrendamiento-viviendas-vacias-2025": {
+  "huella": "3a7acbbefb6d01c5",
+  "fecha": "2026-03-17"
+ },
+ "cantabria/ayuda-domestica-2024": {
+  "huella": "ab4b86333715a470",
+  "fecha": "2025-04-10"
+ },
+ "cantabria/ayuda-domestica-2025": {
+  "huella": "ab4b86333715a470",
+  "fecha": "2026-03-17"
+ },
+ "cantabria/compensar-gastos-desplazamiento-permanencia-nuevos-residentes-2025": {
+  "huella": "f88f90a5dbedb779",
+  "fecha": "2026-03-17"
+ },
+ "cantabria/cuidado-familiares-2022": {
+  "huella": "2deca7546e604abc",
+  "fecha": "2023-03-16"
+ },
+ "cantabria/cuidado-familiares-2023": {
+  "huella": "368b8acdfeb5386f",
+  "fecha": "2024-03-18"
+ },
+ "cantabria/cuidado-familiares-2024": {
+  "huella": "3621c4cd6368a8f6",
+  "fecha": "2025-04-10"
+ },
+ "cantabria/cuidado-familiares-2025": {
+  "huella": "ef5d2fc03b7423c7",
+  "fecha": "2026-03-17"
+ },
+ "cantabria/donativos-fundaciones-fondo-cantabria-coopera-disc-2022": {
+  "huella": "d3f9cb8c53eaa71b",
+  "fecha": "2023-03-16"
+ },
+ "cantabria/donativos-fundaciones-fondo-cantabria-coopera-disc-2023": {
+  "huella": "17f44193254ee8f5",
+  "fecha": "2024-03-18"
+ },
+ "cantabria/donativos-fundaciones-fondo-cantabria-coopera-disc-2024": {
+  "huella": "86a6752c8d249b2d",
+  "fecha": "2025-04-10"
+ },
+ "cantabria/donativos-fundaciones-fondo-cantabria-coopera-disc-2025": {
+  "huella": "86a6752c8d249b2d",
+  "fecha": "2026-09-29"
+ },
+ "cantabria/familias-monoparentales-2022": {
+  "huella": "96a371411eb6030a",
+  "fecha": "2023-03-16"
+ },
+ "cantabria/familias-monoparentales-2023": {
+  "huella": "ca799328da696ca2",
+  "fecha": "2024-03-18"
+ },
+ "cantabria/familias-monoparentales-2024": {
+  "huella": "ca799328da696ca2",
+  "fecha": "2025-04-10"
+ },
+ "cantabria/familias-monoparentales-2025": {
+  "huella": "ca799328da696ca2",
+  "fecha": "2026-03-17"
+ },
+ "cantabria/gastos-educacion-2024": {
+  "huella": "abd207bde8dd904f",
+  "fecha": "2025-04-10"
+ },
+ "cantabria/gastos-educacion-2025": {
+  "huella": "abd207bde8dd904f",
+  "fecha": "2026-03-17"
+ },
+ "cantabria/gastos-enfermedad-2022": {
+  "huella": "bcd6bddf28be12c9",
+  "fecha": "2023-03-16"
+ },
+ "cantabria/gastos-enfermedad-2023": {
+  "huella": "bcd6bddf28be12c9",
+  "fecha": "2024-03-18"
+ },
+ "cantabria/gastos-enfermedad-2024": {
+  "huella": "9569c8126cb28190",
+  "fecha": "2025-04-10"
+ },
+ "cantabria/gastos-enfermedad-2025": {
+  "huella": "9569c8126cb28190",
+  "fecha": "2026-09-29"
+ },
+ "cantabria/gastos-guarderia-2022": {
+  "huella": "4020d2d0cd7120cb",
+  "fecha": "2023-03-16"
+ },
+ "cantabria/gastos-guarderia-2023": {
+  "huella": "27ab53b953c65214",
+  "fecha": "2024-03-18"
+ },
+ "cantabria/gastos-guarderia-2024": {
+  "huella": "028b24419b242bf3",
+  "fecha": "2025-04-10"
+ },
+ "cantabria/gastos-guarderia-2025": {
+  "huella": "154a85a028e241fd",
+  "fecha": "2026-03-17"
+ },
+ "cantabria/gastos-guarderia-contribytes-residencia-municipios-despoblamiento-2025": {
+  "huella": "4d034479b074375f",
+  "fecha": "2026-09-29"
+ },
+ "cantabria/gastos-guarderia-contribytes-residencia-zonas-riesgo-2022": {
+  "huella": "a50f9a3f6cbcb8cb",
+  "fecha": "2023-03-16"
+ },
+ "cantabria/gastos-guarderia-contribytes-residencia-zonas-riesgo-2023": {
+  "huella": "443129cfbb777aa5",
+  "fecha": "2024-03-18"
+ },
+ "cantabria/gastos-guarderia-contribytes-residencia-zonas-riesgo-2024": {
+  "huella": "e85c8714633e3533",
+  "fecha": "2025-04-10"
+ },
+ "cantabria/gastos-traslado-razon-estudios-municipios-despoblamiento-2025": {
+  "huella": "34fe5f6961b29129",
+  "fecha": "2026-09-29"
+ },
+ "cantabria/gastos-traslado-razon-estudios-zonas-demografico-2024": {
+  "huella": "d021411bbda63e15",
+  "fecha": "2025-04-10"
+ },
+ "cantabria/gastos-traslado-residencia-municipio-afectado-despoblamiento-2025": {
+  "huella": "700522b6a155ca23",
+  "fecha": "2026-09-29"
+ },
+ "cantabria/inversion-adquisicion-acciones-particip-nuevas-reciente-2022": {
+  "huella": "d7ebb07cbbd1d9c9",
+  "fecha": "2023-03-16"
+ },
+ "cantabria/inversion-adquisicion-acciones-particip-nuevas-reciente-2023": {
+  "huella": "d7ebb07cbbd1d9c9",
+  "fecha": "2024-03-18"
+ },
+ "cantabria/inversion-adquisicion-acciones-particip-nuevas-reciente-2024": {
+  "huella": "5b6c86405bb805e2",
+  "fecha": "2025-04-10"
+ },
+ "cantabria/inversion-adquisicion-acciones-particip-nuevas-reciente-2025": {
+  "huella": "a2738577a5170dd7",
+  "fecha": "2026-03-17"
+ },
+ "cantabria/inversiones-donaciones-entidades-economia-social-2022": {
+  "huella": "96f9cdbf8c25b7fc",
+  "fecha": "2023-03-16"
+ },
+ "cantabria/inversiones-donaciones-entidades-economia-social-2023": {
+  "huella": "040a32589fe8a10f",
+  "fecha": "2024-03-18"
+ },
+ "cantabria/inversiones-donaciones-entidades-economia-social-2024": {
+  "huella": "52c009abe39f999b",
+  "fecha": "2025-04-10"
+ },
+ "cantabria/inversiones-donaciones-entidades-economia-social-2025": {
+  "huella": "8ffd513cdf1f835f",
+  "fecha": "2026-03-17"
+ },
+ "cantabria/inversiones-nuevos-contribuyentes-procedentes-extranjero-2025": {
+  "huella": "e8d15e819f8dcb0b",
+  "fecha": "2026-03-17"
+ },
+ "cantabria/mitigar-impacto-inflacion-2022": {
+  "huella": "2e60d58b2a2505db",
+  "fecha": "2023-03-16"
+ },
+ "cantabria/nacimiento-adopcion-hijos-2022": {
+  "huella": "50cf899ee0e6f32f",
+  "fecha": "2023-03-16"
+ },
+ "cantabria/nacimiento-adopcion-hijos-2023": {
+  "huella": "c8355bc57a85e3fc",
+  "fecha": "2024-03-18"
+ },
+ "cantabria/nacimiento-adopcion-hijos-2024": {
+  "huella": "a7ac70eba0bb2f8f",
+  "fecha": "2025-04-10"
+ },
+ "cantabria/nacimiento-adopcion-hijos-2025": {
+  "huella": "a7ac70eba0bb2f8f",
+  "fecha": "2026-03-17"
+ },
+ "cantabria/obras-mejora-2022": {
+  "huella": "d956a16f88ce3153",
+  "fecha": "2023-03-16"
+ },
+ "cantabria/obras-mejora-2023": {
+  "huella": "771bc566d98d965d",
+  "fecha": "2024-03-18"
+ },
+ "cantabria/obras-mejora-2024": {
+  "huella": "97c5fea7d11b8561",
+  "fecha": "2025-04-10"
+ },
+ "cantabria/obras-mejora-2025": {
+  "huella": "5fa846173b10ac4f",
+  "fecha": "2026-09-29"
+ },
+ "cantabria/residencia-habitual-municipio-afectado-riesgo-despoblamiento-2025": {
+  "huella": "753ee882a92adaa6",
+  "fecha": "2026-03-17"
+ },
+ "cantabria/trasladar-residencia-zona-riesgo-motivos-laborales-2022": {
+  "huella": "116b60ef05ca2ddd",
+  "fecha": "2023-03-16"
+ },
+ "cantabria/trasladar-residencia-zona-riesgo-motivos-laborales-2023": {
+  "huella": "495898a94a382ff0",
+  "fecha": "2024-03-18"
+ },
+ "cantabria/trasladar-residencia-zona-riesgo-motivos-laborales-2024": {
+  "huella": "ba502a02153ce585",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/acogimiento-familiar-no-remunerado-menores-2022": {
+  "huella": "7bf307a4154e9082",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/acogimiento-familiar-no-remunerado-menores-2023": {
+  "huella": "ffd554bacd37781f",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/acogimiento-familiar-no-remunerado-menores-2024": {
+  "huella": "55f171b3a4c412ad",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/acogimiento-familiar-no-remunerado-menores-2025": {
+  "huella": "55f171b3a4c412ad",
+  "fecha": "2026-03-17"
+ },
+ "castilla-la-mancha/acogimiento-no-remunerado-mayores-65-discapacidad-2022": {
+  "huella": "6ef9f7ab0f9be83e",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/acogimiento-no-remunerado-mayores-65-discapacidad-2023": {
+  "huella": "6ef9f7ab0f9be83e",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/acogimiento-no-remunerado-mayores-65-discapacidad-2024": {
+  "huella": "6ef9f7ab0f9be83e",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/acogimiento-no-remunerado-mayores-65-discapacidad-2025": {
+  "huella": "6ef9f7ab0f9be83e",
+  "fecha": "2026-03-17"
+ },
+ "castilla-la-mancha/adquisicion-rehabilitacion-vivienda-habitual-zonas-rurales-2022": {
+  "huella": "b0763dedd222b9cd",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/adquisicion-rehabilitacion-vivienda-habitual-zonas-rurales-2023": {
+  "huella": "6eaae64913f935d0",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/adquisicion-rehabilitacion-vivienda-habitual-zonas-rurales-2024": {
+  "huella": "eec10b8bb027aef9",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/adquisicion-rehabilitacion-vivienda-habitual-zonas-rurales-2025": {
+  "huella": "7f9027971daed79a",
+  "fecha": "2026-03-17"
+ },
+ "castilla-la-mancha/ahorro-inversion-adquisicion-vivienda-habitual-2025": {
+  "huella": "7247ca9ce88c56a8",
+  "fecha": "2026-04-16"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-familias-monoparentales-2022": {
+  "huella": "d665dd75eb596621",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-familias-monoparentales-2023": {
+  "huella": "6e9b5c11c37a6aa4",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-familias-monoparentales-2024": {
+  "huella": "e6cb3312def62505",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-familias-monoparentales-2025": {
+  "huella": "170ccea841bde69b",
+  "fecha": "2026-03-30"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-familias-numerosas-2022": {
+  "huella": "b3fdf1ffa4803efa",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-familias-numerosas-2023": {
+  "huella": "c223fdd199dd425a",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-familias-numerosas-2024": {
+  "huella": "d5ae44c980c0a70a",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-familias-numerosas-2025": {
+  "huella": "67beea754d017d9d",
+  "fecha": "2026-03-30"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-menores-36-anos-2022": {
+  "huella": "151e9936a202b505",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-menores-36-anos-2023": {
+  "huella": "7287aa031c4b26cb",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-menores-36-anos-2024": {
+  "huella": "a715ba9aa7780037",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-menores-36-anos-2025": {
+  "huella": "7bedd13a952dec12",
+  "fecha": "2026-03-30"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-personas-discapacidad-2022": {
+  "huella": "648d803d7a8a1efb",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-personas-discapacidad-2023": {
+  "huella": "648d803d7a8a1efb",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-personas-discapacidad-2024": {
+  "huella": "fd982a82a527ba53",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-personas-discapacidad-2025": {
+  "huella": "6c29c737c7c83c5f",
+  "fecha": "2026-09-29"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-vinculado-dacion-pago-2022": {
+  "huella": "64b05ef7ed95da56",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-vinculado-dacion-pago-2023": {
+  "huella": "e5a0b6978aa58b0c",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-vinculado-dacion-pago-2024": {
+  "huella": "9528caaa055489d4",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/arrendamiento-vivienda-habitual-vinculado-dacion-pago-2025": {
+  "huella": "864d328955907941",
+  "fecha": "2026-03-30"
+ },
+ "castilla-la-mancha/cantidades-donadas-cooperacion-internacional-desarrollo-2022": {
+  "huella": "038c78bc977a02a9",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/cantidades-donadas-cooperacion-internacional-desarrollo-2023": {
+  "huella": "038c78bc977a02a9",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/cantidades-donadas-cooperacion-internacional-desarrollo-2024": {
+  "huella": "038c78bc977a02a9",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/cantidades-donadas-cooperacion-internacional-desarrollo-2025": {
+  "huella": "038c78bc977a02a9",
+  "fecha": "2026-03-17"
+ },
+ "castilla-la-mancha/compensar-efectos-inflacion-2022": {
+  "huella": "8cb893409d5aed2a",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/contribuyentes-mayores-75-anos-2022": {
+  "huella": "07f26f32b78404d7",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/contribuyentes-mayores-75-anos-2023": {
+  "huella": "0e969389da0cc4e0",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/contribuyentes-mayores-75-anos-2024": {
+  "huella": "5cd029684217a0ea",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/contribuyentes-mayores-75-anos-2025": {
+  "huella": "7710f1be05cd489e",
+  "fecha": "2026-09-29"
+ },
+ "castilla-la-mancha/cuidado-ascendientes-mayores-75-anos-2022": {
+  "huella": "6f484e8a757b0e58",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/cuidado-ascendientes-mayores-75-anos-2023": {
+  "huella": "bf3014637da8a4d1",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/cuidado-ascendientes-mayores-75-anos-2024": {
+  "huella": "98564bac3f6033fd",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/cuidado-ascendientes-mayores-75-anos-2025": {
+  "huella": "98564bac3f6033fd",
+  "fecha": "2026-09-29"
+ },
+ "castilla-la-mancha/discapacidad-ascendientes-descendientes-2022": {
+  "huella": "b5ee387d0e675179",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/discapacidad-ascendientes-descendientes-2023": {
+  "huella": "f2ec9a012d61cd21",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/discapacidad-ascendientes-descendientes-2024": {
+  "huella": "909be20e3ae423ca",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/discapacidad-ascendientes-descendientes-2025": {
+  "huella": "39c16194110a3164",
+  "fecha": "2026-09-29"
+ },
+ "castilla-la-mancha/discapacidad-contribuyente-2022": {
+  "huella": "bb6bced1593fdd0c",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/discapacidad-contribuyente-2023": {
+  "huella": "ab8a3100d1d8b94c",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/discapacidad-contribuyente-2024": {
+  "huella": "f2e1486fed9cb265",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/discapacidad-contribuyente-2025": {
+  "huella": "e62fec013b02f001",
+  "fecha": "2026-09-29"
+ },
+ "castilla-la-mancha/donaciones-conservacion-restauracion-patrimonio-cultural-2022": {
+  "huella": "0286999113f60d48",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/donaciones-conservacion-restauracion-patrimonio-cultural-2023": {
+  "huella": "150c72a3a7781bc4",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/donaciones-conservacion-restauracion-patrimonio-cultural-2024": {
+  "huella": "150c72a3a7781bc4",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/donaciones-conservacion-restauracion-patrimonio-cultural-2025": {
+  "huella": "150c72a3a7781bc4",
+  "fecha": "2026-03-17"
+ },
+ "castilla-la-mancha/donaciones-finalidad-investigacion-desarrollo-cientifico-2022": {
+  "huella": "fbaa5a7c8bdb5e40",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/donaciones-finalidad-investigacion-desarrollo-cientifico-2023": {
+  "huella": "fbaa5a7c8bdb5e40",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/donaciones-finalidad-investigacion-desarrollo-cientifico-2024": {
+  "huella": "fbaa5a7c8bdb5e40",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/donaciones-finalidad-investigacion-desarrollo-cientifico-2025": {
+  "huella": "fbaa5a7c8bdb5e40",
+  "fecha": "2026-03-17"
+ },
+ "castilla-la-mancha/familia-monoparental-2022": {
+  "huella": "ca6c5a49e3499cd4",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/familia-monoparental-2023": {
+  "huella": "907d8aea003f467c",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/familia-monoparental-2024": {
+  "huella": "571e4775d13d321d",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/familia-monoparental-2025": {
+  "huella": "4a4f101b37b092b9",
+  "fecha": "2026-09-29"
+ },
+ "castilla-la-mancha/familia-numerosa-2022": {
+  "huella": "90675e3cc21b687b",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/familia-numerosa-2023": {
+  "huella": "87e25fa133dea358",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/familia-numerosa-2024": {
+  "huella": "ab94657d0ca71eea",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/familia-numerosa-2025": {
+  "huella": "ab94657d0ca71eea",
+  "fecha": "2026-09-29"
+ },
+ "castilla-la-mancha/gastos-adquisicion-libros-texto-ensenanza-idiomas-2022": {
+  "huella": "afab64dfef4d0a14",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/gastos-adquisicion-libros-texto-ensenanza-idiomas-2023": {
+  "huella": "c9b6f6432448d0ef",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/gastos-adquisicion-libros-texto-ensenanza-idiomas-2024": {
+  "huella": "ce74a8b2ed87f144",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/gastos-adquisicion-libros-texto-ensenanza-idiomas-2025": {
+  "huella": "ce74a8b2ed87f144",
+  "fecha": "2026-09-29"
+ },
+ "castilla-la-mancha/gastos-derivados-controles-veterinarios-vacunacion-2025": {
+  "huella": "4d53395ef6af0c4c",
+  "fecha": "2026-04-16"
+ },
+ "castilla-la-mancha/gastos-guarderia-2022": {
+  "huella": "6172075dace7b299",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/gastos-guarderia-2023": {
+  "huella": "4fb1624e1767c508",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/gastos-guarderia-2024": {
+  "huella": "7a56ca37145d5ca3",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/gastos-guarderia-2025": {
+  "huella": "876843d58ae14405",
+  "fecha": "2026-09-29"
+ },
+ "castilla-la-mancha/gastos-intereses-financiacion-ajena-2022": {
+  "huella": "f407a1390c16f51d",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/gastos-intereses-financiacion-ajena-2023": {
+  "huella": "f839bb8a416c08f8",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/gastos-intereses-financiacion-ajena-2024": {
+  "huella": "586b6b5ab44a53be",
+  "fecha": "2025-05-16"
+ },
+ "castilla-la-mancha/gastos-intereses-financiacion-ajena-2025": {
+  "huella": "54e19db34ca74e66",
+  "fecha": "2026-09-29"
+ },
+ "castilla-la-mancha/inversion-adquisicion-acciones-participaciones-2022": {
+  "huella": "6eee0b8a1851f6cb",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/inversion-adquisicion-acciones-participaciones-2023": {
+  "huella": "f750a71eba11c034",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/inversion-adquisicion-acciones-participaciones-2024": {
+  "huella": "c649edd504e579aa",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/inversion-adquisicion-acciones-participaciones-2025": {
+  "huella": "53e53d4d764b5700",
+  "fecha": "2026-03-17"
+ },
+ "castilla-la-mancha/inversion-entidades-economia-social-2022": {
+  "huella": "1cce1be6957befc2",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/inversion-entidades-economia-social-2023": {
+  "huella": "084399f0324fe1a8",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/inversion-entidades-economia-social-2024": {
+  "huella": "282e449f1490df0c",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/inversion-entidades-economia-social-2025": {
+  "huella": "84d818c8eb68324f",
+  "fecha": "2026-03-17"
+ },
+ "castilla-la-mancha/nacimiento-adopcion-hijos-2022": {
+  "huella": "ef4dd8fb5d904e44",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/nacimiento-adopcion-hijos-2023": {
+  "huella": "1c7fe85129b4c92f",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/nacimiento-adopcion-hijos-2024": {
+  "huella": "5136b3a785973b64",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/nacimiento-adopcion-hijos-2025": {
+  "huella": "5136b3a785973b64",
+  "fecha": "2026-09-29"
+ },
+ "castilla-la-mancha/residencia-habitual-zonas-rurales-2022": {
+  "huella": "68203594ca05565e",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/residencia-habitual-zonas-rurales-2023": {
+  "huella": "d937f258278937ae",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/residencia-habitual-zonas-rurales-2024": {
+  "huella": "3b7ee8f57f4f9c8e",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/residencia-habitual-zonas-rurales-2025": {
+  "huella": "b9330c22e9bd4ee6",
+  "fecha": "2026-03-17"
+ },
+ "castilla-la-mancha/traslado-vivienda-habitual-2022": {
+  "huella": "9cd0ce28067c8a84",
+  "fecha": "2023-03-16"
+ },
+ "castilla-la-mancha/traslado-vivienda-habitual-2023": {
+  "huella": "74468f0f833b5972",
+  "fecha": "2024-03-18"
+ },
+ "castilla-la-mancha/traslado-vivienda-habitual-2024": {
+  "huella": "3aeee4f9cc35308e",
+  "fecha": "2025-04-10"
+ },
+ "castilla-la-mancha/traslado-vivienda-habitual-2025": {
+  "huella": "5e5da789750d83d4",
+  "fecha": "2026-03-17"
+ },
+ "castilla-y-leon/adquisicion-rehabilitacion-vivienda-jovenes-nucleos-rurales-2022": {
+  "huella": "a4446fe1e81be246",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/adquisicion-rehabilitacion-vivienda-jovenes-nucleos-rurales-2023": {
+  "huella": "22cad7001a9a8816",
+  "fecha": "2024-03-25"
+ },
+ "castilla-y-leon/adquisicion-vivienda-nueva-construccion-residencia-habitual-2022": {
+  "huella": "01fb256667505aeb",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/adquisicion-vivienda-nueva-construccion-residencia-habitual-2023": {
+  "huella": "3dea2f21ec0e1db5",
+  "fecha": "2024-03-18"
+ },
+ "castilla-y-leon/alquiler-vivienda-habitual-jovenes-2022": {
+  "huella": "20e097cfd37c113b",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/alquiler-vivienda-habitual-jovenes-2023": {
+  "huella": "576de49249076779",
+  "fecha": "2024-03-25"
+ },
+ "castilla-y-leon/cantidades-donadas-fomento-investigacion-desarrollo-innov_-2022": {
+  "huella": "48329a78a73b1c75",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/cantidades-donadas-fomento-investigacion-desarrollo-innov_-2023": {
+  "huella": "8301f88a90e16152",
+  "fecha": "2024-03-18"
+ },
+ "castilla-y-leon/cantidades-donadas-fundaciones-cyl-recuperacion-patrimonio-2022": {
+  "huella": "c41a8f8352dd39ba",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/cantidades-donadas-fundaciones-cyl-recuperacion-patrimonio-2023": {
+  "huella": "26260312f2d9a1ca",
+  "fecha": "2024-03-18"
+ },
+ "castilla-y-leon/cantidades-invertidas-recuperacion-patrimonio-historico-natural-2022": {
+  "huella": "021787fde7b90ac1",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/cantidades-invertidas-recuperacion-patrimonio-historico-natural-2023": {
+  "huella": "ad0c1a2526f3e791",
+  "fecha": "2024-03-18"
+ },
+ "castilla-y-leon/contribuyentes-afectados-discapacidad-2022": {
+  "huella": "7ec1869221e116c2",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/contribuyentes-afectados-discapacidad-2023": {
+  "huella": "5f7dc9c34bb7d624",
+  "fecha": "2024-03-18"
+ },
+ "castilla-y-leon/cuidado-hijos-menores-2022": {
+  "huella": "cc7dcc75cfce5f22",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/cuidado-hijos-menores-2023": {
+  "huella": "aa38d84fb827116e",
+  "fecha": "2024-04-29"
+ },
+ "castilla-y-leon/cuotas-seguridad-social-empleados-hogar-2022": {
+  "huella": "c31bb0319b995cfd",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/cuotas-seguridad-social-empleados-hogar-2023": {
+  "huella": "183620ed107ba074",
+  "fecha": "2024-04-29"
+ },
+ "castilla-y-leon/familia-numerosa-2022": {
+  "huella": "2d75e543e166ab41",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/familia-numerosa-2023": {
+  "huella": "56c380cb78f739fd",
+  "fecha": "2024-03-18"
+ },
+ "castilla-y-leon/fomento-emprendimiento-2022": {
+  "huella": "a368b775028145fb",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/fomento-emprendimiento-2023": {
+  "huella": "e631caa604bb29f3",
+  "fecha": "2024-03-18"
+ },
+ "castilla-y-leon/fomento-movilidad-sostenible-2022": {
+  "huella": "c2aac99ff3c88f30",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/fomento-movilidad-sostenible-2023": {
+  "huella": "8015a6bb3654192e",
+  "fecha": "2024-03-18"
+ },
+ "castilla-y-leon/gastos-adopcion-2022": {
+  "huella": "28e009704be7ae98",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/gastos-adopcion-2023": {
+  "huella": "029e70a7c96bf549",
+  "fecha": "2024-03-18"
+ },
+ "castilla-y-leon/inversion-instalaciones-medioambientales-adaptacion-2022": {
+  "huella": "b42a3399ee08986c",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/inversion-instalaciones-medioambientales-adaptacion-2023": {
+  "huella": "9166763b052c441f",
+  "fecha": "2024-03-18"
+ },
+ "castilla-y-leon/inversion-rehabilitacion-viviendas-destinadas-alquiler-rurales-2022": {
+  "huella": "055bb5fa34c33d33",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/inversion-rehabilitacion-viviendas-destinadas-alquiler-rurales-2023": {
+  "huella": "ac5c499afb765cbc",
+  "fecha": "2024-03-25"
+ },
+ "castilla-y-leon/nacimiento-adopcion-hijos-2022": {
+  "huella": "589c5072418fa672",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/nacimiento-adopcion-hijos-2023": {
+  "huella": "52df09c86016b6d6",
+  "fecha": "2024-03-25"
+ },
+ "castilla-y-leon/partos-adopciones-multiples-2022": {
+  "huella": "e38ffddba8bf9a22",
+  "fecha": "2023-03-16"
+ },
+ "castilla-y-leon/partos-adopciones-multiples-2023": {
+  "huella": "94b1784d59e66bc8",
+  "fecha": "2024-03-18"
+ },
+ "cataluna/alquiler-vivienda-habitual-2022": {
+  "huella": "33cbaa68620f619a",
+  "fecha": "2023-03-16"
+ },
+ "cataluna/alquiler-vivienda-habitual-2023": {
+  "huella": "11ad91c29e884d55",
+  "fecha": "2024-03-18"
+ },
+ "cataluna/alquiler-vivienda-habitual-2024": {
+  "huella": "243f2970b2cc2325",
+  "fecha": "2025-04-10"
+ },
+ "cataluna/alquiler-vivienda-habitual-2025": {
+  "huella": "fd165ef44316b47c",
+  "fecha": "2026-03-17"
+ },
+ "cataluna/alquiler-vivienda-habitual-victimas-violencia-machista-2025": {
+  "huella": "9c6060712f4507b5",
+  "fecha": "2026-03-17"
+ },
+ "cataluna/contribuyentes-que-hayan-quedado-viudos-2022": {
+  "huella": "5ac3105734474d96",
+  "fecha": "2023-03-16"
+ },
+ "cataluna/contribuyentes-que-hayan-quedado-viudos-2023": {
+  "huella": "09ea58be27335dd3",
+  "fecha": "2024-03-18"
+ },
+ "cataluna/contribuyentes-que-hayan-quedado-viudos-2024": {
+  "huella": "590cea1e9c0c1cfe",
+  "fecha": "2025-04-10"
+ },
+ "cataluna/contribuyentes-que-hayan-quedado-viudos-2025": {
+  "huella": "6f6ee69d945ed56b",
+  "fecha": "2026-09-29"
+ },
+ "cataluna/donaciones-determinadas-entidades-beneficio-2022": {
+  "huella": "27e0494516556bf7",
+  "fecha": "2023-03-16"
+ },
+ "cataluna/donaciones-determinadas-entidades-beneficio-2023": {
+  "huella": "27e0494516556bf7",
+  "fecha": "2024-03-18"
+ },
+ "cataluna/donaciones-determinadas-entidades-beneficio-2024": {
+  "huella": "cdc4b22d23cb48d2",
+  "fecha": "2025-04-10"
+ },
+ "cataluna/donaciones-determinadas-entidades-beneficio-2025": {
+  "huella": "cdc4b22d23cb48d2",
+  "fecha": "2026-03-17"
+ },
+ "cataluna/donativos-entidades-que-fomentan-investigacion-2022": {
+  "huella": "6e37ede3e5b9a360",
+  "fecha": "2023-03-16"
+ },
+ "cataluna/donativos-entidades-que-fomentan-investigacion-2023": {
+  "huella": "7b82357534a7196b",
+  "fecha": "2024-03-18"
+ },
+ "cataluna/donativos-entidades-que-fomentan-investigacion-2024": {
+  "huella": "24663fc843fc0b96",
+  "fecha": "2025-04-10"
+ },
+ "cataluna/donativos-entidades-que-fomentan-investigacion-2025": {
+  "huella": "3c2fff4d9dbc5601",
+  "fecha": "2026-09-29"
+ },
+ "cataluna/donativos-entidades-que-fomentan-lengua-occitana-2022": {
+  "huella": "e5830610a598facd",
+  "fecha": "2023-03-16"
+ },
+ "cataluna/donativos-entidades-que-fomentan-lengua-occitana-2023": {
+  "huella": "da6b2e008d661d7f",
+  "fecha": "2024-03-18"
+ },
+ "cataluna/donativos-entidades-que-fomentan-lengua-occitana-2024": {
+  "huella": "20f331f43fa07432",
+  "fecha": "2025-04-10"
+ },
+ "cataluna/donativos-entidades-que-fomentan-lengua-occitana-2025": {
+  "huella": "20f331f43fa07432",
+  "fecha": "2026-03-17"
+ },
+ "cataluna/inversion-angel-inversor-2022": {
+  "huella": "3f6d3ec8d5d0ae27",
+  "fecha": "2023-03-16"
+ },
+ "cataluna/inversion-angel-inversor-2023": {
+  "huella": "ab90ac6697027857",
+  "fecha": "2024-03-18"
+ },
+ "cataluna/inversion-angel-inversor-2024": {
+  "huella": "3489f5e9946e6c88",
+  "fecha": "2025-04-10"
+ },
+ "cataluna/inversion-angel-inversor-2025": {
+  "huella": "49ddf7642bd35227",
+  "fecha": "2026-03-17"
+ },
+ "cataluna/inversion-sociedades-cooperativas-2025": {
+  "huella": "2d5c263d7eb3accb",
+  "fecha": "2026-03-17"
+ },
+ "cataluna/nacimiento-adopcion-hijo-2022": {
+  "huella": "2709d3393fbf2f40",
+  "fecha": "2023-03-16"
+ },
+ "cataluna/nacimiento-adopcion-hijo-2023": {
+  "huella": "8be5b12d68eb1497",
+  "fecha": "2024-03-18"
+ },
+ "cataluna/nacimiento-adopcion-hijo-hija-2024": {
+  "huella": "1cffd4c1235fa121",
+  "fecha": "2025-04-10"
+ },
+ "cataluna/nacimiento-adopcion-hijo-hija-acogimiento-familiar-2025": {
+  "huella": "716a9e8d1ac79752",
+  "fecha": "2026-03-17"
+ },
+ "cataluna/pago-intereses-prestamos-2022": {
+  "huella": "be7fd2448568b1a7",
+  "fecha": "2023-03-16"
+ },
+ "cataluna/pago-intereses-prestamos-2023": {
+  "huella": "d6359540ea491148",
+  "fecha": "2024-03-18"
+ },
+ "cataluna/pago-intereses-prestamos-2024": {
+  "huella": "43cea0b42b06744e",
+  "fecha": "2025-04-10"
+ },
+ "cataluna/pago-intereses-prestamos-2025": {
+  "huella": "43cea0b42b06744e",
+  "fecha": "2026-03-17"
+ },
+ "cataluna/presentar-declaracion-irpf-razon-tener-pagador-2024": {
+  "huella": "335f2a58a9e16b93",
+  "fecha": "2025-04-10"
+ },
+ "cataluna/presentar-declaracion-irpf-razon-tener-pagador-2025": {
+  "huella": "900893275f76abfc",
+  "fecha": "2026-10-07"
+ },
+ "cataluna/presentar-declaracion-irpf-tener-pagador-2022": {
+  "huella": "f8690ae3e15198e9",
+  "fecha": "2023-03-16"
+ },
+ "cataluna/presentar-declaracion-irpf-tener-pagador-2023": {
+  "huella": "1d4d679af9937312",
+  "fecha": "2024-03-18"
+ },
+ "cataluna/rehabilitacion-vivienda-habitual-2022": {
+  "huella": "8b294f98167fb958",
+  "fecha": "2023-03-16"
+ },
+ "cataluna/rehabilitacion-vivienda-habitual-2023": {
+  "huella": "8b294f98167fb958",
+  "fecha": "2024-03-18"
+ },
+ "cataluna/rehabilitacion-vivienda-habitual-2024": {
+  "huella": "ea480f0cae23e956",
+  "fecha": "2025-04-10"
+ },
+ "cataluna/rehabilitacion-vivienda-habitual-2025": {
+  "huella": "ea480f0cae23e956",
+  "fecha": "2026-09-29"
+ },
+ "cataluna/tramo-autonomico-deduccion-inversion-vivienda-habitual-2022": {
+  "huella": "14408fbda923a839",
+  "fecha": "2023-03-16"
+ },
+ "cataluna/tramo-autonomico-deduccion-inversion-vivienda-habitual-2023": {
+  "huella": "14408fbda923a839",
+  "fecha": "2024-03-18"
+ },
+ "cataluna/tramo-autonomico-deduccion-inversion-vivienda-habitual-2024": {
+  "huella": "b6228ffd501586ff",
+  "fecha": "2025-04-10"
+ },
+ "cataluna/tramo-autonomico-deduccion-inversion-vivienda-habitual-2025": {
+  "huella": "b6228ffd501586ff",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/adquisicion-vehiculos-nuevos-pertenecientes-categorias-2020-2022": {
+  "huella": "4549a48b4bdc94db",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/adquisicion-vehiculos-nuevos-pertenecientes-categorias-2020-2023": {
+  "huella": "3f6f3c6d2d02cef2",
+  "fecha": "2024-05-06"
+ },
+ "comunitat-valenciana/adquisicion-vehiculos-nuevos-pertenecientes-categorias-2020-2024": {
+  "huella": "af1129626b95e72c",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/adquisicion-vehiculos-nuevos-pertenecientes-categorias-2020-2025": {
+  "huella": "311af25574221ec8",
+  "fecha": "2026-08-18"
+ },
+ "comunitat-valenciana/adquisicion-vivienda-habitual-personas-discapacidad-2022": {
+  "huella": "ea7f082b0209fc75",
+  "fecha": "2023-03-29"
+ },
+ "comunitat-valenciana/adquisicion-vivienda-habitual-personas-discapacidad-2023": {
+  "huella": "5a8def0789e4e041",
+  "fecha": "2024-05-06"
+ },
+ "comunitat-valenciana/adquisicion-vivienda-habitual-personas-discapacidad-2024": {
+  "huella": "c34241565749b918",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/adquisicion-vivienda-habitual-personas-discapacidad-2025": {
+  "huella": "eb1e3804e42c5812",
+  "fecha": "2026-09-29"
+ },
+ "comunitat-valenciana/aportaciones-fondos-propios-entidades-que-economicas-2024": {
+  "huella": "266a0b5d056109e2",
+  "fecha": "2025-07-09"
+ },
+ "comunitat-valenciana/aportaciones-fondos-propios-entidades-que-economicas-2025": {
+  "huella": "85a39a4e959936f2",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/arrendamiento-pago-cesion-uso-vivienda-habitual-2023": {
+  "huella": "598cbece430c76ed",
+  "fecha": "2024-05-06"
+ },
+ "comunitat-valenciana/arrendamiento-pago-cesion-uso-vivienda-habitual-2024": {
+  "huella": "e25fb306403cdc43",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/arrendamiento-pago-cesion-uso-vivienda-habitual-2025": {
+  "huella": "908d2fe3ddbd59f1",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/arrendamiento-vivienda-distinto-municipio-2022": {
+  "huella": "dfe27be82c8db7ce",
+  "fecha": "2023-06-09"
+ },
+ "comunitat-valenciana/arrendamiento-vivienda-distinto-municipio-2023": {
+  "huella": "2e48a46a4f3faf13",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/arrendamiento-vivienda-distinto-municipio-2024": {
+  "huella": "efae64f2aafc44c1",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/arrendamiento-vivienda-distinto-municipio-2025": {
+  "huella": "efae64f2aafc44c1",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/arrendamiento-vivienda-habitual-2022": {
+  "huella": "f08c35f2d948ae19",
+  "fecha": "2023-05-17"
+ },
+ "comunitat-valenciana/ascendientes-mayores-75-anos-mayores-discapacidad-2022": {
+  "huella": "c03a269733fc5ec3",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/ascendientes-mayores-75-anos-mayores-discapacidad-2023": {
+  "huella": "9280d7242548b7de",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/ascendientes-mayores-75-anos-mayores-discapacidad-2024": {
+  "huella": "1b8fcf714049516d",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/ascendientes-mayores-75-anos-mayores-discapacidad-2025": {
+  "huella": "6e4f4a1ee7ac88c3",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/ayudas-publicas-erte-reduccion-jornada-covid-2022": {
+  "huella": "97171ec8a582eb03",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/ayudas-publicas-erte-reduccion-jornada-covid-2023": {
+  "huella": "97171ec8a582eb03",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/ayudas-publicas-erte-reduccion-jornada-covid-2024": {
+  "huella": "97171ec8a582eb03",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/ayudas-publicas-erte-reduccion-jornada-covid-2025": {
+  "huella": "97171ec8a582eb03",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/cantidades-destinadas-abonos-culturales-2022": {
+  "huella": "b3c689caaa026cc8",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/cantidades-destinadas-abonos-culturales-2023": {
+  "huella": "8f4ce6aed6aecec8",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/cantidades-destinadas-abonos-culturales-2024": {
+  "huella": "8f4ce6aed6aecec8",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/cantidades-destinadas-abonos-culturales-2025": {
+  "huella": "8f4ce6aed6aecec8",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/cantidades-destinadas-adquisicion-material-escolar-2022": {
+  "huella": "2717de18ff380058",
+  "fecha": "2023-05-17"
+ },
+ "comunitat-valenciana/cantidades-destinadas-adquisicion-material-escolar-2023": {
+  "huella": "a35ad10dcdd2c1e4",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/cantidades-destinadas-adquisicion-material-escolar-2024": {
+  "huella": "a35ad10dcdd2c1e4",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/cantidades-destinadas-adquisicion-material-escolar-2025": {
+  "huella": "ff7103b3e79aeb56",
+  "fecha": "2026-09-29"
+ },
+ "comunitat-valenciana/cantidades-destinadas-adquisicion-rehabilitacion-vivienda-2022": {
+  "huella": "52bea5343d5559a0",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/cantidades-destinadas-adquisicion-rehabilitacion-vivienda-2023": {
+  "huella": "51e0cf10240564c1",
+  "fecha": "2024-05-06"
+ },
+ "comunitat-valenciana/cantidades-destinadas-adquisicion-rehabilitacion-vivienda-2024": {
+  "huella": "2c7ed16317c43c56",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/cantidades-destinadas-adquisicion-rehabilitacion-vivienda-2025": {
+  "huella": "df284464ee138072",
+  "fecha": "2026-09-29"
+ },
+ "comunitat-valenciana/cantidades-destinadas-custodia-no-ocasional-guarderias-2022": {
+  "huella": "17df9e4b51d0a290",
+  "fecha": "2023-05-17"
+ },
+ "comunitat-valenciana/cantidades-destinadas-custodia-no-ocasional-guarderias-2023": {
+  "huella": "58052839e008e6c0",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/cantidades-destinadas-custodia-no-ocasional-guarderias-2024": {
+  "huella": "edb7105390b35245",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/cantidades-destinadas-custodia-no-ocasional-guarderias-2025": {
+  "huella": "043f9267c8a56efb",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/cantidades-destinadas-titulares-conservacion___-2022": {
+  "huella": "366df6ed1251e165",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/cantidades-destinadas-titulares-conservacion___-2023": {
+  "huella": "366df6ed1251e165",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/cantidades-destinadas-titulares-conservacion___-2024": {
+  "huella": "366df6ed1251e165",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/cantidades-destinadas-titulares-conservacion___-2025": {
+  "huella": "f1fc8415fcb6d35b",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/cantidades-invertidas-instalaciones-autoconsumo-generacion-termica-2023": {
+  "huella": "8c58608f75d88362",
+  "fecha": "2024-05-06"
+ },
+ "comunitat-valenciana/cantidades-invertidas-instalaciones-autoconsumo-generacion-termica-2024": {
+  "huella": "8134bb12a5ef0cad",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/cantidades-invertidas-instalaciones-autoconsumo-generacion-termica-2025": {
+  "huella": "5ab61e22dec41a72",
+  "fecha": "2026-09-29"
+ },
+ "comunitat-valenciana/cantidades-satisfechas-determinados-gastos-salud-2023": {
+  "huella": "8f3c069eea1c6f00",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/cantidades-satisfechas-determinados-gastos-salud-2024": {
+  "huella": "daf4347f73b7ad5b",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/cantidades-satisfechas-determinados-gastos-salud-2025": {
+  "huella": "53a81a615e887833",
+  "fecha": "2026-09-29"
+ },
+ "comunitat-valenciana/cantidades-satisfechas-gastos-asociados-practica-saludables-2023": {
+  "huella": "4b6ba162f246e08f",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/cantidades-satisfechas-gastos-asociados-practica-saludables-2024": {
+  "huella": "356c7b10fccf20ab",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/cantidades-satisfechas-gastos-asociados-practica-saludables-2025": {
+  "huella": "e20b4c5f8fd6ae0c",
+  "fecha": "2026-04-08"
+ },
+ "comunitat-valenciana/cantidades-satisfechas-gastos-vinculados-fomento-musicales-2025": {
+  "huella": "9056c2c80272c8b1",
+  "fecha": "2026-04-16"
+ },
+ "comunitat-valenciana/cantidades-satisfechas-tratamientos-fertilidad-2022": {
+  "huella": "0b60e71bbcb2ae71",
+  "fecha": "2023-05-17"
+ },
+ "comunitat-valenciana/cantidades-satisfechas-tratamientos-fertilidad-2023": {
+  "huella": "fcc19fc8187b945a",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/cantidades-satisfechas-tratamientos-fertilidad-2024": {
+  "huella": "fcc19fc8187b945a",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/cantidades-satisfechas-tratamientos-fertilidad-2025": {
+  "huella": "d54ddd7709e43df8",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/conciliacion-trabajo-vida-familiar-2022": {
+  "huella": "be87f79baf4085d2",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/conciliacion-trabajo-vida-familiar-2023": {
+  "huella": "46346ebb3721e33b",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/conciliacion-trabajo-vida-familiar-2024": {
+  "huella": "17aa0ce224245eda",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/conciliacion-trabajo-vida-familiar-2025": {
+  "huella": "0e79b2112bbae97d",
+  "fecha": "2026-09-29"
+ },
+ "comunitat-valenciana/contratar-manera-indefinida-personas-afiliadas-2022": {
+  "huella": "b26546c069b8744b",
+  "fecha": "2023-05-17"
+ },
+ "comunitat-valenciana/contratar-manera-indefinida-personas-afiliadas-2023": {
+  "huella": "3d0c11648697991a",
+  "fecha": "2024-05-06"
+ },
+ "comunitat-valenciana/contratar-manera-indefinida-personas-afiliadas-2024": {
+  "huella": "a49f6254a5d79989",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/contratar-manera-indefinida-personas-afiliadas-2025": {
+  "huella": "64480edc53de9520",
+  "fecha": "2026-09-29"
+ },
+ "comunitat-valenciana/contribuyentes-discapacidad-grado-igual-superior-2022": {
+  "huella": "c5c7c9873be6724d",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/contribuyentes-discapacidad-grado-igual-superior-2023": {
+  "huella": "6f52e48e5bf93328",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/contribuyentes-discapacidad-grado-igual-superior-2024": {
+  "huella": "6f52e48e5bf93328",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/contribuyentes-discapacidad-grado-igual-superior-2025": {
+  "huella": "dee710c667fc1c9d",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/contribuyentes-dos-descendientes-2022": {
+  "huella": "7f67eea47b875d75",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/contribuyentes-dos-descendientes-2023": {
+  "huella": "f132aa23190b9cf2",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/contribuyentes-dos-descendientes-2024": {
+  "huella": "f132aa23190b9cf2",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/contribuyentes-dos-descendientes-2025": {
+  "huella": "f132aa23190b9cf2",
+  "fecha": "2026-09-29"
+ },
+ "comunitat-valenciana/destinar-cantidades-paliar-danos-materiales-habitual-2024": {
+  "huella": "8d02401434136dbd",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/destinar-cantidades-paliar-danos-materiales-habitual-2025": {
+  "huella": "cb7e8a790517b3fd",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/donaciones-bienes-integrantes-patrimonio-cultural-valenciano-2022": {
+  "huella": "1b74af22bdc5c9e2",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/donaciones-bienes-integrantes-patrimonio-cultural-valenciano-2023": {
+  "huella": "1b74af22bdc5c9e2",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/donaciones-bienes-integrantes-patrimonio-cultural-valenciano-2024": {
+  "huella": "1b74af22bdc5c9e2",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/donaciones-bienes-integrantes-patrimonio-cultural-valenciano-2025": {
+  "huella": "8364ab6c9bc58d3a",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/donaciones-cesiones-uso-comodatos-otros-fines-2022": {
+  "huella": "0ca43eaa8971ffdc",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/donaciones-cesiones-uso-comodatos-otros-fines-2023": {
+  "huella": "a1f29119af731ea2",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/donaciones-cesiones-uso-comodatos-otros-fines-2024": {
+  "huella": "a1f29119af731ea2",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/donaciones-cesiones-uso-comodatos-otros-fines-2025": {
+  "huella": "50b7a85a65eb5a3a",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/donaciones-contribuir-financiacion-gastos-covid-19-2022": {
+  "huella": "42ad1174b3bb1e5e",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/donaciones-contribuir-financiacion-gastos-covid-19-2023": {
+  "huella": "42ad1174b3bb1e5e",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/donaciones-contribuir-financiacion-gastos-covid-19-2024": {
+  "huella": "42ad1174b3bb1e5e",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/donaciones-contribuir-financiacion-gastos-covid-19-2025": {
+  "huella": "42ad1174b3bb1e5e",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/donaciones-destinadas-fomento-lengua-valenciana-2022": {
+  "huella": "0cc1bb5cabf2becf",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/donaciones-destinadas-fomento-lengua-valenciana-2023": {
+  "huella": "0cc1bb5cabf2becf",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/donaciones-destinadas-fomento-lengua-valenciana-2024": {
+  "huella": "0cc1bb5cabf2becf",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/donaciones-destinadas-fomento-lengua-valenciana-2025": {
+  "huella": "42a7ba2d5c39b1c7",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/donaciones-finalidad-ecologica-2022": {
+  "huella": "5657232d2a1a3529",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/donaciones-finalidad-ecologica-2023": {
+  "huella": "915904b0860348d9",
+  "fecha": "2024-05-06"
+ },
+ "comunitat-valenciana/donaciones-finalidad-ecologica-2024": {
+  "huella": "915904b0860348d9",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/donaciones-finalidad-ecologica-2025": {
+  "huella": "03bd901bcd88d0e1",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/donaciones-programas-id-cientifico-tecnologico-19-2022": {
+  "huella": "d72d58d195135fcc",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/donaciones-programas-id-cientifico-tecnologico-19-2023": {
+  "huella": "d72d58d195135fcc",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/donaciones-programas-id-cientifico-tecnologico-19-2024": {
+  "huella": "d72d58d195135fcc",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/donaciones-programas-id-cientifico-tecnologico-19-2025": {
+  "huella": "d72d58d195135fcc",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/donativos-conservacion-reparacion-restauracion-bienes-2022": {
+  "huella": "50d41277cd232046",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/donativos-conservacion-reparacion-restauracion-bienes-2023": {
+  "huella": "50d41277cd232046",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/donativos-conservacion-reparacion-restauracion-bienes-2024": {
+  "huella": "0c924ce38d38666d",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/donativos-conservacion-reparacion-restauracion-bienes-2025": {
+  "huella": "3c4515ce633d4616",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/familia-numerosa-monoparental-2022": {
+  "huella": "dc5ef114745e4d86",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/familia-numerosa-monoparental-2023": {
+  "huella": "9e6b9899484ba5b4",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/familia-numerosa-monoparental-2024": {
+  "huella": "8ec518aafd0e738a",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/familia-numerosa-monoparental-2025": {
+  "huella": "85df854eaa06fef6",
+  "fecha": "2026-09-29"
+ },
+ "comunitat-valenciana/incremento-costes-financiacion-ajena-2022": {
+  "huella": "8a19a6aa09da829d",
+  "fecha": "2023-05-17"
+ },
+ "comunitat-valenciana/incremento-costes-financiacion-ajena-2023": {
+  "huella": "f439d5151df069ad",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/incremento-costes-financiacion-ajena-2024": {
+  "huella": "c1b827f13bdc0eb7",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/incremento-costes-financiacion-ajena-2025": {
+  "huella": "49a8d165963556f7",
+  "fecha": "2026-09-29"
+ },
+ "comunitat-valenciana/inversion-adquisicion-acciones-participaciones-entidades-2022": {
+  "huella": "648ecd317614193c",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/inversion-adquisicion-acciones-participaciones-entidades-2023": {
+  "huella": "b1ae5c170810dd0b",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/inversion-adquisicion-acciones-participaciones-entidades-2024": {
+  "huella": "09a3cc51f69d1b76",
+  "fecha": "2025-07-09"
+ },
+ "comunitat-valenciana/inversion-adquisicion-acciones-participaciones-entidades-2025": {
+  "huella": "6c35cc013594cb87",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/inversiones-instalaciones-autoconsumo-energia-electrica-2022": {
+  "huella": "1b953647f2da7bdf",
+  "fecha": "2023-06-19"
+ },
+ "comunitat-valenciana/nacimiento-adopcion-acogimiento-delegacion-guarda-discapacidad-2025": {
+  "huella": "6700a15fcba57a20",
+  "fecha": "2026-09-29"
+ },
+ "comunitat-valenciana/nacimiento-adopcion-acogimiento-familiar-2022": {
+  "huella": "5665a153b89dfd5f",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/nacimiento-adopcion-acogimiento-familiar-2023": {
+  "huella": "6b8bc7cb613c4756",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/nacimiento-adopcion-acogimiento-familiar-2024": {
+  "huella": "7e9931ad4567c4d7",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/nacimiento-adopcion-delegacion-guarda-acogimiento-familiar-2025": {
+  "huella": "92510635ff5605d0",
+  "fecha": "2026-09-29"
+ },
+ "comunitat-valenciana/nacimiento-adopcion-hijos-discapacidad-2022": {
+  "huella": "e51e707a26a770e9",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/nacimiento-adopcion-hijos-discapacidad-2023": {
+  "huella": "a2584d3c0ebe38f1",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/nacimiento-adopcion-hijos-discapacidad-2024": {
+  "huella": "436898b2ec12d3fc",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/nacimiento-adopcion-multiples-2022": {
+  "huella": "7387b37918ec3ebe",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/nacimiento-adopcion-multiples-2023": {
+  "huella": "8cc90b02c663bcaf",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/nacimiento-adopcion-multiples-2024": {
+  "huella": "8699624f87709078",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/nacimiento-adopcion-multiples-2025": {
+  "huella": "bc929a53c6dd1807",
+  "fecha": "2026-09-29"
+ },
+ "comunitat-valenciana/obras-conservacion-mejora-calidad-2014-2015-2022": {
+  "huella": "1d1e0dca3560cc86",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/obras-conservacion-mejora-calidad-2014-2015-2023": {
+  "huella": "f371e1dd8584da84",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/obras-conservacion-mejora-calidad-2014-2015-2024": {
+  "huella": "06c071e034905aea",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/obras-conservacion-mejora-calidad-2014-2015-2025": {
+  "huella": "06c071e034905aea",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___-2022": {
+  "huella": "098a0af13b6381b9",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___-2023": {
+  "huella": "b20c3f6f38e121d8",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___-2024": {
+  "huella": "dfed1138e6cd21fa",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___-2025": {
+  "huella": "dfed1138e6cd21fa",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/obtencion-rentas-derivadas-arrendamientos-vivienda-2022": {
+  "huella": "c4658c1298da3ef4",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/obtencion-rentas-derivadas-arrendamientos-vivienda-2023": {
+  "huella": "3c2ef2cf9c68a14f",
+  "fecha": "2024-03-18"
+ },
+ "comunitat-valenciana/obtencion-rentas-derivadas-arrendamientos-vivienda-2024": {
+  "huella": "3c2ef2cf9c68a14f",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/obtencion-rentas-derivadas-arrendamientos-vivienda-2025": {
+  "huella": "3c2ef2cf9c68a14f",
+  "fecha": "2026-03-17"
+ },
+ "comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos-2022": {
+  "huella": "8201f676046b6518",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos-2023": {
+  "huella": "fbbf36110ba4577a",
+  "fecha": "2024-05-06"
+ },
+ "comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos-2024": {
+  "huella": "9e8fb02de72e7362",
+  "fecha": "2025-04-10"
+ },
+ "comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos-2025": {
+  "huella": "bafb40fb73d1983b",
+  "fecha": "2026-09-29"
+ },
+ "comunitat-valenciana/residir-habitualmente-municipio-riesgo-despoblamiento-2022": {
+  "huella": "a3066c8a39f74ebd",
+  "fecha": "2023-03-16"
+ },
+ "comunitat-valenciana/residir-habitualmente-municipio-riesgo-despoblamiento-2023": {
+  "huella": "b655d8acdfa784b3",
+  "fecha": "2024-05-06"
+ },
+ "comunitat-valenciana/residir-habitualmente-municipio-riesgo-despoblamiento-2024": {
+  "huella": "f22da3d298c6455f",
+  "fecha": "2025-06-17"
+ },
+ "comunitat-valenciana/residir-habitualmente-municipio-riesgo-despoblamiento-2025": {
+  "huella": "d96a29ba86a723e6",
+  "fecha": "2026-09-29"
+ },
+ "extremadura/acogimiento-menores-2022": {
+  "huella": "c4ce31f3f5912410",
+  "fecha": "2023-03-16"
+ },
+ "extremadura/acogimiento-menores-2023": {
+  "huella": "7619201a3fba878f",
+  "fecha": "2024-03-18"
+ },
+ "extremadura/acogimiento-menores-2024": {
+  "huella": "7619201a3fba878f",
+  "fecha": "2025-04-10"
+ },
+ "extremadura/acogimiento-menores-2025": {
+  "huella": "7619201a3fba878f",
+  "fecha": "2026-03-17"
+ },
+ "extremadura/adquisicion-rehabilitacion-vivienda-habitual-jovenes-2022": {
+  "huella": "0bf5ef6c482d99b9",
+  "fecha": "2023-03-29"
+ },
+ "extremadura/adquisicion-rehabilitacion-vivienda-habitual-jovenes-2023": {
+  "huella": "90fcaaf638afaa64",
+  "fecha": "2024-03-25"
+ },
+ "extremadura/adquisicion-rehabilitacion-vivienda-habitual-jovenes-2024": {
+  "huella": "134aaecd6cd1bb1f",
+  "fecha": "2025-04-10"
+ },
+ "extremadura/adquisicion-rehabilitacion-vivienda-habitual-jovenes-2025": {
+  "huella": "82c8b773c1e8918d",
+  "fecha": "2026-09-29"
+ },
+ "extremadura/adquisicion-rehabilitacion-vivienda-zonas-rurales-2022": {
+  "huella": "6c9f46d91108011c",
+  "fecha": "2023-03-16"
+ },
+ "extremadura/adquisicion-rehabilitacion-vivienda-zonas-rurales-2023": {
+  "huella": "e179cc78ba341212",
+  "fecha": "2024-03-25"
+ },
+ "extremadura/adquisicion-rehabilitacion-vivienda-zonas-rurales-2024": {
+  "huella": "74bad3db50820bed",
+  "fecha": "2025-04-10"
+ },
+ "extremadura/adquisicion-rehabilitacion-vivienda-zonas-rurales-2025": {
+  "huella": "cc8f481b8a34853e",
+  "fecha": "2026-09-29"
+ },
+ "extremadura/arrendadores-viviendas-vacias-2024": {
+  "huella": "7c1c60ce63b6add2",
+  "fecha": "2025-04-10"
+ },
+ "extremadura/arrendadores-viviendas-vacias-2025": {
+  "huella": "29eb8b5e845023ab",
+  "fecha": "2026-09-29"
+ },
+ "extremadura/arrendamiento-vivienda-habitual-2022": {
+  "huella": "d07d4d7f9fae834b",
+  "fecha": "2023-03-16"
+ },
+ "extremadura/arrendamiento-vivienda-habitual-2023": {
+  "huella": "e3947e9109d7a219",
+  "fecha": "2024-03-25"
+ },
+ "extremadura/arrendamiento-vivienda-habitual-2024": {
+  "huella": "73a76f7d00479f6e",
+  "fecha": "2025-04-10"
+ },
+ "extremadura/arrendamiento-vivienda-habitual-2025": {
+  "huella": "1bc8f78b4421a5d1",
+  "fecha": "2026-09-29"
+ },
+ "extremadura/compra-material-escolar-2022": {
+  "huella": "87743cfbdbf7ed6e",
+  "fecha": "2023-03-16"
+ },
+ "extremadura/compra-material-escolar-2023": {
+  "huella": "4295ca9af67ceacb",
+  "fecha": "2024-03-25"
+ },
+ "extremadura/compra-material-escolar-2024": {
+  "huella": "b687171cb0fcfaab",
+  "fecha": "2025-04-10"
+ },
+ "extremadura/compra-material-escolar-2025": {
+  "huella": "4d784e744ab2a619",
+  "fecha": "2026-09-29"
+ },
+ "extremadura/contribuyentes-que-trasladen-residencia-habitual-extremadura-2025": {
+  "huella": "72f96d81294eec9e",
+  "fecha": "2026-09-29"
+ },
+ "extremadura/contribuyentes-viudos-2022": {
+  "huella": "050a440c70b08a22",
+  "fecha": "2023-03-16"
+ },
+ "extremadura/contribuyentes-viudos-2023": {
+  "huella": "775cfd0f5e1ceb24",
+  "fecha": "2024-03-25"
+ },
+ "extremadura/contribuyentes-viudos-2024": {
+  "huella": "153a97a0b32828a5",
+  "fecha": "2025-04-10"
+ },
+ "extremadura/contribuyentes-viudos-2025": {
+  "huella": "ff4400a4d189c845",
+  "fecha": "2026-09-29"
+ },
+ "extremadura/cuidado-familiares-discapacidad-2022": {
+  "huella": "2978eb57408ecf9c",
+  "fecha": "2023-03-16"
+ },
+ "extremadura/cuidado-familiares-discapacidad-2023": {
+  "huella": "ca652269afa45c83",
+  "fecha": "2024-03-25"
+ },
+ "extremadura/cuidado-familiares-discapacidad-2024": {
+  "huella": "08319a1793299a2a",
+  "fecha": "2025-04-10"
+ },
+ "extremadura/cuidado-familiares-discapacidad-2025": {
+  "huella": "fc05a692d2fb6c87",
+  "fecha": "2026-09-29"
+ },
+ "extremadura/cuidado-hijos-menores-hasta-14-inclusive-2022": {
+  "huella": "a8e4654b59c2ffe2",
+  "fecha": "2023-03-16"
+ },
+ "extremadura/cuidado-hijos-menores-hasta-14-inclusive-2023": {
+  "huella": "87c46ca9e93dfb22",
+  "fecha": "2024-03-25"
+ },
+ "extremadura/cuidado-hijos-menores-hasta-14-inclusive-2024": {
+  "huella": "ca75a713e9dfa230",
+  "fecha": "2025-04-10"
+ },
+ "extremadura/cuidado-hijos-menores-hasta-14-inclusive-2025": {
+  "huella": "eb0ece50c159ee8e",
+  "fecha": "2026-09-29"
+ },
+ "extremadura/destinada-enfermos-esclerosis-lateral-amiotrofica-familiares-2025": {
+  "huella": "88fccf35c2e18343",
+  "fecha": "2026-09-29"
+ },
+ "extremadura/donaciones-dinero-entidades-culturales-artisticas-deportistas-2025": {
+  "huella": "6248a4bba4100c4e",
+  "fecha": "2026-03-17"
+ },
+ "extremadura/intereses-financiacion-ajena-2022": {
+  "huella": "259b44dc4286aad7",
+  "fecha": "2023-03-16"
+ },
+ "extremadura/intereses-financiacion-ajena-2023": {
+  "huella": "a15225c8d287667a",
+  "fecha": "2024-03-18"
+ },
+ "extremadura/intereses-financiacion-ajena-2024": {
+  "huella": "2c4b5cb9b9a5fd9d",
+  "fecha": "2025-04-10"
+ },
+ "extremadura/intereses-financiacion-ajena-2025": {
+  "huella": "128c0b97ebd9c219",
+  "fecha": "2026-09-29"
+ },
+ "extremadura/inversion-adquisicion-acciones-participaciones-sociales-2022": {
+  "huella": "a35d728662833204",
+  "fecha": "2023-04-25"
+ },
+ "extremadura/inversion-adquisicion-acciones-participaciones-sociales-2023": {
+  "huella": "1e9f60780306e052",
+  "fecha": "2024-03-18"
+ },
+ "extremadura/inversion-adquisicion-acciones-participaciones-sociales-2024": {
+  "huella": "2277adc6ee7094c3",
+  "fecha": "2025-04-10"
+ },
+ "extremadura/inversion-adquisicion-acciones-participaciones-sociales-2025": {
+  "huella": "b90e45c1f8edf749",
+  "fecha": "2026-03-17"
+ },
+ "extremadura/inversiones-rehabilitacion-viviendas-zonas-rurales-alquiler-2024": {
+  "huella": "037462a6cbb52aa8",
+  "fecha": "2025-04-10"
+ },
+ "extremadura/inversiones-rehabilitacion-viviendas-zonas-rurales-alquiler-2025": {
+  "huella": "f08c2960464cb26a",
+  "fecha": "2026-09-29"
+ },
+ "extremadura/obtencion-ayudas-subvenciones-personas-enfermedad-amiotrofica-2025": {
+  "huella": "34e3610bf261efba",
+  "fecha": "2026-03-17"
+ },
+ "extremadura/partos-multiples-2022": {
+  "huella": "571dc176f36670c3",
+  "fecha": "2023-03-16"
+ },
+ "extremadura/partos-multiples-2023": {
+  "huella": "4fb64f8b833595b0",
+  "fecha": "2024-03-25"
+ },
+ "extremadura/partos-multiples-2024": {
+  "huella": "87370fa10bc2d6e6",
+  "fecha": "2025-04-10"
+ },
+ "extremadura/partos-multiples-2025": {
+  "huella": "484b38a42a58efb8",
+  "fecha": "2026-09-29"
+ },
+ "extremadura/residir-habitualmente-municipios-menos-3000-habitantes-2022": {
+  "huella": "b266ef9a6adc3bb8",
+  "fecha": "2023-03-16"
+ },
+ "extremadura/residir-habitualmente-municipios-menos-3000-habitantes-2023": {
+  "huella": "b266ef9a6adc3bb8",
+  "fecha": "2024-03-25"
+ },
+ "extremadura/residir-habitualmente-municipios-menos-3000-habitantes-2024": {
+  "huella": "b266ef9a6adc3bb8",
+  "fecha": "2025-04-10"
+ },
+ "extremadura/residir-habitualmente-municipios-menos-3000-habitantes-2025": {
+  "huella": "db57c7f5ae230c70",
+  "fecha": "2026-03-17"
+ },
+ "extremadura/trabajo-dependiente-2022": {
+  "huella": "5ef6b8aca78f1981",
+  "fecha": "2023-03-16"
+ },
+ "extremadura/trabajo-dependiente-2023": {
+  "huella": "5ef6b8aca78f1981",
+  "fecha": "2024-03-18"
+ },
+ "extremadura/trabajo-dependiente-2024": {
+  "huella": "5ef6b8aca78f1981",
+  "fecha": "2025-04-10"
+ },
+ "extremadura/trabajo-dependiente-2025": {
+  "huella": "5a50e811f51c006f",
+  "fecha": "2026-03-17"
+ },
+ "galicia/acogimiento-menores-2022": {
+  "huella": "e7dc09a10a0430a9",
+  "fecha": "2023-03-16"
+ },
+ "galicia/acogimiento-menores-2023": {
+  "huella": "caab0a5c088219ca",
+  "fecha": "2024-03-18"
+ },
+ "galicia/acogimiento-menores-2024": {
+  "huella": "866387e36da684f1",
+  "fecha": "2025-04-10"
+ },
+ "galicia/acogimiento-menores-2025": {
+  "huella": "866387e36da684f1",
+  "fecha": "2026-03-17"
+ },
+ "galicia/adquisicion-libros-texto-material-escolar-2025": {
+  "huella": "7a9cc54ce0d7363f",
+  "fecha": "2026-04-23"
+ },
+ "galicia/adquisicion-rehabilitacion-viviendas-proyectos-aldeas-modelo-2022": {
+  "huella": "6d1fc19157d0af76",
+  "fecha": "2023-03-16"
+ },
+ "galicia/adquisicion-rehabilitacion-viviendas-proyectos-aldeas-modelo-2023": {
+  "huella": "08425ecfc36f88ba",
+  "fecha": "2024-03-18"
+ },
+ "galicia/adquisicion-rehabilitacion-viviendas-proyectos-aldeas-modelo-2024": {
+  "huella": "b74a1f90432ed5be",
+  "fecha": "2025-04-10"
+ },
+ "galicia/adquisicion-rehabilitacion-viviendas-proyectos-aldeas-modelo-2025": {
+  "huella": "7ad0fc3a473c87ff",
+  "fecha": "2026-03-17"
+ },
+ "galicia/alquiler-vivienda-habitual-2022": {
+  "huella": "dfb7db034d30c57e",
+  "fecha": "2023-03-16"
+ },
+ "galicia/alquiler-vivienda-habitual-2023": {
+  "huella": "792960bfc5d3d5a7",
+  "fecha": "2024-03-18"
+ },
+ "galicia/alquiler-vivienda-habitual-2024": {
+  "huella": "8478b7d3c6fccd5f",
+  "fecha": "2025-04-10"
+ },
+ "galicia/alquiler-vivienda-habitual-2025": {
+  "huella": "5d792a310cb4d248",
+  "fecha": "2026-03-17"
+ },
+ "galicia/arrendamiento-viviendas-vacias-2025": {
+  "huella": "2c347cdab75508d7",
+  "fecha": "2026-04-23"
+ },
+ "galicia/ayudas-recibidas-personas-afectadas-talidomida-1985-2025": {
+  "huella": "cafa9c8d4317d2cc",
+  "fecha": "2026-03-17"
+ },
+ "galicia/ayudas-subvenciones-recibidas-deportistas-alto-nivel-2022": {
+  "huella": "bb0fc7d9959f1e04",
+  "fecha": "2023-03-16"
+ },
+ "galicia/ayudas-subvenciones-recibidas-deportistas-alto-nivel-2023": {
+  "huella": "5281d59db0cd59fb",
+  "fecha": "2024-03-18"
+ },
+ "galicia/ayudas-subvenciones-recibidas-deportistas-alto-nivel-2024": {
+  "huella": "5281d59db0cd59fb",
+  "fecha": "2025-04-10"
+ },
+ "galicia/ayudas-subvenciones-recibidas-deportistas-alto-nivel-2025": {
+  "huella": "5281d59db0cd59fb",
+  "fecha": "2026-03-17"
+ },
+ "galicia/ayudas-subvenciones-recibidas-personas-diagnostico-ela-2025": {
+  "huella": "3a1b6ed6bcc0cb7b",
+  "fecha": "2026-03-17"
+ },
+ "galicia/contribuyentes-discapacidad-edad-igual-superior-anos-2022": {
+  "huella": "0b643b106824a152",
+  "fecha": "2023-03-16"
+ },
+ "galicia/contribuyentes-discapacidad-edad-igual-superior-anos-2023": {
+  "huella": "18c8d9825eae0031",
+  "fecha": "2024-03-18"
+ },
+ "galicia/contribuyentes-discapacidad-edad-igual-superior-anos-2024": {
+  "huella": "18c8d9825eae0031",
+  "fecha": "2025-04-10"
+ },
+ "galicia/contribuyentes-discapacidad-edad-igual-superior-anos-2025": {
+  "huella": "dc142f49cf312bd8",
+  "fecha": "2026-03-17"
+ },
+ "galicia/cuidado-hijos-menores-2022": {
+  "huella": "6080c0752b57265c",
+  "fecha": "2023-03-16"
+ },
+ "galicia/cuidado-hijos-menores-2023": {
+  "huella": "a4872f6c06ae0fdd",
+  "fecha": "2024-03-18"
+ },
+ "galicia/cuidado-hijos-menores-2024": {
+  "huella": "3d3fba279067dc49",
+  "fecha": "2025-04-10"
+ },
+ "galicia/cuidado-hijos-menores-2025": {
+  "huella": "3d3fba279067dc49",
+  "fecha": "2026-03-17"
+ },
+ "galicia/determinadas-subvenciones-y_o-ayudas-obtenidas-consecuencia-2022": {
+  "huella": "b8811213174606dc",
+  "fecha": "2023-03-16"
+ },
+ "galicia/determinadas-subvenciones-y_o-ayudas-obtenidas-consecuencia-2023": {
+  "huella": "2385938dc4955fad",
+  "fecha": "2024-03-18"
+ },
+ "galicia/determinadas-subvenciones-y_o-ayudas-obtenidas-consecuencia-2024": {
+  "huella": "2385938dc4955fad",
+  "fecha": "2025-04-10"
+ },
+ "galicia/donaciones-finalidad-investigacion-desarrollo-cientifico-2022": {
+  "huella": "a638a241671702c6",
+  "fecha": "2023-03-16"
+ },
+ "galicia/donaciones-finalidad-investigacion-desarrollo-cientifico-2023": {
+  "huella": "3dd7164cb6c71547",
+  "fecha": "2024-03-18"
+ },
+ "galicia/donaciones-finalidad-investigacion-desarrollo-cientifico-2024": {
+  "huella": "3dd7164cb6c71547",
+  "fecha": "2025-04-10"
+ },
+ "galicia/donaciones-finalidad-investigacion-desarrollo-cientifico-2025": {
+  "huella": "3dd7164cb6c71547",
+  "fecha": "2026-03-17"
+ },
+ "galicia/familia-numerosa-2022": {
+  "huella": "e6bcdbe65c8b21f8",
+  "fecha": "2023-03-16"
+ },
+ "galicia/familia-numerosa-2023": {
+  "huella": "0f91f393e6616a6e",
+  "fecha": "2024-05-16"
+ },
+ "galicia/familia-numerosa-2024": {
+  "huella": "aae13596170ec898",
+  "fecha": "2025-04-10"
+ },
+ "galicia/familia-numerosa-2025": {
+  "huella": "aae13596170ec898",
+  "fecha": "2026-03-17"
+ },
+ "galicia/familias-dos-hijos-hijas-2023": {
+  "huella": "b949cf7e6fbf9b52",
+  "fecha": "2024-04-22"
+ },
+ "galicia/familias-dos-hijos-hijas-2024": {
+  "huella": "13d49c0e4e4bace0",
+  "fecha": "2025-04-10"
+ },
+ "galicia/familias-dos-hijos-hijas-2025": {
+  "huella": "f0e65bc8d38fa56a",
+  "fecha": "2026-09-29"
+ },
+ "galicia/gastos-derivados-adecuacion-inmueble-vacio-vivienda-2025": {
+  "huella": "a6a14d4a004f6020",
+  "fecha": "2026-04-23"
+ },
+ "galicia/gastos-dirigidos-uso-nuevas-tecnologias-gallegos-2022": {
+  "huella": "2a839d9fd4c881bc",
+  "fecha": "2023-03-16"
+ },
+ "galicia/gastos-dirigidos-uso-nuevas-tecnologias-gallegos-2023": {
+  "huella": "d03a4ce950579d1b",
+  "fecha": "2024-03-18"
+ },
+ "galicia/gastos-dirigidos-uso-nuevas-tecnologias-gallegos-2024": {
+  "huella": "d03a4ce950579d1b",
+  "fecha": "2025-04-10"
+ },
+ "galicia/gastos-dirigidos-uso-nuevas-tecnologias-gallegos-2025": {
+  "huella": "d03a4ce950579d1b",
+  "fecha": "2026-03-17"
+ },
+ "galicia/inversion-acciones-entidades-que-cotizan-segmento-2022": {
+  "huella": "5841028a1fa54697",
+  "fecha": "2023-03-16"
+ },
+ "galicia/inversion-acciones-entidades-que-cotizan-segmento-2023": {
+  "huella": "473f79a5743d6389",
+  "fecha": "2024-03-18"
+ },
+ "galicia/inversion-acciones-entidades-que-cotizan-segmento-2024": {
+  "huella": "fd4b51dbbf5b335e",
+  "fecha": "2025-04-10"
+ },
+ "galicia/inversion-acciones-entidades-que-cotizan-segmento-2025": {
+  "huella": "987304e029d60381",
+  "fecha": "2026-03-17"
+ },
+ "galicia/inversion-adquisicion-acciones-participaciones-2022": {
+  "huella": "6ab2d598be519b15",
+  "fecha": "2023-03-16"
+ },
+ "galicia/inversion-adquisicion-acciones-participaciones-2023": {
+  "huella": "842977d439169edd",
+  "fecha": "2024-03-18"
+ },
+ "galicia/inversion-adquisicion-acciones-participaciones-2024": {
+  "huella": "fbb7082399689761",
+  "fecha": "2025-04-10"
+ },
+ "galicia/inversion-adquisicion-acciones-participaciones-2025": {
+  "huella": "5e6008a8ade8de83",
+  "fecha": "2026-03-17"
+ },
+ "galicia/inversion-adquisicion-acciones-participaciones-sociales-2022": {
+  "huella": "31c132eec5b1f1c3",
+  "fecha": "2023-03-16"
+ },
+ "galicia/inversion-adquisicion-acciones-participaciones-sociales-2023": {
+  "huella": "e29edb697cccb8f1",
+  "fecha": "2024-04-25"
+ },
+ "galicia/inversion-adquisicion-acciones-participaciones-sociales-2024": {
+  "huella": "b9a0dd15cf80f491",
+  "fecha": "2025-04-10"
+ },
+ "galicia/inversion-adquisicion-acciones-participaciones-sociales-2025": {
+  "huella": "89d75155c4d8806f",
+  "fecha": "2026-03-17"
+ },
+ "galicia/inversion-adquisicion-acciones-participaciones-sociales-interes-2024": {
+  "huella": "a7e1ea35a3f22581",
+  "fecha": "2025-04-10"
+ },
+ "galicia/inversion-adquisicion-acciones-participaciones-sociales-interes-2025": {
+  "huella": "1cfff43ddb1290dc",
+  "fecha": "2026-03-17"
+ },
+ "galicia/inversion-empresas-que-desarrollen-actividades-agrarias-2022": {
+  "huella": "667c3c31c72a6f25",
+  "fecha": "2023-03-16"
+ },
+ "galicia/inversion-empresas-que-desarrollen-actividades-agrarias-2023": {
+  "huella": "97abf4ce84000013",
+  "fecha": "2024-03-18"
+ },
+ "galicia/inversion-empresas-que-desarrollen-actividades-agrarias-2024": {
+  "huella": "ae941d135046e01f",
+  "fecha": "2025-04-10"
+ },
+ "galicia/inversion-empresas-que-desarrollen-actividades-agrarias-2025": {
+  "huella": "e794febb48ff4ea4",
+  "fecha": "2026-03-17"
+ },
+ "galicia/inversion-instalaciones-climatizacion-y_o-agua-sanitaria-2022": {
+  "huella": "29d1dfc6a02199ef",
+  "fecha": "2023-03-16"
+ },
+ "galicia/inversion-instalaciones-climatizacion-y_o-agua-sanitaria-2023": {
+  "huella": "5932942b7f4c8caa",
+  "fecha": "2024-03-18"
+ },
+ "galicia/inversion-instalaciones-climatizacion-y_o-agua-sanitaria-2024": {
+  "huella": "5932942b7f4c8caa",
+  "fecha": "2025-04-10"
+ },
+ "galicia/inversion-instalaciones-climatizacion-y_o-agua-sanitaria-2025": {
+  "huella": "eefca4f8639475e4",
+  "fecha": "2026-03-17"
+ },
+ "galicia/nacimiento-adopcion-hijos-2022": {
+  "huella": "3be49431f5ce35fc",
+  "fecha": "2023-03-16"
+ },
+ "galicia/nacimiento-adopcion-hijos-2023": {
+  "huella": "c9fc9017c892a697",
+  "fecha": "2024-03-18"
+ },
+ "galicia/nacimiento-adopcion-hijos-2024": {
+  "huella": "49c0dc5d7369bdf6",
+  "fecha": "2025-04-10"
+ },
+ "galicia/nacimiento-adopcion-hijos-2025": {
+  "huella": "173d5e0509ed1d09",
+  "fecha": "2026-03-17"
+ },
+ "galicia/obras-mejora-eficiencia-energetica-edificios-viviendas-2022": {
+  "huella": "fffcc435eff63965",
+  "fecha": "2023-03-16"
+ },
+ "galicia/obras-mejora-eficiencia-energetica-edificios-viviendas-2023": {
+  "huella": "e2e5e3938e0b60e8",
+  "fecha": "2024-03-18"
+ },
+ "galicia/obras-mejora-eficiencia-energetica-edificios-viviendas-2024": {
+  "huella": "9dfa4badb54969c7",
+  "fecha": "2025-04-10"
+ },
+ "galicia/obras-mejora-eficiencia-energetica-edificios-viviendas-2025": {
+  "huella": "1801c3e98123fdba",
+  "fecha": "2026-03-17"
+ },
+ "galicia/paliar-danos-causados-explosion-material-pirotecnico-2022": {
+  "huella": "25a94e3761ec78f9",
+  "fecha": "2023-03-16"
+ },
+ "galicia/paliar-danos-causados-explosion-material-pirotecnico-2023": {
+  "huella": "f19ed4141f62c52d",
+  "fecha": "2024-03-18"
+ },
+ "galicia/paliar-danos-causados-explosion-material-pirotecnico-2024": {
+  "huella": "f19ed4141f62c52d",
+  "fecha": "2025-04-10"
+ },
+ "galicia/rehabilitacion-bienes-inmuebles-situados-centros-historicos-2022": {
+  "huella": "7ae7d7519adb31c4",
+  "fecha": "2023-03-16"
+ },
+ "galicia/rehabilitacion-bienes-inmuebles-situados-centros-historicos-2023": {
+  "huella": "07b5e228a2ee43dc",
+  "fecha": "2024-03-18"
+ },
+ "galicia/rehabilitacion-bienes-inmuebles-situados-centros-historicos-2024": {
+  "huella": "07b5e228a2ee43dc",
+  "fecha": "2025-04-10"
+ },
+ "galicia/rehabilitacion-bienes-inmuebles-situados-centros-historicos-2025": {
+  "huella": "07b5e228a2ee43dc",
+  "fecha": "2026-03-17"
+ },
+ "galicia/subvenciones-ayudas-obtenidas-x-danos-forestales-2025": {
+  "huella": "0f99d1da11f97d51",
+  "fecha": "2026-03-17"
+ },
+ "illes-balears/acogida-personas-desplazadas-conflicto-ucrania-2022": {
+  "huella": "9b22a99e3dd09267",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/adopcion-2023": {
+  "huella": "0d883e27f2c8991c",
+  "fecha": "2024-04-17"
+ },
+ "illes-balears/adopcion-2024": {
+  "huella": "311117e5779f62ae",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/adopcion-2025": {
+  "huella": "b5faf7e1f8898798",
+  "fecha": "2026-09-29"
+ },
+ "illes-balears/arrendamiento-bienes-inmuebles-illes-balears-vivienda-2022": {
+  "huella": "619c8e57ce43df39",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/arrendamiento-bienes-inmuebles-illes-balears-vivienda-2023": {
+  "huella": "ef9859366047cad9",
+  "fecha": "2024-03-18"
+ },
+ "illes-balears/arrendamiento-bienes-inmuebles-otros-gastos-2024": {
+  "huella": "4076a1b172e154d9",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/arrendamiento-bienes-inmuebles-otros-gastos-2025": {
+  "huella": "319fe392ff848ea1",
+  "fecha": "2026-03-17"
+ },
+ "illes-balears/arrendamiento-bienes-inmuebles-primas-seguros-2024": {
+  "huella": "8e1664cdfc5d5dad",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/arrendamiento-bienes-inmuebles-primas-seguros-2025": {
+  "huella": "380ea0d469c31248",
+  "fecha": "2026-03-17"
+ },
+ "illes-balears/arrendamiento-illes-balears-derivado-traslado-laboral-2022": {
+  "huella": "be855980f407b62d",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/arrendamiento-illes-balears-derivado-traslado-laboral-2023": {
+  "huella": "6ffa7ea58ed94a47",
+  "fecha": "2024-03-18"
+ },
+ "illes-balears/arrendamiento-illes-balears-derivado-traslado-laboral-2024": {
+  "huella": "6ffa7ea58ed94a47",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/arrendamiento-illes-balears-derivado-traslado-laboral-2025": {
+  "huella": "6ffa7ea58ed94a47",
+  "fecha": "2026-03-17"
+ },
+ "illes-balears/arrendamiento-vivienda-habitual-2023": {
+  "huella": "82747baa3e24fcf1",
+  "fecha": "2024-03-18"
+ },
+ "illes-balears/arrendamiento-vivienda-habitual-2024": {
+  "huella": "8d12e303649bfb98",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/arrendamiento-vivienda-habitual-2025": {
+  "huella": "b384106897a0f085",
+  "fecha": "2026-09-29"
+ },
+ "illes-balears/arrendamiento-vivienda-habitual-favor-determinados-colectivos-2022": {
+  "huella": "fc82ce80445e9498",
+  "fecha": "2023-03-30"
+ },
+ "illes-balears/compensar-gastos-derivados-vivienda-ocupada-ilegalmente-2025": {
+  "huella": "d10cbc3bd7f10544",
+  "fecha": "2026-03-17"
+ },
+ "illes-balears/compensar-incremento-coste-prestamos-tipo-variable-2022": {
+  "huella": "ffd3a7279d2745e2",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/compensar-incremento-coste-prestamos-tipo-variable-2023": {
+  "huella": "f22a2bc1dd6df69e",
+  "fecha": "2024-04-17"
+ },
+ "illes-balears/compensar-incremento-coste-prestamos-tipo-variable-2024": {
+  "huella": "ef3064e92cc78433",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/cursar-estudios-educacion-superior-fuera-habitual-2022": {
+  "huella": "eee489656d773e9a",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/cursar-estudios-educacion-superior-fuera-habitual-2023": {
+  "huella": "5abbdfc271925773",
+  "fecha": "2024-04-17"
+ },
+ "illes-balears/cursar-estudios-educacion-superior-fuera-habitual-2024": {
+  "huella": "21d38c79f7f434ef",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/cursar-estudios-educacion-superior-fuera-habitual-2025": {
+  "huella": "21d38c79f7f434ef",
+  "fecha": "2026-09-29"
+ },
+ "illes-balears/declarantes-discapacidad-descendientes-condicion-2022": {
+  "huella": "efe05964df72f571",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/declarantes-discapacidad-descendientes-condicion-2023": {
+  "huella": "35d2cd547422b581",
+  "fecha": "2024-03-18"
+ },
+ "illes-balears/declarantes-discapacidad-descendientes-condicion-2024": {
+  "huella": "35d2cd547422b581",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/declarantes-discapacidad-descendientes-condicion-2025": {
+  "huella": "35d2cd547422b581",
+  "fecha": "2026-03-17"
+ },
+ "illes-balears/determinadas-inversiones-mejora-sostenibilidad-vivienda-habitual-2022": {
+  "huella": "d9eca367df93f442",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/determinadas-inversiones-mejora-sostenibilidad-vivienda-habitual-2023": {
+  "huella": "9cb198a0667d3e36",
+  "fecha": "2024-03-18"
+ },
+ "illes-balears/determinadas-inversiones-mejora-sostenibilidad-vivienda-habitual-2024": {
+  "huella": "b9b6bcbf8d4215b8",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/determinadas-inversiones-mejora-sostenibilidad-vivienda-habitual-2025": {
+  "huella": "258d6e11a858873f",
+  "fecha": "2026-03-17"
+ },
+ "illes-balears/determinados-gastos-relativos-personas-mayores-discapacidad-2024": {
+  "huella": "792b213bba0829e0",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/determinados-gastos-relativos-personas-mayores-discapacidad-2025": {
+  "huella": "2e6e6c4d7069ac57",
+  "fecha": "2026-09-29"
+ },
+ "illes-balears/donaciones-cesiones-comodato-cv-colaboracion-cultural-2022": {
+  "huella": "aa954169caaa691f",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/donaciones-cesiones-comodato-cv-colaboracion-cultural-2023": {
+  "huella": "97ae52f475311cb5",
+  "fecha": "2024-03-18"
+ },
+ "illes-balears/donaciones-cesiones-comodato-cv-colaboracion-cultural-2024": {
+  "huella": "4ca73e9c19d713ba",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/donaciones-cesiones-comodato-cv-colaboracion-cultural-2025": {
+  "huella": "10d092931d8ffb11",
+  "fecha": "2026-03-17"
+ },
+ "illes-balears/donaciones-cesiones-comodato-cv-colaboracion-deportivo-2022": {
+  "huella": "56e16ef50dfff23c",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/donaciones-cesiones-comodato-cv-colaboracion-deportivo-2023": {
+  "huella": "5e460443dac4a3bd",
+  "fecha": "2024-03-18"
+ },
+ "illes-balears/donaciones-cesiones-comodato-cv-colaboracion-deportivo-2024": {
+  "huella": "5e460443dac4a3bd",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/donaciones-cesiones-comodato-cv-colaboracion-deportivo-2025": {
+  "huella": "5e460443dac4a3bd",
+  "fecha": "2026-03-17"
+ },
+ "illes-balears/donaciones-determinadas-entidades-destinadas-investigacion-2022": {
+  "huella": "502b2f86e645dd16",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/donaciones-determinadas-entidades-destinadas-investigacion-2023": {
+  "huella": "502b2f86e645dd16",
+  "fecha": "2024-03-18"
+ },
+ "illes-balears/donaciones-determinadas-entidades-destinadas-investigacion-2024": {
+  "huella": "502b2f86e645dd16",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/donaciones-determinadas-entidades-destinadas-investigacion-2025": {
+  "huella": "502b2f86e645dd16",
+  "fecha": "2026-03-17"
+ },
+ "illes-balears/donaciones-entidades-objeto-fomento-lengua-catalana-2022": {
+  "huella": "018b54f9f85604b3",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/donaciones-entidades-objeto-fomento-lengua-catalana-2023": {
+  "huella": "dbebed62c14be06c",
+  "fecha": "2024-04-17"
+ },
+ "illes-balears/donaciones-entidades-objeto-fomento-lengua-catalana-2024": {
+  "huella": "23ab4723322f92c1",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/donaciones-entidades-objeto-fomento-lengua-catalana-2025": {
+  "huella": "23ab4723322f92c1",
+  "fecha": "2026-03-17"
+ },
+ "illes-balears/donaciones-entidades-tercer-sector-2022": {
+  "huella": "12da5087c2e03350",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/donaciones-entidades-tercer-sector-2023": {
+  "huella": "d70929c68b8426ea",
+  "fecha": "2024-03-18"
+ },
+ "illes-balears/donaciones-entidades-tercer-sector-2024": {
+  "huella": "d70929c68b8426ea",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/donaciones-entidades-tercer-sector-2025": {
+  "huella": "d70929c68b8426ea",
+  "fecha": "2026-03-17"
+ },
+ "illes-balears/donaciones-paliar-efectos-conflicto-ucrania-2022": {
+  "huella": "1a1fedde5231d2df",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/fomento-autoocupacion-2024": {
+  "huella": "523377098035630b",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/fomento-autoocupacion-2025": {
+  "huella": "523377098035630b",
+  "fecha": "2026-03-17"
+ },
+ "illes-balears/gastos-adquisicion-libros-texto-2022": {
+  "huella": "070a58e38f5d4396",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/gastos-adquisicion-libros-texto-2023": {
+  "huella": "8fd63a610f12643d",
+  "fecha": "2024-04-17"
+ },
+ "illes-balears/gastos-adquisicion-libros-texto-2024": {
+  "huella": "15a15f493d9f15bd",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/gastos-adquisicion-libros-texto-2025": {
+  "huella": "b23cbf127f9a4a5e",
+  "fecha": "2026-09-29"
+ },
+ "illes-balears/gastos-aprendizaje-extraescolar-idiomas-extranjeros-2022": {
+  "huella": "5c91ddfe1b8d5dba",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/gastos-aprendizaje-extraescolar-idiomas-extranjeros-2023": {
+  "huella": "5a0ab681b2c1ce94",
+  "fecha": "2024-04-17"
+ },
+ "illes-balears/gastos-aprendizaje-extraescolar-idiomas-extranjeros-2024": {
+  "huella": "0a57b2b2ffb42dc7",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/gastos-aprendizaje-extraescolar-idiomas-extranjeros-2025": {
+  "huella": "a9139a338a0e3886",
+  "fecha": "2026-09-29"
+ },
+ "illes-balears/gastos-derivados-esclerosis-lateral-amiotrofica-2024": {
+  "huella": "fd86daf31beed4f4",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/gastos-derivados-esclerosis-lateral-amiotrofica-2025": {
+  "huella": "dc491073b57d87e1",
+  "fecha": "2026-09-29"
+ },
+ "illes-balears/gastos-descendientes-acogidos-menores-seis-conciliacion-2022": {
+  "huella": "69b89ca49063e516",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/gastos-descendientes-acogidos-menores-seis-conciliacion-2023": {
+  "huella": "56650827dcde2891",
+  "fecha": "2024-04-17"
+ },
+ "illes-balears/gastos-descendientes-acogidos-menores-seis-conciliacion-2024": {
+  "huella": "ac41ef9f94800703",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/gastos-descendientes-acogidos-menores-seis-conciliacion-2025": {
+  "huella": "6d2ac3bd53fff1aa",
+  "fecha": "2026-09-29"
+ },
+ "illes-balears/gastos-relativos-ascendentes-mayores-65-anos-2024": {
+  "huella": "ea6f1894ad971500",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/inversion-adquisicion-acciones-nuevas-entidades-creacion-2022": {
+  "huella": "b2a1c351a08665b1",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/inversion-adquisicion-acciones-nuevas-entidades-creacion-2023": {
+  "huella": "e071138126cb3a7f",
+  "fecha": "2024-03-18"
+ },
+ "illes-balears/inversion-adquisicion-acciones-nuevas-entidades-creacion-2024": {
+  "huella": "b24cc3d6195338d3",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/inversion-adquisicion-acciones-nuevas-entidades-creacion-2025": {
+  "huella": "2573ae6d5c6c4b66",
+  "fecha": "2026-03-17"
+ },
+ "illes-balears/nacimiento-2023": {
+  "huella": "7555d9f52d7c245d",
+  "fecha": "2024-04-17"
+ },
+ "illes-balears/nacimiento-2024": {
+  "huella": "cf292c5fbbc66035",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/nacimiento-2025": {
+  "huella": "cb6dc95df8e81949",
+  "fecha": "2026-09-29"
+ },
+ "illes-balears/ocupacion-plazas-declaradas-dificil-cobertura-balears-2024": {
+  "huella": "1cc0536c96af686b",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/ocupacion-plazas-declaradas-dificil-cobertura-balears-2025": {
+  "huella": "512bbeb46c5ff252",
+  "fecha": "2026-03-17"
+ },
+ "illes-balears/subvenciones-ayudas-declaracion-zona-afectada-emergencia-2022": {
+  "huella": "e00ad237aebf5b54",
+  "fecha": "2023-03-16"
+ },
+ "illes-balears/subvenciones-ayudas-declaracion-zona-afectada-emergencia-2023": {
+  "huella": "e00ad237aebf5b54",
+  "fecha": "2024-03-18"
+ },
+ "illes-balears/subvenciones-ayudas-declaracion-zona-afectada-emergencia-2024": {
+  "huella": "e00ad237aebf5b54",
+  "fecha": "2025-04-10"
+ },
+ "illes-balears/subvenciones-ayudas-declaracion-zona-afectada-emergencia-2025": {
+  "huella": "e00ad237aebf5b54",
+  "fecha": "2026-03-17"
+ },
+ "illes-balears/subvenciones-ayudas-paliar-inflacion-ano-2023-2023": {
+  "huella": "f05e508d0f245bd2",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/acceso-internet-jovenes-emancipados-2022": {
+  "huella": "89c1397556b41c2d",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/acceso-internet-jovenes-emancipados-2023": {
+  "huella": "89c1397556b41c2d",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/acceso-internet-jovenes-emancipados-2024": {
+  "huella": "42eb22b8a72acf9d",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/acceso-internet-jovenes-emancipados-2025": {
+  "huella": "cec0bdce7615c856",
+  "fecha": "2026-09-29"
+ },
+ "la-rioja/adquisicion-bicicletas-pedaleo-no-asistido-2022": {
+  "huella": "7b3281891ae049ed",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/adquisicion-bicicletas-pedaleo-no-asistido-2023": {
+  "huella": "6ec913e9feb2fa30",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/adquisicion-bicicletas-pedaleo-no-asistido-2024": {
+  "huella": "6ec913e9feb2fa30",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/adquisicion-bicicletas-pedaleo-no-asistido-2025": {
+  "huella": "6ec913e9feb2fa30",
+  "fecha": "2026-03-17"
+ },
+ "la-rioja/adquisicion-construccion-rehabilitacion-vivienda-habitual-2022": {
+  "huella": "bd16e089085165d6",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/adquisicion-construccion-rehabilitacion-vivienda-habitual-2023": {
+  "huella": "bd16e089085165d6",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/adquisicion-construccion-rehabilitacion-vivienda-habitual-2024": {
+  "huella": "107523e7009a4d2c",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/adquisicion-construccion-rehabilitacion-vivienda-habitual-2025": {
+  "huella": "107523e7009a4d2c",
+  "fecha": "2026-09-30"
+ },
+ "la-rioja/adquisicion-rehabilitacion-segunda-vivienda-medio-rural-2022": {
+  "huella": "0cf88ce9b9c54741",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/adquisicion-rehabilitacion-segunda-vivienda-medio-rural-2023": {
+  "huella": "0cf88ce9b9c54741",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/adquisicion-rehabilitacion-segunda-vivienda-medio-rural-2024": {
+  "huella": "ff7dc0255487c47f",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/adquisicion-rehabilitacion-segunda-vivienda-medio-rural-2025": {
+  "huella": "ff7dc0255487c47f",
+  "fecha": "2026-03-17"
+ },
+ "la-rioja/adquisicion-vehiculos-electricos-nuevos-2022": {
+  "huella": "f2ad9ac39b2f83af",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/adquisicion-vehiculos-electricos-nuevos-2023": {
+  "huella": "f5007caa3aa7f53d",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/adquisicion-vehiculos-electricos-nuevos-2024": {
+  "huella": "df960eb8da15a610",
+  "fecha": "2025-06-18"
+ },
+ "la-rioja/adquisicion-vehiculos-electricos-nuevos-2025": {
+  "huella": "7c6e085e0713452f",
+  "fecha": "2026-08-10"
+ },
+ "la-rioja/arrendamiento-vivienda-habitual-menores-36-anos-2022": {
+  "huella": "359b17e9736cc847",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/arrendamiento-vivienda-habitual-menores-36-anos-2023": {
+  "huella": "3d0bb4b2f396988f",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/arrendamiento-vivienda-habitual-menores-36-anos-2024": {
+  "huella": "c760414c8ae6ff07",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/arrendamiento-vivienda-habitual-menores-36-anos-2025": {
+  "huella": "7e0a93834c6992d2",
+  "fecha": "2026-03-17"
+ },
+ "la-rioja/cantidades-invertidas-adquisicion-construccion___-2022": {
+  "huella": "d340c7d7c2b26a68",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/cantidades-invertidas-adquisicion-construccion___-2023": {
+  "huella": "f2839ce128eb480b",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/cantidades-invertidas-adquisicion-construccion___-2024": {
+  "huella": "c3882c157e38aa4c",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/cantidades-invertidas-adquisicion-construccion___-2025": {
+  "huella": "c3882c157e38aa4c",
+  "fecha": "2026-03-17"
+ },
+ "la-rioja/cantidades-invertidas-obras-rehabilitacion-2022": {
+  "huella": "d552ce8a584634a1",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/cantidades-invertidas-obras-rehabilitacion-2023": {
+  "huella": "a0d942a3843ecceb",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/cantidades-invertidas-obras-rehabilitacion-2024": {
+  "huella": "12502063276cd6d6",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/cantidades-invertidas-obras-rehabilitacion-2025": {
+  "huella": "12502063276cd6d6",
+  "fecha": "2026-03-17"
+ },
+ "la-rioja/cantidades-invest-conserv-restaur-rehab-historico-2022": {
+  "huella": "aef531b78005f2f0",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/cantidades-invest-conserv-restaur-rehab-historico-2023": {
+  "huella": "aef531b78005f2f0",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/cantidades-invest-conserv-restaur-rehab-historico-2024": {
+  "huella": "8c6798fe5ee4185b",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/cantidades-invest-conserv-restaur-rehab-historico-2025": {
+  "huella": "8c6798fe5ee4185b",
+  "fecha": "2026-03-17"
+ },
+ "la-rioja/contratacion-cuidado-familiares-afectados-covid-19-2022": {
+  "huella": "05f6b5aff0321aba",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/cuotas-satisfechas-organizaciones-profesionales-agrarias-2025": {
+  "huella": "d2d2154c1ad85589",
+  "fecha": "2026-03-17"
+ },
+ "la-rioja/destinada-enfermos-ela-2024": {
+  "huella": "fb13878005bba0a7",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/destinada-enfermos-ela-2025": {
+  "huella": "100d92d2142164e3",
+  "fecha": "2026-09-29"
+ },
+ "la-rioja/donacion-bienes-culturales-x-autores-herederos-2022": {
+  "huella": "e062f5d3605c997f",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/donacion-bienes-culturales-x-autores-herederos-2023": {
+  "huella": "e062f5d3605c997f",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/donacion-bienes-culturales-x-autores-herederos-2024": {
+  "huella": "aa2b9c45c973d4e6",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/donacion-bienes-culturales-x-autores-herederos-2025": {
+  "huella": "aa2b9c45c973d4e6",
+  "fecha": "2026-03-17"
+ },
+ "la-rioja/donaciones-empresas-culturales-2022": {
+  "huella": "adc9e39df9916102",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/donaciones-empresas-culturales-2023": {
+  "huella": "adc9e39df9916102",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/donaciones-empresas-culturales-2024": {
+  "huella": "aec26f4fa90fb12b",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/donaciones-empresas-culturales-2025": {
+  "huella": "aec26f4fa90fb12b",
+  "fecha": "2026-03-17"
+ },
+ "la-rioja/donaciones-invest-conserv-restaur-adq-rioja-2022": {
+  "huella": "1ca3fe2ae12a2e9f",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/donaciones-invest-conserv-restaur-adq-rioja-2023": {
+  "huella": "1ca3fe2ae12a2e9f",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/donaciones-invest-conserv-restaur-adq-rioja-2024": {
+  "huella": "401feb7a9336ad0b",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/donaciones-invest-conserv-restaur-adq-rioja-2025": {
+  "huella": "401feb7a9336ad0b",
+  "fecha": "2026-03-17"
+ },
+ "la-rioja/donaciones-promocion-estimulo-activs-fomento-mecenazgo-2022": {
+  "huella": "8288a37a273cc0a0",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/donaciones-promocion-estimulo-activs-fomento-mecenazgo-2023": {
+  "huella": "8288a37a273cc0a0",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/donaciones-promocion-estimulo-activs-fomento-mecenazgo-2024": {
+  "huella": "a2c28bffc51d40e0",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/donaciones-promocion-estimulo-activs-fomento-mecenazgo-2025": {
+  "huella": "a2c28bffc51d40e0",
+  "fecha": "2026-03-17"
+ },
+ "la-rioja/enfermedad-celiaca-diagnosticada-2025": {
+  "huella": "9ead05338af23d53",
+  "fecha": "2026-03-17"
+ },
+ "la-rioja/fomentar-ejercicio-fisico-practica-deportiva-2023": {
+  "huella": "3c3b8a9eec52fd63",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/fomentar-ejercicio-fisico-practica-deportiva-2024": {
+  "huella": "1aaf57f364e43cd3",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/fomentar-ejercicio-fisico-practica-deportiva-2025": {
+  "huella": "f52c46ad9622df39",
+  "fecha": "2026-09-29"
+ },
+ "la-rioja/fomentar-fijacion-poblacion-ocupada-medio-rural-2025": {
+  "huella": "2d6389fe14ce58fd",
+  "fecha": "2026-10-21"
+ },
+ "la-rioja/gastos-escuelas-infantiles-centros-infantiles-contratado-2022": {
+  "huella": "6baecf8455f7ee4a",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/gastos-escuelas-infantiles-centros-infantiles-contratado-2023": {
+  "huella": "0fe4468c9b4146c5",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/gastos-escuelas-infantiles-centros-infantiles-contratado-2024": {
+  "huella": "5e450d8322906e57",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/gastos-escuelas-infantiles-centros-infantiles-contratado-2025": {
+  "huella": "5e450d8322906e57",
+  "fecha": "2026-09-29"
+ },
+ "la-rioja/hijo-0-3-anos-escuelas-inf-2022": {
+  "huella": "5ff1ec1f96203b94",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/hijo-0-3-anos-escuelas-inf-2023": {
+  "huella": "08dbf87f00b818f6",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/hijo-0-3-anos-escuelas-inf-2024": {
+  "huella": "9583d7cfe8e264ae",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/hijo-0-3-anos-escuelas-inf-2025": {
+  "huella": "9583d7cfe8e264ae",
+  "fecha": "2026-09-29"
+ },
+ "la-rioja/hijo-0-3-anos-residentes-municipios-2022": {
+  "huella": "b8c9c0b018a55966",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/hijo-0-3-anos-residentes-municipios-2023": {
+  "huella": "f4f0b9e765be2fc0",
+  "fecha": "2024-04-29"
+ },
+ "la-rioja/hijo-0-3-anos-residentes-municipios-2024": {
+  "huella": "4c4bd3932448ba2d",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/hijo-0-3-anos-residentes-municipios-2025": {
+  "huella": "81645b5ad83f1046",
+  "fecha": "2026-09-29"
+ },
+ "la-rioja/inversion-vivienda-habitual-jovenes-menores-anos-2022": {
+  "huella": "197b1b3c775c99a0",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/inversion-vivienda-habitual-jovenes-menores-anos-2023": {
+  "huella": "6775307c11843d94",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/inversion-vivienda-habitual-jovenes-menores-anos-2024": {
+  "huella": "911c884fe64255f2",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/inversion-vivienda-habitual-jovenes-menores-anos-2025": {
+  "huella": "911c884fe64255f2",
+  "fecha": "2026-03-17"
+ },
+ "la-rioja/menor-regimen-acogimiento-familiar-urgencia-2022": {
+  "huella": "9e03b4738dca855f",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/menor-regimen-acogimiento-familiar-urgencia-2023": {
+  "huella": "9a811668ff11dea6",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/menor-regimen-acogimiento-familiar-urgencia-2024": {
+  "huella": "c0b80c2eaba3f02c",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/menor-regimen-acogimiento-familiar-urgencia-2025": {
+  "huella": "fd1d29a018f978a3",
+  "fecha": "2026-03-17"
+ },
+ "la-rioja/nacimiento-adopcion-hijos-2022": {
+  "huella": "a9d5336f27491f48",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/nacimiento-adopcion-hijos-2023": {
+  "huella": "215411107aba166c",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/nacimiento-adopcion-hijos-2024": {
+  "huella": "120b80433446cf9a",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/nacimiento-adopcion-hijos-2025": {
+  "huella": "4e6eacd9cf10dd26",
+  "fecha": "2026-03-17"
+ },
+ "la-rioja/obras-adecuacion-vivienda-habitual-discapacidad-2022": {
+  "huella": "f6dd895c48a38093",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/obras-adecuacion-vivienda-habitual-discapacidad-2023": {
+  "huella": "200e9c73589873cf",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/obras-adecuacion-vivienda-habitual-discapacidad-2024": {
+  "huella": "200e9c73589873cf",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/obras-adecuacion-vivienda-habitual-discapacidad-2025": {
+  "huella": "200e9c73589873cf",
+  "fecha": "2026-09-29"
+ },
+ "la-rioja/paliar-subida-intereses-prestamos-destinados-habitual-2023": {
+  "huella": "8eb5c1be3a007e41",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/paliar-subida-intereses-prestamos-destinados-habitual-2024": {
+  "huella": "daaf5b7d0cb0859f",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/paliar-subida-intereses-prestamos-destinados-habitual-2025": {
+  "huella": "5c0d04d79b523cb3",
+  "fecha": "2026-09-29"
+ },
+ "la-rioja/suministro-luz-gas-uso-domestico-emancipados-2022": {
+  "huella": "aaa65ab21083d7fb",
+  "fecha": "2023-03-16"
+ },
+ "la-rioja/suministro-luz-gas-uso-domestico-emancipados-2023": {
+  "huella": "aaa65ab21083d7fb",
+  "fecha": "2024-03-18"
+ },
+ "la-rioja/suministro-luz-gas-uso-domestico-emancipados-2024": {
+  "huella": "404f50bde425ea51",
+  "fecha": "2025-04-10"
+ },
+ "la-rioja/suministro-luz-gas-uso-domestico-emancipados-2025": {
+  "huella": "404f50bde425ea51",
+  "fecha": "2026-03-17"
+ },
+ "murcia/acogimiento-no-remunerado-mayores-65-discapac-2022": {
+  "huella": "1cc563be0ee370b9",
+  "fecha": "2023-06-23"
+ },
+ "murcia/acogimiento-no-remunerado-mayores-65-discapac-2023": {
+  "huella": "473e66d44f7da3dd",
+  "fecha": "2024-03-18"
+ },
+ "murcia/acogimiento-no-remunerado-mayores-65-discapac-2024": {
+  "huella": "6af20e22ed947efe",
+  "fecha": "2025-04-10"
+ },
+ "murcia/acogimiento-no-remunerado-mayores-65-discapac-2025": {
+  "huella": "6af20e22ed947efe",
+  "fecha": "2026-03-17"
+ },
+ "murcia/adquisicion-ampliacion-vivienda-habitual-familias-numerosas-2023": {
+  "huella": "357d701b3f9cdc3f",
+  "fecha": "2024-03-18"
+ },
+ "murcia/adquisicion-ampliacion-vivienda-habitual-familias-numerosas-2024": {
+  "huella": "465ad847ebf88164",
+  "fecha": "2025-04-10"
+ },
+ "murcia/adquisicion-ampliacion-vivienda-habitual-familias-numerosas-2025": {
+  "huella": "872f3d51456b8f83",
+  "fecha": "2026-09-29"
+ },
+ "murcia/arrendamiento-vivienda-habitual-2023": {
+  "huella": "5c8ac492e0f221ab",
+  "fecha": "2024-03-18"
+ },
+ "murcia/arrendamiento-vivienda-habitual-2024": {
+  "huella": "5664653cd96103aa",
+  "fecha": "2025-04-10"
+ },
+ "murcia/arrendamiento-vivienda-habitual-2025": {
+  "huella": "917a5a275f122e50",
+  "fecha": "2026-03-17"
+ },
+ "murcia/arrendamiento-vivienda-habitual-nueva-2022": {
+  "huella": "20b970c72430db6c",
+  "fecha": "2023-03-16"
+ },
+ "murcia/conciliacion-2022": {
+  "huella": "cb0e21012209d5d6",
+  "fecha": "2023-03-16"
+ },
+ "murcia/conciliacion-2023": {
+  "huella": "b07bba94afe13981",
+  "fecha": "2024-03-18"
+ },
+ "murcia/conciliacion-2024": {
+  "huella": "83c3b1bb1cd4e7ca",
+  "fecha": "2025-04-10"
+ },
+ "murcia/conciliacion-2025": {
+  "huella": "83c3b1bb1cd4e7ca",
+  "fecha": "2026-09-29"
+ },
+ "murcia/contribuyentes-discapacidad-2022": {
+  "huella": "87c117b138a663f0",
+  "fecha": "2023-03-16"
+ },
+ "murcia/contribuyentes-discapacidad-2023": {
+  "huella": "1d72633b99f7f86c",
+  "fecha": "2024-03-18"
+ },
+ "murcia/contribuyentes-discapacidad-2024": {
+  "huella": "e072765708a74897",
+  "fecha": "2025-04-10"
+ },
+ "murcia/contribuyentes-discapacidad-2025": {
+  "huella": "9c3ed5b1539b68bc",
+  "fecha": "2026-09-29"
+ },
+ "murcia/cristales-graduados-lentes-contacto-soluciones-limpieza-2025": {
+  "huella": "ec70c0ead4394e28",
+  "fecha": "2026-09-30"
+ },
+ "murcia/donaciones-bienes-inscritos-inventario-patrimonio-cultural-2023": {
+  "huella": "eb622ca4c79ddb65",
+  "fecha": "2024-03-18"
+ },
+ "murcia/donaciones-bienes-inscritos-inventario-patrimonio-cultural-2024": {
+  "huella": "6dff97d9d2bcb003",
+  "fecha": "2025-04-10"
+ },
+ "murcia/donaciones-bienes-inscritos-inventario-patrimonio-cultural-2025": {
+  "huella": "6dff97d9d2bcb003",
+  "fecha": "2026-03-17"
+ },
+ "murcia/donativos-investigacion-biosanitaria-2022": {
+  "huella": "5d4f3fa4b497f3d1",
+  "fecha": "2023-03-16"
+ },
+ "murcia/donativos-investigacion-biosanitaria-2023": {
+  "huella": "a46d514d66655678",
+  "fecha": "2024-03-18"
+ },
+ "murcia/donativos-investigacion-biosanitaria-2024": {
+  "huella": "1c99f62cdd1a147d",
+  "fecha": "2025-04-10"
+ },
+ "murcia/donativos-investigacion-biosanitaria-2025": {
+  "huella": "1c99f62cdd1a147d",
+  "fecha": "2026-03-17"
+ },
+ "murcia/donativos-proteccion-patrimonio-cultural-activ-deportivas-2022": {
+  "huella": "c6c91ec90b7daa20",
+  "fecha": "2023-03-16"
+ },
+ "murcia/donativos-proteccion-patrimonio-cultural-activ-sociales-2023": {
+  "huella": "6c71f54eced6ed38",
+  "fecha": "2024-03-18"
+ },
+ "murcia/donativos-proteccion-patrimonio-cultural-activ-sociales-2024": {
+  "huella": "1286a2135536e3bd",
+  "fecha": "2025-04-10"
+ },
+ "murcia/donativos-proteccion-patrimonio-cultural-activ-sociales-2025": {
+  "huella": "1286a2135536e3bd",
+  "fecha": "2026-03-17"
+ },
+ "murcia/familia-monoparental-2024": {
+  "huella": "0fd462a476e8ecdf",
+  "fecha": "2025-04-10"
+ },
+ "murcia/familia-monoparental-2025": {
+  "huella": "16d42918e1f0044e",
+  "fecha": "2026-09-29"
+ },
+ "murcia/gastos-acceso-internet-2024": {
+  "huella": "47f3490d3e7557c6",
+  "fecha": "2025-04-10"
+ },
+ "murcia/gastos-acceso-internet-2025": {
+  "huella": "cd6c2d538da0c7a7",
+  "fecha": "2026-03-17"
+ },
+ "murcia/gastos-adquisicion-material-escolar-libros-texto-2022": {
+  "huella": "a8ed77b7b46042ce",
+  "fecha": "2023-03-16"
+ },
+ "murcia/gastos-adquisicion-material-escolar-libros-texto-2023": {
+  "huella": "44ac3e056fd8f40f",
+  "fecha": "2024-03-18"
+ },
+ "murcia/gastos-adquisicion-material-escolar-libros-texto-2024": {
+  "huella": "44ac3e056fd8f40f",
+  "fecha": "2025-04-10"
+ },
+ "murcia/gastos-adquisicion-material-escolar-libros-texto-2025": {
+  "huella": "44ac3e056fd8f40f",
+  "fecha": "2026-09-29"
+ },
+ "murcia/gastos-adquisicion-vehiculos-electricos-2025": {
+  "huella": "c15c690dc49c00ec",
+  "fecha": "2026-03-17"
+ },
+ "murcia/gastos-asociados-enfermedades-raras-2025": {
+  "huella": "d03cc5ca10d1f9e8",
+  "fecha": "2026-09-30"
+ },
+ "murcia/gastos-asociados-practica-deporte-actividades-saludables-2025": {
+  "huella": "698654eebb1dc127",
+  "fecha": "2026-09-30"
+ },
+ "murcia/gastos-ensenanza-idiomas-2024": {
+  "huella": "018ada5c96b2f887",
+  "fecha": "2025-04-10"
+ },
+ "murcia/gastos-ensenanza-idiomas-2025": {
+  "huella": "d9ab7dfcc21ab7f9",
+  "fecha": "2026-09-29"
+ },
+ "murcia/gastos-guarderia-2022": {
+  "huella": "0b30eea99638adb3",
+  "fecha": "2023-03-16"
+ },
+ "murcia/gastos-guarderia-2023": {
+  "huella": "b344e7d015792313",
+  "fecha": "2024-03-18"
+ },
+ "murcia/gastos-guarderia-2024": {
+  "huella": "8259a541be037965",
+  "fecha": "2025-04-10"
+ },
+ "murcia/gastos-guarderia-2025": {
+  "huella": "8259a541be037965",
+  "fecha": "2026-09-29"
+ },
+ "murcia/gastos-instalacion-infraestructuras-recarga-vehiculos-electricos-2025": {
+  "huella": "676a44c04912e917",
+  "fecha": "2026-03-17"
+ },
+ "murcia/gastos-veterinarios-2025": {
+  "huella": "f0c7d6efefd8a797",
+  "fecha": "2026-03-17"
+ },
+ "murcia/inversion-acciones-entidades-que-cotizan-segmento___-2022": {
+  "huella": "594b6bf540e62a29",
+  "fecha": "2023-03-16"
+ },
+ "murcia/inversion-acciones-entidades-que-cotizan-segmento___-2023": {
+  "huella": "4294fa94c9863da2",
+  "fecha": "2024-03-18"
+ },
+ "murcia/inversion-acciones-entidades-que-cotizan-segmento___-2024": {
+  "huella": "ad870c04bce424a6",
+  "fecha": "2025-04-10"
+ },
+ "murcia/inversion-acciones-entidades-que-cotizan-segmento___-2025": {
+  "huella": "826822201f7b56cf",
+  "fecha": "2026-03-17"
+ },
+ "murcia/inversion-adquisicion-acciones-participaciones-sociales-2022": {
+  "huella": "32deb722b0ee06a9",
+  "fecha": "2023-03-16"
+ },
+ "murcia/inversion-adquisicion-acciones-participaciones-sociales-2023": {
+  "huella": "4c6b181b1ded7286",
+  "fecha": "2024-03-18"
+ },
+ "murcia/inversion-adquisicion-acciones-participaciones-sociales-2024": {
+  "huella": "1ab187d4bf2cadde",
+  "fecha": "2025-04-10"
+ },
+ "murcia/inversion-adquisicion-acciones-participaciones-sociales-2025": {
+  "huella": "8519f5618718c490",
+  "fecha": "2026-03-17"
+ },
+ "murcia/inversion-entidades-economia-social-2025": {
+  "huella": "781b88889d7eea50",
+  "fecha": "2026-03-17"
+ },
+ "murcia/inversion-instalaciones-recursos-energeticos-renovables-2022": {
+  "huella": "446be643c9f042ea",
+  "fecha": "2023-03-16"
+ },
+ "murcia/inversion-instalaciones-recursos-energeticos-renovables-2023": {
+  "huella": "899d2c183b8a4423",
+  "fecha": "2024-03-18"
+ },
+ "murcia/inversion-instalaciones-recursos-energeticos-renovables-2024": {
+  "huella": "335a99a443256588",
+  "fecha": "2025-04-10"
+ },
+ "murcia/inversion-instalaciones-recursos-energeticos-renovables-2025": {
+  "huella": "4459eb0460e925fd",
+  "fecha": "2026-09-29"
+ },
+ "murcia/inversion-vivienda-habitual-jovenes-edad-anos-2022": {
+  "huella": "47c3a82232e24876",
+  "fecha": "2023-03-16"
+ },
+ "murcia/inversion-vivienda-habitual-jovenes-edad-anos-2023": {
+  "huella": "56f9e815bd7a2765",
+  "fecha": "2024-03-18"
+ },
+ "murcia/inversion-vivienda-habitual-jovenes-edad-anos-2024": {
+  "huella": "33303c687ec919a7",
+  "fecha": "2025-04-10"
+ },
+ "murcia/inversion-vivienda-habitual-jovenes-edad-anos-2025": {
+  "huella": "fb27dc42bee08b08",
+  "fecha": "2026-09-29"
+ },
+ "murcia/inversiones-dispositivos-domesticos-ahorro-agua-2022": {
+  "huella": "2c619ebe818ba00c",
+  "fecha": "2023-03-16"
+ },
+ "murcia/inversiones-dispositivos-domesticos-ahorro-agua-2023": {
+  "huella": "836a1f754e5d35d2",
+  "fecha": "2024-03-18"
+ },
+ "murcia/inversiones-dispositivos-domesticos-ahorro-agua-2024": {
+  "huella": "02fbf821c1de92ad",
+  "fecha": "2025-04-10"
+ },
+ "murcia/inversiones-dispositivos-domesticos-ahorro-agua-2025": {
+  "huella": "02fbf821c1de92ad",
+  "fecha": "2026-03-17"
+ },
+ "murcia/mujeres-trabajadoras-2023": {
+  "huella": "088c6828fbceb1f8",
+  "fecha": "2024-03-18"
+ },
+ "murcia/mujeres-trabajadoras-2024": {
+  "huella": "088c6828fbceb1f8",
+  "fecha": "2025-04-10"
+ },
+ "murcia/mujeres-trabajadoras-2025": {
+  "huella": "088c6828fbceb1f8",
+  "fecha": "2026-03-17"
+ },
+ "murcia/mujeres-trabajadoras-nueva-2022": {
+  "huella": "fcbd673f4125d515",
+  "fecha": "2023-03-16"
+ },
+ "murcia/nacimiento-adopcion-2022": {
+  "huella": "463bf135e68e934a",
+  "fecha": "2023-03-16"
+ },
+ "murcia/nacimiento-adopcion-2023": {
+  "huella": "d5ec06408a5306bd",
+  "fecha": "2024-03-18"
+ },
+ "murcia/nacimiento-adopcion-2024": {
+  "huella": "566b84b768d351d0",
+  "fecha": "2025-04-10"
+ },
+ "murcia/nacimiento-adopcion-2025": {
+  "huella": "566b84b768d351d0",
+  "fecha": "2026-03-17"
+ },
+ "murcia/regimen-transitorio-deduccion-inversion-vivienda-habitual-2022": {
+  "huella": "3eb410735f7b807c",
+  "fecha": "2023-03-16"
+ },
+ "murcia/regimen-transitorio-deduccion-inversion-vivienda-habitual-2023": {
+  "huella": "a3b75f65a16ad242",
+  "fecha": "2024-03-18"
+ },
+ "murcia/regimen-transitorio-deduccion-inversion-vivienda-habitual-2024": {
+  "huella": "208ddbbffe2b0f63",
+  "fecha": "2025-04-10"
+ },
+ "murcia/regimen-transitorio-deduccion-inversion-vivienda-habitual-2025": {
+  "huella": "11ea978a54fb74ad",
+  "fecha": "2026-09-29"
+ }
+}

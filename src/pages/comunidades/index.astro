@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+import { COMUNIDADES, cargar, tributa } from '../../data/comunidades.ts';
+import { REGLAS } from '../../data/madrid.ts';
+import { OTRAS } from '../../data/otras.ts';
+
+const ids = COMUNIDADES.filter(([id]) => tributa(id) && id !== 'ceuta-melilla');
+const datos = await cargar(ids.map(([id]) => id));
+const cuantas = (id: string) => datos[id]?.deducciones.length ?? Object.keys({ ...REGLAS, ...OTRAS }).length;
+const total = ids.reduce((n, [id]) => n + cuantas(id), 0);
+---
+<Base titulo="Deducciones autonómicas de la Renta por comunidad, 2022 a 2025" descripcion={`${total} deducciones autonómicas de la Renta de 2022 a 2025, comunidad por comunidad, con lo que pedía cada año y su ficha oficial.`}>
+  <div class="ancho texto">
+    <h1>Deducciones autonómicas por comunidad</h1>
+    <p class="guia">{total} deducciones en las rentas de 2022 a 2025, con lo que pedía cada año.</p>
+    <ul class="comunidades">
+      {ids.map(([id, nombre]) => <li><a href={`/comunidades/${id}/`}><b>{nombre}</b><span>{cuantas(id)} deducciones</span></a></li>)}
+    </ul>
+    <p class="ayuda">País Vasco y Navarra tienen su propio IRPF y no están aquí. Ceuta y Melilla no tienen deducciones autonómicas.</p>
+  </div>
+</Base>

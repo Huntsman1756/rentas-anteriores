@@ -1,0 +1,1124 @@
+{
+ "id": "asturias",
+ "nombre": "Asturias",
+ "deducciones": [
+  {
+   "id": "gastos-transporte-publico-residentes-concejos-despoblamiento",
+   "nombre": "Abonos de transporte público en concejos con riesgo de despoblamiento",
+   "situaciones": [
+    "transporte&vivirPueblo"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/gastos-transporte-publico-residentes-concejos-despoblamiento.html",
+     "cuantia": "100 % de lo pagado por abonos de transporte público unipersonales y nominales, con un máximo de 100 € por contribuyente. Además, 10 % extra por cada descendiente, con un máximo de 300 € por descendiente",
+     "requisitos": [
+      "Que tengas tu residencia habitual en un concejo de Asturias clasificado en riesgo de despoblamiento o en crisis demográfica.",
+      "Que compres abonos de transporte público de carácter unipersonal y nominal.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € si declaras individual, ni 45.000 € si declaras conjunta.",
+      "Que guardes la factura o cualquier otro medio admitido en derecho que acredite el gasto.",
+      "Si quieres el extra por descendientes, que tu descendiente dé derecho al mínimo por descendientes y curse bachillerato, formación profesional o enseñanzas universitarias fuera del concejo en riesgo de despoblación."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-transporte-publico-residentes-zonas-riesgo",
+   "nombre": "Abonos de transporte público en pueblos en riesgo de despoblación",
+   "situaciones": [
+    "transporte&vivirPueblo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/gastos-transporte-publico-residentes-zonas-riesgo.html",
+     "como": 2024
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/gastos-transporte-publico-residentes-zonas-riesgo.html",
+     "como": 2024
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/gastos-transporte-publico-residentes-zonas-riesgo.html",
+     "cuantia": "100 % de lo pagado por abonos de transporte público, con un máximo de 100 € por contribuyente. Además, un 10 % por cada descendiente, con un máximo de 300 € por descendiente",
+     "requisitos": [
+      "Que tengas tu residencia habitual en un concejo en riesgo de despoblación de Asturias.",
+      "Que ese concejo tenga hasta 20.000 habitantes y haya perdido al menos un 10 % de población desde el año 2000.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € si tributas individual o 45.000 € si tributas en conjunto.",
+      "Que el abono que compres sea de transporte público, unipersonal y nominal.",
+      "Que guardes la factura o cualquier otro justificante del gasto.",
+      "Que, para el extra por descendientes, tu descendiente o adoptado genere derecho al mínimo por descendientes.",
+      "Que, para el extra por descendientes, curse estudios de bachillerato, formación profesional o universitarios fuera del concejo en riesgo de despoblación."
+     ]
+    }
+   }
+  },
+  {
+   "id": "acogimiento-no-remunerado-mayores-65-anos",
+   "nombre": "Acoger en casa a un mayor de 65 años",
+   "situaciones": [
+    "acogerMayores"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/acogimiento-no-remunerado-mayores-65-anos.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/acogimiento-no-remunerado-mayores-65-anos.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/acogimiento-no-remunerado-mayores-65-anos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/acogimiento-no-remunerado-mayores-65-anos.html",
+     "cuantia": "500 € por cada persona mayor de 65 años acogida",
+     "requisitos": [
+      "Que la persona mayor de 65 años conviva contigo durante más de 183 días al año en régimen de acogimiento sin contraprestación.",
+      "Que ni tú ni la persona acogida percibáis ayudas o subvenciones del Principado de Asturias por causa del acogimiento.",
+      "Que la persona acogida no esté ligada a ti por un vínculo de parentesco de consanguinidad o de afinidad de grado igual o inferior al tercero.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 26.000 € en tributación individual o 37.000 € en tributación conjunta.",
+      "Que tengas el documento acreditativo del acogimiento no remunerado, expedido por la consejería competente en materia de asuntos sociales."
+     ]
+    }
+   }
+  },
+  {
+   "id": "acogimiento-familiar-menores",
+   "nombre": "Acogimiento familiar de menores",
+   "situaciones": [
+    "acogerMenores"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/acogimiento-familiar-menores.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/acogimiento-familiar-menores.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/acogimiento-familiar-menores.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/acogimiento-familiar-menores.html",
+     "cuantia": "500 € por cada menor acogido con el que convivas 183 días o más durante el año; 250 € por cada menor si la convivencia dura más de 90 días y menos de 183 días",
+     "requisitos": [
+      "Que hayas tenido a un menor en acogimiento familiar de urgencia, temporal o permanente.",
+      "Que el acogimiento no tenga finalidad preadoptiva.",
+      "Que hayas convivido con el menor más de 90 días en el año (la cuantía es mayor si llegas a 183)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adopcion-internacional-menores",
+   "nombre": "Adopción internacional de menores",
+   "situaciones": [
+    "adopcionInternacional"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/adopcion-internacional-menores.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/adopcion-internacional-menores.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/adopcion-internacional-menores.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/adopcion-internacional-menores.html",
+     "cuantia": "1.500 € por cada hijo adoptado en el año",
+     "requisitos": [
+      "Que la adopción sea de menores y de carácter internacional, en los términos de la ley 54/2007, de 28 de diciembre, de adopción internacional.",
+      "Que el menor conviva contigo.",
+      "Que la inscripción en el registro civil español se haga en ese año.",
+      "Que, si la inscripción no es necesaria, la resolución judicial o administrativa sea de ese año."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adq-adecuacion-vivienda-habitual-ctbytes-discapacidad",
+   "nombre": "Adquisición o adecuación de la vivienda habitual con un familiar con discapacidad",
+   "situaciones": [
+    "compraCasa&discapacidad",
+    "reforma&discapacidad"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/adq-adecuacion-vivienda-habitual-ctbytes-discapacidad.html",
+     "cuantia": "3 % de lo pagado en el año, sin contar intereses, sobre un máximo de 13.664 € (en individual o conjunta)",
+     "requisitos": [
+      "Que tu cónyuge, un ascendiente o un descendiente tenga un grado de discapacidad igual o superior al 65 por 100.",
+      "Que esa persona conviva contigo más de 183 días al año.",
+      "Que esa persona no tenga rentas anuales, incluidas las exentas, superiores a 8.106,28 € (el IPREM de 2022).",
+      "Que la vivienda sea tu residencia habitual y esté en el Principado de Asturias.",
+      "Que las cantidades sean por la adquisición de la vivienda o por obras e instalaciones de adecuación, excluyendo la parte de intereses.",
+      "Que las obras o instalaciones sean estrictamente necesarias para la accesibilidad y la comunicación sensorial de las personas con discapacidad.",
+      "Que lo acredites con una resolución o certificado de la consejería competente en materia de valoración de discapacidad.",
+      "Que la persona con discapacidad no aplique la deducción por adquisición o adecuación de vivienda habitual para contribuyentes con discapacidad, porque es incompatible."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adqu-rehabilit-vivienda-habitual-determinados-colectivos",
+   "nombre": "Adquisición o rehabilitación de vivienda habitual en Asturias",
+   "situaciones": [
+    "compraCasa",
+    "compraPueblo"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/adqu-rehabilit-vivienda-habitual-determinados-colectivos.html",
+     "cuantia": "En concejos en riesgo de despoblación: 5 % de lo pagado, o 10 % si tienes hasta 35 años o eres familia numerosa o monoparental. En el resto de Asturias: 5 % (solo jóvenes). Sobre un máximo de 10.000 €",
+     "requisitos": [
+      "Que compraras o rehabilitaras tu vivienda habitual en Asturias (o que lo sea en los doce meses siguientes, sin darle otro uso antes).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en individual o 45.000 € en conjunta.",
+      "Si no está en un concejo en riesgo de despoblación: que tengas hasta 35 años y la vivienda no valga más de 250.000 €.",
+      "Si está en uno de esos concejos: que mantengas allí tu domicilio fiscal al menos tres años.",
+      "Para el 10 %: que esté en uno de esos concejos y tengas hasta 35 años, o seas familia numerosa o monoparental.",
+      "Que justifiques los gastos con factura u otro medio admitido en derecho."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/adqu-rehabilit-vivienda-habitual-determinados-colectivos.html",
+     "cuantia": "En concejos en riesgo de despoblamiento o en crisis demográfica: 5 % de lo pagado, o 10 % si tienes hasta 35 años o eres familia numerosa o monoparental. En el resto de Asturias: 5 % (solo jóvenes). Sobre un máximo de 10.000 €",
+     "requisitos": [
+      "Que compraras o rehabilitaras tu vivienda habitual en Asturias (o que lo sea en los doce meses siguientes, sin darle otro uso antes).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en individual o 45.000 € en conjunta.",
+      "Si no está en un concejo en riesgo o crisis demográfica: que tengas hasta 35 años (vale el año en que cumples 36) y la vivienda no valga más de 250.000 €.",
+      "Si está en uno de esos concejos: que mantengas allí tu domicilio fiscal al menos tres años.",
+      "Para el 10 %: que esté en uno de esos concejos y tengas hasta 35 años (o cumplas 36 ese año), o seas familia numerosa o monoparental.",
+      "Que justifiques los gastos con factura u otro medio admitido en derecho."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-habitual",
+   "nombre": "Alquiler de tu vivienda habitual en Asturias",
+   "situaciones": [
+    "alquiler"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/arrendamiento-vivienda-habitual.html",
+     "cuantia": "10 % de lo que pagas por el alquiler, con un máximo de 500 € al año. Sube al 20 % con un máximo de 1.000 € si vives en un concejo en riesgo de despoblación",
+     "requisitos": [
+      "Que alquilaras tu vivienda habitual.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 26.000 € en individual o 37.000 € en conjunta (35.000 € o 45.000 € para el 20 %).",
+      "Que lo que pagues de alquiler supere el 10 % de tu base imponible.",
+      "Que seas titular del contrato de alquiler (en un matrimonio solo cuenta lo que paga quien lo firmó).",
+      "Para el 20 %: que vivas en un concejo en riesgo de despoblación (hasta 20.000 habitantes con una caída de al menos un 10 % desde 2000)."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/arrendamiento-vivienda-habitual.html",
+     "cuantia": "10 % de lo que pagas por el alquiler, con un máximo de 500 € al año. Sube al 20 % con un máximo de 1.000 € si tienes hasta 35 años o si vives en un concejo en riesgo de despoblación",
+     "requisitos": [
+      "Que alquilaras tu vivienda habitual.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 26.000 € en individual o 37.000 € en conjunta (35.000 € o 45.000 € si vives en un concejo en riesgo de despoblación).",
+      "Que lo que pagues de alquiler supere el 10 % de tu base imponible.",
+      "Que seas titular del contrato de alquiler (en un matrimonio solo cuenta lo que paga quien lo firmó).",
+      "Para el 20 %: que tengas hasta 35 años, o que vivas en un concejo en riesgo de despoblación (hasta 20.000 habitantes con la población reducida al menos un 10 % desde 2000)."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/arrendamiento-vivienda-habitual.html",
+     "cuantia": "10 % de lo que pagas por el alquiler, con un máximo de 500 € al año. Sube al 30 % con un máximo de 1.500 € si tienes hasta 35 años, eres familia numerosa, monoparental o mujer víctima de violencia de género, o si vives en un concejo en riesgo de despoblamiento",
+     "requisitos": [
+      "Que alquilaras tu vivienda habitual.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en individual o 45.000 € en conjunta.",
+      "Que seas titular del contrato de alquiler (en un matrimonio solo cuenta lo que paga quien lo firmó).",
+      "Para el 30 %: que tengas hasta 35 años, seas familia numerosa o monoparental o mujer víctima de violencia de género, o vivas en un concejo en riesgo de despoblamiento."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/arrendamiento-vivienda-habitual.html",
+     "cuantia": "10 % de lo que pagas por el alquiler, con un máximo de 500 € al año. Sube al 30 % con un máximo de 1.500 € si tienes hasta 35 años, eres familia numerosa, monoparental o mujer víctima de violencia de género, o si vives en un concejo en riesgo de despoblamiento o en crisis demográfica",
+     "requisitos": [
+      "Que alquilaras tu vivienda habitual.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en individual o 45.000 € en conjunta.",
+      "Que seas titular del contrato de alquiler (en un matrimonio solo cuenta lo que paga quien lo firmó).",
+      "Para el 30 %: que tengas hasta 35 años (vale el año en que cumples 36), seas familia numerosa o monoparental o mujer víctima de violencia de género, o vivas en un concejo en riesgo de despoblamiento o en crisis demográfica."
+     ]
+    }
+   }
+  },
+  {
+   "id": "contribuyentes-que-se-establezcan-autonomos-despoblamiento",
+   "nombre": "Autonomía en concejos de Asturias en riesgo de despoblación",
+   "situaciones": [
+    "autonomo&vivirPueblo"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/contribuyentes-que-se-establezcan-autonomos-despoblamiento.html",
+     "cuantia": "1.000 € por contribuyente; si declaráis conjuntos, se multiplica por el número de miembros con derecho",
+     "requisitos": [
+      "Que tuvieras tu residencia habitual en un concejo de Asturias clasificado en riesgo de despoblamiento o en crisis demográfica.",
+      "Que empezaras en el periodo impositivo una actividad en Asturias como autónomo o por cuenta propia, con el alta en el régimen especial de la Seguridad Social o en la mutualidad.",
+      "Que mantuvieras el alta un mínimo de un año, salvo que fallecieras dentro de ese período.",
+      "Que la suma de tu base imponible general y del ahorro no superase 35.000 € si tributas individual o 45.000 € si tributas conjuntamente.",
+      "Que no fueras autónomo colaborador ni socio de sociedades mercantiles de capital.",
+      "Que no hubieras cesado en esa misma actividad en los seis meses anteriores a su inicio."
+     ]
+    }
+   }
+  },
+  {
+   "id": "obtencion-ayudas-subvenciones-otorgadas-enfermos",
+   "nombre": "Ayudas por esclerosis lateral amiotrófica del Principado de Asturias",
+   "situaciones": [
+    "ayuda"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/obtencion-ayudas-subvenciones-otorgadas-enfermos.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/obtencion-ayudas-subvenciones-otorgadas-enfermos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/obtencion-ayudas-subvenciones-otorgadas-enfermos.html",
+     "cuantia": "Compensa el impuesto que pagaste por esa ayuda",
+     "requisitos": [
+      "Que seas enfermo de esclerosis lateral amiotrófica.",
+      "Que hayas cobrado una subvención o ayuda pública del Principado de Asturias para enfermos de esa dolencia.",
+      "Que la hayas incluido en tu base imponible general."
+     ]
+    }
+   }
+  },
+  {
+   "id": "certificacion-gestion-forestal-sostenible",
+   "nombre": "Certificación de gestión forestal sostenible",
+   "situaciones": [
+    "otra"
+   ],
+   "otra": "Certifiqué la gestión sostenible de mi monte",
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/certificacion-gestion-forestal-sostenible.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/certificacion-gestion-forestal-sostenible.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/certificacion-gestion-forestal-sostenible.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/certificacion-gestion-forestal-sostenible.html",
+     "cuantia": "30 % de lo invertido en ese ejercicio, con un máximo de 1.000 € por contribuyente",
+     "requisitos": [
+      "Que seas propietario de montes situados en el territorio de la comunidad autónoma.",
+      "Que hayas obtenido la certificación de gestión forestal sostenible otorgada por la entidad solicitante de la certificación forestal regional del Principado de Asturias o entidad equivalente.",
+      "Que la deducción se aplique en el ejercicio en que obtengas la certificación.",
+      "Que cuentes en la base con todos los costes asociados a conseguir la certificación.",
+      "Que excluyas de la base las subvenciones que hayas recibido para ese fin."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adquisicion-vehiculos-electricos",
+   "nombre": "Compra de vehículos eléctricos",
+   "situaciones": [
+    "coche"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/adquisicion-vehiculos-electricos.html",
+     "cuantia": "15 % de lo pagado por el vehículo, con una base máxima de 50.000 € por vehículo (si lo compran varias personas, 50.000 € para el conjunto)",
+     "requisitos": [
+      "Que el vehículo sea nuevo.",
+      "Que sea eléctrico enchufable o de pila de combustible.",
+      "Que sea de una de estas categorías: turismos M1; furgonetas o camiones ligeros N1 con masa máxima en carga no superior a 3,5 toneladas; cuadriciclos ligeros L6e; cuadriciclos pesados L7e; motocicletas L3e, L4e, L5e.",
+      "Que apliques la deducción por un solo vehículo.",
+      "Que el vehículo no esté afecto a tus actividades económicas.",
+      "Que dispongas del contrato de compraventa y que tú figures en él.",
+      "Que restes de lo pagado las ayudas públicas que hayas recibido para comprar el vehículo."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/adquisicion-vehiculos-electricos.html",
+     "cuantia": "15 % de lo pagado por el vehículo, con una base máxima de 50.000 € por vehículo (si lo compran varias personas, 50.000 € para el conjunto)",
+     "requisitos": [
+      "Que el vehículo sea nuevo.",
+      "Que sea eléctrico enchufable o de pila de combustible.",
+      "Que sea de una de estas categorías: turismos M1; furgonetas o camiones ligeros N1 con masa máxima en carga no superior a 3,5 toneladas; cuadriciclos ligeros L6e; cuadriciclos pesados L7e; motocicletas L3e, L4e, L5e.",
+      "Que apliques la deducción por un solo vehículo.",
+      "Que el vehículo no esté afecto a tus actividades económicas.",
+      "Que dispongas del contrato de compraventa y que tú figures en él.",
+      "Que restes de lo pagado las ayudas públicas que hayas recibido para comprar el vehículo."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/adquisicion-vehiculos-electricos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/adquisicion-vehiculos-electricos.html",
+     "cuantia": "15 % de lo pagado por el vehículo, con una base máxima de 50.000 € por vehículo (si lo compran varias personas, 50.000 € para el conjunto)",
+     "requisitos": [
+      "Que el vehículo sea nuevo o kilómetro cero.",
+      "Que sea eléctrico enchufable o de pila de combustible.",
+      "Que sea de una de estas categorías: turismos M1; furgonetas o camiones ligeros N1 con masa máxima en carga no superior a 3,5 toneladas; cuadriciclos ligeros L6e; cuadriciclos pesados L7e; motocicletas L3e, L4e, L5e.",
+      "Que apliques la deducción por un solo vehículo.",
+      "Que el vehículo no esté afecto a tus actividades económicas.",
+      "Que dispongas del contrato de compraventa y que tú figures en él.",
+      "Que restes de lo pagado las ayudas públicas que hayas recibido para comprar el vehículo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adquisicion-adecuacion-vivienda-habitual-contribuyentes-discapacidad",
+   "nombre": "Compra o adecuación de la vivienda habitual con discapacidad",
+   "situaciones": [
+    "discapacidadPropia",
+    "discapacidad"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/adquisicion-adecuacion-vivienda-habitual-contribuyentes-discapacidad.html",
+     "cuantia": "3 % de lo pagado en el año, sin contar la parte correspondiente a intereses, sobre un máximo de 13.664 € (en individual o conjunta)",
+     "requisitos": [
+      "Que tú acredites un grado de discapacidad igual o superior al 65 por 100.",
+      "Que la vivienda sea o vaya a ser tu residencia habitual y esté en el Principado de Asturias.",
+      "Que la compra o las obras sean estrictamente necesarias para la accesibilidad y la comunicación sensorial de la persona con discapacidad.",
+      "Que lo acredites con una resolución o certificado de la consejería competente en valoración de discapacidad."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/adquisicion-adecuacion-vivienda-habitual-contribuyentes-discapacidad.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/adquisicion-adecuacion-vivienda-habitual-contribuyentes-discapacidad.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/adquisicion-adecuacion-vivienda-habitual-contribuyentes-discapacidad.html",
+     "cuantia": "3 % de lo pagado en el año (incluida la hipoteca), sobre un máximo de 15.000 € (en individual o conjunta)",
+     "requisitos": [
+      "Que tú, tu cónyuge, un ascendiente o un descendiente tengáis un grado de discapacidad igual o superior al 65 por 100.",
+      "Que la vivienda sea o vaya a ser tu residencia habitual y esté en el Principado de Asturias.",
+      "Que la compra o las obras sean estrictamente necesarias para la accesibilidad y la comunicación sensorial de la persona con discapacidad.",
+      "Que lo acredites con una resolución o certificado de la consejería competente en valoración de discapacidad.",
+      "Si la discapacidad es de un familiar: que conviva contigo más de 183 días al año.",
+      "Si la discapacidad es de un familiar: que sus rentas anuales, incluidas las exentas, no superen 35.000 €.",
+      "Si la discapacidad es de un familiar: que él no aplique esta deducción por la misma inversión."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adqu-rehabilit-vivienda-habitual-concejos-despoblamiento",
+   "nombre": "Compra o rehabilitación de vivienda en concejos en riesgo de despoblación de Asturias",
+   "situaciones": [
+    "compraPueblo"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/adqu-rehabilit-vivienda-habitual-concejos-despoblamiento.html",
+     "cuantia": "5 % de lo pagado por la adquisición o rehabilitación de la vivienda, que sube al 10 % si tienes 35 años o menos, o eres familia numerosa o monoparental. La base máxima es de 10.000 €",
+     "requisitos": [
+      "Que la vivienda esté en un concejo en riesgo de despoblación de Asturias: población de hasta 20.000 habitantes y reducida al menos un 10 % desde el año 2000.",
+      "Que el inmueble vaya a ser tu vivienda habitual y que no le des otro uso hasta que lo sea en los doce meses siguientes a la adquisición o rehabilitación.",
+      "Que mantengas tu domicilio fiscal en ese concejo durante al menos tres años.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en tributación individual ni 45.000 € en tributación conjunta.",
+      "Que justifiques los gastos mediante factura o cualquier otro medio admitido en derecho.",
+      "Que no apliques la deducción por inversión en vivienda habitual que tenga la consideración de protegida."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cuidado-descendientes-adoptados-hasta-25-edad",
+   "nombre": "Cuidado de descendientes o adoptados de hasta 25 años",
+   "situaciones": [
+    "hijosACargo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/cuidado-descendientes-adoptados-hasta-25-edad.html",
+     "cuantia": "300 € por cada descendiente de hasta 25 años",
+     "requisitos": [
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en individual o 45.000 € en conjunta.",
+      "Que tu hijo o descendiente no haya cumplido 26 años (el año que los cumple se cuenta por meses).",
+      "Que te dé derecho al mínimo por descendientes, o que solo lo pierda por la edad.",
+      "Que conviváis al final del año.",
+      "Que no apliques por ese hijo la deducción de guardería (centros de cero a tres años)."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/cuidado-descendientes-adoptados-hasta-25-edad.html",
+     "cuantia": "300 € por el primer descendiente de hasta 25 años y 600 € por el segundo y siguientes",
+     "requisitos": [
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en individual o 45.000 € en conjunta.",
+      "Que tu hijo o descendiente no haya cumplido 26 años (el año que los cumple se cuenta por meses).",
+      "Que te dé derecho al mínimo por descendientes, o que solo lo pierda por la edad.",
+      "Que conviváis al final del año.",
+      "Que no apliques por ese hijo la deducción de guardería (centros de cero a tres años)."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/cuidado-descendientes-adoptados-hasta-25-edad.html",
+     "cuantia": "500 € por el primer descendiente de hasta 25 años y 600 € por el segundo y siguientes",
+     "requisitos": [
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en individual o 45.000 € en conjunta.",
+      "Que tu hijo o descendiente no haya cumplido 26 años (el año que los cumple se cuenta por meses).",
+      "Que te dé derecho al mínimo por descendientes, o que solo lo pierda por la edad.",
+      "Que conviváis al final del año.",
+      "Que no apliques por ese hijo la deducción de guardería (centros de cero a tres años)."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/cuidado-descendientes-adoptados-hasta-25-edad.html",
+     "cuantia": "600 € por cada descendiente de hasta 25 años",
+     "requisitos": [
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en individual o 45.000 € en conjunta.",
+      "Que tu hijo o descendiente no haya cumplido 26 años (el año que los cumple se cuenta por meses).",
+      "Que te dé derecho al mínimo por descendientes, o que solo lo pierda por la edad.",
+      "Que conviváis al final del año.",
+      "Que no apliques por ese hijo la deducción de guardería (centros de cero a tres años)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-fincas-rusticas-favor-principado-asturias",
+   "nombre": "Donación de fincas rústicas en Asturias",
+   "situaciones": [
+    "otra"
+   ],
+   "otra": "Doné una finca rústica al Principado",
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/donaciones-fincas-rusticas-favor-principado-asturias.html",
+     "cuantia": "20 % del valor de las donaciones, con un límite del 10 % de tu base liquidable",
+     "requisitos": [
+      "Que hayas donado una finca rústica.",
+      "Que la donación sea a favor del Principado de Asturias."
+     ]
+    }
+   }
+  },
+  {
+   "id": "emancipacion-jovenes-hasta-35-anos-edad",
+   "nombre": "Emancipación de jóvenes",
+   "situaciones": [
+    "otra"
+   ],
+   "otra": "Me independicé de casa de mis padres",
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/emancipacion-jovenes-hasta-35-anos-edad.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/emancipacion-jovenes-hasta-35-anos-edad.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/emancipacion-jovenes-hasta-35-anos-edad.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/emancipacion-jovenes-hasta-35-anos-edad.html",
+     "cuantia": "100 % de los gastos de la emancipación, con un máximo de 1.000 € por contribuyente",
+     "requisitos": [
+      "Que te hayas emancipado y pagado los gastos antes de cumplir 36 años (vale aunque los cumplas ese año).",
+      "Que dejaras de convivir con tus ascendientes y te mudaras a una vivienda habitual en Asturias, en propiedad o alquiler.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en individual o 45.000 € en conjunta.",
+      "Que no vuelvas al hogar familiar antes de tres años.",
+      "Que acredites los gastos con factura u otro medio admitido en derecho."
+     ],
+     "menorDe": 37
+    }
+   }
+  },
+  {
+   "id": "familias-numerosas",
+   "nombre": "Familia numerosa o con dos hijos",
+   "situaciones": [
+    "titulo",
+    "hijosACargo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/familias-numerosas.html",
+     "cuantia": "1.000 € si tu familia numerosa es de categoría general; 2.000 € si es de categoría especial",
+     "requisitos": [
+      "Que el 31 de diciembre tu unidad familiar ostentara el título de familia numerosa expedido por la autoridad competente.",
+      "Que convivas con el resto de la unidad familiar en esa fecha.",
+      "Si hay más de un contribuyente con derecho y declaras individualmente, la deducción se prorratea a partes iguales."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/familias-numerosas.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/familias-numerosas.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/familias-numerosas.html",
+     "cuantia": "1.000 € si eres familia numerosa de categoría general o tienes dos hijos; 2.000 € si es de categoría especial",
+     "requisitos": [
+      "Que el 31 de diciembre tu familia tuviera título de familia numerosa, o fuerais uno o dos ascendientes con dos hijos.",
+      "Que convivas con el resto de la unidad familiar en esa fecha.",
+      "Si no tienes título y son dos hijos: que tu base imponible no supere 35.000 € en individual o 45.000 € en conjunta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "familias-monoparentales",
+   "nombre": "Familias monoparentales",
+   "situaciones": [
+    "sola"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/familias-monoparentales.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/familias-monoparentales.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/familias-monoparentales.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/familias-monoparentales.html",
+     "cuantia": "500 € fijos para el contribuyente que tenga a su cargo descendientes",
+     "requisitos": [
+      "Que no convivas con nadie ajeno a tus descendientes (salvo ascendientes que den derecho al mínimo por ascendientes).",
+      "Que no tengas custodia compartida.",
+      "Que la suma de tus bases imponibles general y del ahorro, más las anualidades por alimentos exentas, no supere 45.000 €.",
+      "Que tengas a cargo hijos menores, o mayores con discapacidad, o menores tutelados o acogidos.",
+      "Que convivan contigo, o que dependan de ti y estén internados en un centro especializado.",
+      "Que los que conviven contigo no tengan rentas anuales, sin contar las exentas, superiores a 8.000 €.",
+      "Si tu situación familiar cambió durante el año: que la convivencia haya durado al menos 183 días."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-formacion-trabajos-id-cientificas-tecnicas",
+   "nombre": "Formación para trabajos cualificados de investigación",
+   "situaciones": [
+    "otra"
+   ],
+   "otra": "Me formé para un trabajo de investigación",
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/gastos-formacion-trabajos-id-cientificas-tecnicas.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/gastos-formacion-trabajos-id-cientificas-tecnicas.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/gastos-formacion-trabajos-id-cientificas-tecnicas.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/gastos-formacion-trabajos-id-cientificas-tecnicas.html",
+     "cuantia": "100 % de los gastos de formación que pagaste, con un máximo de 2.000 €",
+     "requisitos": [
+      "Que no hayan pasado más de tres años desde que terminaste tu formación académica.",
+      "Que trabajes en el grupo de cotización 1 de la Seguridad Social.",
+      "Que tu trabajo sea principalmente de investigación y desarrollo, científico o técnico.",
+      "Que tengas tu residencia habitual en Asturias y la mantengas al menos tres años.",
+      "Que tengas contrato de trabajo o estés de alta como autónomo (en este caso, al menos un año).",
+      "Que la apliques una sola vez, el año en que te incorporas al mercado laboral.",
+      "Que no apliques la deducción por traslado a Asturias por motivos laborales.",
+      "Si desarrollas software avanzado: que tengas informe favorable de la administración del Principado."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-derivados-arrendamiento-viviendas",
+   "nombre": "Gastos de las viviendas que alquilas",
+   "situaciones": [
+    "casero"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/gastos-derivados-arrendamiento-viviendas.html",
+     "cuantia": "Lo que pagaste en el año por esos gastos, con un máximo de 500 € anuales (global, sea cual sea el número de inmuebles; en conjunta, 500 € por cada miembro que invierta con sus propios ingresos)",
+     "requisitos": [
+      "Que cobres alquiler por viviendas que sean la vivienda habitual del inquilino.",
+      "Que el alquiler sea a precios con sostenibilidad social (mientras no haya precios de referencia de Asturias, se aplican supletoriamente los de la normativa estatal).",
+      "Que los gastos sean de reparación y conservación, formalizar el contrato, seguros de daños e impagos o certificados de eficiencia energética.",
+      "Que hayas pagado el gasto en el año, aunque en ese momento la vivienda no estuviera alquilada."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/gastos-derivados-arrendamiento-viviendas.html",
+     "cuantia": "Lo que pagaste en el año por esos gastos, con un máximo de 500 € anuales (límite global, sea cual sea el número de inmuebles alquilados)",
+     "requisitos": [
+      "Que cobres alquiler por viviendas que sean la vivienda habitual del inquilino.",
+      "Que la renta no supere el valor superior del índice estatal de referencia (si tu vivienda está excluida del índice, vale el precio pactado).",
+      "Que los gastos sean de reparación y conservación, formalizar el contrato, seguros de daños e impagos o certificados de eficiencia energética.",
+      "Que hayas pagado el gasto en el año, aunque en ese momento la vivienda no estuviera alquilada."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-derivados-enfermedad-celiaca-diagnosticada",
+   "nombre": "Gastos por enfermedad celíaca",
+   "situaciones": [
+    "salud"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/gastos-derivados-enfermedad-celiaca-diagnosticada.html",
+     "cuantia": "100 € por cada persona de tu núcleo familiar con celiaquía diagnosticada",
+     "requisitos": [
+      "Que la celiaquía la tengas tú, tu cónyuge (si declaráis conjunta) o un ascendiente o descendiente que te dé derecho a su mínimo familiar.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en individual o 45.000 € en conjunta.",
+      "Que hayas pagado tú los gastos.",
+      "Que tengas un informe médico oficial con el diagnóstico definitivo, de la sanidad pública o, si tienes seguro privado, de un médico de tu aseguradora."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-vitales-que-incurran-contribuyentes-anos",
+   "nombre": "Gastos vitales de jóvenes hasta 35 años",
+   "situaciones": [
+    "alquiler",
+    "otra"
+   ],
+   "otra": "Era joven y pagué mis gastos",
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/gastos-vitales-que-incurran-contribuyentes-anos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/gastos-vitales-que-incurran-contribuyentes-anos.html",
+     "cuantia": "Te deduces el importe de lo que pagaste por esos gastos, con un máximo de 2.000 € si tienes hasta 25 años, 1.500 € entre los 26 y los 30, y 1.000 € entre los 31 y los 35",
+     "requisitos": [
+      "Que tengas hasta 35 años de edad (cuenta la edad que tenías el día del gasto, no la fecha de la declaración).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere los 28.000 € anuales.",
+      "Que los gastos sean de vivienda y suministros, educación, transporte y movilidad, tecnología, deporte o cultura.",
+      "Que puedas acreditar los gastos con factura o cualquier otro medio admitido en derecho."
+     ],
+     "menorDe": 36
+    }
+   }
+  },
+  {
+   "id": "gastos-descendientes-centros-cero-tres-anos",
+   "nombre": "Guardería de hijos de cero a tres años",
+   "situaciones": [
+    "guarderia"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/gastos-descendientes-centros-cero-tres-anos.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/gastos-descendientes-centros-cero-tres-anos.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/gastos-descendientes-centros-cero-tres-anos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/gastos-descendientes-centros-cero-tres-anos.html",
+     "cuantia": "15 % de lo pagado, con un máximo de 500 € al año por cada hijo; si vives en un concejo en riesgo de despoblamiento, 30 % con un máximo de 1.000 € al año por hijo",
+     "requisitos": [
+      "Que pagaras un centro de cero a tres años por un hijo o menor acogido.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 26.000 € en individual o 37.000 € en conjunta; si vives en un concejo en riesgo de despoblamiento, 35.000 € o 45.000 €.",
+      "Que convivas con el menor al final del año (con custodia compartida basta con justificar el gasto).",
+      "Que no apliques por ese hijo la deducción por cuidado de descendientes de hasta 25 años.",
+      "Que restes las ayudas del Principado recibidas para ese cuidado.",
+      "Que puedas justificar el pago con factura u otro medio de prueba."
+     ]
+    }
+   }
+  },
+  {
+   "id": "descendientes-caso-fallecimiento-progenitor-consecuencia-laborales",
+   "nombre": "Hijos cuyo otro progenitor murió en accidente laboral",
+   "situaciones": [
+    "otra"
+   ],
+   "otra": "Murió el otro progenitor en accidente laboral",
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/descendientes-caso-fallecimiento-progenitor-consecuencia-laborales.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/descendientes-caso-fallecimiento-progenitor-consecuencia-laborales.html",
+     "cuantia": "1.000 € al año por cada descendiente que dé derecho al mínimo por descendientes",
+     "requisitos": [
+      "Que el otro progenitor de tu hijo muriera por un accidente laboral, ese año o antes (estuvierais o no casados o juntos).",
+      "Que el hijo te dé derecho al mínimo por descendientes.",
+      "Que sea hijo común con la persona fallecida, o adoptado por ella (valen también tutelados o acogidos).",
+      "Si aún no había nacido cuando murió: que la apliques desde el año en que nazca."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-adquisicion-acciones-participaciones-sociales-creacion",
+   "nombre": "Inversión en acciones de empresas nuevas de Asturias",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/inversion-adquisicion-acciones-participaciones-sociales-creacion.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/inversion-adquisicion-acciones-participaciones-sociales-creacion.html",
+     "cuantia": "30 % de lo invertido, con un máximo de 6.000 € al año (en tributación conjunta, ese límite se aplica por cada miembro de la unidad familiar que cumpla los requisitos)",
+     "requisitos": [
+      "Que hayas invertido al constituir o ampliar capital en una sociedad anónima, limitada o cooperativa (incluidas las laborales).",
+      "Que la entidad tenga su domicilio social y fiscal en Asturias y sea microempresa o pyme.",
+      "Que tenga actividad económica (no vale si se dedica sobre todo a gestionar patrimonio mobiliario o inmobiliario).",
+      "Que, sumando a tu cónyuge y parientes hasta el tercer grado, no tengáis más del 40 % del capital o de los votos ningún día del año.",
+      "Que mantengas la participación al menos tres años.",
+      "Si es al constituirla: que desde el primer ejercicio tenga al menos una persona contratada a jornada completa en el régimen general.",
+      "Si es una ampliación: que la entidad se constituyera en los tres años anteriores.",
+      "Si es una ampliación: que la plantilla media crezca en al menos una persona en los dos ejercicios siguientes y se mantenga otros veinticuatro meses."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-vivienda-habitual-que-tenga-protegida",
+   "nombre": "Inversión en vivienda habitual protegida de Asturias",
+   "situaciones": [
+    "compraCasa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/inversion-vivienda-habitual-que-tenga-protegida.html",
+     "cuantia": "100 % del gasto efectivo satisfecho en el año por adquirir o rehabilitar la vivienda, con un máximo de 5.000 € (también en conjunta); lo no deducido por falta de cuota puede aplicarse en los tres períodos impositivos siguientes",
+     "requisitos": [
+      "Que la vivienda sea tu vivienda habitual.",
+      "Que la vivienda tenga la consideración de protegida conforme a la normativa estatal o autonómica.",
+      "Que el gasto sea por adquirir o rehabilitar esa vivienda.",
+      "Que puedas acreditar los gastos con factura o cualquier otro medio admitido en derecho.",
+      "Que, si financias la compra con financiación ajena, la deducción se aplique a medida que vayas devolviendo el principal.",
+      "Que no apliques también la deducción por adquisición o rehabilitación de vivienda habitual en concejos en riesgo de despoblación."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/inversion-vivienda-habitual-que-tenga-protegida.html",
+     "cuantia": "100 % del gasto efectivo satisfecho por adquirir o rehabilitar la vivienda, con un máximo de 5.000 €; si no hay cuota suficiente, lo no deducido puede aplicarse en los tres períodos impositivos siguientes",
+     "requisitos": [
+      "Que la vivienda sea tu vivienda habitual.",
+      "Que la vivienda tenga la consideración de protegida conforme a la normativa estatal o autonómica.",
+      "Que el gasto sea por adquirir o rehabilitar esa vivienda.",
+      "Que puedas acreditar los gastos con factura o cualquier otro medio admitido en derecho.",
+      "Que, si financias la compra con financiación ajena, la deducción se aplique a medida que vayas devolviendo el principal.",
+      "Que no apliques también la deducción por adquisición o rehabilitación de vivienda habitual en concejos en riesgo de despoblación."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/inversion-vivienda-habitual-que-tenga-protegida.html",
+     "cuantia": "100 % del gasto efectivo satisfecho en el año, con un máximo de 5.000 € (también en conjunta); lo no deducido por falta de cuota puede aplicarse en los tres ejercicios siguientes",
+     "requisitos": [
+      "Que la vivienda sea tu vivienda habitual.",
+      "Que la vivienda tenga la consideración de protegida conforme a la normativa estatal o autonómica.",
+      "Que el gasto sea por adquirir o rehabilitar esa vivienda.",
+      "Que puedas acreditar los gastos con factura o cualquier otro medio admitido en derecho.",
+      "Que, si financias la compra con financiación ajena, la deducción se aplique a medida que vayas devolviendo el principal."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/inversion-vivienda-habitual-que-tenga-protegida.html",
+     "cuantia": "100 % del gasto efectivo satisfecho, con un máximo de 5.000 € en el año de la adquisición o rehabilitación y 1.000 € en los ejercicios sucesivos",
+     "requisitos": [
+      "Que la vivienda sea tu vivienda habitual.",
+      "Que la vivienda tenga la consideración de protegida conforme a la normativa estatal o autonómica.",
+      "Que el gasto sea por adquirir o rehabilitar esa vivienda.",
+      "Que puedas acreditar los gastos con factura o cualquier otro medio admitido en derecho.",
+      "Que, si financias la compra con financiación ajena, la deducción se aplique a medida que vayas devolviendo el principal."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adquisicion-libros-texto-material-escolar",
+   "nombre": "Libros de texto y material escolar",
+   "situaciones": [
+    "libros"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/adquisicion-libros-texto-material-escolar.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/adquisicion-libros-texto-material-escolar.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/adquisicion-libros-texto-material-escolar.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/adquisicion-libros-texto-material-escolar.html",
+     "cuantia": "Lo que pagaste, con un máximo por hijo según tu renta. Individual: 50 € hasta 6.500 €, 37,50 € hasta 10.000 € y 25 € hasta 26.000 €. Conjunta: 100 € hasta 12.000 €, 75 € hasta 20.000 € y 50 € hasta 37.000 €. Familia numerosa: 75 € individual o 150 € conjunta",
+     "requisitos": [
+      "Que la suma de tus bases imponibles general y del ahorro no supere 26.000 € en individual o 37.000 € en conjunta.",
+      "Que sean libros de texto o material escolar de educación primaria o secundaria obligatoria.",
+      "Que los hayas pagado tú para un descendiente (o un menor tutelado o acogido), aunque no conviva contigo.",
+      "Que restes las becas y ayudas recibidas en el año para esos gastos.",
+      "Que puedas justificar la compra con factura u otro medio admitido en derecho."
+     ]
+    }
+   }
+  },
+  {
+   "id": "nacimiento-adopcion-segundo-sucesivos-hijos-demografica",
+   "nombre": "Nacimiento o adopción de un segundo hijo en concejos despoblados de Asturias",
+   "situaciones": [
+    "nacimiento&vivirPueblo"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/nacimiento-adopcion-segundo-sucesivos-hijos-demografica.html",
+     "cuantia": "300 € por cada hijo nacido o adoptado en el período impositivo",
+     "requisitos": [
+      "Que sea tu segundo hijo o alguno sucesivo.",
+      "Que el nacimiento o adopción se produzca en el período impositivo.",
+      "Que el menor conviva contigo a la fecha de devengo del impuesto.",
+      "Que tengas tu residencia habitual en un concejo en riesgo de despoblamiento o en crisis demográfica.",
+      "Que convivas con el resto de tu unidad familiar.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en tributación individual ni 45.000 € en tributación conjunta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "partos-multiples-dos-adopciones-constituidas-fecha",
+   "nombre": "Partos múltiples o dos o más adopciones a la vez",
+   "situaciones": [
+    "nacimiento"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/partos-multiples-dos-adopciones-constituidas-fecha.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/partos-multiples-dos-adopciones-constituidas-fecha.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/partos-multiples-dos-adopciones-constituidas-fecha.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/partos-multiples-dos-adopciones-constituidas-fecha.html",
+     "cuantia": "1.000 € por cada hijo nacido o adoptado en ese período",
+     "requisitos": [
+      "Que se trate de partos múltiples o de dos o más adopciones constituidas en la misma fecha.",
+      "Que el menor conviva contigo en la fecha de devengo del impuesto (normalmente, el 31 de diciembre).",
+      "Que el nacimiento o la adopción se produzcan en ese período impositivo.",
+      "Que la adopción se inscriba en el registro civil español en ese año; si no hace falta inscripción, que la resolución judicial o administrativa sea de ese año."
+     ]
+    }
+   }
+  },
+  {
+   "id": "nacimiento-adopcion-segundo-ss-hijos-riesgo",
+   "nombre": "Segundo hijo nacido o adoptado en concejos con riesgo de despoblación",
+   "situaciones": [
+    "nacimiento&vivirPueblo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/nacimiento-adopcion-segundo-ss-hijos-riesgo.html",
+     "como": 2024
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/nacimiento-adopcion-segundo-ss-hijos-riesgo.html",
+     "como": 2024
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/nacimiento-adopcion-segundo-ss-hijos-riesgo.html",
+     "cuantia": "300 € por cada hijo nacido o adoptado en el período impositivo",
+     "requisitos": [
+      "Que sea tu segundo hijo o sucesivos.",
+      "Que el hijo haya nacido o sido adoptado en ese período impositivo.",
+      "Que el menor conviva contigo a la fecha de devengo del impuesto.",
+      "Que tengas tu residencia habitual en un concejo en riesgo de despoblación.",
+      "Que ese concejo tenga hasta 20.000 habitantes y haya perdido al menos un 10 por 100 de población desde el año 2000.",
+      "Que convivas con el resto de tu unidad familiar.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en tributación individual ni 45.000 € en tributación conjunta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "contribuyentes-que-se-establezcan-autonomos-riesgo",
+   "nombre": "Ser autónomo en un concejo en riesgo de despoblación de Asturias",
+   "situaciones": [
+    "autonomo&vivirPueblo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/contribuyentes-que-se-establezcan-autonomos-riesgo.html",
+     "cuantia": "1.000 € por contribuyente; en tributación conjunta se multiplica por el número de miembros con derecho a la deducción",
+     "requisitos": [
+      "Que tengas tu residencia habitual en un concejo en riesgo de despoblación del Principado de Asturias.",
+      "Que ese concejo tenga hasta 20.000 habitantes y haya perdido al menos un 10 % de población desde el año 2000.",
+      "Que empieces en 2022 una actividad como autónomo o por cuenta propia en el Principado de Asturias.",
+      "Que mantengas el alta un período mínimo de un año (salvo que fallezcas en ese período).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € si declaras por individual, ni 45.000 € si declaras de forma conjunta.",
+      "Que no seas autónomo colaborador ni socio de sociedades mercantiles de capital.",
+      "Que no hayas cesado en esa misma actividad en los seis meses anteriores a su inicio."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/contribuyentes-que-se-establezcan-autonomos-riesgo.html",
+     "cuantia": "1.000 € por contribuyente; en tributación conjunta se multiplica por el número de miembros con derecho a la deducción",
+     "requisitos": [
+      "Que tengas tu residencia habitual en un concejo en riesgo de despoblación del Principado de Asturias.",
+      "Que ese concejo tenga hasta 20.000 habitantes y haya perdido al menos un 10 % de población desde el año 2000.",
+      "Que empieces en 2023 una actividad como autónomo o por cuenta propia en el Principado de Asturias.",
+      "Que mantengas el alta un período mínimo de un año (salvo que fallezcas en ese período).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € si declaras por individual, ni 45.000 € si declaras de forma conjunta.",
+      "Que no seas autónomo colaborador ni socio de sociedades mercantiles de capital.",
+      "Que no hayas cesado en esa misma actividad en los seis meses anteriores a su inicio."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/contribuyentes-que-se-establezcan-autonomos-riesgo.html",
+     "cuantia": "1.000 € por contribuyente; en tributación conjunta se multiplica por el número de miembros con derecho a la deducción",
+     "requisitos": [
+      "Que tengas tu residencia habitual en un concejo en riesgo de despoblación del Principado de Asturias.",
+      "Que ese concejo tenga hasta 20.000 habitantes y haya perdido al menos un 10 % de población desde el año 2000.",
+      "Que empieces en 2024 una actividad como autónomo o por cuenta propia en el Principado de Asturias.",
+      "Que mantengas el alta un período mínimo de un año (salvo que fallezcas en ese período).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € si declaras por individual, ni 45.000 € si declaras de forma conjunta.",
+      "Que no seas autónomo colaborador ni socio de sociedades mercantiles de capital.",
+      "Que no hayas cesado en esa misma actividad en los seis meses anteriores a su inicio."
+     ]
+    }
+   }
+  },
+  {
+   "id": "contbuytes-trasladen-domlio-fiscal-motivos-cientifico",
+   "nombre": "Traslado de tu residencia fiscal a Asturias por trabajo",
+   "situaciones": [
+    "mudanzaTrabajo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/contbuytes-trasladen-domlio-fiscal-motivos-cientifico.html",
+     "cuantia": "15 % de los gastos del traslado, con un máximo de 2.000 €",
+     "requisitos": [
+      "Que hayas trasladado tu domicilio fiscal a Asturias por motivos laborales para desarrollar trabajos especialmente cualificados.",
+      "Que no hayas tenido tu residencia habitual en Asturias durante los cuatro años anteriores al traslado.",
+      "Que mantengas tu residencia en Asturias al menos tres años además del año del traslado.",
+      "Que tengas contrato de trabajo o, si trabajas por cuenta propia, alta en la Seguridad Social o mutualidad.",
+      "Que los gastos sean de viaje y mudanza, escolarización de tus descendientes en Asturias, o compra o alquiler de tu vivienda habitual allí (incluidos sus suministros).",
+      "Para los tres ejercicios siguientes al traslado: que sigas haciendo trabajos especialmente cualificados (grupo de cotización 1, en investigación, ciencia o técnica).",
+      "Que no apliques la deducción por gastos de formación."
+     ],
+     "sigue": 3
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/contbuytes-trasladen-domlio-fiscal-motivos-cientifico.html",
+     "cuantia": "15 % de los gastos del traslado, con un máximo de 1.000 €; si haces trabajos especialmente cualificados de investigación y desarrollo, científicos o técnicos, el máximo es de 2.000 €",
+     "requisitos": [
+      "Que hayas trasladado tu domicilio fiscal a Asturias por motivos laborales.",
+      "Que no hayas tenido tu residencia habitual en Asturias durante los cuatro años anteriores al traslado.",
+      "Que mantengas tu residencia en Asturias al menos tres años además del año del traslado.",
+      "Que tengas contrato de trabajo o, si trabajas por cuenta propia, alta en la Seguridad Social o mutualidad.",
+      "Que los gastos sean de viaje y mudanza, escolarización de tus descendientes en Asturias, o compra o alquiler de tu vivienda habitual allí (incluidos sus suministros).",
+      "Para los tres ejercicios siguientes al traslado: que sigas haciendo trabajos especialmente cualificados (grupo de cotización 1, en investigación, ciencia o técnica).",
+      "Para trabajos especialmente cualificados: que no apliques la deducción por gastos de formación."
+     ],
+     "sigue": 3
+    }
+   }
+  },
+  {
+   "id": "contbuytes-trasladen-domlio-fiscal-motivos-laborales",
+   "nombre": "Traslado del domicilio fiscal a Asturias por trabajo",
+   "situaciones": [
+    "mudanzaTrabajo"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/contbuytes-trasladen-domlio-fiscal-motivos-laborales.html",
+     "como": 2025,
+     "sigue": 3
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/contbuytes-trasladen-domlio-fiscal-motivos-laborales.html",
+     "cuantia": "15 % de los gastos del traslado, con un máximo de 1.000 €; si haces trabajos especialmente cualificados de investigación, científicos o técnicos, el máximo es de 2.000 €",
+     "requisitos": [
+      "Que hayas trasladado tu domicilio fiscal a Asturias por motivos laborales.",
+      "Que no hayas tenido tu residencia habitual en Asturias durante los cuatro años anteriores al traslado.",
+      "Que mantengas tu residencia en Asturias al menos tres años además del año del traslado.",
+      "Que tengas contrato de trabajo o, si trabajas por cuenta propia, alta en la Seguridad Social o mutualidad.",
+      "Que los gastos sean de viaje y mudanza, escolarización de tus descendientes en Asturias, o compra o alquiler de tu vivienda habitual allí (incluidos sus suministros).",
+      "Para los tres ejercicios siguientes al traslado: que sigas haciendo trabajos especialmente cualificados (grupo de cotización 1, en investigación, ciencia o técnica).",
+      "Para trabajos especialmente cualificados: que no apliques la deducción por gastos de formación."
+     ],
+     "sigue": 3
+    }
+   }
+  },
+  {
+   "id": "adqu-rehabilit-vivienda-habitual-zonas-despoblamiento",
+   "nombre": "Vivienda habitual en concejos en riesgo de despoblación de Asturias",
+   "situaciones": [
+    "compraPueblo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-principado-asturias/adqu-rehabilit-vivienda-habitual-zonas-despoblamiento.html",
+     "cuantia": "5 % de lo pagado por adquirir o rehabilitar la vivienda; se eleva al 10 % si tienes 35 años o menos, o eres familia numerosa o monoparental. La base máxima es de 10.000 €",
+     "requisitos": [
+      "Que la vivienda esté en un concejo en riesgo de despoblación de Asturias: hasta 20.000 habitantes y con al menos un 10 % menos de población desde el año 2000.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en tributación individual o 45.000 € en conjunta.",
+      "Que la vivienda sea o vaya a ser tu vivienda habitual; si aún no vives en ella, que lo sea en los doce meses siguientes a adquirirla y no le des otro uso antes.",
+      "Que mantengas tu domicilio fiscal en ese concejo al menos tres años.",
+      "Que no apliques la deducción por inversión en vivienda habitual protegida.",
+      "Que justifiques los gastos con factura u otro medio admitido en derecho."
+     ]
+    }
+   }
+  }
+ ]
+}

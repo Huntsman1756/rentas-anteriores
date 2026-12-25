@@ -1,0 +1,39 @@
+name: rentas
+
+services:
+  web:
+    build: { context: .., dockerfile: deploy/Dockerfile }
+    pull_policy: build
+    image: rentas-web:${RELEASE:?}
+    restart: unless-stopped
+    user: "10001:10001"
+    read_only: true
+    tmpfs: [/data, /config, /tmp]
+    mem_limit: 128m
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1:8080/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s
+    logging: { driver: json-file, options: { max-size: "10m", max-file: "3" } }
+    networks: [coolify]
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=coolify
+      - traefik.http.routers.rentas-https.rule=Host(`rentas.h1756.es`)
+      - traefik.http.routers.rentas-https.entrypoints=https
+      - traefik.http.routers.rentas-https.tls=true
+      - traefik.http.routers.rentas-https.tls.certresolver=letsencrypt
+      - traefik.http.routers.rentas-https.service=rentas
+      - traefik.http.routers.rentas-http.rule=Host(`rentas.h1756.es`)
+      - traefik.http.routers.rentas-http.entrypoints=http
+      - traefik.http.routers.rentas-http.service=rentas
+      - traefik.http.routers.rentas-http.middlewares=rentas-redirect
+      - traefik.http.middlewares.rentas-redirect.redirectscheme.scheme=https
+      - traefik.http.middlewares.rentas-redirect.redirectscheme.permanent=true
+      - traefik.http.services.rentas.loadbalancer.server.port=8080
+
+networks:
+  coolify:
+    external: true

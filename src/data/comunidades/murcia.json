@@ -1,0 +1,1074 @@
+{
+ "id": "murcia",
+ "nombre": "Región de Murcia",
+ "deducciones": [
+  {
+   "id": "acogimiento-no-remunerado-mayores-65-discapac",
+   "nombre": "Acogimiento no remunerado de mayores de 65 años o personas con discapacidad",
+   "situaciones": [
+    "acogerMayores"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/acogimiento-no-remunerado-mayores-65-discapac.html",
+     "cuantia": "600 € por cada persona acogida",
+     "requisitos": [
+      "Que la persona acogida sea mayor de 65 años o tenga un grado de discapacidad acreditado igual o superior al 33 por 100.",
+      "Que conviva contigo en tu domicilio más de 183 días al año.",
+      "Que el acogimiento sea sin contraprestación, es decir, que no cobres nada por él.",
+      "Que ni tú ni la persona acogida hayáis recibido ayudas o subvenciones de la Comunidad Autónoma de la Región de Murcia por el acogimiento.",
+      "Que, si se trata de un mayor de 65 años, no esté ligado a ti por parentesco de consanguinidad o afinidad hasta el cuarto grado incluido.",
+      "Que estés en posesión del documento acreditativo del acogimiento no remunerado, expedido por la Consejería competente en materia de asuntos sociales.",
+      "Que, si la persona acogida genera el derecho para más de un contribuyente a la vez, el importe se reparta a partes iguales entre ellos."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/acogimiento-no-remunerado-mayores-65-discapac.html",
+     "cuantia": "600 € por cada persona acogida",
+     "requisitos": [
+      "Que la persona acogida sea mayor de 65 años o tenga un grado de discapacidad acreditado igual o superior al 33 por 100.",
+      "Que conviva contigo en tu domicilio más de 183 días al año.",
+      "Que el acogimiento sea sin contraprestación, es decir, que no cobres nada por él.",
+      "Que ni tú ni la persona acogida hayáis recibido ayudas o subvenciones de la Comunidad Autónoma de la Región de Murcia por el acogimiento.",
+      "Que, si se trata de un mayor de 65 años, no esté ligado a ti por parentesco de consanguinidad o afinidad hasta el cuarto grado incluido.",
+      "Que tengas en tu poder el documento acreditativo del acogimiento no remunerado expedido por la Consejería competente en materia de asuntos sociales.",
+      "Que, si la persona acogida genera el derecho para más de un contribuyente a la vez, el importe se reparta a partes iguales en la declaración de cada uno si optan por la tributación individual."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/acogimiento-no-remunerado-mayores-65-discapac.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/acogimiento-no-remunerado-mayores-65-discapac.html",
+     "cuantia": "600 € por cada persona acogida",
+     "requisitos": [
+      "Que la persona acogida sea mayor de 65 años o tenga un grado de discapacidad acreditado igual o superior al 33 por 100.",
+      "Que conviva contigo en tu domicilio más de 183 días al año.",
+      "Que el acogimiento sea sin contraprestación, es decir, que no cobres nada por él.",
+      "Que ni tú ni la persona acogida hayáis recibido ayudas o subvenciones de la Comunidad Autónoma de la Región de Murcia por el acogimiento.",
+      "Que, si se trata de un mayor de 65 años, no esté ligado a ti por parentesco de consanguinidad o afinidad hasta el cuarto grado incluido.",
+      "Que obtengas un certificado del órgano competente de la administración regional que acredite que no habéis recibido esas ayudas.",
+      "Que acredites la convivencia con el certificado de empadronamiento de las personas acogidas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-habitual-nueva",
+   "nombre": "Alquiler de la vivienda habitual en Murcia",
+   "situaciones": [
+    "alquiler"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/arrendamiento-vivienda-habitual-nueva.html",
+     "cuantia": "10 % de las cantidades no subvencionadas que pagaste por el alquiler, con un máximo de 300 € al año por contrato",
+     "requisitos": [
+      "Que cumplas al menos una de estas: no haber cumplido 35 años el 31 de diciembre; formar parte de una familia numerosa con consideración legal; tener una discapacidad reconocida igual o superior al 65 %, o estar judicialmente incapacitado, o tener curatela representativa.",
+      "Que sea tu vivienda habitual y vivas realmente en ella.",
+      "Que la vivienda esté situada en la Comunidad Autónoma de la Región de Murcia.",
+      "Que seas titular de un contrato de arrendamiento y hayas presentado el modelo del Impuesto sobre Transmisiones Patrimoniales y Actos Jurídicos Documentados.",
+      "Que pagues el alquiler con factura o recibo que lo justifique.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuenta de entidad de crédito; nunca en efectivo.",
+      "Que tu base imponible general menos el mínimo personal y familiar sea inferior a 24.380 € y tu base imponible del ahorro no supere 1.800 €.",
+      "Que ni tú ni ninguno de los miembros de tu unidad familiar sean titulares de más del 50 % del pleno dominio o de un derecho real de uso o disfrute de otra vivienda.",
+      "Que no tengas derecho en ese mismo período a ninguna deducción por inversión en vivienda habitual."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-habitual",
+   "nombre": "Alquiler de tu vivienda habitual en la Región de Murcia",
+   "situaciones": [
+    "alquiler"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/arrendamiento-vivienda-habitual.html",
+     "cuantia": "10 % de las cantidades no subvencionadas pagadas por el alquiler, con un máximo de 300 € anuales por contrato",
+     "requisitos": [
+      "Que cumplas una de estas: no haber cumplido 35 años a 31 de diciembre, ser familia numerosa, o tener una discapacidad del 65 % o más (o incapacitación judicial o curatela representativa).",
+      "Que tu base imponible general menos el mínimo personal y familiar sea inferior a 24.380 € y la del ahorro no supere 1.800 €.",
+      "Que sea tu vivienda habitual, ocupada por ti, en la Región de Murcia.",
+      "Que seas titular de un contrato de alquiler por el que se haya presentado el modelo de Transmisiones Patrimoniales.",
+      "Que tengas factura o recibo y pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que ni tú ni nadie de tu unidad familiar tenga más del 50 % de otra vivienda (propiedad, uso o disfrute).",
+      "Que no tengas derecho ese año a deducción por inversión en vivienda habitual."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/arrendamiento-vivienda-habitual.html",
+     "cuantia": "10 % de las cantidades no subvencionadas pagadas por el alquiler, con un máximo de 300 € anuales por contrato",
+     "requisitos": [
+      "Que cumplas una de estas: no haber cumplido 40 años a 31 de diciembre (en conjunta basta un cónyuge), ser familia numerosa o tener una discapacidad del 65 % o más.",
+      "Que tu base imponible general menos el mínimo personal y familiar sea inferior a 24.380 € (o a 40.000 € si no habías cumplido los 40 años a la fecha de devengo) y la del ahorro no supere 1.800 €.",
+      "Que sea tu vivienda habitual, ocupada por ti, en la Región de Murcia.",
+      "Que seas titular del contrato y hayas presentado el modelo de Transmisiones Patrimoniales antes del devengo (o dentro de su plazo).",
+      "Que tengas factura o recibo y pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que ni tú ni nadie de tu unidad familiar tenga más del 50 % de otra vivienda (propiedad, uso o disfrute).",
+      "Que no tengas derecho ese año a deducción por inversión en vivienda habitual."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/arrendamiento-vivienda-habitual.html",
+     "cuantia": "10 % de las cantidades no subvencionadas pagadas por el alquiler, con un máximo de 300 € anuales por contrato",
+     "requisitos": [
+      "Que cumplas una de estas: tener 40 años o menos al 31 de diciembre (en conjunta basta un cónyuge), ser familia numerosa o tener una discapacidad del 65 % o más.",
+      "Que tu base imponible general menos el mínimo personal y familiar sea inferior a 40.000 € y la del ahorro no supere 1.800 €.",
+      "Que sea tu vivienda habitual, ocupada por ti, en la Región de Murcia.",
+      "Que seas titular del contrato y hayas presentado el modelo de Transmisiones Patrimoniales antes del devengo (o dentro de su plazo).",
+      "Que tengas factura o recibo y pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que ni tú ni nadie de tu unidad familiar tenga más del 50 % de otra vivienda (propiedad, uso o disfrute).",
+      "Que no tengas derecho ese año a deducción por inversión en vivienda habitual."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-ensenanza-idiomas",
+   "nombre": "Clases de idiomas de los hijos",
+   "situaciones": [
+    "idiomas"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/gastos-ensenanza-idiomas.html",
+     "cuantia": "15 % de lo pagado, con un máximo de 300 € por hijo",
+     "requisitos": [
+      "Que pagues gastos de aprendizaje extraescolar de idiomas extranjeros de tus hijos.",
+      "Que tus hijos cursen estudios del segundo ciclo de educación infantil, educación primaria, educación secundaria obligatoria, bachillerato o ciclos formativos de formación profesional específica.",
+      "Que tus hijos den derecho al mínimo por descendientes.",
+      "Que la suma de tu base imponible general y tu base imponible del ahorro no supere 20.000 € en tributación individual o 40.000 € en tributación conjunta.",
+      "Que tengas los justificantes que acrediten el pago de las enseñanzas."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/gastos-ensenanza-idiomas.html",
+     "cuantia": "15 % de lo pagado, con un máximo de 300 € por hijo",
+     "requisitos": [
+      "Que pagues gastos de aprendizaje extraescolar de idiomas extranjeros de tus hijos.",
+      "Que tus hijos cursen estudios del segundo ciclo de educación infantil, educación primaria, educación secundaria obligatoria, bachillerato o ciclos formativos de formación profesional específica.",
+      "Que tus hijos den derecho al mínimo por descendientes.",
+      "Que la suma de tu base imponible general y tu base imponible del ahorro sea inferior a 25.000 € en tributación individual o a 40.000 € en tributación conjunta.",
+      "Que tengas los justificantes que acrediten el pago de las enseñanzas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-adquisicion-vehiculos-electricos",
+   "nombre": "Compra de vehículos eléctricos",
+   "situaciones": [
+    "coche"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/gastos-adquisicion-vehiculos-electricos.html",
+     "cuantia": "30 %, 22,50 % o 15 % del precio según tu renta, máximo 7.000 €. El precio cuenta hasta 45.000 € en turismos (53.000 € algunos de 8 o 9 plazas), 10.000 € en motos y 3.000 € en ciclomotores",
+     "requisitos": [
+      "Que sea eléctrico, híbrido enchufable o de pila de combustible: turismo, moto (desde 3 kW y 70 km de autonomía) o ciclomotor.",
+      "Que la suma de tus bases imponibles general y del ahorro sea inferior a 60.000 € (individual) o 95.000 € (conjunta).",
+      "Que tengas tu domicilio fiscal en la Región de Murcia el año de la adquisición.",
+      "Que sea nuevo o de importación y se matricule por primera vez en España a tu nombre (en renting o leasing puede ser de la empresa).",
+      "Para un vehículo de demostración: que tenga hasta dieciocho meses y el concesionario lo comprase como nuevo.",
+      "Que no lo uses en una actividad económica.",
+      "Que mantengas la titularidad al menos cinco años, o en renting el contrato al menos dos (salvo fallecimiento o siniestro total).",
+      "Que solo deduzcas un vehículo al año."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adquisicion-ampliacion-vivienda-habitual-familias-numerosas",
+   "nombre": "Compra de vivienda habitual para familias numerosas",
+   "situaciones": [
+    "titulo&compraCasa"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/adquisicion-ampliacion-vivienda-habitual-familias-numerosas.html",
+     "cuantia": "10 % de lo pagado por la nueva vivienda, sobre un máximo de 5.000 €, durante hasta quince años",
+     "requisitos": [
+      "Que seáis familia numerosa, y lo sigáis siendo al final de cada año en que deduzcas.",
+      "Que residas en la Región de Murcia.",
+      "Que compres en los 5 años siguientes a ser familia numerosa o, si ya lo eras, a cada nacimiento o adopción.",
+      "Que la nueva vivienda tenga más de un 10 % más de superficie útil, o que la ampliación la aumente en más de un 10 %, según el catastro.",
+      "Que vendas la anterior en 5 años desde la compra, salvo que compres para ampliar la actual."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/adquisicion-ampliacion-vivienda-habitual-familias-numerosas.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/adquisicion-ampliacion-vivienda-habitual-familias-numerosas.html",
+     "cuantia": "10 % de lo pagado por la nueva vivienda (15 % si sois de categoría especial), sobre un máximo de 5.000 € al año, durante hasta quince años",
+     "requisitos": [
+      "Que seáis familia numerosa, y lo sigáis siendo al final de cada año en que deduzcas.",
+      "Que residas en la Región de Murcia.",
+      "Que compres en los 5 años siguientes a ser familia numerosa o, si ya lo eras, a cada nacimiento o adopción.",
+      "Que la nueva vivienda tenga más de un 10 % más de superficie útil, o que la ampliación la aumente en más de un 10 %, según el catastro.",
+      "Que vendas la anterior en 5 años desde la compra, salvo que compres para ampliar la actual.",
+      "Que no apliques por la misma vivienda la deducción de vivienda para jóvenes."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversiones-dispositivos-domesticos-ahorro-agua",
+   "nombre": "Dispositivos domésticos de ahorro de agua",
+   "situaciones": [
+    "otra"
+   ],
+   "otra": "Instalé aparatos para ahorrar agua",
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/inversiones-dispositivos-domesticos-ahorro-agua.html",
+     "cuantia": "20 % de lo pagado por comprar e instalar los dispositivos (cuentan como mucho 300 € al año), con un máximo de 60 €",
+     "requisitos": [
+      "Que compres e instales a tu cargo dispositivos domésticos de ahorro de agua.",
+      "Que sea en tu vivienda habitual.",
+      "Que la Administración regional te haya reconocido antes que puedes aplicar la deducción."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/inversiones-dispositivos-domesticos-ahorro-agua.html",
+     "cuantia": "20 % de lo pagado por comprar e instalar los dispositivos (cuentan como mucho 300 € al año), con un máximo de 60 €",
+     "requisitos": [
+      "Que compres e instales a tu cargo dispositivos domésticos de ahorro de agua.",
+      "Que sea en tu vivienda habitual.",
+      "Que la Administración regional te haya reconocido antes que puedes aplicar la deducción."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/inversiones-dispositivos-domesticos-ahorro-agua.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/inversiones-dispositivos-domesticos-ahorro-agua.html",
+     "cuantia": "20 % de lo pagado por comprar e instalar los dispositivos (cuentan como mucho 300 € al año), con un máximo de 60 €",
+     "requisitos": [
+      "Que compres e instales a tu cargo dispositivos domésticos de ahorro de agua.",
+      "Que sea en tu vivienda habitual (residencia de tres años seguidos, salvo causas como fallecimiento, separación o traslado laboral).",
+      "Que la Administración regional te haya reconocido antes que puedes aplicar la deducción."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-bienes-inscritos-inventario-patrimonio-cultural",
+   "nombre": "Donaciones de bienes del patrimonio cultural de Murcia",
+   "situaciones": [
+    "cultura"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/donaciones-bienes-inscritos-inventario-patrimonio-cultural.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/donaciones-bienes-inscritos-inventario-patrimonio-cultural.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/donaciones-bienes-inscritos-inventario-patrimonio-cultural.html",
+     "cuantia": "15 % del valor del bien donado",
+     "requisitos": [
+      "Que dones, de forma pura y simple, un bien inscrito en el inventario del patrimonio cultural de la Región de Murcia.",
+      "Que lo dones a una de estas: la Comunidad, ayuntamientos o sus entidades culturales; universidades o centros de investigación o artísticos superiores de la Región; o entidades sin fines lucrativos solo culturales inscritas en ella.",
+      "Que tengas un documento público o auténtico que acredite la entrega del bien.",
+      "Que la entidad te certifique los datos de ambos, su inclusión en la ley de mecenazgo regional, el destino del bien y que es irrevocable.",
+      "Que no apliques por esa donación el crédito fiscal de la ley de mecenazgo regional."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donativos-proteccion-patrimonio-cultural-activ-deportivas",
+   "nombre": "Donativos a entidades culturales y deportivas de Murcia",
+   "situaciones": [
+    "ong",
+    "cultura"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/donativos-proteccion-patrimonio-cultural-activ-deportivas.html",
+     "cuantia": "50 % de lo donado en dinero, sin límite. No cuenta la parte que ya deduzcas en la deducción estatal por donativos",
+     "requisitos": [
+      "Que la donación sea en dinero, pura y simple, para proteger el patrimonio cultural de la Región de Murcia o promover actividades culturales y deportivas.",
+      "Que dones a una de estas: la Comunidad Autónoma o su sector público; o, inscritas en los registros de la Región, una fundación con fines exclusivamente culturales, una asociación cultural o deportiva de utilidad pública o una federación deportiva.",
+      "Que entregues el dinero por transferencia bancaria.",
+      "Que la entidad te dé una certificación con los dos NIF, importe, fecha, datos de la transferencia y que la donación es irrevocable y aceptada."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donativos-proteccion-patrimonio-cultural-activ-sociales",
+   "nombre": "Donativos de mecenazgo cultural en Murcia",
+   "situaciones": [
+    "cultura",
+    "ong"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/donativos-proteccion-patrimonio-cultural-activ-sociales.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/donativos-proteccion-patrimonio-cultural-activ-sociales.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/donativos-proteccion-patrimonio-cultural-activ-sociales.html",
+     "cuantia": "50 % de lo donado en dinero, sin límite. No cuenta la parte que ya deduzcas en la deducción estatal por donativos",
+     "requisitos": [
+      "Que la donación sea en dinero, pura y simple.",
+      "Que sea para proteger el patrimonio cultural de la Región o promover actividades culturales, artísticas, sociales, científico-tecnológicas o medioambientales.",
+      "Que dones a quien desarrolle en la Región un proyecto de mecenazgo: persona o entidad, artista, científico, deportista, entidad sin ánimo de lucro, administración o universidad, entre otros.",
+      "Que entregues el dinero por transferencia bancaria.",
+      "Que la entidad te certifique los datos de ambos, su inclusión en la ley de mecenazgo regional, fecha, importe, destino y que es irrevocable.",
+      "Que no apliques por esa donación el crédito fiscal de la ley de mecenazgo regional."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donativos-investigacion-biosanitaria",
+   "nombre": "Donativos para la investigación biosanitaria",
+   "situaciones": [
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/donativos-investigacion-biosanitaria.html",
+     "cuantia": "50 % de lo donado en dinero, sin límite. No cuenta la parte que ya deduzcas en la deducción estatal por donativos",
+     "requisitos": [
+      "Que la donación sea en dinero, pura y simple, y destinada a investigación biosanitaria.",
+      "Que dones a una de estas: la Comunidad Autónoma o su sector público que investigue en biosanidad (incluidas las universidades públicas de la Región), o una entidad sin fines lucrativos con esa investigación entre sus fines principales e inscrita en la Región.",
+      "Que entregues el dinero por transferencia bancaria.",
+      "Que la entidad te certifique los números de identificación fiscal de ambos, fecha, importe, datos de la transferencia y que la donación es irrevocable y se ha aceptado."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/donativos-investigacion-biosanitaria.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/donativos-investigacion-biosanitaria.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/donativos-investigacion-biosanitaria.html",
+     "cuantia": "50 % de lo donado en dinero, sin límite. No cuenta la parte que ya deduzcas en la deducción estatal por donativos",
+     "requisitos": [
+      "Que la donación sea en dinero, pura y simple, y destinada a investigación biosanitaria.",
+      "Que dones a una de estas: la Comunidad Autónoma o su sector público que investigue en biosanidad (incluidas las universidades públicas de la Región), o una entidad sin fines lucrativos con esa investigación entre sus fines principales e inscrita en la Región.",
+      "Que entregues el dinero por transferencia bancaria.",
+      "Que la entidad te certifique los datos de ambos, su inclusión en la ley de mecenazgo regional, fecha, importe, transferencia, destino y que es irrevocable.",
+      "Que no apliques por esa donación el crédito fiscal de la ley de mecenazgo de la Región de Murcia."
+     ]
+    }
+   }
+  },
+  {
+   "id": "conciliacion",
+   "nombre": "Empleada del hogar para cuidar de hijos menores o de mayores de 65 años",
+   "situaciones": [
+    "empleada"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/conciliacion.html",
+     "cuantia": "20 % de las cuotas a la Seguridad Social por la empleada del hogar, con un máximo de 400 €",
+     "requisitos": [
+      "Que tengas contratada en el sistema de empleados del hogar a una persona para cuidar de tus hijos.",
+      "Que estés de alta en la Seguridad Social como empleador del hogar, y la persona empleada esté de alta y cotices por ella.",
+      "Que tengas un hijo menor de 12 años por el que apliques el mínimo por descendientes, o un menor de esa edad tutelado o acogido.",
+      "Que tengas rendimientos del trabajo o de actividades económicas (también tu cónyuge o pareja de hecho).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 34.000 € (sumando las de tu cónyuge o pareja de hecho)."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/conciliacion.html",
+     "cuantia": "20 % de las cuotas a la Seguridad Social por la empleada del hogar, con un máximo de 400 € por cuidar hijos",
+     "requisitos": [
+      "Que tengas contratada en el sistema de empleados del hogar a una persona para atender o cuidar de tus hijos.",
+      "Que estés de alta en la Seguridad Social como empleador del hogar, y la persona empleada esté de alta y cotices por ella.",
+      "Que tengas un hijo menor de 12 años por el que apliques el mínimo por descendientes, o un menor de esa edad tutelado o acogido.",
+      "Que tengas rendimientos del trabajo o de actividades económicas (para cuidar hijos, también tu cónyuge o pareja de hecho).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 34.000 € (sumando las de tu cónyuge o pareja de hecho)."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/conciliacion.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/conciliacion.html",
+     "cuantia": "20 % de las cuotas a la Seguridad Social por la empleada del hogar, con un máximo de 400 € por cuidar hijos y 400 € por cuidar mayores (800 € en total)",
+     "requisitos": [
+      "Que tengas contratada en el sistema de empleados del hogar a una persona para cuidar de tus hijos o de tus mayores.",
+      "Que estés de alta en la Seguridad Social como empleador del hogar, y la persona empleada esté de alta y cotices por ella.",
+      "Para cuidar hijos: que tengas un hijo menor de 12 años por el que apliques el mínimo por descendientes, o un menor de esa edad tutelado o acogido.",
+      "Para cuidar mayores: que tengas un ascendiente mayor de 65 años por el que apliques el mínimo por ascendientes; cuentan las cuotas desde que los cumple.",
+      "Que tengas rendimientos del trabajo o de actividades económicas (para cuidar hijos, también tu cónyuge o pareja de hecho).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 34.000 € (para cuidar hijos, sumando las de tu cónyuge o pareja de hecho).",
+      "Para aplicar las dos: que sean personas distintas para cada cuidado, o una sola que los preste de forma sucesiva, no simultánea."
+     ]
+    }
+   }
+  },
+  {
+   "id": "familia-monoparental",
+   "nombre": "Familia monoparental",
+   "situaciones": [
+    "sola"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/familia-monoparental.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/familia-monoparental.html",
+     "cuantia": "303 €",
+     "requisitos": [
+      "Que tengas a cargo hijos menores, hijos mayores con discapacidad, o menores o personas en tutela o acogimiento.",
+      "Que esos hijos convivan contigo (o dependan de ti y estén internados en un centro especializado).",
+      "Que los hijos que convivan contigo no tengan rentas, sin las exentas, superiores a 8.000 €.",
+      "Que no vivas con nadie más, salvo ascendientes que den derecho al mínimo u otros descendientes con rentas no superiores a 8.000 €.",
+      "Que la suma de tus bases general y del ahorro, más las pensiones por alimentos exentas de tus hijos, no supere 35.240 €.",
+      "Que, si tu situación familiar cambió durante el año, hayas estado así al menos 183 días."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cristales-graduados-lentes-contacto-soluciones-limpieza",
+   "nombre": "Gafas y lentillas de menores de 12 años",
+   "situaciones": [
+    "salud"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/cristales-graduados-lentes-contacto-soluciones-limpieza.html",
+     "cuantia": "30 % de lo pagado, con un máximo de 100 € por declaración",
+     "requisitos": [
+      "Que pagues cristales graduados, lentillas o soluciones de limpieza.",
+      "Que sean para menores que tengan menos de 12 años cuando pagas.",
+      "Que apliques por ellos el mínimo por descendientes."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-acceso-internet",
+   "nombre": "Gastos de acceso a internet en municipios pequeños de Murcia",
+   "situaciones": [
+    "internet&vivirPueblo"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/gastos-acceso-internet.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/gastos-acceso-internet.html",
+     "cuantia": "30 % de las cantidades satisfechas, con un máximo de 300 €",
+     "requisitos": [
+      "Que tengas tu residencia habitual en un municipio de la Región de Murcia con menos de 15.000 habitantes de derecho a 31 de diciembre.",
+      "Que hayas pagado tú la cuota de alta y las cuotas mensuales, aunque no seas el titular del contrato.",
+      "Que el contrato de conexión se celebre en el mismo ejercicio en que aplicas la deducción.",
+      "Que la línea de alta velocidad sea de uso exclusivo en tu vivienda habitual y no vinculada a tu actividad empresarial o profesional.",
+      "Que no sea un simple cambio de compañía si el contrato con la compañía anterior se hizo en otro ejercicio.",
+      "Que no mantengas a la vez otras líneas contratadas en ejercicios anteriores.",
+      "Que apliques la deducción una sola vez por vivienda y por contribuyente.",
+      "Que tengas los justificantes de la contratación de la línea y del pago de las cuotas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-asociados-practica-deporte-actividades-saludables",
+   "nombre": "Gastos de gimnasio y deporte",
+   "situaciones": [
+    "deporte"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/gastos-asociados-practica-deporte-actividades-saludables.html",
+     "cuantia": "30 % de lo pagado (100 % si lo pagan mayores de 65 años), con un máximo de 150 € al año por contribuyente",
+     "requisitos": [
+      "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € (individual) o 40.000 € (conjunta).",
+      "Que sean gastos en gimnasios y centros deportivos, federaciones, entrenadores, pilates o yoga.",
+      "Que el gasto sea tuyo, de tu cónyuge o de descendientes o ascendientes por los que tengas derecho al mínimo.",
+      "Que no sean cuotas periódicas de clubes sociales o entidades deportivas sin ánimo de lucro.",
+      "Que tengas factura."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-guarderia",
+   "nombre": "Gastos de guardería",
+   "situaciones": [
+    "guarderia"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/gastos-guarderia.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/gastos-guarderia.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/gastos-guarderia.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/gastos-guarderia.html",
+     "cuantia": "20 % de lo pagado, con un máximo de 1.000 € por cada hijo o descendiente (500 € cada uno si prorrateas entre los dos)",
+     "requisitos": [
+      "Que sean hijos o descendientes (también menores acogidos) por los que tengas derecho al mínimo por descendientes.",
+      "Que estén en el primer ciclo de educación infantil, en un centro autorizado por la consejería de educación.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 30.000 € (individual) o 50.000 € (conjunta).",
+      "Que convivas con el menor en la fecha de devengo (con custodia compartida vale aunque ese día no esté contigo, si pagaste parte).",
+      "Que hayas pagado custodia, matrícula, comida o uniforme; se restan las becas y ayudas públicas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-asociados-enfermedades-raras",
+   "nombre": "Gastos por enfermedades raras",
+   "situaciones": [
+    "salud"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/gastos-asociados-enfermedades-raras.html",
+     "cuantia": "100 % de las cantidades satisfechas, con un máximo de 300 € por declaración",
+     "requisitos": [
+      "Que los gastos se destinen al tratamiento y cuidado de personas afectadas por enfermedades raras.",
+      "Que cumplas al menos una de estas: que los gastos sean tuyos; que sean de tu cónyuge; que sean de personas que den derecho a los mínimos familiares por descendientes o ascendientes.",
+      "Que acredites los gastos con la correspondiente factura."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-veterinarios",
+   "nombre": "Gastos veterinarios de tus mascotas",
+   "situaciones": [
+    "mascota"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/gastos-veterinarios.html",
+     "cuantia": "30 % de lo pagado por servicios veterinarios, con un máximo de 100 € anuales por declaración",
+     "requisitos": [
+      "Que la suma de tu base imponible general y del ahorro no supere 25.000 € en declaraciones individuales ni 40.000 € en declaraciones conjuntas.",
+      "Que hayas pagado servicios veterinarios a tus animales domésticos.",
+      "Que puedas justificar los gastos con la correspondiente factura."
+     ]
+    }
+   }
+  },
+  {
+   "id": "contribuyentes-discapacidad",
+   "nombre": "Grado de discapacidad propio",
+   "situaciones": [
+    "discapacidadPropia"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/contribuyentes-discapacidad.html",
+     "cuantia": "100 € por cada contribuyente con discapacidad acreditada",
+     "requisitos": [
+      "Que tengas acreditado un grado de discapacidad igual o superior al 33 por 100.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € en tributación individual o 24.000 € en tributación conjunta."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/contribuyentes-discapacidad.html",
+     "cuantia": "120 € por cada contribuyente con discapacidad acreditada",
+     "requisitos": [
+      "Que tengas acreditado un grado de discapacidad igual o superior al 33 por 100.",
+      "Que la suma de tus bases imponibles general y del ahorro no sea superior a 19.000 € en tributación individual o a 24.000 € en tributación conjunta."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/contribuyentes-discapacidad.html",
+     "cuantia": "120 € por cada contribuyente con discapacidad acreditada",
+     "requisitos": [
+      "Que tengas acreditado un grado de discapacidad igual o superior al 33 por 100.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € en tributación individual o 24.000 € en tributación conjunta."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/contribuyentes-discapacidad.html",
+     "cuantia": "150 € por cada contribuyente con discapacidad acreditada",
+     "requisitos": [
+      "Que tengas acreditado un grado de discapacidad igual o superior al 33 por 100.",
+      "Que la suma de tus bases imponibles general y del ahorro no sea superior a 40.000 €, en tributación individual o conjunta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-instalacion-infraestructuras-recarga-vehiculos-electricos",
+   "nombre": "Instalación de un punto de recarga de vehículo eléctrico",
+   "situaciones": [
+    "recarga"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/gastos-instalacion-infraestructuras-recarga-vehiculos-electricos.html",
+     "cuantia": "100 % de lo pagado por instalarlo, con un máximo de 4.000 € por punto de recarga; uno por año",
+     "requisitos": [
+      "Que lo instales en una finca de tu propiedad o en un garaje comunitario; no vale si eres arrendatario o usufructuario.",
+      "Que el vehículo que vaya a cargar sea de uso particular.",
+      "Que tengas la factura; la deducción es del año en que se termina la instalación y se emite.",
+      "Que restes las ayudas recibidas, salvo las del «programa de incentivos 2» del real decreto 266/2021.",
+      "Que mantengas la titularidad y el funcionamiento al menos dos años."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-instalaciones-recursos-energeticos-renovables",
+   "nombre": "Instalaciones de energías renovables en la vivienda",
+   "situaciones": [
+    "obras"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/inversion-instalaciones-recursos-energeticos-renovables.html",
+     "cuantia": "El 10 % de las cantidades satisfechas por la instalación, con una base máxima de 10.000 € y un límite de deducción de 1.000 € anuales",
+     "requisitos": [
+      "Que la instalación se haga en viviendas que sean o vayan a ser tu residencia habitual, o en las que destines al arrendamiento siempre que no sea actividad económica.",
+      "Que la instalación sea de recursos energéticos renovables: solar térmica, fotovoltaica o eólica.",
+      "Que obtengas el reconocimiento previo de la Administración regional sobre la procedencia de la deducción.",
+      "Que el importe comprobado de tu patrimonio al finalizar el periodo supere al del inicio, al menos en la cuantía de las inversiones realizadas."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/inversion-instalaciones-recursos-energeticos-renovables.html",
+     "cuantia": "El 10 % de las cantidades satisfechas por la instalación, con una base máxima de 10.000 € y un límite de deducción de 1.000 € anuales",
+     "requisitos": [
+      "Que la instalación se haga en viviendas que sean o vayan a ser tu residencia habitual, o en las que destines al arrendamiento siempre que no sea actividad económica.",
+      "Que la instalación sea de recursos energéticos renovables: solar térmica, fotovoltaica o eólica.",
+      "Que hayas comunicado expresamente tu intención de acogerte a la deducción, y que ese reconocimiento no sea posterior al 30 de junio de 2024.",
+      "Que la Administración regional reconozca previamente la procedencia de la deducción.",
+      "Que el importe comprobado de tu patrimonio al final del período supere, al menos en la cuantía de las inversiones, el resultado de su comprobación al inicio del período."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/inversion-instalaciones-recursos-energeticos-renovables.html",
+     "cuantia": "Hasta el 50 % de lo pagado por la instalación, con un máximo de 7.000 €. El porcentaje baja al 37,50 % y al 25 % según tu base imponible total, y por encima de 60.000 € (declaración individual) o 95.000 € (conjunta) no hay derecho",
+     "requisitos": [
+      "Que la vivienda esté en la Región de Murcia y sea tu vivienda habitual o una que alquilas sin que sea actividad económica.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 60.000 € (individual) o 95.000 € (conjunta).",
+      "Que la instalación sea de energías renovables y exclusivamente para autoconsumo.",
+      "Que, si es fotovoltaica con excedentes, esté acogida a compensación.",
+      "Que hayas presentado la declaración responsable, cuando la normativa la exija.",
+      "Que tengas factura de un instalador habilitado.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que, si la instalación es de tu comunidad de propietarios, tengas certificado con tu coeficiente y tus aportaciones."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/inversion-instalaciones-recursos-energeticos-renovables.html",
+     "cuantia": "Hasta el 50 % de lo pagado por la instalación, con un máximo de 7.000 €. El porcentaje baja al 37,50 % y al 25 % según tu base imponible total, y a partir de 60.000 € (declaración individual) o 95.000 € (conjunta) no hay derecho",
+     "requisitos": [
+      "Que la vivienda esté en la Región de Murcia y sea tu vivienda habitual o una que alquilas sin que sea actividad económica.",
+      "Que la suma de tus bases imponibles general y del ahorro sea inferior a 60.000 € (individual) o 95.000 € (conjunta).",
+      "Que la instalación sea de energías renovables y exclusivamente para autoconsumo.",
+      "Que, si es fotovoltaica con excedentes, esté acogida a compensación.",
+      "Que hayas presentado la declaración responsable, cuando la normativa la exija.",
+      "Que tengas factura de un instalador habilitado.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que, si la instalación es de tu comunidad de propietarios, tengas certificado con tu coeficiente y tus aportaciones."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-acciones-entidades-que-cotizan-segmento___",
+   "nombre": "Inversión en acciones de empresas en expansión de Murcia",
+   "situaciones": [
+    "expansion"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/inversion-acciones-entidades-que-cotizan-segmento___.html",
+     "cuantia": "20 % de las cantidades invertidas, con un límite de deducción de 10.000 €",
+     "requisitos": [
+      "Que compres acciones en una ampliación de capital del segmento de empresas en expansión del mercado alternativo bursátil.",
+      "Que mantengas las acciones al menos dos años.",
+      "Que tu participación no supere el 10 % del capital social durante esos dos años.",
+      "Que la sociedad tenga durante esos dos años su domicilio social y fiscal en la Región de Murcia y no se dedique principalmente a gestionar patrimonio.",
+      "Que la operación se formalice en escritura pública con tu identidad y el importe invertido.",
+      "Que comuniques antes a la administración regional que vas a aplicar la deducción.",
+      "Que no apliques por las mismas inversiones la deducción por inversión en acciones o participaciones de entidades nuevas o de reciente creación."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/inversion-acciones-entidades-que-cotizan-segmento___.html",
+     "cuantia": "20 % de las cantidades invertidas, con un límite de deducción de 10.000 €",
+     "requisitos": [
+      "Que compres acciones en una ampliación de capital del segmento de empresas en expansión del mercado alternativo bursátil.",
+      "Que mantengas las acciones al menos dos años.",
+      "Que tu participación no supere el 10 % del capital social durante esos dos años.",
+      "Que la sociedad tenga durante esos dos años su domicilio social y fiscal en la Región de Murcia y no se dedique principalmente a gestionar patrimonio.",
+      "Que la operación se formalice en escritura pública con tu identidad y el importe invertido.",
+      "Que comuniques antes a la administración regional que vas a aplicar la deducción.",
+      "Que no apliques por las mismas inversiones la deducción por inversión en acciones o participaciones de entidades nuevas o de reciente creación."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/inversion-acciones-entidades-que-cotizan-segmento___.html",
+     "cuantia": "20 % de las cantidades invertidas, con un límite de deducción de 10.000 €",
+     "requisitos": [
+      "Que compres acciones en una ampliación de capital del segmento de empresas en expansión del mercado alternativo bursátil.",
+      "Que mantengas las acciones al menos dos años.",
+      "Que tu participación no supere el 10 % del capital social durante esos dos años.",
+      "Que la sociedad tenga durante esos dos años su domicilio social y fiscal en la Región de Murcia y no se dedique principalmente a gestionar patrimonio.",
+      "Que la operación se formalice en escritura pública con tu identidad y el importe invertido.",
+      "Que comuniques antes a la administración regional que vas a aplicar la deducción.",
+      "Que no apliques por las mismas inversiones la deducción por inversión en acciones de entidades nuevas o de reciente creación."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/inversion-acciones-entidades-que-cotizan-segmento___.html",
+     "cuantia": "20 % de las cantidades invertidas, con un límite de deducción de 10.000 €",
+     "requisitos": [
+      "Que compres acciones en una ampliación de capital del segmento de empresas en expansión del mercado alternativo bursátil.",
+      "Que mantengas las acciones al menos dos años.",
+      "Que tu participación no supere el 10 % del capital social durante esos dos años.",
+      "Que la sociedad tenga durante esos dos años su domicilio social y fiscal en la Región de Murcia y no se dedique principalmente a gestionar patrimonio.",
+      "Que la operación se formalice en escritura pública con tu identidad y el importe invertido.",
+      "Que comuniques antes a la administración regional que vas a aplicar la deducción.",
+      "Que no apliques por las mismas inversiones las deducciones por empresas nuevas o de economía social."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-adquisicion-acciones-participaciones-sociales",
+   "nombre": "Inversión en acciones de entidades nuevas o de reciente creación",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "cuantia": "20 % de las cantidades invertidas, con un máximo de 4.000 €",
+     "requisitos": [
+      "Que inviertas al constituirse, o al ampliar capital, una sociedad anónima, limitada, laboral o cooperativa.",
+      "Que tenga domicilio social y fiscal en la Región de Murcia y actividad económica (no gestionar patrimonio) durante tres años.",
+      "Que tenga durante esos tres años al menos una persona contratada a jornada completa y de alta en el régimen general.",
+      "Que tú, con tu cónyuge y familiares hasta tercer grado, no superéis el 40 % del capital o de los votos durante esos tres años.",
+      "Para ampliaciones: que la sociedad tenga como mucho tres años, aumente su plantilla media en dos personas y lo mantenga veinticuatro meses más.",
+      "Que durante diez años no ejerzas funciones ejecutivas o de dirección ni tengas relación laboral con ella.",
+      "Que mantengas las participaciones al menos tres años.",
+      "Que se formalice en escritura pública y comuniques antes la inversión a la administración regional.",
+      "Que no apliques por la misma inversión la deducción por inversión en acciones de entidades del segmento Empresas en Expansión."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "cuantia": "20 % de las cantidades invertidas, con un máximo de 4.000 €",
+     "requisitos": [
+      "Que inviertas al constituirse, o al ampliar capital, una sociedad anónima, limitada, laboral o cooperativa.",
+      "Que tenga domicilio social y fiscal en la Región de Murcia y actividad económica (no gestionar patrimonio) durante tres años.",
+      "Que tenga durante esos tres años al menos una persona contratada a jornada completa y de alta en el régimen general.",
+      "Que tú, con tu cónyuge y familiares hasta tercer grado, no superéis el 40 % del capital o de los votos durante esos tres años.",
+      "Para ampliaciones: que la sociedad tenga como mucho tres años, aumente su plantilla media en dos personas y lo mantenga veinticuatro meses más.",
+      "Que durante diez años no ejerzas funciones ejecutivas o de dirección ni tengas relación laboral con ella.",
+      "Que mantengas las participaciones al menos tres años.",
+      "Que se formalice en escritura pública y comuniques antes la inversión a la administración regional.",
+      "Que no apliques por la misma inversión la deducción de empresas en expansión."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "cuantia": "20 % de las cantidades invertidas, con un máximo de 4.000 €",
+     "requisitos": [
+      "Que inviertas al constituirse, o al ampliar capital, una sociedad anónima, limitada, laboral o cooperativa.",
+      "Que tenga domicilio social y fiscal en la Región de Murcia y actividad económica (no gestionar patrimonio) durante tres años.",
+      "Que tenga durante esos tres años al menos una persona contratada a jornada completa y de alta en el régimen general.",
+      "Que tú, con tu cónyuge y familiares hasta tercer grado, no superéis el 40 % del capital o de los votos durante esos tres años.",
+      "Para ampliaciones: que la sociedad tenga como mucho tres años, aumente su plantilla media en dos personas y lo mantenga veinticuatro meses más.",
+      "Que durante diez años no ejerzas funciones ejecutivas o de dirección ni tengas relación laboral con ella.",
+      "Que mantengas las participaciones al menos tres años.",
+      "Que se formalice en escritura pública y comuniques antes la inversión a la administración regional.",
+      "Que no apliques por la misma inversión la deducción de empresas en expansión."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "cuantia": "20 % de las cantidades invertidas, con un máximo de 4.000 €",
+     "requisitos": [
+      "Que inviertas al constituirse, o al ampliar capital, una sociedad anónima, limitada, laboral o cooperativa.",
+      "Que tenga domicilio social y fiscal en la Región de Murcia y actividad económica (no gestionar patrimonio) durante tres años.",
+      "Que tenga durante esos tres años al menos una persona contratada a jornada completa y de alta en el régimen general.",
+      "Que tú, con tu cónyuge y familiares hasta tercer grado, no superéis el 40 % del capital o de los votos durante esos tres años.",
+      "Para ampliaciones: que la sociedad tenga como mucho tres años, aumente su plantilla media en dos personas y lo mantenga veinticuatro meses más.",
+      "Que durante diez años no ejerzas funciones ejecutivas o de dirección ni tengas relación laboral con ella.",
+      "Que mantengas las participaciones al menos tres años.",
+      "Que se formalice en escritura pública y comuniques antes la inversión a la administración regional.",
+      "Que no apliques por la misma inversión las deducciones de empresas en expansión o de economía social."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-entidades-economia-social",
+   "nombre": "Inversión en entidades de economía social de Murcia",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/inversion-entidades-economia-social.html",
+     "cuantia": "20 % de las cantidades invertidas en las aportaciones, con un máximo de 4.000 €",
+     "requisitos": [
+      "Que tu participación como socio, sumada con la de tu cónyuge y de tus familiares hasta el tercer grado, no sea superior al 40 % del capital de la entidad ni de sus derechos de voto.",
+      "Que la entidad en la que inviertas forme parte de la economía social, según la ley 5/2011 de economía social.",
+      "Que la entidad tenga su domicilio social y fiscal en la Región de Murcia.",
+      "Que la entidad cuente, como mínimo, con una persona ocupada con contrato laboral y a jornada completa y dada de alta en el régimen general de la Seguridad Social.",
+      "Que esos tres requisitos se mantengan durante un periodo mínimo de cinco años desde la aportación.",
+      "Que formalices la operación en escritura pública, donde conste tu identidad y el importe de la inversión.",
+      "Que mantengas la aportación en tu patrimonio durante un periodo mínimo de cinco años.",
+      "Que no apliques, por las mismas inversiones, las deducciones por inversión en entidades nuevas o de reciente creación ni por acciones de entidades del segmento de empresas en expansión del mercado alternativo bursátil."
+     ]
+    }
+   }
+  },
+  {
+   "id": "regimen-transitorio-deduccion-inversion-vivienda-habitual",
+   "nombre": "Inversión en vivienda habitual (régimen transitorio de Murcia)",
+   "situaciones": [
+    "casaAntigua"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/regimen-transitorio-deduccion-inversion-vivienda-habitual.html",
+     "cuantia": "Si dedujiste en 1998-2000: 2 % de lo pagado, o 3 % con ingresos bajos. Si fue en 2001-2013: puedes aplicar la deducción de vivienda para jóvenes",
+     "requisitos": [
+      "Que por esa vivienda aplicaras en Murcia la deducción de compra para jóvenes (2001 a 2013) o las de compra o rehabilitación de 1998, 1999 o 2000.",
+      "Para 2001 a 2013: que cumplas los requisitos actuales de la deducción para jóvenes, en particular el de la edad.",
+      "Para 1998 a 2000: que, si fue una compra, la vivienda fuese de nueva construcción.",
+      "Para el 3 %: que tu base imponible general menos el mínimo sea inferior a 24.200 € y la del ahorro no supere 1.800 €."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/regimen-transitorio-deduccion-inversion-vivienda-habitual.html",
+     "cuantia": "Si dedujiste en 1998-2000: 2 % de lo pagado, o 3 % con ingresos bajos. Si fue en 2001-2013: puedes aplicar la deducción de vivienda para jóvenes",
+     "requisitos": [
+      "Que por esa vivienda aplicaras en Murcia la deducción de compra para jóvenes (2001 a 2013) o las de compra o rehabilitación de 1998, 1999 o 2000.",
+      "Para 2001 a 2013: que cumplas los requisitos exigidos para la deducción para jóvenes, en particular el de la edad.",
+      "Para 1998 a 2000: que, si fue una compra, la vivienda fuese de nueva construcción.",
+      "Para el 3 %: que, si fue una compra, la vivienda fuese de nueva construcción, y que tu base imponible general menos el mínimo sea inferior a 24.200 € y la del ahorro no supere 1.800 €."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/regimen-transitorio-deduccion-inversion-vivienda-habitual.html",
+     "cuantia": "Si dedujiste en 1998-2000: 2 % de lo pagado, o 3 % con ingresos bajos. Si fue en 2001-2012: puedes aplicar la deducción de vivienda para jóvenes",
+     "requisitos": [
+      "Que por esa vivienda aplicaras en Murcia la deducción de compra para jóvenes (2001 a 2012) o las de compra o rehabilitación de 1998, 1999 o 2000.",
+      "Para 2001 a 2012: que cumplas los requisitos actuales de la deducción para jóvenes, en particular el de la edad.",
+      "Para 1998 a 2000: que, si fue una compra, la vivienda fuese de nueva construcción.",
+      "Para el 3 %: que tu base imponible general menos el mínimo sea inferior a 24.200 € y la del ahorro no supere 1.800 €."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/regimen-transitorio-deduccion-inversion-vivienda-habitual.html",
+     "cuantia": "Si dedujiste en 1998-2000: 2 % de lo pagado, o 3 % con ingresos bajos. Si fue en 2001-2012: puedes aplicar la deducción de vivienda para jóvenes",
+     "requisitos": [
+      "Que por esa vivienda aplicaras en Murcia la deducción de compra para jóvenes (2001 a 2012) o las de compra o rehabilitación de 1998, 1999 o 2000.",
+      "Para 2001 a 2012: que cumplas los requisitos actuales de la deducción para jóvenes, en particular tener 40 años o menos.",
+      "Para 1998 a 2000: que, si fue una compra, la vivienda fuese de nueva construcción.",
+      "Para el 3 %: que tu base imponible general menos el mínimo sea inferior a 24.200 € y la del ahorro no supere 1.800 €."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-vivienda-habitual-jovenes-edad-anos",
+   "nombre": "Inversión en vivienda habitual para jóvenes",
+   "situaciones": [
+    "compraCasa",
+    "reforma"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/inversion-vivienda-habitual-jovenes-edad-anos.html",
+     "cuantia": "5 % de lo pagado por comprar, construir, ampliar o rehabilitar la vivienda, con un máximo de 300 € al año",
+     "requisitos": [
+      "Que tengas 35 años o menos al devengo del impuesto (normalmente, el 31 de diciembre).",
+      "Que la suma de tus bases imponibles general y del ahorro sea inferior a 24.107,20 €, y la del ahorro no supere 1.800 €.",
+      "Que residas en la Región de Murcia y sea tu vivienda habitual tres años seguidos (salvo causas como separación, traslado o empleo).",
+      "Que, si compras o amplías, sea vivienda nueva: primera transmisión y menos de tres años desde la declaración de obra nueva.",
+      "Que, si rehabilitas, las obras estén calificadas como actuación protegida.",
+      "Que tu patrimonio aumente durante el año al menos en lo invertido.",
+      "Que las cantidades con derecho a deducción no superen 9.040 € menos la base de la deducción estatal por vivienda habitual."
+     ],
+     "menorDe": 36
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/inversion-vivienda-habitual-jovenes-edad-anos.html",
+     "cuantia": "5 % de lo pagado por comprar, construir, ampliar o rehabilitar la vivienda, con un máximo de 300 € al año",
+     "requisitos": [
+      "Que tengas 35 años o menos al devengo del impuesto (normalmente, el 31 de diciembre).",
+      "Que la suma de tus bases imponibles general y del ahorro sea inferior a 24.107,20 €, y la del ahorro no supere 1.800 €.",
+      "Que residas en la Región de Murcia y sea tu vivienda habitual tres años seguidos (salvo causas como separación, traslado o empleo).",
+      "Que, si compras o amplías, sea vivienda nueva: primera transmisión y menos de tres años desde la declaración de obra nueva.",
+      "Que, si rehabilitas, las obras estén calificadas como actuación protegida.",
+      "Que el importe de las cantidades a deducir no supere 9.040 € menos la base de la deducción estatal por vivienda habitual.",
+      "Que tu patrimonio aumente durante el año al menos en lo invertido."
+     ],
+     "menorDe": 36
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/inversion-vivienda-habitual-jovenes-edad-anos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/inversion-vivienda-habitual-jovenes-edad-anos.html",
+     "cuantia": "5 % de lo pagado por comprar, construir, ampliar o rehabilitar la vivienda, con un máximo de 300 € al año",
+     "requisitos": [
+      "Que tengas 40 años o menos al devengo del impuesto (normalmente, el 31 de diciembre).",
+      "Que la suma de tus bases imponibles general y del ahorro sea inferior a 40.000 €, y la del ahorro no supere 1.800 €.",
+      "Que residas en la Región de Murcia y sea tu vivienda habitual tres años seguidos (salvo causas como separación, traslado o empleo).",
+      "Que, si compras o amplías, sea vivienda nueva: primera transmisión y menos de tres años desde la declaración de obra nueva.",
+      "Que, si rehabilitas, las obras estén calificadas como actuación protegida.",
+      "Que tu patrimonio aumente durante el año al menos en lo invertido.",
+      "Que no apliques por la misma vivienda la deducción de familias numerosas."
+     ],
+     "menorDe": 41
+    }
+   }
+  },
+  {
+   "id": "gastos-adquisicion-material-escolar-libros-texto",
+   "nombre": "Material escolar y libros de texto",
+   "situaciones": [
+    "libros"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/gastos-adquisicion-material-escolar-libros-texto.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/gastos-adquisicion-material-escolar-libros-texto.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/gastos-adquisicion-material-escolar-libros-texto.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/gastos-adquisicion-material-escolar-libros-texto.html",
+     "cuantia": "120 € por cada descendiente",
+     "requisitos": [
+      "Que la suma de tus bases imponibles general y del ahorro no supere 20.000 € (individual) o 40.000 € (conjunta); si sois familia numerosa, 33.000 € o 53.000 €.",
+      "Que tus hijos o descendientes estén en segundo ciclo de infantil, primaria o ESO.",
+      "Que te den derecho al mínimo por descendientes.",
+      "Que hayas pagado tú los libros de texto y el material escolar.",
+      "Que restes de la deducción las becas y ayudas públicas que hayan cubierto esos gastos."
+     ]
+    }
+   }
+  },
+  {
+   "id": "mujeres-trabajadoras",
+   "nombre": "Mujeres trabajadoras con hijos o personas dependientes",
+   "situaciones": [
+    "hijosACargo",
+    "ascendientes"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/mujeres-trabajadoras.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/mujeres-trabajadoras.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/mujeres-trabajadoras.html",
+     "cuantia": "300 € por el primer hijo, 350 € por el segundo, 400 € por el tercero o siguientes y 400 € por persona dependiente, en proporción a los días trabajados del año",
+     "requisitos": [
+      "Que seas mujer.",
+      "Que trabajes por cuenta propia o ajena y estés dada de alta en el régimen correspondiente de la Seguridad Social o mutualidad.",
+      "Que el hijo sea menor de 18 años.",
+      "Que la persona dependiente cumpla al menos una de estas: ser un ascendiente mayor de 75 años; tener un grado de discapacidad igual o superior al 65 por 100 (en este caso vale ascendiente o descendiente, de cualquier edad).",
+      "Que esa persona dependiente conviva contigo durante más de ciento ochenta y tres días al año.",
+      "Que la suma de tu base imponible general y de tu base imponible del ahorro no sea superior a 20.000 € en tributación individual o 40.000 € en tributación conjunta.",
+      "Que no cuentes el mismo hijo o la misma persona dependiente dos veces, como hijo y como persona dependiente."
+     ]
+    }
+   }
+  },
+  {
+   "id": "mujeres-trabajadoras-nueva",
+   "nombre": "Mujeres trabajadoras con hijos o personas dependientes a cargo",
+   "situaciones": [
+    "hijosACargo",
+    "ascendientes"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/mujeres-trabajadoras-nueva.html",
+     "cuantia": "300 € por el primer hijo, 350 € por el segundo y 400 € por el tercero o sucesivos; 400 € por persona dependiente a su cargo. El importe de cada hijo o persona dependiente se calcula proporcional a los días trabajados del año",
+     "requisitos": [
+      "Que seas mujer.",
+      "Que realices una actividad por cuenta propia o ajena y estés dada de alta en el régimen correspondiente de la Seguridad Social o mutualidad.",
+      "Que el hijo sea menor de 18 años, o que la persona dependiente sea un ascendiente mayor de 75 años o un ascendiente o descendiente con un grado de discapacidad igual o superior al 65 por 100.",
+      "Que esa persona dependiente conviva contigo más de ciento ochenta y tres días al año.",
+      "Que la suma de la base imponible general y de la base imponible del ahorro no sea superior a 20.000 € en tributación individual o 40.000 € en tributación conjunta.",
+      "Que no apliques dos cuantías distintas por el mismo hijo o por la misma persona dependiente a cargo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "nacimiento-adopcion",
+   "nombre": "Nacimiento o adopción de un hijo",
+   "situaciones": [
+    "nacimiento"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/nacimiento-adopcion.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/nacimiento-adopcion.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/nacimiento-adopcion.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/nacimiento-adopcion.html",
+     "cuantia": "100 € por el primer hijo, 200 € por el segundo y 300 € por el tercer hijo o sucesivos",
+     "requisitos": [
+      "Que tu hijo haya nacido o sido adoptado en ese año (el período impositivo).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 30.000 € en declaración individual ni 50.000 € en declaración conjunta."
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,1045 @@
+{
+ "id": "castilla-la-mancha",
+ "nombre": "Castilla-La Mancha",
+ "deducciones": [
+  {
+   "id": "acogimiento-familiar-no-remunerado-menores",
+   "nombre": "Acogimiento familiar de menores",
+   "situaciones": [
+    "acogerMenores"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/acogimiento-familiar-no-remunerado-menores.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/acogimiento-familiar-no-remunerado-menores.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/acogimiento-familiar-no-remunerado-menores.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/acogimiento-familiar-no-remunerado-menores.html",
+     "cuantia": "500 € si es el primer menor acogido y 600 € si es el segundo o sucesivo",
+     "requisitos": [
+      "Que el menor conviva contigo más de 183 días del periodo impositivo.",
+      "Que el acogimiento sea temporal, permanente o por delegación de guarda para la convivencia preadoptiva, por acuerdo administrativo o judicial.",
+      "Que no hayas adoptado al menor durante ese mismo periodo impositivo.",
+      "Que la suma de tu base imponible general y la del ahorro no supere 12.500 € en tributación individual o 25.000 € en tributación conjunta.",
+      "Que la consejería competente acredite la formalización del acogimiento.",
+      "Que no hayas recibido ayudas de la Junta de Comunidades de Castilla-La Mancha vinculadas con el acogimiento."
+     ]
+    }
+   }
+  },
+  {
+   "id": "acogimiento-no-remunerado-mayores-65-discapacidad",
+   "nombre": "Acogimiento no remunerado de mayores de 65 años o con discapacidad",
+   "situaciones": [
+    "acogerMayores"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/acogimiento-no-remunerado-mayores-65-discapacidad.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/acogimiento-no-remunerado-mayores-65-discapacidad.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/acogimiento-no-remunerado-mayores-65-discapacidad.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/acogimiento-no-remunerado-mayores-65-discapacidad.html",
+     "cuantia": "600 € por cada persona mayor de 65 años o con discapacidad acogida",
+     "requisitos": [
+      "Que la persona acogida sea mayor de 65 años o tenga un grado de discapacidad acreditado igual o superior al 33 %.",
+      "Que conviva contigo más de 183 días al año en acogimiento sin contraprestación.",
+      "Que la suma de tu base imponible general y la del ahorro no supere 12.500 € en individual o 25.000 € en conjunta.",
+      "Que, si la acoges por ser mayor de 65 años, no sea pariente tuyo (de consanguinidad o afinidad) hasta el cuarto grado incluido.",
+      "Que ni tú ni la persona acogida hayáis recibido ayudas de la Junta de Castilla-La Mancha por el acogimiento (lo acredita la consejería)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "ahorro-inversion-adquisicion-vivienda-habitual",
+   "nombre": "Ahorro-inversión para comprar la primera vivienda habitual",
+   "situaciones": [
+    "otra"
+   ],
+   "otra": "Ahorraba en una cuenta para mi vivienda",
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/ahorro-inversion-adquisicion-vivienda-habitual.html",
+     "cuantia": "15 % de las cantidades depositadas, con un máximo total de 3.000 € y un máximo anual de 750 €",
+     "requisitos": [
+      "Que tengas menos de 36 años (también valen las aportaciones del año en que los cumples).",
+      "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en individual o 36.000 € en conjunta.",
+      "Que el dinero vaya a comprar o construir tu primera vivienda habitual en Castilla-La Mancha antes de 6 años desde que abriste la cuenta.",
+      "Que sea una cuenta separada de otras imposiciones y solo tengas una de este tipo.",
+      "Que al final del año el saldo haya subido respecto al año anterior al menos lo que te dio derecho a deducir.",
+      "Que ocupes la vivienda de forma efectiva y permanente en los doce meses siguientes a la compra o al fin de las obras."
+     ],
+     "menorDe": 37
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-habitual-familias-monoparentales",
+   "nombre": "Alquiler de la vivienda habitual para familias monoparentales",
+   "situaciones": [
+    "alquiler&sola"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-familias-monoparentales.html",
+     "cuantia": "15 % de las cantidades satisfechas por el alquiler, con un máximo de 450 € al año",
+     "requisitos": [
+      "Que tuvieras tu residencia habitual en Castilla-La Mancha a la fecha de devengo del impuesto.",
+      "Que fueras el padre o la madre que integra una familia monoparental.",
+      "Que tus hijos convivan de forma exclusiva y dependan económicamente de ti, y que sean menores de edad o mayores con medidas de apoyo para el ejercicio de su capacidad jurídica.",
+      "Que no percibieras anualidades por alimentos por tus hijos.",
+      "Que no hubieras sido condenado por sentencia firme por un delito doloso de homicidio contra tu cónyuge, excónyuge o persona ligada a ti por una relación análoga de afectividad.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € en tributación individual o 25.000 € en tributación conjunta.",
+      "Que consignes en la autoliquidación del IRPF el número de identificación fiscal del arrendador.",
+      "Que no apliques las deducciones por arrendamiento de menores de 36 años, dación en pago, familias numerosas o personas con discapacidad, ni la deducción por familia monoparental."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-familias-monoparentales.html",
+     "cuantia": "15 % de las cantidades satisfechas por el alquiler, con un máximo de 450 € al año",
+     "requisitos": [
+      "Que tuvieras tu residencia habitual en Castilla-La Mancha a la fecha de devengo del impuesto.",
+      "Que fueras el padre o la madre que integra una familia monoparental.",
+      "Que tus hijos convivan de forma exclusiva y dependan económicamente de ti, y que sean menores de edad o mayores con medidas de apoyo para el ejercicio de su capacidad jurídica.",
+      "Que no percibieras anualidades por alimentos por tus hijos.",
+      "Que no hubieras sido condenado por sentencia firme por un delito doloso de homicidio contra tu cónyuge, excónyuge o persona ligada a ti por una relación análoga de afectividad.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € en tributación individual o 25.000 € en tributación conjunta.",
+      "Que consignes en la autoliquidación del IRPF el número de identificación fiscal del arrendador.",
+      "Que no apliques las deducciones por arrendamiento de menores de 36 años, dación en pago, familias numerosas o personas con discapacidad, ni la deducción por familia monoparental."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-familias-monoparentales.html",
+     "cuantia": "15 % de las cantidades satisfechas por el alquiler, con un máximo de 450 € al año",
+     "requisitos": [
+      "Que tuvieras tu residencia habitual en Castilla-La Mancha a la fecha de devengo del impuesto.",
+      "Que fueras el padre o la madre que integra una familia monoparental.",
+      "Que tus hijos convivan de forma exclusiva y dependan económicamente de ti, y que sean menores de edad o mayores con medidas de apoyo para el ejercicio de su capacidad jurídica.",
+      "Que no percibieras anualidades por alimentos por tus hijos.",
+      "Que no hubieras sido condenado por sentencia firme por un delito doloso de homicidio contra tu cónyuge, excónyuge o persona ligada a ti por una relación análoga de afectividad.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € en tributación individual o 25.000 € en tributación conjunta.",
+      "Que consignes en la autoliquidación del IRPF el número de identificación fiscal del arrendador.",
+      "Que no apliques las deducciones por arrendamiento de menores de 36 años, dación en pago, familias numerosas o personas con discapacidad, ni la deducción por familia monoparental."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-familias-monoparentales.html",
+     "cuantia": "15 % de las cantidades satisfechas por el alquiler, con un máximo de 500 € al año",
+     "requisitos": [
+      "Que tuvieras tu residencia habitual en Castilla-La Mancha a la fecha de devengo del impuesto.",
+      "Que fueras el padre o la madre que integra una familia monoparental.",
+      "Que tus hijos convivan de forma exclusiva y dependan económicamente de ti, y que sean menores de edad o mayores con medidas de apoyo para el ejercicio de su capacidad jurídica.",
+      "Que no percibieras anualidades por alimentos por tus hijos.",
+      "Que no hubieras sido condenado por sentencia firme por un delito doloso de homicidio contra tu cónyuge, excónyuge o persona ligada a ti por una relación análoga de afectividad.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € en tributación individual o 25.000 € en tributación conjunta.",
+      "Que consignes en la autoliquidación del IRPF el número de identificación fiscal del arrendador.",
+      "Que no apliques las deducciones por arrendamiento de menores de 36 años, dación en pago, familias numerosas o personas con discapacidad, ni la deducción por familia monoparental."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-habitual-familias-numerosas",
+   "nombre": "Alquiler de la vivienda habitual para familias numerosas",
+   "situaciones": [
+    "alquiler&titulo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-familias-numerosas.html",
+     "cuantia": "15 % de lo pagado por el alquiler, con un máximo de 450 € al año",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Castilla-La Mancha a la fecha de devengo del impuesto.",
+      "Que seas familia numerosa y tengas el título reconocido en la fecha de devengo del impuesto.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € en tributación individual o 25.000 € en tributación conjunta.",
+      "Que la vivienda sea tu residencia habitual durante un plazo continuado de tres años, salvo que algo te obligue a cambiar.",
+      "Que pongas en la autoliquidación del IRPF el número de identificación fiscal del arrendador.",
+      "Que no apliques las deducciones por arrendamiento de menores de 36 años, dación en pago, familias monoparentales o personas con discapacidad.",
+      "Que no apliques la deducción autonómica por familia numerosa."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-familias-numerosas.html",
+     "cuantia": "15 % de lo pagado por el alquiler, con un máximo de 450 € al año",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Castilla-La Mancha a la fecha de devengo del impuesto.",
+      "Que seas familia numerosa y tengas el título reconocido en la fecha de devengo del impuesto.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € en tributación individual o 25.000 € en tributación conjunta.",
+      "Que la vivienda sea tu residencia habitual durante un plazo continuado de tres años, salvo que algo te obligue a cambiar.",
+      "Que pongas en la autoliquidación del IRPF el número de identificación fiscal del arrendador.",
+      "Que no apliques las deducciones por arrendamiento de menores de 36 años, dación en pago, familias monoparentales o personas con discapacidad.",
+      "Que no apliques la deducción autonómica por familia numerosa."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-familias-numerosas.html",
+     "cuantia": "15 % de lo pagado por el alquiler, con un máximo de 450 € al año",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Castilla-La Mancha a la fecha de devengo del impuesto.",
+      "Que seas familia numerosa y tengas el título reconocido en la fecha de devengo del impuesto.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € en tributación individual o 25.000 € en tributación conjunta.",
+      "Que la vivienda sea tu residencia habitual durante un plazo continuado de tres años, salvo que algo te obligue a cambiar.",
+      "Que pongas en la autoliquidación del IRPF el número de identificación fiscal del arrendador.",
+      "Que no apliques las deducciones por arrendamiento de menores de 36 años, dación en pago, familias monoparentales o personas con discapacidad.",
+      "Que no apliques la deducción autonómica por familia numerosa."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-familias-numerosas.html",
+     "cuantia": "15 % de lo pagado por el alquiler, con un máximo de 500 € al año",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Castilla-La Mancha a la fecha de devengo del impuesto.",
+      "Que seas familia numerosa y tengas el título reconocido en la fecha de devengo del impuesto.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € en tributación individual o 25.000 € en tributación conjunta.",
+      "Que la vivienda sea tu residencia habitual durante un plazo continuado de tres años, salvo que algo te obligue a cambiar.",
+      "Que pongas en la autoliquidación del IRPF el número de identificación fiscal del arrendador.",
+      "Que no apliques las deducciones por arrendamiento de menores de 36 años, dación en pago, familias monoparentales o personas con discapacidad.",
+      "Que no apliques la deducción autonómica por familia numerosa."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-habitual-vinculado-dacion-pago",
+   "nombre": "Alquiler de la vivienda habitual por dación en pago",
+   "situaciones": [
+    "dacion"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-vinculado-dacion-pago.html",
+     "cuantia": "15 % de las cantidades satisfechas por el alquiler, con un máximo de 450 € al año",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Castilla-La Mancha al final del año (fecha de devengo).",
+      "Que el alquiler esté vinculado a haber entregado tu vivienda habitual para saldar toda la deuda pendiente de la hipoteca.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € en individual o 25.000 € en conjunta.",
+      "Que la vivienda alquilada esté en Castilla-La Mancha y sea tu vivienda habitual (en general, tres años seguidos, salvo que algo te obligue a cambiar).",
+      "Que indiques en la declaración el NIF del arrendador.",
+      "Que no apliques las otras deducciones autonómicas por alquiler (menores de 36 años, familia numerosa, familia monoparental o discapacidad)."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-vinculado-dacion-pago.html",
+     "cuantia": "15 % de las cantidades satisfechas por el alquiler, con un máximo de 450 € al año",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Castilla-La Mancha al final del año (fecha de devengo).",
+      "Que el alquiler esté vinculado a haber entregado tu vivienda habitual para saldar toda la deuda pendiente de la hipoteca.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € en individual o 25.000 € en conjunta.",
+      "Que la vivienda alquilada esté en Castilla-La Mancha y sea tu vivienda habitual (en general, tres años seguidos, salvo que algo te obligue a cambiar).",
+      "Que indiques en la declaración el NIF del arrendador.",
+      "Que no apliques las otras deducciones autonómicas por alquiler (menores de 36 años, familia numerosa, familia monoparental o discapacidad)."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-vinculado-dacion-pago.html",
+     "cuantia": "15 % de las cantidades satisfechas por el alquiler, con un máximo de 450 € al año",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Castilla-La Mancha al final del año (fecha de devengo).",
+      "Que el alquiler esté vinculado a haber entregado tu vivienda habitual para saldar toda la deuda pendiente de la hipoteca.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € en individual o 25.000 € en conjunta.",
+      "Que la vivienda alquilada esté en Castilla-La Mancha y sea tu vivienda habitual (en general, tres años seguidos, salvo que algo te obligue a cambiar).",
+      "Que indiques en la declaración el NIF del arrendador.",
+      "Que no apliques las otras deducciones autonómicas por alquiler (menores de 36 años, familia numerosa, familia monoparental o discapacidad)."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-vinculado-dacion-pago.html",
+     "cuantia": "15 % de las cantidades satisfechas por el alquiler, con un máximo de 500 € al año",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Castilla-La Mancha al final del año (fecha de devengo).",
+      "Que el alquiler esté vinculado a haber entregado tu vivienda habitual para saldar toda la deuda pendiente de la hipoteca.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € en individual o 25.000 € en conjunta.",
+      "Que la vivienda alquilada esté en Castilla-La Mancha y sea tu vivienda habitual (en general, tres años seguidos, salvo que algo te obligue a cambiar).",
+      "Que indiques en la declaración el NIF del arrendador.",
+      "Que no apliques las otras deducciones autonómicas por alquiler (menores de 36 años, familia numerosa, familia monoparental o discapacidad)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-habitual-personas-discapacidad",
+   "nombre": "Alquiler de la vivienda habitual por discapacidad",
+   "situaciones": [
+    "alquiler&discapacidadPropia"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-personas-discapacidad.html",
+     "cuantia": "15 % de lo pagado por el alquiler, con un máximo de 450 € al año",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Castilla-La Mancha a la fecha de devengo del impuesto.",
+      "Que tengas un grado de discapacidad acreditado igual o superior al 65 % y derecho al mínimo por discapacidad del contribuyente.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € si tributas individual o 25.000 € si tributas conjuntamente.",
+      "Que en la autoliquidación del IRPF aparezca el número de identificación fiscal del arrendador.",
+      "Que la vivienda sea tu residencia habitual durante un plazo continuado de tres años, salvo circunstancias que exijan el cambio.",
+      "Que no apliques las deducciones autonómicas por alquiler de vivienda habitual de menores de 36 años, dación en pago, familias numerosas o familias monoparentales.",
+      "Que no apliques la deducción autonómica por discapacidad del contribuyente."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-personas-discapacidad.html",
+     "cuantia": "15 % de lo pagado por el alquiler, con un máximo de 450 € al año",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Castilla-La Mancha a la fecha de devengo del impuesto.",
+      "Que tengas un grado de discapacidad acreditado igual o superior al 65 % y derecho al mínimo por discapacidad del contribuyente.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € si tributas individual o 25.000 € si tributas conjuntamente.",
+      "Que en la autoliquidación del IRPF aparezca el número de identificación fiscal del arrendador.",
+      "Que la vivienda sea tu residencia habitual durante un plazo continuado de tres años, salvo circunstancias que exijan el cambio.",
+      "Que no apliques las deducciones autonómicas por alquiler de vivienda habitual de menores de 36 años, dación en pago, familias numerosas o familias monoparentales.",
+      "Que no apliques la deducción autonómica por discapacidad del contribuyente."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-personas-discapacidad.html",
+     "cuantia": "15 % de lo pagado por el alquiler, con un máximo de 450 € al año",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Castilla-La Mancha a la fecha de devengo del impuesto.",
+      "Que tengas un grado de discapacidad acreditado igual o superior al 65 % y derecho al mínimo por discapacidad del contribuyente.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € si tributas individual o 25.000 € si tributas conjuntamente.",
+      "Que en la autoliquidación del IRPF aparezca el número de identificación fiscal del arrendador.",
+      "Que la vivienda sea tu residencia habitual durante un plazo continuado de tres años, salvo circunstancias que exijan el cambio.",
+      "Que no apliques las deducciones autonómicas por alquiler de vivienda habitual de menores de 36 años, dación en pago, familias numerosas o familias monoparentales.",
+      "Que no apliques la deducción autonómica por discapacidad del contribuyente."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-personas-discapacidad.html",
+     "cuantia": "15 % de lo pagado por el alquiler, con un máximo de 500 € al año",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Castilla-La Mancha a la fecha de devengo del impuesto.",
+      "Que tengas un grado de discapacidad acreditado igual o superior al 65 % y derecho al mínimo por discapacidad del contribuyente.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € si tributas individual o 25.000 € si tributas conjuntamente.",
+      "Que en la autoliquidación del IRPF aparezca el número de identificación fiscal del arrendador.",
+      "Que la vivienda sea tu residencia habitual durante un plazo continuado de tres años, salvo circunstancias que exijan el cambio.",
+      "Que no apliques las deducciones autonómicas por alquiler de vivienda habitual de menores de 36 años, dación en pago, familias numerosas o familias monoparentales.",
+      "Que no apliques la deducción autonómica por discapacidad del contribuyente."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-habitual-menores-36-anos",
+   "nombre": "Alquiler de tu vivienda habitual si tienes menos de 36 años",
+   "situaciones": [
+    "alquiler"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-menores-36-anos.html",
+     "cuantia": "15 % de lo pagado por el alquiler, con un máximo de 450 € al año. Sube al 20 %, con un máximo de 612 €, si tu municipio de Castilla-La Mancha tiene hasta 2.500 habitantes, o más de 2.500 y hasta 10.000 y está a más de 30 kilómetros de un municipio de más de 50.000 habitantes",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Castilla-La Mancha a la fecha de devengo del impuesto.",
+      "Que seas menor de 36 años.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € si tributas individual o 25.000 € si tributas en conjunto.",
+      "Que la vivienda sea tu residencia habitual: residencia continuada de tres años, salvo que concurra alguna circunstancia que necesariamente exija el cambio.",
+      "Que consignes en la autoliquidación del IRPF el número de identificación fiscal del arrendador.",
+      "Que no apliques las deducciones por alquiler incompatibles: dación en pago, familias numerosas, familias monoparentales o personas con discapacidad."
+     ],
+     "menorDe": 36
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-menores-36-anos.html",
+     "cuantia": "15 % de lo pagado por el alquiler, con un máximo de 450 € al año. Sube al 20 %, con un máximo de 612 €, si tu municipio de Castilla-La Mancha tiene hasta 2.500 habitantes, o más de 2.500 y hasta 10.000 y está a más de 30 kilómetros de un municipio de más de 50.000 habitantes",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Castilla-La Mancha a la fecha de devengo del impuesto.",
+      "Que seas menor de 36 años.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € si tributas individual o 25.000 € si tributas en conjunto.",
+      "Que la vivienda sea tu residencia habitual: residencia continuada de tres años, salvo que concurra alguna circunstancia que necesariamente exija el cambio.",
+      "Que consignes en la autoliquidación del IRPF el número de identificación fiscal del arrendador.",
+      "Que no apliques las deducciones por alquiler incompatibles: dación en pago, familias numerosas, familias monoparentales o personas con discapacidad."
+     ],
+     "menorDe": 36
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-menores-36-anos.html",
+     "cuantia": "15 % de lo pagado por el alquiler, con un máximo de 450 € al año. Sube al 20 %, con un máximo de 612 €, si tu municipio de Castilla-La Mancha tiene hasta 2.500 habitantes, o más de 2.500 y hasta 10.000 y está a más de 30 kilómetros de un municipio de más de 50.000 habitantes",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Castilla-La Mancha a la fecha de devengo del impuesto.",
+      "Que seas menor de 36 años.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € si tributas individual o 25.000 € si tributas en conjunto.",
+      "Que la vivienda sea tu residencia habitual: residencia continuada de tres años, salvo que concurra alguna circunstancia que necesariamente exija el cambio.",
+      "Que consignes en la autoliquidación del IRPF el número de identificación fiscal del arrendador.",
+      "Que no apliques las deducciones por alquiler incompatibles: dación en pago, familias numerosas, familias monoparentales o personas con discapacidad."
+     ],
+     "menorDe": 36
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/arrendamiento-vivienda-habitual-menores-36-anos.html",
+     "cuantia": "15 % de lo pagado por el alquiler, con un máximo de 500 € al año. Sube al 20 %, con un máximo de 612 €, si tu municipio de Castilla-La Mancha tiene hasta 2.500 habitantes, o más de 2.500 y hasta 10.000 y está a más de 30 kilómetros de un municipio de más de 50.000 habitantes",
+     "requisitos": [
+      "Que tengas tu residencia habitual en Castilla-La Mancha a la fecha de devengo del impuesto.",
+      "Que seas menor de 36 años.",
+      "Que la suma de tu base imponible general y la del ahorro, menos el mínimo por descendientes, no supere 12.500 € si tributas individual o 25.000 € si tributas en conjunto.",
+      "Que la vivienda sea tu residencia habitual: residencia continuada de tres años, salvo que concurra alguna circunstancia que necesariamente exija el cambio.",
+      "Que consignes en la autoliquidación del IRPF el número de identificación fiscal del arrendador.",
+      "Que no apliques las deducciones por alquiler incompatibles: dación en pago, familias numerosas, familias monoparentales o personas con discapacidad."
+     ],
+     "menorDe": 36
+    }
+   }
+  },
+  {
+   "id": "compensar-efectos-inflacion",
+   "nombre": "Cesta de la compra por la inflación",
+   "situaciones": [
+    "suministros"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/compensar-efectos-inflacion.html",
+     "cuantia": "Lo que gastaste en 2022 en la cesta de la compra, hasta un tope según tu base imponible: 200 € si es inferior a 12.500 € (más 50 € por hijo), 150 € desde 12.500 € y por debajo de 21.000 € (más 37,50 € por hijo) y 100 € desde 21.000 € y por debajo de 30.000 € (más 25 € por hijo)",
+     "requisitos": [
+      "Que solo valgan las cantidades que pagaras en 2022.",
+      "Que tu suma de base imponible general y base imponible del ahorro sea inferior a 30.000 €.",
+      "Que los gastos sean de estos grupos del índice de precios de consumo: 01 (alimentos y bebidas no alcohólicas), 03 (vestido y calzado), 04 (vivienda, agua, electricidad, gas y otros combustibles) y 06 (sanidad).",
+      "Que el extra por hijo a cargo solo cuente para hijas, hijos o descendientes que den derecho al mínimo por descendientes."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adquisicion-rehabilitacion-vivienda-habitual-zonas-rurales",
+   "nombre": "Compra o rehabilitación de la vivienda habitual en zonas rurales",
+   "situaciones": [
+    "compraPueblo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/adquisicion-rehabilitacion-vivienda-habitual-zonas-rurales.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/adquisicion-rehabilitacion-vivienda-habitual-zonas-rurales.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/adquisicion-rehabilitacion-vivienda-habitual-zonas-rurales.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/adquisicion-rehabilitacion-vivienda-habitual-zonas-rurales.html",
+     "cuantia": "15 % de lo pagado por la adquisición o rehabilitación de la vivienda, con una base máxima anual de 12.000 € y una base máxima total de 180.000 €",
+     "requisitos": [
+      "Que la vivienda esté en un municipio de zona escasamente poblada de Castilla-La Mancha con menos de 5.000 habitantes.",
+      "Que la hayas comprado o rehabilitado a partir del 1 de enero de 2021.",
+      "Que sea tu vivienda habitual y la ocupes de forma efectiva y permanente en los doce meses siguientes a la compra o al fin de las obras.",
+      "Que tu patrimonio haya crecido en el año al menos lo que has invertido, sin contar intereses ni gastos de financiación.",
+      "Para la rehabilitación: que sean obras de reconstrucción (estructura, fachada, cubierta o similares) que cuesten más del 25 % del precio de compra o del valor de la vivienda, sin el suelo.",
+      "Para la construcción: que el certificado final de obra se emita en un máximo de cuatro años desde que empezaste a invertir.",
+      "Que restes de la base las subvenciones de la Junta por la compra o la rehabilitación."
+     ]
+    }
+   }
+  },
+  {
+   "id": "contribuyentes-mayores-75-anos",
+   "nombre": "Contribuyentes mayores de 75 años",
+   "situaciones": [
+    "mayor"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/contribuyentes-mayores-75-anos.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/contribuyentes-mayores-75-anos.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/contribuyentes-mayores-75-anos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/contribuyentes-mayores-75-anos.html",
+     "cuantia": "150 € fijos para los contribuyentes mayores de 75 años",
+     "requisitos": [
+      "Que tengas más de 75 años.",
+      "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en individual o 36.000 € en conjunta.",
+      "Que no hayas vivido más de 30 días del año en residencias de mayores de la Junta o en plazas concertadas o subvencionadas por ella (no cuentan las estancias temporales por convalecencia acreditada).",
+      "Que no tengas una discapacidad del 65 % o más: en ese caso te corresponde la deducción por discapacidad, no esta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cuidado-ascendientes-mayores-75-anos",
+   "nombre": "Cuidado de ascendientes mayores de 75 años",
+   "situaciones": [
+    "ascendientes"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/cuidado-ascendientes-mayores-75-anos.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/cuidado-ascendientes-mayores-75-anos.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/cuidado-ascendientes-mayores-75-anos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/cuidado-ascendientes-mayores-75-anos.html",
+     "cuantia": "150 € por cada ascendiente mayor de 75 años que cause derecho al mínimo por ascendientes",
+     "requisitos": [
+      "Que tu padre, madre, abuelo u otro ascendiente tenga más de 75 años.",
+      "Que te dé derecho al mínimo por ascendientes.",
+      "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en individual o 36.000 € en conjunta.",
+      "Que esa persona no haya vivido más de 30 días del año en residencias de mayores de la Junta o en plazas concertadas o subvencionadas por ella (no cuentan las estancias temporales por convalecencia acreditada).",
+      "Que no tenga una discapacidad del 65 % o más: en ese caso te corresponde la deducción por discapacidad de ascendientes, no esta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "discapacidad-ascendientes-descendientes",
+   "nombre": "Discapacidad de ascendientes o descendientes",
+   "situaciones": [
+    "discapacidad"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/discapacidad-ascendientes-descendientes.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/discapacidad-ascendientes-descendientes.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/discapacidad-ascendientes-descendientes.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/discapacidad-ascendientes-descendientes.html",
+     "cuantia": "300 € por cada ascendiente o descendiente con discapacidad igual o superior al 65 %",
+     "requisitos": [
+      "Que tengas un ascendiente o descendiente con un grado de discapacidad acreditado igual o superior al 65 %.",
+      "Que esa persona con discapacidad te dé derecho al mínimo por discapacidad de ascendientes o descendientes.",
+      "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en tributación individual o 36.000 € en tributación conjunta.",
+      "Que no apliques la deducción por discapacidad del contribuyente respecto de esa misma persona.",
+      "Que no apliques la deducción por el cuidado de ascendientes mayores de 75 años respecto de esa misma persona mayor de 75 años."
+     ]
+    }
+   }
+  },
+  {
+   "id": "discapacidad-contribuyente",
+   "nombre": "Discapacidad del contribuyente",
+   "situaciones": [
+    "discapacidadPropia"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/discapacidad-contribuyente.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/discapacidad-contribuyente.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/discapacidad-contribuyente.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/discapacidad-contribuyente.html",
+     "cuantia": "300 € por cada contribuyente con discapacidad igual o superior al 65 por 100",
+     "requisitos": [
+      "Que tengas un grado de discapacidad acreditado igual o superior al 65 por 100.",
+      "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en tributación individual ni 36.000 € en tributación conjunta.",
+      "Que no apliques la deducción por discapacidad de ascendientes o descendientes respecto de la misma persona.",
+      "Que no apliques la deducción por arrendamiento de vivienda habitual por personas con discapacidad."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-finalidad-investigacion-desarrollo-cientifico",
+   "nombre": "Donaciones a entidades de investigación científica e innovación empresarial",
+   "situaciones": [
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/donaciones-finalidad-investigacion-desarrollo-cientifico.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/donaciones-finalidad-investigacion-desarrollo-cientifico.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/donaciones-finalidad-investigacion-desarrollo-cientifico.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/donaciones-finalidad-investigacion-desarrollo-cientifico.html",
+     "cuantia": "15 % de las donaciones dinerarias, con un máximo de 10 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que la donación sea en dinero.",
+      "Que dones a una de estas: la Junta de Castilla-La Mancha o sus organismos públicos dedicados a investigación, desarrollo científico e innovación empresarial; o una entidad sin fines lucrativos con esos fines principales.",
+      "Que, si es una entidad sin fines lucrativos, esté inscrita en los registros correspondientes de Castilla-La Mancha.",
+      "Que tengas un certificado de la entidad que acredite la donación."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cantidades-donadas-cooperacion-internacional-desarrollo",
+   "nombre": "Donaciones a ONG y entidades de cooperación y lucha contra la pobreza",
+   "situaciones": [
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/cantidades-donadas-cooperacion-internacional-desarrollo.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/cantidades-donadas-cooperacion-internacional-desarrollo.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/cantidades-donadas-cooperacion-internacional-desarrollo.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/cantidades-donadas-cooperacion-internacional-desarrollo.html",
+     "cuantia": "15 % de las donaciones dinerarias, con el límite de que la base de la deducción no supere el 10 % de tu base liquidable",
+     "requisitos": [
+      "Que la donación sea en dinero, no en bienes.",
+      "Que la entidad sea sin fines lucrativos (ONG, fundación, asociación de ayuda a personas con discapacidad u otra).",
+      "Que entre sus fines principales estén la cooperación internacional, la lucha contra la pobreza y la exclusión social o la ayuda a personas con discapacidad.",
+      "Que la entidad esté inscrita en los registros correspondientes de Castilla-La Mancha.",
+      "Que, si es una fundación, además rinda cuentas al protectorado y este haya ordenado depositarlas en el registro de fundaciones.",
+      "Que tengas un certificado de la entidad que acredite la donación."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-conservacion-restauracion-patrimonio-cultural",
+   "nombre": "Donaciones para el patrimonio cultural de Castilla-La Mancha",
+   "situaciones": [
+    "cultura"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/donaciones-conservacion-restauracion-patrimonio-cultural.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/donaciones-conservacion-restauracion-patrimonio-cultural.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/donaciones-conservacion-restauracion-patrimonio-cultural.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/donaciones-conservacion-restauracion-patrimonio-cultural.html",
+     "cuantia": "15 % de lo donado. La base conjunta no puede pasar del 10 % de tu base liquidable (general más del ahorro)",
+     "requisitos": [
+      "Que hayas hecho al menos una de estas: donar bienes del patrimonio cultural; dar dinero para conservarlo o restaurarlo; o donar dinero para fines culturales del plan de mecenazgo.",
+      "Para donar bienes: que estén en el inventario del patrimonio cultural de Castilla-La Mancha y la donación sea pura y simple.",
+      "Para donar bienes: que los reciba la Junta, una corporación local o sus entidades culturales; una universidad, centro de investigación o de enseñanzas artísticas superiores de la región; o una fundación o asociación de utilidad pública solo cultural inscrita en la región.",
+      "Para conservación o restauración: que los bienes estén en ese inventario.",
+      "Para fines culturales: que quien lo recibe esté incluido en el plan de mecenazgo cultural (sector público, entidades sin ánimo de lucro, universidades o quienes se dedican habitualmente a la cultura en la región).",
+      "Que no uses el crédito fiscal de la ley de mecenazgo cultural de Castilla-La Mancha."
+     ]
+    }
+   }
+  },
+  {
+   "id": "familia-monoparental",
+   "nombre": "Familia monoparental",
+   "situaciones": [
+    "sola"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/familia-monoparental.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/familia-monoparental.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/familia-monoparental.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/familia-monoparental.html",
+     "cuantia": "200 € anuales",
+     "requisitos": [
+      "Que estés separada legalmente o sin vínculo matrimonial.",
+      "Que tus hijas o hijos convivan de forma exclusiva contigo y dependan económicamente de ti.",
+      "Que cumplas al menos una de estas: que tus hijos sean menores de edad (salvo los que, con el consentimiento de los padres, vivan independientes); que sean mayores de edad con alguna medida de apoyo para el ejercicio de su capacidad jurídica, como la guarda de hecho, la curatela o el defensor judicial.",
+      "Que tengas derecho a la totalidad del mínimo por descendientes respecto de esos hijos.",
+      "Que no percibas anualidades por alimentos por esos hijos.",
+      "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en tributación individual o 36.000 € en tributación conjunta.",
+      "Que no apliques la deducción autonómica por arrendamiento de vivienda habitual por familias monoparentales.",
+      "Que no seas persona viuda o en situación equiparada condenada por sentencia firme por un delito doloso de homicidio contra tu cónyuge, excónyuge o persona ligada por una análoga relación de afectividad."
+     ]
+    }
+   }
+  },
+  {
+   "id": "familia-numerosa",
+   "nombre": "Familia numerosa",
+   "situaciones": [
+    "titulo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/familia-numerosa.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/familia-numerosa.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/familia-numerosa.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/familia-numerosa.html",
+     "cuantia": "200 € si eres familia numerosa de categoría general y 400 € si es especial. Son 300 € y 900 € si alguno de los cónyuges o descendientes tiene una discapacidad del 65 % o más que dé derecho al mínimo por discapacidad",
+     "requisitos": [
+      "Que tengas reconocida la condición de familia numerosa en la fecha de devengo del impuesto (normalmente, el 31 de diciembre).",
+      "Que acredites esa condición mediante el título oficial de familia numerosa.",
+      "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en tributación individual ni 36.000 € en tributación conjunta.",
+      "Que no apliques la deducción autonómica por arrendamiento de vivienda habitual por familias numerosas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-derivados-controles-veterinarios-vacunacion",
+   "nombre": "Gastos veterinarios de perros de asistencia",
+   "situaciones": [
+    "mascota"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/gastos-derivados-controles-veterinarios-vacunacion.html",
+     "cuantia": "30 % de lo pagado, con un máximo de 100 € al año",
+     "requisitos": [
+      "Que tengas un perro de asistencia (guía, de señalización de sonidos, de servicio, de aviso o para autismo); no valen los de terapia ni de apoyo emocional.",
+      "Que la consejería de bienestar social (u otra comunidad) te haya reconocido la unidad de vinculación con el perro.",
+      "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en individual o 36.000 € en conjunta.",
+      "Que los gastos sean veterinarios obligatorios: vacunas, desparasitación, esterilización y demás tratamientos.",
+      "Que tengas factura de un veterinario o centro autorizado.",
+      "Que esos gastos no te los hayan subvencionado."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-guarderia",
+   "nombre": "Guardería o centro de educación infantil de hijos menores de 3 años",
+   "situaciones": [
+    "guarderia"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/gastos-guarderia.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/gastos-guarderia.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/gastos-guarderia.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/gastos-guarderia.html",
+     "cuantia": "30 % de lo pagado por la guardería, con un máximo de 500 € por cada hijo; 250 € en el año en que cumple 3 años",
+     "requisitos": [
+      "Que los gastos sean por hijas o hijos menores de 3 años.",
+      "Que pagues la custodia a una guardería o centro de educación infantil autorizado por la consejería competente en materia de educación.",
+      "Que tus hijos den derecho al mínimo por descendientes.",
+      "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en tributación individual o 36.000 € en tributación conjunta.",
+      "Que solo cuentes gastos de meses completos: preinscripción y matrícula, asistencia y alimentación.",
+      "Que restes las becas o ayudas de cualquier administración pública que cubran esos gastos.",
+      "Que no cuentes cantidades que sean rendimientos del trabajo en especie exentos, como guarderías o servicios que te ponga tu empleador."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-intereses-financiacion-ajena",
+   "nombre": "Intereses de la hipoteca de tu primera vivienda habitual",
+   "situaciones": [
+    "hipoteca"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/gastos-intereses-financiacion-ajena.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/gastos-intereses-financiacion-ajena.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/gastos-intereses-financiacion-ajena.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/gastos-intereses-financiacion-ajena.html",
+     "cuantia": "Los intereses pagados, con un máximo de 150 € si tu suma de bases imponibles no pasa de 12.500 € en individual (25.000 € en conjunta), o de 100 € si pasa de ahí y no supera 27.000 € (36.000 € en conjunta)",
+     "requisitos": [
+      "Que tengas menos de 40 años al final del año (fecha de devengo).",
+      "Que el préstamo sea para comprar tu primera vivienda habitual.",
+      "Que el préstamo sea a interés variable.",
+      "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en individual o 36.000 € en conjunta.",
+      "Que los intereses los hayas pagado tú."
+     ],
+     "menorDe": 40
+    }
+   }
+  },
+  {
+   "id": "inversion-adquisicion-acciones-participaciones",
+   "nombre": "Inversión en acciones de empresas nuevas de Castilla-La Mancha",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/inversion-adquisicion-acciones-participaciones.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/inversion-adquisicion-acciones-participaciones.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/inversion-adquisicion-acciones-participaciones.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/inversion-adquisicion-acciones-participaciones.html",
+     "cuantia": "20 % de las cantidades invertidas, con un máximo de 4.000 € anuales por contribuyente",
+     "requisitos": [
+      "Que inviertas al constituir o ampliar capital de una sociedad anónima, limitada, laboral o cooperativa.",
+      "Que la entidad tenga domicilio social y fiscal en Castilla-La Mancha y una actividad económica (no solo gestionar un patrimonio).",
+      "Que, con tu cónyuge y familiares hasta tercer grado, no superes ningún día el 40 % del capital o de los votos.",
+      "Que mantengas la participación al menos tres años y no ejerzas funciones ejecutivas ni de dirección en ese tiempo.",
+      "Para una sociedad nueva: que tenga al menos una persona a jornada completa (o dos a tiempo parcial que la sumen) en la Seguridad Social durante 24 meses.",
+      "Para una ampliación: que la entidad se constituyera en los tres años anteriores y suba su plantilla media al menos en una persona, mantenida otros 24 meses.",
+      "Que la inversión conste en escritura pública con la identidad de los inversores y el importe.",
+      "Que no apliques por esa misma inversión la deducción por entidades de la economía social."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-entidades-economia-social",
+   "nombre": "Inversión en entidades de la economía social de Castilla-La Mancha",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/inversion-entidades-economia-social.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/inversion-entidades-economia-social.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/inversion-entidades-economia-social.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/inversion-entidades-economia-social.html",
+     "cuantia": "20 % de las cantidades invertidas, con un límite de 4.000 € anuales por contribuyente",
+     "requisitos": [
+      "Que la aportación sea para ser socio de una entidad que forme parte de la economía social.",
+      "Que la entidad tenga su domicilio social y fiscal en Castilla-La Mancha.",
+      "Que la entidad cuente como mínimo con una persona ocupada con contrato laboral y a jornada completa, dada de alta en el régimen general de la Seguridad Social.",
+      "Que la participación que alcances con esa aportación, sumada a la de tu cónyuge o de tus familiares hasta el tercer grado (por consanguinidad o afinidad, en línea recta o colateral), no sea superior al 40 % del capital social de la entidad ni del 40 % de sus derechos de voto.",
+      "Que formalices la operación en escritura pública, donde conste tu identidad y el importe de tu inversión.",
+      "Que mantengas la aportación en tu patrimonio un mínimo de cinco años desde la aportación.",
+      "Que la entidad cumpla esos requisitos durante un mínimo de cinco años desde la aportación.",
+      "Que no apliques, por esas mismas inversiones, la deducción por inversión en la adquisición de acciones y participaciones sociales de sociedades mercantiles."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-adquisicion-libros-texto-ensenanza-idiomas",
+   "nombre": "Libros, idiomas y gastos de estudio de tus hijos",
+   "situaciones": [
+    "libros",
+    "idiomas"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/gastos-adquisicion-libros-texto-ensenanza-idiomas.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/gastos-adquisicion-libros-texto-ensenanza-idiomas.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/gastos-adquisicion-libros-texto-ensenanza-idiomas.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/gastos-adquisicion-libros-texto-ensenanza-idiomas.html",
+     "cuantia": "100 % de lo pagado en libros de texto y 15 % de lo pagado en idiomas, refuerzos, internet y gastos de estudio y residencia fuera de casa. El máximo por hijo va de 50 € a 300 € según tu renta y si declaras individual o por conjunto",
+     "requisitos": [
+      "Que sean gastos de hijos o descendientes escolarizados que te den derecho al mínimo por descendientes.",
+      "Que tu base imponible general más la del ahorro, menos el mínimo por descendientes, no pase en individual de 12.500 € (30.000 € si eres familia numerosa) o en conjunta de 25.000 € (40.000 € si eres familia numerosa).",
+      "Que los gastos sean libros de texto, idiomas extraescolares, refuerzo, alta en internet o estudio y residencia fuera de tu municipio.",
+      "Para estudios fuera: que en tu municipio no exista esa oferta (o, si estudia fuera de Castilla-La Mancha, que no exista en la región).",
+      "Para internet: solo el alta y la cuota del primer mes, sin cambio de compañía ni línea de una actividad económica.",
+      "Que restes las becas y ayudas recibidas por esos gastos.",
+      "Que guardes los justificantes de pago, mejor factura."
+     ]
+    }
+   }
+  },
+  {
+   "id": "nacimiento-adopcion-hijos",
+   "nombre": "Nacimiento o adopción de hijos",
+   "situaciones": [
+    "nacimiento"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/nacimiento-adopcion-hijos.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/nacimiento-adopcion-hijos.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/nacimiento-adopcion-hijos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/nacimiento-adopcion-hijos.html",
+     "cuantia": "100 € por cada parto o adopción de un hijo; 500 € si en el mismo parto o adopción son dos y 900 € si son tres o más",
+     "requisitos": [
+      "Que hayas tenido o adoptado un hijo en el año.",
+      "Que ese hijo genere derecho al mínimo por descendientes.",
+      "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € si tributas individual o 36.000 € si tributas en conjunto."
+     ]
+    }
+   }
+  },
+  {
+   "id": "traslado-vivienda-habitual",
+   "nombre": "Traslado de la vivienda habitual por trabajo",
+   "situaciones": [
+    "mudanzaTrabajo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/traslado-vivienda-habitual.html",
+     "como": 2025,
+     "sigue": 1
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/traslado-vivienda-habitual.html",
+     "como": 2025,
+     "sigue": 1
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/traslado-vivienda-habitual.html",
+     "como": 2025,
+     "sigue": 1
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/traslado-vivienda-habitual.html",
+     "cuantia": "500 € el año del traslado y 500 € el siguiente. En conjunta son 500 € por cada contribuyente que se traslade (1.000 € si se mudan los dos). No puede pasar de la cuota autonómica de tus rendimientos del trabajo y actividades económicas",
+     "requisitos": [
+      "Que te hayas mudado por motivos laborales, como asalariado o autónomo.",
+      "Que tu nueva vivienda habitual esté en un municipio de Castilla-La Mancha de zona escasamente poblada.",
+      "Que tu base liquidable del año en que empezaste a deducir fuera inferior a 22.946 € en individual o 31.485 € en conjunta.",
+      "Que sigas viviendo allí el año del traslado y los tres siguientes."
+     ],
+     "sigue": 1
+    }
+   }
+  },
+  {
+   "id": "residencia-habitual-zonas-rurales",
+   "nombre": "Vivir en zonas rurales de Castilla-La Mancha",
+   "situaciones": [
+    "vivirPueblo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/residencia-habitual-zonas-rurales.html",
+     "cuantia": "Del 10 % al 25 % de la cuota íntegra autonómica, según la zona y la población del municipio (menos de 2.000 habitantes o entre 2.000 y menos de 5.000). No tiene importe máximo",
+     "requisitos": [
+      "Que tu residencia habitual esté en un municipio de Castilla-La Mancha de zona escasamente poblada, en riesgo de despoblación o rural intermedia agrícola.",
+      "Que el municipio tenga menos de 5.000 habitantes.",
+      "Para zona rural intermedia agrícola: que el municipio tenga menos de 2.000 habitantes y perdiera población en los cinco años antes del 1 de enero de 2021.",
+      "Que vivas allí de verdad: empadronado y con tarjeta sanitaria adscrita al centro de salud asignado a tu municipio.",
+      "Que, si hay menores en edad de escolarización obligatoria, estén matriculados en un centro de la localidad."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-castilla-mancha/residencia-habitual-zonas-rurales.html",
+     "cuantia": "Del 10 % al 25 % de la cuota íntegra autonómica, según la zona y la población del municipio (menos de 2.000 habitantes o entre 2.000 y menos de 5.000). No tiene importe máximo",
+     "requisitos": [
+      "Que tu residencia habitual esté en un municipio de Castilla-La Mancha de zona escasamente poblada, en riesgo de despoblación o rural intermedia agrícola.",
+      "Que el municipio tenga menos de 5.000 habitantes.",
+      "Para zona rural intermedia agrícola: que el municipio tenga menos de 2.000 habitantes y perdiera población en los cinco años antes del 1 de enero de 2021.",
+      "Que vivas allí de verdad: empadronado y con tarjeta sanitaria adscrita al centro de salud asignado a tu municipio.",
+      "Que, si hay menores en edad de escolarización obligatoria, estén matriculados en un centro de la localidad."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/residencia-habitual-zonas-rurales.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-mancha/residencia-habitual-zonas-rurales.html",
+     "cuantia": "Del 10 % al 25 % de la cuota íntegra autonómica, según la zona y la población del municipio (menos de 2.000 habitantes o entre 2.000 y menos de 5.000). No tiene importe máximo",
+     "requisitos": [
+      "Que tu residencia habitual esté en un municipio de Castilla-La Mancha de zona escasamente poblada, en riesgo de despoblación o rural intermedia agrícola.",
+      "Que el municipio tenga menos de 5.000 habitantes.",
+      "Para zona rural intermedia agrícola: que el municipio tenga menos de 2.000 habitantes y perdiera población en los cinco años antes del 1 de enero de 2021.",
+      "Que vivas allí de verdad: empadronado y con tarjeta sanitaria de un centro de salud de la zona (los mutualistas, con certificado del servicio de salud).",
+      "Que, si hay menores en edad de escolarización obligatoria, estén matriculados en un centro de la localidad."
+     ]
+    }
+   }
+  }
+ ]
+}

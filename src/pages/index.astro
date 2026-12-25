@@ -1,0 +1,138 @@
+---
+import Base from '../layouts/Base.astro';
+import { COMUNIDADES } from '../data/comunidades.ts';
+import { ANIOS } from '../data/madrid.ts';
+import { GRUPOS } from '../data/situaciones.ts';
+import { caducidad } from '../lib/motor.ts';
+
+---
+<Base
+  titulo="¿Te dejaste dinero en la Renta? Deducciones de 2022 a 2025"
+  descripcion="Mira en dos minutos qué deducciones estatales y de tu comunidad pudiste olvidar en tus declaraciones de 2022 a 2025. Sin registro y sin subir nada."
+>
+  <form id="asistente" autocomplete="off">
+    <div id="inicio">
+      <section class="portada">
+        <div class="portada-texto">
+          <h1 tabindex="-1">¿Te dejaste dinero en la Renta?</h1>
+          <p>Aún puedes corregir las cuatro últimas. Cuéntanos qué te pasó esos años y te decimos qué deducciones mirar, las estatales y las de tu comunidad.</p>
+          <p class="sin">Sin registro ni documentos. Lo que marques no sale de tu dispositivo.</p>
+        </div>
+        <ul class="papeles" aria-label="Plazo para corregir cada declaración">
+          {[...ANIOS].reverse().map((a) => (
+            <li class={`copia-${a}`}><strong>Renta {a}</strong><span>hasta junio de {caducidad(a).slice(0, 4)}</span><i aria-hidden="true"></i></li>
+          ))}
+        </ul>
+      </section>
+      <div class="ancho">
+        <p id="sin-js">Para usar el cuestionario hace falta un navegador actualizado y con JavaScript. También puedes leer todas las <a href="/reglas/">reglas</a>.</p>
+        <fieldset class="tarjeta" id="zona-residencia">
+          <legend>¿En qué comunidad vivías?</legend>
+          <div id="una-comunidad">
+            <select id="comunidad" aria-label="Comunidad en la que vivías"><option value="">Elige tu comunidad</option>{COMUNIDADES.map(([id, n]) => <option value={id}>{n}</option>)}</select>
+          </div>
+          <div id="por-anio" hidden>
+            {ANIOS.map((a) => (
+              <label class="linea"><span>{a}</span><select id={`comunidad-${a}`}><option value="">Elige</option>{COMUNIDADES.map(([id, n]) => <option value={id}>{n}</option>)}</select></label>
+            ))}
+            <p class="ayuda">El año que te mudaste, elige donde pasaste más días.</p>
+          </div>
+          <label class="casilla"><input type="checkbox" id="mudado" /><span>Me mudé de comunidad entre 2022 y 2025</span></label>
+        </fieldset>
+        <div class="tarjeta" id="zona-nacimiento">
+          <label class="titulo" for="nacimiento">¿En qué año naciste?</label>
+          <p class="ayuda" id="ayuda-nacimiento">Algunas deducciones tienen límite de edad.</p>
+          <input id="nacimiento" type="text" inputmode="numeric" maxlength="4" placeholder="1992" aria-describedby="ayuda-nacimiento" />
+        </div>
+      </div>
+      <div class="barra"><button type="submit" class="boton">Empezar</button></div>
+    </div>
+
+    <div id="avance" class="avance" aria-hidden="true"></div>
+    {GRUPOS.map((g, i) => (
+      <section class="grupo ancho" hidden>
+        <h1 tabindex="-1">{g.titulo}</h1>
+        <p class="guia">{i ? 'Entre 2022 y 2025.' : 'Marca lo que te pasara entre 2022 y 2025. Si dudas, márcalo.'}</p>
+        <div class="situaciones">
+          {g.situaciones.map((s) => (
+            <div class="situacion" data-situacion={s.id}>
+              <label><input type="checkbox" name="situacion" value={s.id} /><span><b>{s.texto}</b>{s.detalle && <small>{s.detalle}</small>}</span></label>
+              {s.cuando && (
+                <fieldset class="cuando" hidden>
+                  <legend>{s.cuando}</legend>
+                  <div class="anios">{ANIOS.map((a) => <label><input type="checkbox" name={`anio-${s.id}`} value={a} /><span>{a}</span></label>)}</div>
+                  <button type="button" class="enlace" data-todos>Marcar todos</button>
+                  {s.id === 'empleada' && (
+                    <fieldset id="dependiente">
+                      <legend>¿Vivía contigo alguien mayor de 65 con dependencia, o alguien con una discapacidad del 33 % o más?</legend>
+                      <p class="ayuda">También vale si eras tú. Si no, déjalo en blanco.</p>
+                      <div class="anios">{ANIOS.map((a) => <label><input type="checkbox" name="dependiente" value={a} /><span>{a}</span></label>)}</div>
+                    </fieldset>
+                  )}
+                </fieldset>
+              )}
+            </div>
+          ))}
+          {i === GRUPOS.length - 1 && <div id="propias"></div>}
+        </div>
+      </section>
+    ))}
+    <fieldset class="tarjeta" id="hijos" hidden>
+      <legend>¿Cuándo nacieron tus hijos?</legend>
+      <p class="ayuda" id="ayuda-hijos"></p>
+      <div id="lista-hijos"></div>
+      <button type="button" class="boton suave" id="anadir-hijo">Añadir otro hijo</button>
+    </fieldset>
+    <div class="barra" id="barra-grupos" hidden><button type="button" class="boton suave" data-atras>Atrás</button><span id="progreso" role="status"></span><button type="submit" class="boton" id="seguir">Seguir</button></div>
+
+    <div id="resultado" hidden>
+      <div class="ancho">
+        <h1 id="titulo-resultado" tabindex="-1"></h1>
+        <p class="guia" id="entrada-resultado"></p>
+        <div id="con-resultado">
+          <ul id="hojas" class="hojas" aria-label="Plazo de cada declaración"></ul>
+          <div class="acciones">
+            <button type="button" class="boton suave" id="imprimir">Imprimir o guardar en PDF</button>
+            <button type="button" class="boton suave" id="copiar">Copiar resumen</button>
+          </div>
+          <textarea id="texto-copia" readonly rows="8" aria-label="Resumen para copiar" hidden></textarea>
+          <details class="tarjeta" id="afinar">
+            <summary>Descartar las que no encajen por tus ingresos</summary>
+            <p class="ayuda">Lo comprobamos en las de Madrid y en alguna estatal. En las de otras comunidades, el límite está entre los requisitos. Con tu declaración delante, suma las casillas 0435 y 0460. Rellena solo lo que sepas: el resultado cambia al momento.</p>
+            {ANIOS.map((a) => (
+              <fieldset class="ingresos" data-anio={a}>
+                <legend>Renta {a}</legend>
+                <label>Declaración<select name="modalidad" id={`modalidad-${a}`}><option value="">No lo sé</option><option value="individual">Individual</option><option value="conjunta">Conjunta</option></select></label>
+                <label>Tu suma, en euros<input name="base" id={`base-${a}`} type="text" inputmode="decimal" placeholder="21.500,00" /><em>Escríbelo así: 21.500,75</em></label>
+                <label>Suma de toda la unidad familiar<input name="baseFamilia" id={`familia-${a}`} type="text" inputmode="decimal" placeholder="43.000,00" /><em>Escríbelo así: 43.000,75</em></label>
+                <label>Miembros de la unidad familiar<select name="miembros" id={`miembros-${a}`}><option value="">No lo sé</option>{[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => <option>{n}</option>)}</select></label>
+              </fieldset>
+            ))}
+          </details>
+        </div>
+        <div class="tarjeta" id="falta-edad" hidden>
+          <label for="edad-resultado">¿En qué año naciste?</label>
+          <p class="ayuda" id="ayuda-edad"></p>
+          <input id="edad-resultado" type="text" inputmode="numeric" maxlength="4" placeholder="1992" autocomplete="off" aria-describedby="ayuda-edad" />
+        </div>
+        <ul id="deducciones" class="lista"></ul>
+        <details class="descartadas" id="descartadas" hidden><summary id="titulo-descartadas"></summary><ul id="lista-descartadas"></ul></details>
+        <section class="siguiente">
+          <h2>Antes de corregir nada</h2>
+          <ol>
+            <li><b>Mira si ya la aplicaste.</b> Abre tu declaración y búscala: puede que Hacienda ya la incluyera en el borrador.</li>
+            <li><b>Mira si puedes recuperar algo.</b> Casi todas bajan tu cuota hasta cero y no más: si ya era cero, no hay nada que recuperar. La excepción son las que dicen que pueden salir a devolver.</li>
+            <li><b>Comprueba los requisitos y guarda los justificantes.</b> Hacienda puede pedírtelos.</li>
+            <li><b>Decide tú</b>, por tu cuenta o con tu asesor. Si pides una deducción que no te toca, tendrás que devolverla y puede haber recargos o sanción.</li>
+          </ol>
+          <p class="ayuda">El plazo puede ser otro si presentaste tarde. Si Hacienda ya te hizo una liquidación por ese mismo motivo, el camino es distinto.</p>
+        </section>
+      </div>
+      <p id="aviso-accion" class="oculto" aria-live="polite"></p>
+      <div class="barra"><button type="button" class="boton suave" data-atras>Cambiar respuestas</button><button type="button" class="enlace" id="empezar-de-nuevo">Empezar de nuevo</button></div>
+    </div>
+  </form>
+</Base>
+<script>
+  import '../scripts/asistente.ts';
+</script>

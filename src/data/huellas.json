@@ -1,0 +1,534 @@
+{
+ "acogimientoMayores-2022": {
+  "huella": "a98dd320981df272",
+  "fecha": "2023-03-16"
+ },
+ "acogimientoMayores-2023": {
+  "huella": "2013cabb55789c4e",
+  "fecha": "2024-03-18"
+ },
+ "acogimientoMayores-2024": {
+  "huella": "2013cabb55789c4e",
+  "fecha": "2025-04-10"
+ },
+ "acogimientoMayores-2025": {
+  "huella": "524a1f67db21586d",
+  "fecha": "2026-03-17"
+ },
+ "acogimientoMenores-2022": {
+  "huella": "0e1155ba6ed43a41",
+  "fecha": "2023-03-16"
+ },
+ "acogimientoMenores-2023": {
+  "huella": "bc84a83e7d0dbaa7",
+  "fecha": "2024-03-18"
+ },
+ "acogimientoMenores-2024": {
+  "huella": "8691471e33596456",
+  "fecha": "2025-04-10"
+ },
+ "acogimientoMenores-2025": {
+  "huella": "8691471e33596456",
+  "fecha": "2026-03-17"
+ },
+ "adopcionInternacional-2022": {
+  "huella": "cd81c755010bf46a",
+  "fecha": "2023-03-16"
+ },
+ "adopcionInternacional-2023": {
+  "huella": "0af26fcd88d41de9",
+  "fecha": "2024-03-18"
+ },
+ "adopcionInternacional-2024": {
+  "huella": "882e316090fc3036",
+  "fecha": "2025-04-10"
+ },
+ "adopcionInternacional-2025": {
+  "huella": "882e316090fc3036",
+  "fecha": "2026-03-17"
+ },
+ "alquiler-2022": {
+  "huella": "cd52b85de82681d1",
+  "fecha": "2023-03-16"
+ },
+ "alquiler-2023": {
+  "huella": "60da494d49b516ef",
+  "fecha": "2024-03-18"
+ },
+ "alquiler-2024": {
+  "huella": "d1f32d205ef987af",
+  "fecha": "2025-04-10"
+ },
+ "alquiler-2025": {
+  "huella": "c88b9bb0c12ea1f4",
+  "fecha": "2026-03-17"
+ },
+ "alquilerAntes2015-2022": {
+  "huella": "8241d4f2409b54fc",
+  "fecha": "2023-03-29"
+ },
+ "alquilerAntes2015-2023": {
+  "huella": "5c3f320a961caab7",
+  "fecha": "2026-01-16"
+ },
+ "alquilerAntes2015-2024": {
+  "huella": "bd2fecac5ece2d7d",
+  "fecha": "2026-01-16"
+ },
+ "alquilerAntes2015-2025": {
+  "huella": "89f3e1a650f03eff",
+  "fecha": "2026-03-17"
+ },
+ "cocheElectrico-2023": {
+  "huella": "286628681b9f8183",
+  "fecha": "2024-04-25"
+ },
+ "cocheElectrico-2024": {
+  "huella": "a639efa3b6532389",
+  "fecha": "2025-05-09"
+ },
+ "cocheElectrico-2025": {
+  "huella": "3c1c373182e6063c",
+  "fecha": "2026-03-17"
+ },
+ "compraPueblo-2024": {
+  "huella": "46fd8852c46ecd88",
+  "fecha": "2025-04-10"
+ },
+ "compraPueblo-2025": {
+  "huella": "bef27613e9ed7354",
+  "fecha": "2026-03-17"
+ },
+ "cuidado-2022": {
+  "huella": "2c375ba0b023521d",
+  "fecha": "2023-03-16"
+ },
+ "cuidado-2023": {
+  "huella": "8527d4805e8253e3",
+  "fecha": "2024-03-18"
+ },
+ "cuidado-2024": {
+  "huella": "ca91b91da061781f",
+  "fecha": "2025-04-10"
+ },
+ "cuidado-2025": {
+  "huella": "3485b6f56ae871cc",
+  "fecha": "2026-09-29"
+ },
+ "cuidadoAscendientes-2023": {
+  "huella": "41132bb853a64650",
+  "fecha": "2024-03-18"
+ },
+ "cuidadoAscendientes-2024": {
+  "huella": "41132bb853a64650",
+  "fecha": "2025-04-10"
+ },
+ "cuidadoAscendientes-2025": {
+  "huella": "107cca19ddbc154a",
+  "fecha": "2026-09-29"
+ },
+ "discapacidadACargo-2022": {
+  "huella": "44325b0a36ac0a61",
+  "fecha": "2023-03-16"
+ },
+ "discapacidadACargo-2023": {
+  "huella": "4da5de495094adb6",
+  "fecha": "2024-03-18"
+ },
+ "discapacidadACargo-2024": {
+  "huella": "4da5de495094adb6",
+  "fecha": "2025-04-10"
+ },
+ "discapacidadACargo-2025": {
+  "huella": "e425b013fdaf0291",
+  "fecha": "2026-03-17"
+ },
+ "donativos-2022": {
+  "huella": "36ed36566d499ac9",
+  "fecha": "2023-03-16"
+ },
+ "donativos-2023": {
+  "huella": "36ed36566d499ac9",
+  "fecha": "2024-03-18"
+ },
+ "donativos-2024": {
+  "huella": "36ed36566d499ac9",
+  "fecha": "2025-04-10"
+ },
+ "donativos-2025": {
+  "huella": "36ed36566d499ac9",
+  "fecha": "2026-03-17"
+ },
+ "donativosOng-2022": {
+  "huella": "2184046f16dacd5a",
+  "fecha": "2023-03-16"
+ },
+ "donativosOng-2023": {
+  "huella": "52893c74907d84e5",
+  "fecha": "2024-03-18"
+ },
+ "donativosOng-2024": {
+  "huella": "92512e269fe0d19a",
+  "fecha": "2025-04-10"
+ },
+ "donativosOng-2025": {
+  "huella": "b0ca91bc140728ed",
+  "fecha": "2026-03-17"
+ },
+ "dosHijosPocosIngresos-2022": {
+  "huella": "98e99eafe5bbe6a8",
+  "fecha": "2023-03-16"
+ },
+ "dosHijosPocosIngresos-2023": {
+  "huella": "672bd4956bc758e7",
+  "fecha": "2024-03-18"
+ },
+ "dosHijosPocosIngresos-2024": {
+  "huella": "b8421fe46ee807c1",
+  "fecha": "2025-04-10"
+ },
+ "dosHijosPocosIngresos-2025": {
+  "huella": "b8421fe46ee807c1",
+  "fecha": "2026-09-29"
+ },
+ "dosHijosSinPension-2022": {
+  "huella": "44325b0a36ac0a61",
+  "fecha": "2023-03-16"
+ },
+ "dosHijosSinPension-2023": {
+  "huella": "4da5de495094adb6",
+  "fecha": "2024-03-18"
+ },
+ "dosHijosSinPension-2024": {
+  "huella": "4da5de495094adb6",
+  "fecha": "2025-04-10"
+ },
+ "dosHijosSinPension-2025": {
+  "huella": "e425b013fdaf0291",
+  "fecha": "2026-03-17"
+ },
+ "educacion-2022": {
+  "huella": "c67544ba81962810",
+  "fecha": "2023-05-23"
+ },
+ "educacion-2023": {
+  "huella": "e3e01122a49b02b2",
+  "fecha": "2024-03-18"
+ },
+ "educacion-2024": {
+  "huella": "dd130e055358ce09",
+  "fecha": "2025-04-10"
+ },
+ "educacion-2025": {
+  "huella": "d5c555fdd09b021b",
+  "fecha": "2026-09-29"
+ },
+ "empresaExpansion-2022": {
+  "huella": "6637413df794a06d",
+  "fecha": "2023-03-16"
+ },
+ "empresaExpansion-2023": {
+  "huella": "78792484e5062bd6",
+  "fecha": "2024-03-18"
+ },
+ "empresaExpansion-2024": {
+  "huella": "5e98a43d7a2e8419",
+  "fecha": "2025-04-10"
+ },
+ "empresaExpansion-2025": {
+  "huella": "c60c817aeaef1d55",
+  "fecha": "2026-03-17"
+ },
+ "empresaNueva-2022": {
+  "huella": "0a8c3880c89e4aae",
+  "fecha": "2023-03-16"
+ },
+ "empresaNueva-2023": {
+  "huella": "03872197e5e2fea0",
+  "fecha": "2024-03-18"
+ },
+ "empresaNueva-2024": {
+  "huella": "706b049eb6a4e01e",
+  "fecha": "2025-04-10"
+ },
+ "empresaNueva-2025": {
+  "huella": "13b5673d0bf800d6",
+  "fecha": "2026-03-17"
+ },
+ "empresaNuevaEstatal-2022": {
+  "huella": "f733ec8881f049b6",
+  "fecha": "2023-03-31"
+ },
+ "empresaNuevaEstatal-2023": {
+  "huella": "c4a04add8503414b",
+  "fecha": "2024-03-18"
+ },
+ "empresaNuevaEstatal-2024": {
+  "huella": "1dbd843af5a0955d",
+  "fecha": "2025-04-10"
+ },
+ "empresaNuevaEstatal-2025": {
+  "huella": "1baa34093d602a38",
+  "fecha": "2026-03-17"
+ },
+ "familiaNumerosa-2022": {
+  "huella": "44325b0a36ac0a61",
+  "fecha": "2023-03-16"
+ },
+ "familiaNumerosa-2023": {
+  "huella": "4da5de495094adb6",
+  "fecha": "2024-03-18"
+ },
+ "familiaNumerosa-2024": {
+  "huella": "4da5de495094adb6",
+  "fecha": "2025-04-10"
+ },
+ "familiaNumerosa-2025": {
+  "huella": "e425b013fdaf0291",
+  "fecha": "2026-03-17"
+ },
+ "familiaNumerosaNueva-2023": {
+  "huella": "00b2a97ae405fa20",
+  "fecha": "2024-03-18"
+ },
+ "familiaNumerosaNueva-2024": {
+  "huella": "5097865ed2e0f3e1",
+  "fecha": "2025-04-10"
+ },
+ "familiaNumerosaNueva-2025": {
+  "huella": "fc5d00789ac0ddb0",
+  "fecha": "2026-09-29"
+ },
+ "gastosCasero-2023": {
+  "huella": "c38345883c0cbda0",
+  "fecha": "2024-05-21"
+ },
+ "gastosCasero-2024": {
+  "huella": "fa46d8d1c77aad2a",
+  "fecha": "2025-04-10"
+ },
+ "gastosCasero-2025": {
+  "huella": "fa46d8d1c77aad2a",
+  "fecha": "2026-03-17"
+ },
+ "guarderia-2022": {
+  "huella": "a7487cb36e24fedb",
+  "fecha": "2023-03-16"
+ },
+ "guarderia-2023": {
+  "huella": "5e42c53f823ac4d7",
+  "fecha": "2024-03-18"
+ },
+ "guarderia-2024": {
+  "huella": "749d8a9a747f3c79",
+  "fecha": "2025-04-10"
+ },
+ "guarderia-2025": {
+  "huella": "69cc4ed812ad7910",
+  "fecha": "2026-03-17"
+ },
+ "hipotecaVariable-2022": {
+  "huella": "e677046d38a87888",
+  "fecha": "2023-03-16"
+ },
+ "hipotecaVariable-2023": {
+  "huella": "4acfc5bf63bc919a",
+  "fecha": "2024-03-18"
+ },
+ "hipotecaVariable-2024": {
+  "huella": "f02a1fc6598e8649",
+  "fecha": "2025-04-10"
+ },
+ "hipotecaVariable-2025": {
+  "huella": "edfa9861c01360c5",
+  "fecha": "2026-03-17"
+ },
+ "intereses-2023": {
+  "huella": "e7dab4be86be272d",
+  "fecha": "2024-06-07"
+ },
+ "intereses-2024": {
+  "huella": "8336bb8b037be79c",
+  "fecha": "2025-04-10"
+ },
+ "intereses-2025": {
+  "huella": "13828e9671ecd41e",
+  "fecha": "2026-03-17"
+ },
+ "llegadaExtranjero-2024": {
+  "huella": "2812d8f625ddcc31",
+  "fecha": "2025-04-10"
+ },
+ "llegadaExtranjero-2025": {
+  "huella": "2812d8f625ddcc31",
+  "fecha": "2026-03-17"
+ },
+ "maternidad-2022": {
+  "huella": "6567a953c770f2e3",
+  "fecha": "2023-03-22"
+ },
+ "maternidad-2023": {
+  "huella": "070499b1a30d46b6",
+  "fecha": "2024-03-18"
+ },
+ "maternidad-2024": {
+  "huella": "97b0d165d0bfdfe3",
+  "fecha": "2025-04-10"
+ },
+ "maternidad-2025": {
+  "huella": "c89f95fcbfd5cb87",
+  "fecha": "2026-03-17"
+ },
+ "mudanzaPueblo-2024": {
+  "huella": "9c28e6d9ed67c1a6",
+  "fecha": "2025-04-10"
+ },
+ "mudanzaPueblo-2025": {
+  "huella": "afbc874490fe452b",
+  "fecha": "2026-03-17"
+ },
+ "nacimiento-2022": {
+  "huella": "58d5dbdf99682fb8",
+  "fecha": "2023-03-16"
+ },
+ "nacimiento-2023": {
+  "huella": "9d34b4b8166bdba1",
+  "fecha": "2024-03-18"
+ },
+ "nacimiento-2024": {
+  "huella": "9d34b4b8166bdba1",
+  "fecha": "2025-04-10"
+ },
+ "nacimiento-2025": {
+  "huella": "506ed72eaf940adc",
+  "fecha": "2026-03-17"
+ },
+ "obrasEdificio-2022": {
+  "huella": "0ba831ea561ae3df",
+  "fecha": "2023-03-16"
+ },
+ "obrasEdificio-2023": {
+  "huella": "3c7ce5d36dcfd7ad",
+  "fecha": "2024-03-18"
+ },
+ "obrasEdificio-2024": {
+  "huella": "d173e8788ecdc620",
+  "fecha": "2025-04-10"
+ },
+ "obrasEdificio-2025": {
+  "huella": "03046feddb0dc50e",
+  "fecha": "2026-03-17"
+ },
+ "obrasVivienda-2022": {
+  "huella": "6c1402e47ceb4d54",
+  "fecha": "2023-03-16"
+ },
+ "obrasVivienda-2023": {
+  "huella": "ffbcdb1b91391f35",
+  "fecha": "2024-03-18"
+ },
+ "obrasVivienda-2024": {
+  "huella": "a909f67201b664a8",
+  "fecha": "2025-04-10"
+ },
+ "obrasVivienda-2025": {
+  "huella": "ab3aa13ff2f65be1",
+  "fecha": "2026-03-17"
+ },
+ "partidos-2022": {
+  "huella": "581e55c8049b5a2e",
+  "fecha": "2023-03-16"
+ },
+ "partidos-2023": {
+  "huella": "581e55c8049b5a2e",
+  "fecha": "2024-03-18"
+ },
+ "partidos-2024": {
+  "huella": "581e55c8049b5a2e",
+  "fecha": "2025-04-10"
+ },
+ "partidos-2025": {
+  "huella": "581e55c8049b5a2e",
+  "fecha": "2026-03-17"
+ },
+ "prestamoEstudios-2023": {
+  "huella": "b6dfd6ab3a1e6219",
+  "fecha": "2024-04-26"
+ },
+ "prestamoEstudios-2024": {
+  "huella": "9cf44144b12b7e0d",
+  "fecha": "2025-04-10"
+ },
+ "prestamoEstudios-2025": {
+  "huella": "bfdedba8c891ceb8",
+  "fecha": "2026-09-29"
+ },
+ "primerAutonomo-2022": {
+  "huella": "9e0bb61981a448a9",
+  "fecha": "2023-03-16"
+ },
+ "primerAutonomo-2023": {
+  "huella": "c2553fb893bdc942",
+  "fecha": "2024-03-18"
+ },
+ "primerAutonomo-2024": {
+  "huella": "c2553fb893bdc942",
+  "fecha": "2025-04-10"
+ },
+ "primerAutonomo-2025": {
+  "huella": "c2553fb893bdc942",
+  "fecha": "2026-03-17"
+ },
+ "puntoRecarga-2023": {
+  "huella": "c1fb15c3d6f1a934",
+  "fecha": "2024-03-18"
+ },
+ "puntoRecarga-2024": {
+  "huella": "c1fb15c3d6f1a934",
+  "fecha": "2025-04-10"
+ },
+ "puntoRecarga-2025": {
+  "huella": "21668d08f361fc7f",
+  "fecha": "2026-03-17"
+ },
+ "sueldoBajo-2025": {
+  "huella": "c612293914fc1e0d",
+  "fecha": "2026-03-17"
+ },
+ "viviendaAntes2013-2022": {
+  "huella": "798cc5808159bc8e",
+  "fecha": "2023-03-16"
+ },
+ "viviendaAntes2013-2023": {
+  "huella": "3cfa5df986743e16",
+  "fecha": "2024-03-18"
+ },
+ "viviendaAntes2013-2024": {
+  "huella": "aa699a4045febaab",
+  "fecha": "2025-04-10"
+ },
+ "viviendaAntes2013-2025": {
+  "huella": "9b69e98d7167d208",
+  "fecha": "2026-03-17"
+ },
+ "viviendaPorHijo-2023": {
+  "huella": "1713a510690f9ecc",
+  "fecha": "2024-05-21"
+ },
+ "viviendaPorHijo-2024": {
+  "huella": "8d2041506a708379",
+  "fecha": "2025-04-10"
+ },
+ "viviendaPorHijo-2025": {
+  "huella": "14d9d74088a944b8",
+  "fecha": "2026-09-29"
+ },
+ "viviendaVacia-2024": {
+  "huella": "e300bc072c1e9c97",
+  "fecha": "2025-04-10"
+ },
+ "viviendaVacia-2025": {
+  "huella": "b9ff96a6267bfc99",
+  "fecha": "2026-03-17"
+ }
+}

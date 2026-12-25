@@ -1,0 +1,29 @@
+{
+  "name": "rentas-anteriores",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1 --port 4377",
+    "build": "astro build",
+    "preview": "node scripts/servir.mjs",
+    "test": "vitest run",
+    "tipos": "tsc --noEmit",
+    "fuentes": "node scripts/comprobar-fuentes.mjs",
+    "fuentes:aceptar": "node scripts/comprobar-fuentes.mjs --aceptar",
+    "segunda-lectura": "node scripts/segunda-lectura.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/archivo": "^5.3.1",
+    "astro": "^7.5.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

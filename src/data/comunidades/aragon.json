@@ -1,0 +1,737 @@
+{
+ "id": "aragon",
+ "nombre": "Aragón",
+ "deducciones": [
+  {
+   "id": "acogimiento-personas-familias-ucranianas-desplazadas-conflicto",
+   "nombre": "Acogimiento de personas ucranianas desplazadas",
+   "situaciones": [
+    "ucrania"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/acogimiento-personas-familias-ucranianas-desplazadas-conflicto.html",
+     "cuantia": "300 € por persona acogida, con un máximo de 1.000 € por contribuyente",
+     "requisitos": [
+      "Que tuvieras acogidas, a título particular, a personas desplazadas desde Ucrania o refugiadas por ese conflicto.",
+      "Que tengan reconocida la protección temporal (valen también los menores no acompañados en acogimiento familiar temporal).",
+      "Que convivan contigo al menos cuatro meses del año.",
+      "Que en 2022 no tengan rentas anuales, sin contar las exentas, superiores a 8.000 €.",
+      "Que no sean parientes tuyos hasta el segundo grado.",
+      "Que tengas un certificado del órgano que gestiona las acogidas, con el número de personas y la duración."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/acogimiento-personas-familias-ucranianas-desplazadas-conflicto.html",
+     "cuantia": "300 € por persona acogida, con un máximo de 1.000 € por contribuyente",
+     "requisitos": [
+      "Que tuvieras acogidas, a título particular, a personas desplazadas desde Ucrania o refugiadas por ese conflicto.",
+      "Que tengan reconocida la protección temporal (valen también los menores no acompañados en acogimiento familiar temporal).",
+      "Que convivan contigo al menos cuatro meses del año.",
+      "Que en 2023 no tengan rentas anuales, sin contar las exentas, superiores a 8.000 €.",
+      "Que no sean parientes tuyos hasta el segundo grado.",
+      "Que tengas un certificado del órgano que gestiona las acogidas, con el número de personas y la duración."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/acogimiento-personas-familias-ucranianas-desplazadas-conflicto.html",
+     "cuantia": "300 € por persona acogida, con un máximo de 1.000 € por contribuyente",
+     "requisitos": [
+      "Que tuvieras acogidas, a título particular, a personas desplazadas desde Ucrania o refugiadas por ese conflicto.",
+      "Que tengan reconocida la protección temporal (valen también los menores no acompañados en acogimiento familiar temporal).",
+      "Que convivan contigo al menos cuatro meses del año.",
+      "Que en 2024 no tengan rentas anuales, sin contar las exentas, superiores a 8.000 €.",
+      "Que no sean parientes tuyos hasta el segundo grado.",
+      "Que tengas un certificado del órgano que gestiona las acogidas, con el número de personas y la duración."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adopcion-internacional-ninos",
+   "nombre": "Adopción internacional de niños",
+   "situaciones": [
+    "adopcionInternacional"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/adopcion-internacional-ninos.html",
+     "cuantia": "600 € por cada hijo adoptado",
+     "requisitos": [
+      "Que hayas adoptado un niño en una adopción internacional.",
+      "Que la resolución judicial que constituye la adopción se dictara ese año."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/adopcion-internacional-ninos.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/adopcion-internacional-ninos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/adopcion-internacional-ninos.html",
+     "cuantia": "600 € por cada hijo adoptado; 720 € por cada hijo adoptado si te aplica el régimen de fiscalidad diferenciada",
+     "requisitos": [
+      "Que hayas adoptado un niño en una adopción internacional.",
+      "Que la resolución judicial que constituye la adopción se dictara ese año.",
+      "Para los 720 €: que residas en un asentamiento rural de alto o extremo riesgo de despoblación (índice de desarrollo territorial inferior a 100) ese año y los cuatro siguientes."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-habitual-vinculado-operaciones-pago",
+   "nombre": "Alquiler de la vivienda habitual tras una dación en pago",
+   "situaciones": [
+    "dacion"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/arrendamiento-vivienda-habitual-vinculado-operaciones-pago.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/arrendamiento-vivienda-habitual-vinculado-operaciones-pago.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/arrendamiento-vivienda-habitual-vinculado-operaciones-pago.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/arrendamiento-vivienda-habitual-vinculado-operaciones-pago.html",
+     "cuantia": "10 % de las cantidades satisfechas por el alquiler de la vivienda habitual, con una base máxima de deducción de 4.800 € anuales",
+     "requisitos": [
+      "Que entregaras tu vivienda habitual para saldar toda la deuda de la hipoteca.",
+      "Que firmaras un alquiler con opción de compra de esa misma vivienda.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 15.000 € en individual o 25.000 € en conjunta.",
+      "Que la fianza del alquiler se depositara en plazo ante el órgano de vivienda de Aragón."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-social",
+   "nombre": "Alquiler de vivienda social al Gobierno de Aragón",
+   "situaciones": [
+    "casero"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/arrendamiento-vivienda-social.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/arrendamiento-vivienda-social.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/arrendamiento-vivienda-social.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/arrendamiento-vivienda-social.html",
+     "cuantia": "30 % del impuesto autonómico que corresponde a lo que ganas con esos alquileres",
+     "requisitos": [
+      "Que hayas puesto una o más viviendas a disposición del Gobierno de Aragón o de la entidad que gestiona su plan de vivienda social."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-clases-apoyo-refuerzo",
+   "nombre": "Clases de apoyo o refuerzo de los hijos",
+   "situaciones": [
+    "idiomas"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/gastos-clases-apoyo-refuerzo.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/gastos-clases-apoyo-refuerzo.html",
+     "cuantia": "25 % de lo pagado, con un máximo por hijo. Individual: 100 € hasta 6.500 € de renta, 80 € hasta 10.000 € y 50 € hasta 12.500 €. Conjunta: 200 € hasta 12.000 €, 100 € hasta 20.000 € y 80 € hasta 25.000 €. Familia numerosa: 300 €",
+     "requisitos": [
+      "Que la suma de tus bases imponibles general y del ahorro no supere 12.500 € en individual o 25.000 € en conjunta (30.000 € y 40.000 € si eres familia numerosa).",
+      "Que sea por descendientes que den derecho al mínimo por descendientes.",
+      "Que sean clases extraescolares de materias de infantil, básica obligatoria o FP básica.",
+      "Que las imparta un centro educativo, un centro externo o una persona dada de alta en el IAE.",
+      "Que pagaras tú, con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que restes las ayudas públicas recibidas para esas clases.",
+      "Que tengas factura u otro justificante."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adquisicion-vivienda-habitual-victimas-terrorismo",
+   "nombre": "Compra de vivienda habitual para víctimas del terrorismo",
+   "situaciones": [
+    "compraCasa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/adquisicion-vivienda-habitual-victimas-terrorismo.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/adquisicion-vivienda-habitual-victimas-terrorismo.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/adquisicion-vivienda-habitual-victimas-terrorismo.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/adquisicion-vivienda-habitual-victimas-terrorismo.html",
+     "cuantia": "3 % de las cantidades satisfechas durante el período impositivo por la adquisición de una vivienda nueva situada en Aragón",
+     "requisitos": [
+      "Que tú o, en su defecto y por este orden, tu cónyuge o pareja de hecho o los hijos que convivían con ellos sean víctimas del terrorismo.",
+      "Que la vivienda sea nueva y esté en Aragón.",
+      "Que tenga algún tipo de protección pública.",
+      "Que sea o vaya a ser tu primera residencia habitual."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adquisicion-rehabilitacion-vivienda-habitual-nucleos-analogos",
+   "nombre": "Compra o rehabilitación de vivienda habitual en núcleos rurales de Aragón",
+   "situaciones": [
+    "compraPueblo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/adquisicion-rehabilitacion-vivienda-habitual-nucleos-analogos.html",
+     "cuantia": "5 % de lo pagado",
+     "requisitos": [
+      "Que tengas menos de 36 años el 31 de diciembre.",
+      "Que sea tu primera vivienda: no haber sido propietario de ninguna otra.",
+      "Que la suma de tus bases imponibles general y del ahorro, menos el mínimo del contribuyente y por descendientes, no supere 21.000 € en individual o 35.000 € en conjunta.",
+      "Que residas en Aragón y compres o rehabilites la que es o será tu vivienda habitual (desde 2012).",
+      "Para el 5 %: que esté en un municipio de menos de 3.000 habitantes, o en una entidad local menor o entidad de población separada de la capital del municipio."
+     ],
+     "menorDe": 36
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/adquisicion-rehabilitacion-vivienda-habitual-nucleos-analogos.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/adquisicion-rehabilitacion-vivienda-habitual-nucleos-analogos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/adquisicion-rehabilitacion-vivienda-habitual-nucleos-analogos.html",
+     "cuantia": "5 % de lo pagado en general, o 7,5 % en asentamientos rurales con alto o extremo riesgo de despoblación",
+     "requisitos": [
+      "Que tengas menos de 36 años el 31 de diciembre.",
+      "Que sea tu primera vivienda: no haber sido propietario de ninguna otra.",
+      "Que la suma de tus bases imponibles general y del ahorro, menos el mínimo del contribuyente y por descendientes, no supere 21.000 € en individual o 35.000 € en conjunta.",
+      "Que residas en Aragón y compres o rehabilites la que es o será tu vivienda habitual (desde 2012).",
+      "Para el 5 %: que esté en un municipio de menos de 3.000 habitantes, o en una entidad local menor o entidad de población separada de la capital del municipio.",
+      "Para el 7,5 %: que la vivienda esté en un asentamiento rural de alto o extremo riesgo de despoblación (índice de desarrollo territorial inferior a 100).",
+      "Para el 7,5 %: que residas en uno de esos asentamientos ese año y los cuatro siguientes, o te traslades a él y sigas allí cuatro años desde la compra."
+     ],
+     "menorDe": 36
+    }
+   }
+  },
+  {
+   "id": "cuidado-personas-dependientes",
+   "nombre": "Cuidado de personas dependientes en Aragón",
+   "situaciones": [
+    "ascendientes",
+    "discapacidad"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/cuidado-personas-dependientes.html",
+     "cuantia": "150 € por la deducción",
+     "requisitos": [
+      "Que cuidaras a un ascendiente mayor de 75 años, o a un ascendiente o descendiente con discapacidad del 65 % o más.",
+      "Que conviva contigo al menos la mitad del año.",
+      "Que no tenga rentas anuales, sin contar las exentas, superiores a 8.000 €.",
+      "Que la suma de tus bases imponibles general y del ahorro, menos el mínimo del contribuyente y por descendientes, no supere 21.000 € en individual o 35.000 € en conjunta."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/cuidado-personas-dependientes.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/cuidado-personas-dependientes.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/cuidado-personas-dependientes.html",
+     "cuantia": "150 € por la deducción en el régimen general, y 300 € si se te aplica el régimen de fiscalidad diferenciada",
+     "requisitos": [
+      "Que cuidaras a un ascendiente mayor de 75 años, o a un ascendiente o descendiente con discapacidad del 65 % o más.",
+      "Que conviva contigo al menos la mitad del año.",
+      "Que no tenga rentas anuales, sin contar las exentas, superiores a 8.000 €.",
+      "Que la suma de tus bases imponibles general y del ahorro, menos el mínimo del contribuyente y por descendientes, no supere 21.000 € en individual o 35.000 € en conjunta.",
+      "Para los 300 €: que residas en un asentamiento rural de alto o extremo riesgo de despoblación (índice de desarrollo territorial inferior a 100) ese año y los cuatro siguientes."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-finalidad-ecologica-investi-desarrollo-tecnico",
+   "nombre": "Donaciones con finalidad ecológica o de investigación",
+   "situaciones": [
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/donaciones-finalidad-ecologica-investi-desarrollo-tecnico.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/donaciones-finalidad-ecologica-investi-desarrollo-tecnico.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/donaciones-finalidad-ecologica-investi-desarrollo-tecnico.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/donaciones-finalidad-ecologica-investi-desarrollo-tecnico.html",
+     "cuantia": "20 % del dinero que dones, con el límite de que la deducción no supere el 10 % de tu cuota íntegra autonómica",
+     "requisitos": [
+      "Que hayas donado dinero, sin condiciones, durante el año.",
+      "Que fuera a la Comunidad de Aragón o sus entidades públicas, o a una entidad sin fines lucrativos de la ley 49/2002.",
+      "Que su fin sea la defensa del medio ambiente o la investigación y el desarrollo científico y técnico.",
+      "Que, si es una entidad sin fines lucrativos, ese sea su fin principal o exclusivo y esté inscrita en los registros de Aragón."
+     ]
+    }
+   }
+  },
+  {
+   "id": "ayudas-caracter-humanitario-pueblo-ucraniano",
+   "nombre": "Donaciones para la ayuda humanitaria al pueblo ucraniano",
+   "situaciones": [
+    "ucrania",
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/ayudas-caracter-humanitario-pueblo-ucraniano.html",
+     "como": 2024
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/ayudas-caracter-humanitario-pueblo-ucraniano.html",
+     "como": 2024
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/ayudas-caracter-humanitario-pueblo-ucraniano.html",
+     "cuantia": "20 % del importe de las donaciones dinerarias, con un máximo del 10 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que hayas donado dinero, sin condiciones, a una entidad sin fines lucrativos de la ley 49/2002.",
+      "Que el destino sea ayuda humanitaria, sanitaria o social al pueblo ucraniano por el conflicto.",
+      "Que tengas un certificado de la entidad que confirme ese destino."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-formacion-autonomia-vida-independiente",
+   "nombre": "Formación para la autonomía y la vida independiente de menores con discapacidad",
+   "situaciones": [
+    "discapacidad"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/gastos-formacion-autonomia-vida-independiente.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/gastos-formacion-autonomia-vida-independiente.html",
+     "cuantia": "25 % de lo pagado por esas actividades de formación, con un máximo por descendiente de 100 € en tributación individual (80 € y 50 € si ganas más) y de 200 € en la conjunta (100 € y 80 €); 300 € si eres familia numerosa",
+     "requisitos": [
+      "Que tu descendiente sea menor de edad y tenga una discapacidad igual o superior al 65 %.",
+      "Que ese descendiente dé derecho al mínimo por descendientes del IRPF.",
+      "Que la suma de tu base imponible general y tu base imponible del ahorro no supere 12.500 € en tributación individual o 25.000 € en la conjunta (30.000 y 40.000 € si eres familia numerosa).",
+      "Que la deducción se te reduzca por las ayudas públicas que hayas recibido y cubran total o parte de esos gastos de formación.",
+      "Que puedas acreditar el gasto con factura o cualquier otro medio admitido en derecho.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuenta bancaria.",
+      "Que hayas sido tú quien pagó esas cantidades destinadas a la formación."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-guarderia-hijos-menores-3-anos",
+   "nombre": "Guardería de hijos menores de 3 años",
+   "situaciones": [
+    "guarderia"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/gastos-guarderia-hijos-menores-3-anos.html",
+     "cuantia": "15 % de lo pagado por la guardería, con un máximo de 250 € por hijo antes de cumplir 3 años y de 125 € en el año en que cumple 3 años",
+     "requisitos": [
+      "Que tu hijo dé derecho al mínimo por descendientes.",
+      "Que el centro sea una guardería o centro de educación infantil autorizado por el departamento competente en materia de educación.",
+      "Que la suma de tu base liquidable general y de la base liquidable del ahorro sea inferior a 35.000 € en tributación individual o a 50.000 € en tributación conjunta.",
+      "Que tu base imponible del ahorro no supere 4.000 €."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/gastos-guarderia-hijos-menores-3-anos.html",
+     "cuantia": "15 % de lo pagado por la guardería, con un máximo de 250 € por hijo antes de cumplir 3 años y de 125 € en el año en que cumple 3 años. En el régimen de fiscalidad diferenciada, 300 € y 150 €",
+     "requisitos": [
+      "Que tu hijo dé derecho al mínimo por descendientes.",
+      "Que el centro sea una guardería o centro de educación infantil autorizado por el departamento competente en materia de educación.",
+      "Que la suma de tu base liquidable general y de la base liquidable del ahorro sea inferior a 35.000 € en tributación individual o a 50.000 € en tributación conjunta.",
+      "Que tu base imponible del ahorro no supere 4.000 €.",
+      "Que, si aplicas el régimen de fiscalidad diferenciada (incompatible con el régimen general), vivas en un asentamiento rural con alto riesgo o riesgo extremo de despoblación, con un valor inferior a 100 en el ISDT, y mantengas ahí tu residencia habitual ese año y los cuatro siguientes."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/gastos-guarderia-hijos-menores-3-anos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/gastos-guarderia-hijos-menores-3-anos.html",
+     "cuantia": "15 % de lo pagado por la guardería, con un máximo de 250 € por hijo antes de cumplir 3 años y de 125 € en el año en que cumple 3 años. En el régimen de fiscalidad diferenciada, 300 € y 150 €",
+     "requisitos": [
+      "Que tu hijo dé derecho al mínimo por descendientes.",
+      "Que el centro sea una guardería o centro de educación infantil autorizado por el departamento competente en materia de educación.",
+      "Que la suma de tu base liquidable general y de la base liquidable del ahorro sea inferior a 35.000 € en tributación individual o a 50.000 € en tributación conjunta.",
+      "Que tu base imponible del ahorro no supere 4.000 €.",
+      "Que pagues la guardería con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuentas en entidades financieras.",
+      "Que, si aplicas el régimen de fiscalidad diferenciada (incompatible con el régimen general), vivas en un asentamiento rural con alto riesgo o riesgo extremo de despoblación, con un valor inferior a 100 en el ISDT, y mantengas ahí tu residencia habitual ese año y los cuatro siguientes."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-acciones-entidades-cotizan-mercado-bursatil",
+   "nombre": "Inversión en acciones de empresas en expansión (Aragón)",
+   "situaciones": [
+    "expansion"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/inversion-acciones-entidades-cotizan-mercado-bursatil.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/inversion-acciones-entidades-cotizan-mercado-bursatil.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/inversion-acciones-entidades-cotizan-mercado-bursatil.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/inversion-acciones-entidades-cotizan-mercado-bursatil.html",
+     "cuantia": "20 % de las cantidades invertidas durante el ejercicio, con un máximo de 10.000 € de deducción",
+     "requisitos": [
+      "Que la inversión sea en la suscripción de acciones como consecuencia de acuerdos de ampliación de capital por medio del segmento de empresas en expansión del mercado alternativo bursátil.",
+      "Que tu participación en la sociedad no sea superior al 10 por 100 de su capital social.",
+      "Que mantengas las acciones en tu patrimonio durante un período de dos años como mínimo.",
+      "Que la sociedad tenga el domicilio social y fiscal en Aragón.",
+      "Que la sociedad no tenga como actividad principal la gestión de un patrimonio mobiliario o inmobiliario.",
+      "Que no apliques para las mismas inversiones la deducción por inversión en la adquisición de acciones o participaciones sociales de nuevas entidades o de reciente creación.",
+      "Que no apliques para las mismas inversiones la deducción por inversión en entidades de la economía social."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-acciones-participaciones-entidades-nuevas-creacion",
+   "nombre": "Inversión en acciones de entidades nuevas o de reciente creación",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/inversion-acciones-participaciones-entidades-nuevas-creacion.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/inversion-acciones-participaciones-entidades-nuevas-creacion.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/inversion-acciones-participaciones-entidades-nuevas-creacion.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/inversion-acciones-participaciones-entidades-nuevas-creacion.html",
+     "cuantia": "20 % de lo que inviertas por encima de la base máxima de la deducción estatal, con un máximo de 4.000 €",
+     "requisitos": [
+      "Que hayas invertido más que la base máxima de la deducción estatal por empresas nuevas.",
+      "Que la inversión sea al constituir o ampliar capital en una sociedad anónima o limitada (también laborales).",
+      "Que la sociedad tenga su domicilio social y fiscal en Aragón.",
+      "Que cumplas además las condiciones de la deducción estatal por invertir en empresas nuevas.",
+      "Que no ejerzas funciones ejecutivas o de dirección ni tengas relación laboral (ser consejero sí se puede).",
+      "Que no apliques por la misma inversión la de empresas en expansión ni la de economía social."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-entidades-economia-social",
+   "nombre": "Inversión en entidades de la economía social de Aragón",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/inversion-entidades-economia-social.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/inversion-entidades-economia-social.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/inversion-entidades-economia-social.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/inversion-entidades-economia-social.html",
+     "cuantia": "20 % de las cantidades invertidas durante el ejercicio, con un máximo de 4.000 € al año, tanto en tributación individual como conjunta",
+     "requisitos": [
+      "Que tu participación, sumada con la de tu cónyuge o de tus familiares hasta el tercer grado, no sea superior al 40 % del capital de la entidad ni de sus derechos de voto.",
+      "Que la entidad en la que inviertas forme parte de la economía social, según la ley 5/2011, de economía social.",
+      "Que la entidad tenga su domicilio social y fiscal en Aragón.",
+      "Que la entidad cuente, como mínimo, con una persona contratada con contrato laboral y a jornada completa, dada de alta en el régimen general de la Seguridad Social.",
+      "Que esos requisitos se mantengan durante un periodo mínimo de cinco años desde tu aportación.",
+      "Que la operación conste en escritura pública, con tu identidad y el importe de la inversión.",
+      "Que mantengas la aportación en tu patrimonio durante un período mínimo de cinco años.",
+      "Que no apliques por las mismas inversiones las deducciones por acciones de entidades del mercado alternativo bursátil (MAB) ni por inversión en entidades nuevas o de reciente creación."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adquisicion-libros-texto-material-escolar",
+   "nombre": "Libros de texto y material escolar",
+   "situaciones": [
+    "libros"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/adquisicion-libros-texto-material-escolar.html",
+     "cuantia": "Lo que pagaste, con un máximo por hijo. Conjunta: 100 € hasta 12.000 € de renta, 50 € hasta 20.000 € y 37,50 € hasta 25.000 €. Individual: 50 € hasta 6.500 €, 37,50 € hasta 10.000 € y 25 € hasta 12.500 €. Familia numerosa: 150 € o 75 €",
+     "requisitos": [
+      "Que la suma de tus bases imponibles general y del ahorro no supere 12.500 € en individual o 25.000 € en conjunta (30.000 € y 40.000 € si eres familia numerosa).",
+      "Que sea por hijos o descendientes que den derecho al mínimo por descendientes.",
+      "Que sean libros o material escolar de primaria o secundaria obligatoria (ordenadores o tabletas solo si el centro usa únicamente material digital).",
+      "Que restes las becas y ayudas recibidas para esos gastos.",
+      "Que tengas factura u otro justificante."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/adquisicion-libros-texto-material-escolar.html",
+     "cuantia": "Lo que pagaste, con un máximo por hijo. Conjunta: 100 € hasta 12.000 € de renta, 50 € hasta 20.000 € y 37,50 € hasta 25.000 €. Individual: 50 € hasta 6.500 €, 37,50 € hasta 10.000 € y 25 € hasta 12.500 €. Familia numerosa: 150 € o 75 €. Más en pueblos con riesgo de despoblación",
+     "requisitos": [
+      "Que la suma de tus bases imponibles general y del ahorro no supere 12.500 € en individual o 25.000 € en conjunta (30.000 € y 40.000 € si eres familia numerosa).",
+      "Que sea por hijos o descendientes que den derecho al mínimo por descendientes.",
+      "Que sean libros o material escolar de primaria o secundaria obligatoria (ordenadores o tabletas solo si el centro usa únicamente material digital).",
+      "Que restes las becas y ayudas recibidas para esos gastos.",
+      "Que tengas factura u otro justificante.",
+      "Para los importes mayores: que residas en un asentamiento rural de alto o extremo riesgo de despoblación (índice de desarrollo territorial inferior a 100) ese año y los cuatro siguientes."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/adquisicion-libros-texto-material-escolar.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/adquisicion-libros-texto-material-escolar.html",
+     "cuantia": "Lo que pagaste, con un máximo por hijo. Conjunta: 100 € hasta 12.000 € de renta, 50 € hasta 20.000 € y 37,50 € hasta 25.000 €. Individual: 50 € hasta 6.500 €, 37,50 € hasta 10.000 € y 25 € hasta 12.500 €. Familia numerosa: 150 € o 75 €. Más en pueblos con riesgo de despoblación",
+     "requisitos": [
+      "Que la suma de tus bases imponibles general y del ahorro no supere 12.500 € en individual o 25.000 € en conjunta (30.000 € y 40.000 € si eres familia numerosa).",
+      "Que sea por hijos o descendientes que den derecho al mínimo por descendientes.",
+      "Que sean libros o material escolar de primaria o secundaria obligatoria (ordenadores o tabletas solo si el centro usa únicamente material digital).",
+      "Que pagaras con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que restes las becas y ayudas recibidas para esos gastos.",
+      "Que tengas factura u otro justificante.",
+      "Para los importes mayores: que residas en un asentamiento rural de alto o extremo riesgo de despoblación (índice de desarrollo territorial inferior a 100) ese año y los cuatro siguientes."
+     ]
+    }
+   }
+  },
+  {
+   "id": "mayores-70-anos",
+   "nombre": "Mayores de 70 años en Aragón",
+   "situaciones": [
+    "mayor"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/mayores-70-anos.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/mayores-70-anos.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/mayores-70-anos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/mayores-70-anos.html",
+     "cuantia": "75 € por contribuyente",
+     "requisitos": [
+      "Que tengas 70 años o más.",
+      "Que tengas algún ingreso del trabajo o de actividades económicas (no vale si solo son rentas del capital).",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 23.000 € en individual o 35.000 € en conjunta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "nacimiento-adopcion-atencion-grado-discapacidad-alguno",
+   "nombre": "Nacimiento o adopción de un hijo con discapacidad",
+   "situaciones": [
+    "nacimiento&discapacidad"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/nacimiento-adopcion-atencion-grado-discapacidad-alguno.html",
+     "cuantia": "200 € por cada hijo nacido o adoptado en el periodo impositivo",
+     "requisitos": [
+      "Que tu hijo haya nacido o sido adoptado durante el año.",
+      "Que tenga una discapacidad del 33 % o más a 31 de diciembre, reconocida por el órgano de servicios sociales.",
+      "Que no apliques por ese mismo hijo la deducción por nacimiento o adopción del primer o segundo hijo en pueblos pequeños."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/nacimiento-adopcion-atencion-grado-discapacidad-alguno.html",
+     "cuantia": "200 € por cada hijo nacido o adoptado en el periodo impositivo; 240 € por hijo si aplicas el régimen de fiscalidad diferenciada",
+     "requisitos": [
+      "Que tu hijo haya nacido o sido adoptado durante el año.",
+      "Que tenga una discapacidad del 33 % o más a 31 de diciembre, reconocida por el órgano de servicios sociales.",
+      "Que no apliques por ese mismo hijo la deducción por nacimiento o adopción del primer o segundo hijo en pueblos pequeños.",
+      "Para los 240 €: que residas en un asentamiento rural de alto o extremo riesgo de despoblación (índice de desarrollo territorial inferior a 100) ese año y los cuatro siguientes."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/nacimiento-adopcion-atencion-grado-discapacidad-alguno.html",
+     "cuantia": "200 € por cada hijo nacido o adoptado en el periodo impositivo; 240 € por hijo si aplicas el régimen de fiscalidad diferenciada",
+     "requisitos": [
+      "Que tu hijo haya nacido o sido adoptado durante el año.",
+      "Que tenga una discapacidad del 33 % o más a 31 de diciembre, reconocida por el órgano de servicios sociales.",
+      "Que no apliques por ese mismo hijo la deducción por nacimiento o adopción del primer o segundo hijo en pueblos pequeños.",
+      "Para los 240 €: que residas en un asentamiento rural de alto o extremo riesgo de despoblación (índice de desarrollo territorial inferior a 100) ese año y los cuatro siguientes."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/nacimiento-adopcion-atencion-grado-discapacidad-alguno.html",
+     "cuantia": "200 € por cada hijo nacido o adoptado en el periodo impositivo; 240 € por hijo si aplicas el régimen de fiscalidad diferenciada",
+     "requisitos": [
+      "Que tu hijo haya nacido o sido adoptado durante el año.",
+      "Que tenga una discapacidad del 33 % o más a 31 de diciembre, reconocida por el órgano de servicios sociales.",
+      "Que no apliques por ese hijo la deducción por primer o segundo hijo en municipios de menos de 10.000 habitantes.",
+      "Para los 240 €: que residas en un asentamiento rural de alto o extremo riesgo de despoblación (índice de desarrollo territorial inferior a 100) ese año y los cuatro siguientes."
+     ]
+    }
+   }
+  },
+  {
+   "id": "nacimiento-adopcion-primer-segundo-hijo-10_000",
+   "nombre": "Nacimiento o adopción de un hijo en pueblos pequeños de Aragón",
+   "situaciones": [
+    "nacimiento&vivirPueblo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/nacimiento-adopcion-primer-segundo-hijo-10_000.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/nacimiento-adopcion-primer-segundo-hijo-10_000.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/nacimiento-adopcion-primer-segundo-hijo-10_000.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/nacimiento-adopcion-primer-segundo-hijo-10_000.html",
+     "cuantia": "100 € por el nacimiento o adopción del primer hijo y 150 € por el del segundo; si tus ingresos son bajos, 200 € y 300 € respectivamente",
+     "requisitos": [
+      "Que tu primer o segundo hijo haya nacido o sido adoptado en el año.",
+      "Que hayas residido ese año y el anterior en municipios aragoneses de menos de 10.000 habitantes.",
+      "Que el hijo conviva contigo.",
+      "Que no apliques por ese hijo la deducción por hijo con discapacidad.",
+      "Para los 200 o 300 €: que la suma de tus bases imponibles general y del ahorro no supere 23.000 € en individual o 35.000 € en conjunta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "nacimiento-adopcion-tercer-hijo-sucesivos",
+   "nombre": "Nacimiento o adopción del tercer hijo",
+   "situaciones": [
+    "nacimiento"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/nacimiento-adopcion-tercer-hijo-sucesivos.html",
+     "cuantia": "500 € por cada hijo nacido o adoptado en el año que sea el tercero o sucesivos, y 600 € si tus ingresos son bajos",
+     "requisitos": [
+      "Que en el año haya nacido o hayas adoptado tu tercer hijo o posterior.",
+      "Que el hijo conviva contigo el 31 de diciembre.",
+      "Para la cuantía mayor: que tus bases imponibles general y del ahorro, menos el mínimo del contribuyente y por descendientes, no superen 21.000 € en individual o 35.000 € en conjunta."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/nacimiento-adopcion-tercer-hijo-sucesivos.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/nacimiento-adopcion-tercer-hijo-sucesivos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/nacimiento-adopcion-tercer-hijo-sucesivos.html",
+     "cuantia": "500 € por cada hijo nacido o adoptado en el año que sea el tercero o sucesivos, y 600 € si tus ingresos son bajos. Con el régimen de fiscalidad diferenciada son 600 € y 720 €",
+     "requisitos": [
+      "Que en el año haya nacido o hayas adoptado tu tercer hijo o posterior.",
+      "Que el hijo conviva contigo el 31 de diciembre.",
+      "Para la cuantía mayor: que tus bases imponibles general y del ahorro, menos el mínimo del contribuyente y por descendientes, no superen 21.000 € en individual o 35.000 € en conjunta.",
+      "Para los importes de 600 € y 720 € del régimen diferenciado: que residas en un asentamiento rural de alto o extremo riesgo de despoblación (índice de desarrollo territorial inferior a 100) ese año y los cuatro siguientes."
+     ]
+    }
+   }
+  },
+  {
+   "id": "residencia-determinados-municipios",
+   "nombre": "Residir en municipios de Aragón con riesgo de despoblación",
+   "situaciones": [
+    "vivirPueblo"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-aragon/residencia-determinados-municipios.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-aragon/residencia-determinados-municipios.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-aragon/residencia-determinados-municipios.html",
+     "cuantia": "600 € al año",
+     "requisitos": [
+      "Que la suma de tus bases liquidables general y del ahorro sea inferior a 35.000 €, o a 50.000 € si declaras conjuntamente.",
+      "Que tu base imponible del ahorro no supere los 4.000 €.",
+      "Que tengas tu residencia habitual en un asentamiento rural en riesgo extremo de despoblación de Aragón.",
+      "Que mantengas ahí tu residencia habitual durante los cuatro años siguientes."
+     ]
+    }
+   }
+  }
+ ]
+}

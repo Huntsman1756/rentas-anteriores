@@ -1,0 +1,1409 @@
+{
+ "id": "canarias",
+ "nombre": "Canarias",
+ "deducciones": [
+  {
+   "id": "acogimiento-menores",
+   "nombre": "Acogimiento familiar de menores",
+   "situaciones": [
+    "acogerMenores"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/acogimiento-menores.html",
+     "cuantia": "300 € por cada menor acogido; si no conviviste todo el año, se prorratea por los días reales de convivencia",
+     "requisitos": [
+      "Que tengas un menor en acogimiento familiar de urgencia, temporal o permanente.",
+      "Que convivas con él (si no es todo el año, cobras la parte proporcional a los días).",
+      "Que no lo adoptes durante ese mismo año."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/acogimiento-menores.html",
+     "cuantia": "300 € por cada menor acogido; si no conviviste todo el año, se prorratea por los días reales de convivencia",
+     "requisitos": [
+      "Que tengas un menor en acogimiento familiar de urgencia, temporal o permanente.",
+      "Que convivas con él (si no es todo el año, cobras la parte proporcional a los días).",
+      "Que no lo adoptes durante ese mismo año."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/acogimiento-menores.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/acogimiento-menores.html",
+     "cuantia": "330 € por cada menor acogido; si no conviviste todo el año, se prorratea por los días reales de convivencia",
+     "requisitos": [
+      "Que tengas un menor en acogimiento familiar de urgencia, temporal o permanente.",
+      "Que convivas con él (si no es todo el año, cobras la parte proporcional a los días).",
+      "Que no lo adoptes durante ese mismo año."
+     ]
+    }
+   }
+  },
+  {
+   "id": "obras-adecuacion-vivienda-habitual-personas-discapacidad",
+   "nombre": "Adecuación de la vivienda habitual por discapacidad",
+   "situaciones": [
+    "discapacidad",
+    "discapacidadPropia"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/obras-adecuacion-vivienda-habitual-personas-discapacidad.html",
+     "cuantia": "14 % de lo pagado en las obras e instalaciones de adecuación de la vivienda por razón de discapacidad. Sumada a otras deducciones autonómicas de vivienda, no puede pasar del 15 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que las obras o instalaciones sean de adecuación de tu vivienda habitual por razón de discapacidad.",
+      "Que cumplas los demás requisitos y la base máxima que fijaba el artículo 68.1 de la Ley 35/2006 del IRPF, en su redacción vigente el 1 de enero de 2012."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/obras-adecuacion-vivienda-habitual-personas-discapacidad.html",
+     "cuantia": "14 % de lo pagado en las obras e instalaciones de adecuación de la vivienda por razón de discapacidad. Sumada a otras deducciones autonómicas de vivienda, no puede pasar del 15 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que las obras o instalaciones sean de adecuación de tu vivienda habitual por razón de discapacidad.",
+      "Que cumplas los demás requisitos y la base máxima que fijaba el artículo 68.1 de la Ley 35/2006 del IRPF, en su redacción vigente el 1 de enero de 2012."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/obras-adecuacion-vivienda-habitual-personas-discapacidad.html",
+     "cuantia": "14 % de lo pagado en las obras, contando hasta 15.000 € por contribuyente; 18 % si la persona con discapacidad es además mayor de 65 años",
+     "requisitos": [
+      "Que la vivienda sea o vaya a ser tu residencia habitual.",
+      "Que tengas tú una discapacidad del 65 % o más, o la tenga tu cónyuge, pareja, ascendiente o descendiente que conviva contigo.",
+      "Si es un familiar: que sus rentas anuales, sin las exentas, no superen 35.000 €.",
+      "Que las obras sean estrictamente necesarias para la accesibilidad y comunicación sensorial, acreditado por la consejería de valoración de discapacidad.",
+      "Que restes las ayudas públicas exentas que cubran esas obras."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/obras-adecuacion-vivienda-habitual-personas-discapacidad.html",
+     "cuantia": "14 % de lo pagado en las obras, contando hasta 15.000 € por contribuyente; 18 % si la persona con discapacidad es además mayor de 65 años",
+     "requisitos": [
+      "Que la vivienda sea o vaya a ser tu residencia habitual.",
+      "Que tengas tú una discapacidad del 65 % o más, o la tenga tu cónyuge, pareja, ascendiente o descendiente que conviva contigo.",
+      "Si es un familiar: que sus rentas anuales, sin las exentas, no superen 35.735 €.",
+      "Que las obras sean estrictamente necesarias para la accesibilidad y comunicación sensorial, acreditado por la consejería de valoración de discapacidad.",
+      "Que restes las ayudas públicas exentas que cubran esas obras."
+     ]
+    }
+   }
+  },
+  {
+   "id": "alquiler-vivienda-habitual",
+   "nombre": "Alquiler de la vivienda habitual en Canarias",
+   "situaciones": [
+    "alquiler"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/alquiler-vivienda-habitual.html",
+     "cuantia": "24 % de lo pagado por el alquiler, con un máximo de 720 € al año",
+     "requisitos": [
+      "Que pagues como inquilino el alquiler de tu vivienda habitual (según la ley del IRPF).",
+      "Que el contrato lo hayas firmado tú; si estás casado, solo deduce quien firma.",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 22.000 € en individual o 33.000 € en conjunta.",
+      "Que lo pagado supere el 10 % de la base imponible general, descontando antes las subvenciones que hayas cobrado por el alquiler.",
+      "Que declares el NIF del casero, la referencia catastral y el alquiler anual."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/alquiler-vivienda-habitual.html",
+     "cuantia": "24 % de lo pagado por el alquiler, con un máximo de 720 € al año",
+     "requisitos": [
+      "Que pagues como arrendatario el alquiler de tu vivienda habitual (donde vivas más de un año).",
+      "Que el contrato lo hayas firmado tú; si estás casado, solo deduce quien firma.",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 22.000 € en individual o 33.000 € en conjunta.",
+      "Que lo pagado supere el 10 % de la base imponible general, descontando antes las subvenciones que hayas cobrado por el alquiler.",
+      "Que declares el NIF del casero, la referencia catastral y el canon arrendaticio anual."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/alquiler-vivienda-habitual.html",
+     "cuantia": "24 % de lo pagado por el alquiler, con un máximo de 740 € al año; 760 € al año si tienes menos de 40 años o 75 años o más",
+     "requisitos": [
+      "Que pagues como inquilino el alquiler de tu vivienda habitual (donde vivas más de un año).",
+      "Que el contrato lo hayas firmado tú; si estás casado, solo deduce quien firma.",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 45.500 € en individual o 60.500 € en conjunta.",
+      "Que lo pagado supere el 10 % de esa suma, descontando antes las subvenciones que hayas cobrado por el alquiler.",
+      "Que declares el NIF del casero, la referencia catastral y el alquiler anual.",
+      "Que restes de lo pagado las ayudas públicas exentas que cubran el alquiler."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/alquiler-vivienda-habitual.html",
+     "cuantia": "24 % de lo pagado por el alquiler, con un máximo de 740 € al año; 760 € al año si tienes menos de 40 años o 75 años o más",
+     "requisitos": [
+      "Que pagues como inquilino el alquiler de tu vivienda habitual (donde vivas más de un año).",
+      "Que el contrato lo hayas firmado tú; si estás casado, solo deduce quien firma.",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 46.455 € en individual o 61.770 € en conjunta.",
+      "Que lo pagado supere el 10 % de esa suma, descontando antes las subvenciones que hayas cobrado por el alquiler.",
+      "Que el contrato dure al menos un año.",
+      "Que sea para vivir de forma permanente, sea cual sea el tipo de contrato.",
+      "Que declares el NIF del casero, la referencia catastral y el alquiler anual.",
+      "Que restes de lo pagado las ayudas públicas exentas que cubran el alquiler."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-habitual-vinculado-operaciones-pago",
+   "nombre": "Alquiler de la vivienda habitual tras entregarla al banco",
+   "situaciones": [
+    "dacion"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/arrendamiento-vivienda-habitual-vinculado-operaciones-pago.html",
+     "cuantia": "25 % de las cantidades satisfechas por el alquiler de la vivienda habitual, con un máximo de 1.200 € anuales, tanto en tributación individual como en conjunta",
+     "requisitos": [
+      "Que entregaras tu vivienda habitual al banco acreedor, o a una filial inmobiliaria de su grupo, porque no podías pagar el préstamo o la hipoteca que usaste para comprarla.",
+      "Que sigas ocupando esa vivienda con un contrato de arrendamiento con opción de compra firmado con la entidad financiera.",
+      "Que la suma de tu base imponible general y tu base imponible del ahorro no sea superior a 24.000 € anuales en tributación individual, o a 34.000 € anuales en tributación conjunta."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/arrendamiento-vivienda-habitual-vinculado-operaciones-pago.html",
+     "cuantia": "25 % de las cantidades satisfechas por el alquiler de la vivienda habitual, con un máximo de 1.200 € anuales, tanto en tributación individual como en conjunta",
+     "requisitos": [
+      "Que entregaras tu vivienda habitual al banco acreedor, o a una filial inmobiliaria de su grupo, porque no podías pagar el préstamo o la hipoteca que usaste para comprarla.",
+      "Que sigas ocupando esa vivienda con un contrato de arrendamiento con opción de compra firmado con la entidad financiera.",
+      "Que la suma de tu base imponible general y tu base imponible del ahorro no sea superior a 24.000 € anuales en tributación individual, o a 34.000 € anuales en tributación conjunta."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/arrendamiento-vivienda-habitual-vinculado-operaciones-pago.html",
+     "cuantia": "25 % de las cantidades satisfechas por el alquiler de la vivienda habitual, con un máximo de 1.200 € anuales, tanto en tributación individual como en conjunta",
+     "requisitos": [
+      "Que entregaras tu vivienda habitual al banco acreedor, o a una filial inmobiliaria de su grupo, porque no podías pagar el préstamo o la hipoteca que usaste para comprarla.",
+      "Que sigas ocupando esa vivienda con un contrato de arrendamiento con opción de compra firmado con la entidad financiera.",
+      "Que la suma de tu base imponible general y tu base imponible del ahorro no sea superior a 45.500 € anuales en tributación individual, o a 60.500 € anuales en tributación conjunta.",
+      "Que las cantidades deducibles se reduzcan en las ayudas públicas que cubran total o parte de esos gastos, si son renta exenta en el IRPF."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/arrendamiento-vivienda-habitual-vinculado-operaciones-pago.html",
+     "cuantia": "25 % de las cantidades satisfechas por el alquiler de la vivienda habitual, con un máximo de 1.200 € anuales por contribuyente",
+     "requisitos": [
+      "Que entregaras tu vivienda habitual al banco acreedor, o a una filial inmobiliaria de su grupo, porque no podías pagar el préstamo o la hipoteca que usaste para comprarla.",
+      "Que sigas ocupando esa vivienda con un contrato de arrendamiento con opción de compra firmado con la entidad financiera.",
+      "Que la suma de tu base imponible general y tu base imponible del ahorro no sea superior a 46.455 € anuales en tributación individual, o a 61.770 € anuales en tributación conjunta.",
+      "Que las cantidades deducibles se reduzcan en las ayudas públicas que cubran total o parte de esos gastos, si son renta exenta en el IRPF."
+     ]
+    }
+   }
+  },
+  {
+   "id": "alza-precios",
+   "nombre": "Alza de precios de la cesta de la compra",
+   "situaciones": [
+    "suministros"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/alza-precios.html",
+     "cuantia": "En individual: 225 € con renta inferior a 20.000 €, 175 € de 20.000 € a menos de 25.000 € y 125 € de 25.000 € a menos de 30.000 €. En conjunta: 225 € con renta inferior a 30.000 €, 175 € de 30.000 € a menos de 35.000 € y 125 € de 35.000 € a menos de 40.000 €",
+     "requisitos": [
+      "Que en 2022 pagaras gastos de la cesta de la compra: alimentos y bebidas no alcohólicas, ropa y calzado, vivienda o medicina.",
+      "Que la suma de tu base imponible general y del ahorro sea inferior a 30.000 € en individual o a 40.000 € en conjunta."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/alza-precios.html",
+     "cuantia": "Lo que gastaste en la compra, hasta 225, 175 o 125 € según tu renta",
+     "requisitos": [
+      "Que en 2023 pagaras gastos de la cesta de la compra: alimentos y bebidas no alcohólicas, ropa y calzado, vivienda o medicina.",
+      "Que la suma de tu base imponible general y del ahorro sea inferior a 30.000 € en individual o a 40.000 € en conjunta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cesion-uso-temporal-gratuita-inmuebles-palma",
+   "nombre": "Cesión gratuita de un inmueble en La Palma",
+   "situaciones": [
+    "catastrofe"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/cesion-uso-temporal-gratuita-inmuebles-palma.html",
+     "cuantia": "200 € por cada mes natural completo de cesión, con un máximo de 1.500 € por inmueble y sin pasar del 35 % de tu cuota íntegra autonómica",
+     "requisitos": [
+      "Que cedieras gratis y de forma temporal (a precario) un inmueble en La Palma, en 2021 o 2022.",
+      "Que cedieras el inmueble completo.",
+      "Que la cesión durase al menos 3 meses, contados de fecha a fecha.",
+      "Que quien lo recibe (persona o entidad) perdiera un inmueble por la erupción iniciada el 19 de septiembre de 2021 (destruido, inhabitable o inaccesible).",
+      "Que esa persona o entidad acredite que era propietaria, usufructuaria o nuda propietaria del inmueble perdido.",
+      "Que lo use como vivienda o para una actividad económica, sanitaria, educativa, científica, cultural, social, deportiva o religiosa, sin cederlo a terceros."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-vivienda-habitual",
+   "nombre": "Compra de la vivienda habitual (Canarias)",
+   "situaciones": [
+    "compraCasa",
+    "casaAntigua"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/inversion-vivienda-habitual.html",
+     "cuantia": "5 % de lo pagado si tu base imponible general más la del ahorro es inferior a 16.500 €, y 3,5 % si está entre 16.500 € y 33.000 €. La base máxima de deducción es la que fija la normativa estatal de la deducción por inversión en vivienda habitual",
+     "requisitos": [
+      "Que pagaras por comprar, construir, rehabilitar o ampliar tu vivienda habitual.",
+      "Que se cumplan las condiciones de la antigua deducción estatal por vivienda habitual.",
+      "Que tu base imponible general más la del ahorro sea inferior a 33.000 €.",
+      "Si construyes: que las obras terminen en cuatro años como máximo desde que empiezas a invertir (salvo ampliación excepcional).",
+      "Que lo pagado no sea para rehabilitar, reformar o adecuar la vivienda por razón de discapacidad."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/inversion-vivienda-habitual.html",
+     "cuantia": "5 % de lo pagado si tu base imponible general más la del ahorro es inferior a 16.500 €, y 3,5 % si está entre 16.500 € y 33.000 €. La base máxima de deducción es la prevista en la normativa estatal",
+     "requisitos": [
+      "Que pagaras por comprar, construir, rehabilitar o ampliar tu vivienda habitual.",
+      "Que se cumplan las condiciones de la antigua deducción estatal por vivienda habitual.",
+      "Que tu base imponible general más la del ahorro sea inferior a 33.000 €.",
+      "Si construyes: que las obras terminen en cuatro años como máximo desde que empiezas a invertir (salvo ampliación excepcional).",
+      "Que lo pagado no sea para rehabilitar, reformar o adecuar la vivienda por razón de discapacidad."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/inversion-vivienda-habitual.html",
+     "cuantia": "5 % de lo pagado si tu base imponible general más la del ahorro es inferior a 25.500 €, y 3,5 % si está entre 25.500 € y 45.500 €. Si tienes menos de 40 años, esos porcentajes suben al 5,5 % y al 4 %. La base máxima es de 6.000 € al año por contribuyente",
+     "requisitos": [
+      "Que pagaras por comprar, construir, rehabilitar o ampliar tu vivienda habitual.",
+      "Que se cumplan las condiciones de la antigua deducción estatal por vivienda habitual.",
+      "Que tu base imponible general más la del ahorro, calculada en individual, sea inferior a 45.500 €.",
+      "Si construyes: que las obras terminen en cuatro años como máximo desde que empiezas a invertir (salvo ampliación excepcional)."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/inversion-vivienda-habitual.html",
+     "cuantia": "5 % de lo pagado si tu base imponible general más la del ahorro es inferior a 26.035 €, y 3,5 % si está entre 26.035 € y 46.455 €. Si tienes menos de 40 años, esos porcentajes suben al 5,5 % y al 4 %. La base máxima es de 6.000 € al año por contribuyente",
+     "requisitos": [
+      "Que pagaras por comprar, construir, rehabilitar o ampliar tu vivienda habitual.",
+      "Que se cumplan las condiciones de la antigua deducción estatal por vivienda habitual.",
+      "Que tu base imponible general más la del ahorro, calculada en individual, sea inferior a 46.455 €.",
+      "Si construyes: que las obras terminen en cuatro años como máximo desde que empiezas a invertir (salvo ampliación excepcional)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cuotas-satisfechas-seguridad-social-contratacion-hogar",
+   "nombre": "Cuotas a la Seguridad Social de una empleada del hogar",
+   "situaciones": [
+    "empleada"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/cuotas-satisfechas-seguridad-social-contratacion-hogar.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/cuotas-satisfechas-seguridad-social-contratacion-hogar.html",
+     "cuantia": "20 % de las cuotas a la Seguridad Social pagadas por ese trabajador, con un máximo de 500 € anuales por contribuyente",
+     "requisitos": [
+      "Que cumplas al menos una: tener derecho al mínimo por descendientes y cobrar del trabajo o de una actividad; tener 75 años o más; o más de 65 con discapacidad (física, orgánica o sensorial del 65 %; cognitiva, psicosocial, intelectual o del desarrollo del 33 %).",
+      "Que la persona contratada esté en el sistema especial de empleados del hogar y trabaje en tu vivienda habitual.",
+      "Que declares su NIF o NIE.",
+      "Que restes las ayudas públicas exentas que cubran esas cuotas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "minimo-personal-familiar-discapacidad-residentes-palma",
+   "nombre": "Daños por la erupción del volcán en La Palma",
+   "situaciones": [
+    "catastrofe"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/minimo-personal-familiar-discapacidad-residentes-palma.html",
+     "cuantia": "Una rebaja extra calculada sobre tus mínimos personal y familiar: el 9 % del 10 % de cada uno",
+     "requisitos": [
+      "Que vivieras habitualmente en La Palma en 2022.",
+      "Que por la erupción iniciada el 19 de septiembre de 2021 cumplas al menos una: te desalojaron para siempre de donde vivías, o quedó destruido o inutilizable tu lugar de trabajo o medio de vida.",
+      "Si es por la vivienda: que acredites que vivías en ella el 19 de septiembre de 2021.",
+      "Si es por el trabajo: que acredites que ese día era tu lugar de trabajo o medio de vida."
+     ]
+    }
+   }
+  },
+  {
+   "id": "desarraigo",
+   "nombre": "Desarraigo por la erupción del volcán en La Palma",
+   "situaciones": [
+    "catastrofe"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/desarraigo.html",
+     "cuantia": "2.000 € por la vivienda en la que residías el 19 de septiembre de 2021, 2.000 € por los inmuebles afectos a actividades empresariales o profesionales y 1.000 € por el resto de bienes inmuebles, con un límite del 50 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que perdieras del todo un inmueble (destruido, inhabitable o inaccesible para siempre) por la erupción de La Palma iniciada el 19 de septiembre de 2021.",
+      "Que fueras propietario, usufructuario o nudo propietario.",
+      "Para la vivienda: que acredites que residías en ella el 19 de septiembre de 2021.",
+      "Para un inmueble de negocio (también agrícola o pesquero): que ese día estuviera afecto a la actividad y que la ejercierais tú o tu cónyuge.",
+      "Para otros inmuebles: que acredites que existían y eran tuyos ese día."
+     ]
+    }
+   }
+  },
+  {
+   "id": "contribuyentes-discapacidad-mayores-65-anos",
+   "nombre": "Discapacidad y mayores de 65 años",
+   "situaciones": [
+    "discapacidadPropia",
+    "mayor"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/contribuyentes-discapacidad-mayores-65-anos.html",
+     "cuantia": "360 € si tienes una discapacidad del 33 % o más y 144 € si eres mayor de 65 años. Se pueden sumar",
+     "requisitos": [
+      "Que tengas un grado de discapacidad del 33 % o más, o seas mayor de 65 años (a 31 de diciembre).",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 42.900 € en individual o 57.200 € en conjunta."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/contribuyentes-discapacidad-mayores-65-anos.html",
+     "cuantia": "360 € si tienes una discapacidad del 33 % o más y 144 € si eres mayor de 65 años. Se pueden sumar",
+     "requisitos": [
+      "Que tengas un grado de discapacidad del 33 % o más, o seas mayor de 65 años (a 31 de diciembre).",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 42.900 € en individual o 57.200 € en conjunta."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/contribuyentes-discapacidad-mayores-65-anos.html",
+     "cuantia": "400 € si tienes una discapacidad del 33 % o más y 160 € si eres mayor de 65 años. Se pueden sumar",
+     "requisitos": [
+      "Que tengas un grado de discapacidad del 33 % o más, o seas mayor de 65 años (a 31 de diciembre).",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 45.500 € en individual o 60.500 € en conjunta."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/contribuyentes-discapacidad-mayores-65-anos.html",
+     "cuantia": "400 € si tienes una discapacidad del 33 % o más y 160 € si eres mayor de 65 años. Se pueden sumar",
+     "requisitos": [
+      "Que tengas un grado de discapacidad del 33 % o más, o seas mayor de 65 años (a 31 de diciembre).",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 46.455 € en individual o 61.770 € en conjunta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-entidades-sin-animo-lucro",
+   "nombre": "Donaciones a entidades sin ánimo de lucro",
+   "situaciones": [
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/donaciones-entidades-sin-animo-lucro.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/donaciones-entidades-sin-animo-lucro.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/donaciones-entidades-sin-animo-lucro.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/donaciones-entidades-sin-animo-lucro.html",
+     "cuantia": "20 % de los primeros 150 € donados y 15 % del resto; el resto sube al 17,5 % si en los dos años anteriores donaste a la misma entidad (cada año, no menos que el anterior). Se suma a la deducción estatal",
+     "requisitos": [
+      "Que hayas donado a una entidad sin fines lucrativos de la ley 49/2002.",
+      "Que no apliques sobre ese mismo dinero y entidad las deducciones canarias por donaciones ecológicas o para cultura, deporte, investigación o docencia.",
+      "Que puedas justificar el donativo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-finalidad-ecologica",
+   "nombre": "Donaciones con finalidad ecológica",
+   "situaciones": [
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/donaciones-finalidad-ecologica.html",
+     "cuantia": "10 % de lo donado, sin pasar de 150 € (tanto en tributación individual como en conjunta) ni del 10 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que donaras dinero, sin condiciones ni contraprestación, con finalidad ecológica.",
+      "Que la entidad sea una de estas: pública de la comunidad, de un cabildo o de un ayuntamiento canario dedicada al medio ambiente; o sin fines lucrativos (ley 49/2002), solo de defensa del medio ambiente e inscrita en Canarias.",
+      "Que tengas el certificado de la entidad que acredite la donación."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/donaciones-finalidad-ecologica.html",
+     "cuantia": "10 % de lo donado, sin pasar de 150 € (tanto en tributación individual como en conjunta) ni del 10 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que donaras dinero, sin condiciones ni contraprestación, con finalidad ecológica.",
+      "Que la entidad sea una de estas: pública de la comunidad, de un cabildo o de un ayuntamiento canario dedicada al medio ambiente; o sin fines lucrativos (ley 49/2002), solo de defensa del medio ambiente e inscrita en Canarias.",
+      "Que tengas el certificado de la entidad que acredite la donación."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/donaciones-finalidad-ecologica.html",
+     "cuantia": "10 % de lo donado, sin pasar de 150 € (tanto en tributación individual como en conjunta) ni del 10 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que donaras dinero, sin condiciones ni contraprestación, con finalidad ecológica.",
+      "Que la entidad sea una de estas: pública de la comunidad, de un cabildo o de un ayuntamiento canario dedicada al medio ambiente; o sin fines lucrativos (ley 49/2002), solo de defensa del medio ambiente e inscrita en Canarias.",
+      "Que tengas el certificado de la entidad que acredite la donación."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/donaciones-finalidad-ecologica.html",
+     "cuantia": "10 % de lo donado, sin pasar de 150 € por contribuyente ni del 10 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que donaras dinero, sin condiciones ni contraprestación, con finalidad ecológica.",
+      "Que la entidad sea una de estas: pública de la comunidad, de un cabildo o de un ayuntamiento canario dedicada al medio ambiente; o sin fines lucrativos (ley 49/2002), solo de defensa del medio ambiente e inscrita en Canarias.",
+      "Que tengas el certificado de la entidad que acredite la donación."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-metalico-descend-35-anos-habi",
+   "nombre": "Donaciones para la primera vivienda de tus hijos",
+   "situaciones": [
+    "donarHijo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/donaciones-metalico-descend-35-anos-habi.html",
+     "como": 2023
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/donaciones-metalico-descend-35-anos-habi.html",
+     "cuantia": "1 % de lo donado, con un máximo de 240 € por cada donatario; sube al 2 % (máximo 480 €) y al 3 % (máximo 720 €) si tu descendiente tiene una discapacidad reconocida del 33 % o del 65 % o más",
+     "requisitos": [
+      "Que vivas habitualmente en Canarias.",
+      "Que dones dinero a un hijo, descendiente o adoptado menor de 35 años.",
+      "Que sea para comprar, construir o rehabilitar su primera vivienda habitual en Canarias (ampliarla no vale).",
+      "Que se cumplan las condiciones de la reducción del 85 % en el impuesto de donaciones.",
+      "Si es construcción: que las obras terminen en cuatro años como máximo (salvo ampliación excepcional)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-metalico-descendientes-adoptados-adquisicion-habitual",
+   "nombre": "Donaciones para la primera vivienda de tus hijos",
+   "situaciones": [
+    "donarHijo"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/donaciones-metalico-descendientes-adoptados-adquisicion-habitual.html",
+     "cuantia": "1 % de lo donado, con un máximo de 240 € por cada donatario; 2 % si la persona donataria tiene una discapacidad igual o superior al 33 %, con un máximo de 480 €; 3 % si es igual o superior al 65 %, con un máximo de 720 €",
+     "requisitos": [
+      "Que vivas habitualmente en Canarias.",
+      "Que dones dinero a un hijo, descendiente o adoptado menor de 35 años.",
+      "Que sea para comprar, construir o rehabilitar su primera vivienda habitual en Canarias (ampliarla no vale).",
+      "Que se cumplan las condiciones de la reducción del 85 % en el impuesto de donaciones.",
+      "Si es construcción: que las obras terminen en cuatro años como máximo (salvo ampliación excepcional)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-rehabilitacion-conservacion-patrimonio-historico-canarias",
+   "nombre": "Donaciones para rehabilitar el patrimonio histórico de Canarias",
+   "situaciones": [
+    "cultura"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/donaciones-rehabilitacion-conservacion-patrimonio-historico-canarias.html",
+     "cuantia": "20 % de lo donado, sin pasar de 150 € (tanto en tributación individual como en conjunta) ni del 10 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que lo donado se destine a rehabilitar o conservar bienes en Canarias que formen parte de su patrimonio histórico.",
+      "Que estén en el registro canario de bienes de interés cultural o en el inventario de bienes muebles.",
+      "Si es para edificios catalogados de un conjunto histórico: que dones a una administración pública o entidad dependiente, a la Iglesia católica u otra confesión con acuerdo con el Estado, o a una fundación o asociación (ley 49/2002) dedicada al patrimonio.",
+      "Que tengas el certificado de la entidad que acredite la donación."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/donaciones-rehabilitacion-conservacion-patrimonio-historico-canarias.html",
+     "cuantia": "20 % de lo donado, sin pasar de 150 € (tanto en tributación individual como en conjunta) ni del 10 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que lo donado se destine a rehabilitar o conservar bienes en Canarias que formen parte de su patrimonio histórico.",
+      "Que estén en el registro canario de bienes de interés cultural o en el inventario de bienes muebles.",
+      "Si es para edificios catalogados de un conjunto histórico: que dones a una administración pública o entidad dependiente, a la Iglesia católica u otra confesión con acuerdo con el Estado, o a una fundación o asociación (ley 49/2002) dedicada al patrimonio.",
+      "Que tengas el certificado de la entidad que acredite la donación."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/donaciones-rehabilitacion-conservacion-patrimonio-historico-canarias.html",
+     "cuantia": "20 % de lo donado, sin pasar de 150 € (tanto en tributación individual como en conjunta) ni del 10 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que lo donado se destine a rehabilitar o conservar bienes en Canarias que formen parte de su patrimonio histórico.",
+      "Que estén en el registro canario de bienes de interés cultural o en el inventario de bienes muebles.",
+      "Si es para edificios catalogados de un conjunto histórico: que dones a una administración pública o entidad dependiente, a la Iglesia católica u otra confesión con acuerdo con el Estado, o a una fundación o asociación (ley 49/2002) dedicada al patrimonio.",
+      "Que tengas el certificado de la entidad que acredite la donación."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/donaciones-rehabilitacion-conservacion-patrimonio-historico-canarias.html",
+     "cuantia": "20 % de lo donado, sin pasar de 150 € por contribuyente ni del 10 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que lo donado se destine a rehabilitar o conservar bienes en Canarias que formen parte de su patrimonio histórico.",
+      "Que estén en el registro canario de bienes de interés cultural o en el inventario de bienes muebles.",
+      "Si es para edificios catalogados de un conjunto histórico: que dones a una administración pública o entidad dependiente, a la Iglesia católica u otra confesión con acuerdo con el Estado, o a una fundación o asociación (ley 49/2002) dedicada al patrimonio.",
+      "Que tengas el certificado de la entidad que acredite la donación."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-fines-culturales-deportivos-investigacion-docencia",
+   "nombre": "Donaciones y aportaciones para fines culturales, deportivos, de investigación o docencia",
+   "situaciones": [
+    "cultura",
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/donaciones-fines-culturales-deportivos-investigacion-docencia.html",
+     "cuantia": "15 % de lo donado o aportado (se cuentan hasta 50.000 €, o 3.000 € si es a empresas culturales o científicas), sin pasar del 5 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que cumplas al menos una de las opciones A, B, C o D.",
+      "Opción A: que dones dinero a la administración canaria, un ayuntamiento o cabildo, o sus entidades, para actividades culturales, deportivas o de investigación.",
+      "Opción B: que dones dinero a una empresa cultural (cine, escena, música, artes visuales, edición) o científica de investigación, con fondos propios inferiores a 300.000 €.",
+      "Opción C: que dones dinero a una universidad, centro de investigación o de enseñanzas artísticas superiores de Canarias, para investigación, docencia o acceso a la universidad (esto último, solo centros públicos).",
+      "Opción D: que aportes capital a una empresa de base tecnológica nacida de investigación de universidades canarias.",
+      "Que tengas la certificación de la entidad que lo justifique."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/donaciones-fines-culturales-deportivos-investigacion-docencia.html",
+     "cuantia": "15 % de lo donado o aportado (se cuentan hasta 50.000 €, o 3.000 € si es a empresas culturales o científicas), sin pasar del 5 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que cumplas al menos una de las opciones A, B, C o D.",
+      "Opción A: que dones dinero a la administración canaria, un ayuntamiento o cabildo, o sus entidades, para actividades culturales, deportivas o de investigación.",
+      "Opción B: que dones dinero a una empresa cultural (cine, escena, música, artes visuales, edición) o científica de investigación, con fondos propios inferiores a 300.000 €.",
+      "Opción C: que dones dinero a una universidad, centro de investigación o de enseñanzas artísticas superiores de Canarias, para investigación, docencia o acceso a la universidad (esto último, solo centros públicos).",
+      "Opción D: que aportes capital a una empresa de base tecnológica nacida de investigación de universidades canarias.",
+      "Que tengas la certificación de la entidad que lo justifique."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/donaciones-fines-culturales-deportivos-investigacion-docencia.html",
+     "cuantia": "15 % de lo donado o aportado (se cuentan hasta 50.000 €, o 3.000 € si es a empresas culturales o científicas), sin pasar del 5 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que cumplas al menos una de las opciones A, B, C o D.",
+      "Opción A: que dones dinero a la administración canaria, un ayuntamiento o cabildo, o sus entidades, para actividades culturales, deportivas o de investigación.",
+      "Opción B: que dones dinero a una empresa cultural (cine, escena, música, artes visuales, edición) o científica de investigación, con fondos propios inferiores a 300.000 €.",
+      "Opción C: que dones dinero a una universidad, centro de investigación o de enseñanzas artísticas superiores de Canarias, para investigación, docencia o acceso a la universidad (esto último, solo centros públicos).",
+      "Opción D: que aportes capital a una empresa de base tecnológica nacida de investigación de universidades canarias.",
+      "Que tengas la certificación de la entidad que lo justifique."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/donaciones-fines-culturales-deportivos-investigacion-docencia.html",
+     "cuantia": "15 % de lo donado o aportado (se cuentan hasta 50.000 €, o 3.000 € si es a empresas culturales o científicas), sin pasar del 5 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que cumplas al menos una de las opciones A, B, C o D.",
+      "Opción A: que dones dinero a la administración canaria, un ayuntamiento o cabildo, o sus entidades, para actividades culturales, deportivas o de investigación.",
+      "Opción B: que dones dinero a una empresa cultural (cine, escena, música, artes visuales, edición) o científica de investigación, con fondos propios inferiores a 300.000 €.",
+      "Opción C: que dones dinero a una universidad, centro de investigación o de enseñanzas artísticas superiores de Canarias, para investigación, docencia o acceso a la universidad (esto último, solo centros públicos).",
+      "Opción D: que aportes capital a una empresa de base tecnológica nacida de investigación de universidades canarias (sin deducir esas mismas acciones como inversión en empresas nuevas).",
+      "Que tengas la certificación de la entidad que lo justifique."
+     ]
+    }
+   }
+  },
+  {
+   "id": "familia-numerosa",
+   "nombre": "Familia numerosa",
+   "situaciones": [
+    "titulo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/familia-numerosa.html",
+     "cuantia": "540 € (categoría general) o 720 € (especial). Si alguno de los cónyuges (tú incluido) o un descendiente tiene una discapacidad del 65 % o más: 1.200 € o 1.320 €",
+     "requisitos": [
+      "Que a 31 de diciembre tengas el título de familia numerosa, expedido por Canarias u otra comunidad.",
+      "Que los demás miembros de la familia numerosa convivan contigo (si conviven con varios contribuyentes, se reparte)."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/familia-numerosa.html",
+     "cuantia": "540 € (categoría general) o 720 € (especial). Si alguno de los cónyuges (tú incluido) o un descendiente tiene una discapacidad del 65 % o más: 1.200 € o 1.320 €",
+     "requisitos": [
+      "Que a 31 de diciembre tengas el título de familia numerosa, expedido por Canarias u otra comunidad.",
+      "Que los demás miembros de la familia numerosa convivan contigo (si conviven con varios contribuyentes, se reparte)."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/familia-numerosa.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/familia-numerosa.html",
+     "cuantia": "597 € (categoría general) o 796 € (especial). Si tú, tu cónyuge o pareja de hecho, o un descendiente tenéis discapacidad del 65 % o más: 1.326 € o 1.459 €",
+     "requisitos": [
+      "Que a 31 de diciembre tengas el título de familia numerosa, expedido por Canarias u otra comunidad.",
+      "Que los demás miembros de la familia numerosa convivan contigo (si conviven con varios contribuyentes, se reparte)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "familiares-dependientes-discapacidad",
+   "nombre": "Familiares con discapacidad a cargo",
+   "situaciones": [
+    "discapacidad"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/familiares-dependientes-discapacidad.html",
+     "cuantia": "600 € por cada ascendiente o descendiente con discapacidad igual o superior al 65 %, que genere el derecho al mínimo por discapacidad",
+     "requisitos": [
+      "Que tengas un ascendiente o descendiente con discapacidad del 65 % o más.",
+      "Para los 600 €: que te dé derecho al mínimo por discapacidad.",
+      "Para los 600 €: que la suma de tu base imponible general y del ahorro no pase de 42.900 € en individual o 57.200 € en conjunta.",
+      "Si varios contribuyentes tienen derecho, se aplican las reglas de prorrateo, convivencia y demás límites del IRPF estatal."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/familiares-dependientes-discapacidad.html",
+     "cuantia": "600 € por cada ascendiente o descendiente con un grado de discapacidad igual o superior al 65 %",
+     "requisitos": [
+      "Que tengas un ascendiente o descendiente con discapacidad del 65 % o más.",
+      "Para los 600 €: que te dé derecho al mínimo por discapacidad.",
+      "Para los 600 €: que la suma de tu base imponible general y del ahorro no pase de 42.900 € en individual o 57.200 € en conjunta."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/familiares-dependientes-discapacidad.html",
+     "cuantia": "600 € por cada ascendiente o descendiente con discapacidad igual o superior al 65 %, y el 20 % de las cuotas a la Seguridad Social de una persona empleada del hogar, con un máximo de 500 € al año",
+     "requisitos": [
+      "Que tengas un ascendiente o descendiente con discapacidad del 65 % o más.",
+      "Para los 600 €: que te dé derecho al mínimo por discapacidad.",
+      "Para los 600 €: que la suma de tu base imponible general y del ahorro no pase de 45.500 € en individual o 60.500 € en conjunta.",
+      "Para el 20 %: que pagues cuotas a la Seguridad Social de una empleada del hogar.",
+      "Para el 20 %: que se acredite que esa persona necesita ayuda de terceros y genera el mínimo por gastos de asistencia.",
+      "Para el 20 %: que esa persona sea ascendiente o descendiente tuyo y tenga discapacidad igual o superior al 65 %.",
+      "Para el 20 %: que declares el NIF o NIE de la empleada y restes las ayudas públicas exentas."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/familiares-dependientes-discapacidad.html",
+     "cuantia": "600 € por cada ascendiente o descendiente con discapacidad igual o superior al 65 %, y el 20 % de las cuotas a la Seguridad Social de una persona empleada del hogar, con un máximo de 500 € al año",
+     "requisitos": [
+      "Que tengas un ascendiente o descendiente con discapacidad del 65 % o más.",
+      "Para los 600 €: que te dé derecho al mínimo por discapacidad.",
+      "Para los 600 €: que la suma de tu base imponible general y del ahorro no pase de 46.455 € en individual o 61.770 € en conjunta.",
+      "Para el 20 %: que pagues cuotas a la Seguridad Social de una empleada del hogar.",
+      "Para el 20 %: que se acredite que esa persona necesita ayuda de terceros y genera el mínimo por gastos de asistencia.",
+      "Para el 20 %: que declares el NIF o NIE de la empleada y restes las ayudas públicas exentas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "familias-monoparentales",
+   "nombre": "Familias monoparentales (Canarias)",
+   "situaciones": [
+    "sola"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/familias-monoparentales.html",
+     "cuantia": "120 € para el contribuyente que tenga a su cargo descendientes",
+     "requisitos": [
+      "Que tengas a tu cargo hijos menores, o hijos mayores con discapacidad (también valen los tutelados o acogidos).",
+      "Que convivan contigo, salvo que dependan económicamente de ti y estén internados en centros especializados.",
+      "Que las rentas de cada uno (base general más del ahorro) no superen 8.000 €.",
+      "Que no convivas con nadie más, salvo ascendientes que te den derecho al mínimo o descendientes con rentas no superiores a 8.000 €.",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 42.900 € en individual o 57.200 € en conjunta.",
+      "Que, si tu situación familiar cambió durante el año, la convivencia durara al menos 183 días."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/familias-monoparentales.html",
+     "cuantia": "120 € para el contribuyente que tenga a su cargo descendientes",
+     "requisitos": [
+      "Que tengas a tu cargo hijos menores, o hijos mayores con discapacidad (también valen los tutelados o acogidos).",
+      "Que convivan contigo, salvo que dependan económicamente de ti y estén internados en centros especializados.",
+      "Que las rentas de cada uno (base general más del ahorro) no superen 8.000 €.",
+      "Que no convivas con nadie más, salvo ascendientes que te den derecho al mínimo o descendientes con rentas no superiores a 8.000 €.",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 42.900 € en individual o 57.200 € en conjunta.",
+      "Que, si tu situación familiar cambió durante el año, la convivencia durara al menos 183 días."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/familias-monoparentales.html",
+     "cuantia": "133 € para el contribuyente que tenga a su cargo descendientes",
+     "requisitos": [
+      "Que tengas a tu cargo hijos menores, o hijos mayores con discapacidad (también valen los tutelados o acogidos).",
+      "Que convivan contigo, salvo que dependan económicamente de ti y estén internados en centros especializados.",
+      "Que las rentas de cada uno (base general más del ahorro) no superen 8.000 €.",
+      "Que no convivas con nadie más, salvo ascendientes que te den derecho al mínimo o descendientes con rentas no superiores a 8.000 €.",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 45.500 € en individual o 60.500 € en conjunta.",
+      "Que, si tu situación familiar cambió durante el año, la convivencia durara al menos 183 días."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/familias-monoparentales.html",
+     "cuantia": "133 € para el contribuyente que tenga a su cargo descendientes",
+     "requisitos": [
+      "Que tengas a tu cargo hijos menores, o hijos mayores con discapacidad (también valen los tutelados o acogidos).",
+      "Que convivan contigo, salvo que dependan económicamente de ti y estén internados en centros especializados.",
+      "Que las rentas de cada uno (base general más del ahorro) no superen 8.000 €.",
+      "Que no convivas con nadie más, salvo ascendientes que te den derecho al mínimo o descendientes con rentas no superiores a 8.000 €.",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 46.455 € en individual o 61.770 € en conjunta.",
+      "Que, si tu situación familiar cambió durante el año, la convivencia durara al menos 183 días."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-enfermedad-residentes-isla-palma",
+   "nombre": "Gastos de enfermedad para residentes en La Palma",
+   "situaciones": [
+    "catastrofe&salud"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/gastos-enfermedad-residentes-isla-palma.html",
+     "cuantia": "35 % de lo pagado, con un máximo de 500 € (700 € en conjunta); 100 € más en individual si tienes discapacidad del 65 % o más",
+     "requisitos": [
+      "Que vivieras habitualmente en La Palma en 2022.",
+      "Que por la erupción cumplas al menos una: te desalojaron para siempre de tu vivienda, o quedó destruido o inutilizable tu lugar de trabajo o medio de vida.",
+      "Que tengas derecho al mínimo personal, familiar y por discapacidad de residentes en La Palma.",
+      "Que pagaras a médicos u otros sanitarios (no farmacia), o gafas, lentillas y aparatos para suplir deficiencias físicas.",
+      "Que tengas factura a tu nombre y la conserves.",
+      "Que pagaras con tarjeta, transferencia, cheque nominativo o ingreso en cuenta (en efectivo no vale).",
+      "Que no apliques además la deducción general por gastos de enfermedad."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-estudios-no-superiores",
+   "nombre": "Gastos de estudio de los hijos",
+   "situaciones": [
+    "libros",
+    "uniforme"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/gastos-estudios-no-superiores.html",
+     "cuantia": "El 100 % de lo pagado, con un máximo de 133 € por el primer descendiente o adoptado y 66 € adicionales por cada uno de los restantes",
+     "requisitos": [
+      "Que pagaras libros o material didáctico, transporte, uniforme o comedor escolar.",
+      "Que sean de hijos (o tutelados o acogidos) que te den derecho al mínimo por descendientes.",
+      "Que estudien infantil, educación básica o secundaria posobligatoria.",
+      "Que la suma de tu base imponible general y del ahorro no supere 45.500 € en individual o 60.500 € en conjunta.",
+      "Que la factura esté a tu nombre (en gananciales se reparte a medias) y la conserves.",
+      "Que no haya un pariente de grado más cercano con derecho a deducirlo.",
+      "Que restes las ayudas públicas exentas que cubran esos gastos."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/gastos-estudios-no-superiores.html",
+     "cuantia": "El 100 % de lo pagado, con un máximo de 133 € por el primer descendiente o adoptado y 66 € adicionales por cada uno de los restantes",
+     "requisitos": [
+      "Que pagaras libros o material didáctico, transporte, uniforme o comedor escolar.",
+      "Que sean de hijos (o tutelados o acogidos) que te den derecho al mínimo por descendientes.",
+      "Que estudien infantil, educación básica o secundaria posobligatoria.",
+      "Que la suma de tu base imponible general y del ahorro no supere 46.455 € en individual o 61.770 € en conjunta.",
+      "Que la factura esté a tu nombre (en gananciales se reparte a medias) y la conserves.",
+      "Que no haya un pariente de grado más cercano con derecho a deducirlo.",
+      "Que restes las ayudas públicas exentas que cubran esos gastos."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-estudios",
+   "nombre": "Gastos de estudios de descendientes fuera de la isla",
+   "situaciones": [
+    "fuera"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/gastos-estudios.html",
+     "como": 2023
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/gastos-estudios.html",
+     "cuantia": "1.800 € por cada descendiente o adoptado, o 1.920 € si tu base liquidable es inferior a 36.300 €. El total no puede pasar del 40 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que tu hijo (o tutelado o acogido) sea soltero, dependa de ti y no tenga 25 años cumplidos a 31 de diciembre.",
+      "Que estudie educación superior fuera de tu isla, curso completo o al menos 30 créditos.",
+      "Que en tu isla no haya oferta pública presencial de esos estudios.",
+      "Que tu hijo no tenga rentas de más de 8.000 €.",
+      "Que tu hijo no cobre rentas, del importe que sea, que vengan solo de sus ascendientes o de entidades participadas por ellos.",
+      "Que la suma de tu base imponible general y del ahorro no supere 42.900 € en individual o 57.200 € en conjunta.",
+      "Que la apliques en la declaración del año en que empieza el curso."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-estudios-educacion-superior",
+   "nombre": "Gastos de estudios de educación superior de los hijos",
+   "situaciones": [
+    "fuera"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/gastos-estudios-educacion-superior.html",
+     "cuantia": "1.800 € por cada descendiente que estudie fuera de la isla, o 1.920 € si tu base liquidable es inferior a 36.300 €; 900 € si se traslada dentro de la isla. El máximo es el 40 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que tu hijo (o tutelado o acogido) sea soltero, dependa de ti y no tenga 25 años cumplidos a 31 de diciembre.",
+      "Que cumpla al menos una: estudiar educación superior fuera de tu isla, o en tu isla mudándose a alquiler, colegio mayor o residencia en el municipio del centro o limítrofe (no el tuyo).",
+      "Que sus rentas (base general más del ahorro) no superen 8.000 € en el año.",
+      "Que la suma de tu base imponible general y del ahorro no supere 45.500 € en individual o 60.500 € en conjunta.",
+      "Si estudia fuera: que sea curso completo o al menos 30 créditos.",
+      "Si estudia fuera: que en tu isla no haya oferta pública presencial de esos estudios.",
+      "Si se muda dentro de la isla: que declares el NIF del casero, referencia catastral y alquiler anual, o el NIF del colegio mayor o residencia.",
+      "Que la apliques en la declaración del año en que empieza el curso."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/gastos-estudios-educacion-superior.html",
+     "cuantia": "1.800 € por cada descendiente que estudie fuera de la isla, o 1.920 € si tu base liquidable es inferior a 37.062 €; 900 € si se traslada dentro de la isla. El máximo es el 40 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que tu hijo (o tutelado o acogido) sea soltero, dependa de ti y no tenga 25 años cumplidos a 31 de diciembre.",
+      "Que cumpla al menos una: estudiar educación superior fuera de tu isla, o en tu isla mudándose a alquiler, colegio mayor o residencia en el municipio del centro o limítrofe (no el tuyo).",
+      "Que sus rentas (base general más del ahorro) no superen 8.000 € en el año.",
+      "Que la suma de tu base imponible general y del ahorro no supere 46.455 € en individual o 61.770 € en conjunta.",
+      "Si estudia fuera: que sea curso completo o al menos 30 créditos.",
+      "Si estudia fuera: que en tu isla no haya oferta pública presencial de esos estudios.",
+      "Si se muda dentro de la isla: que declares el NIF del casero, referencia catastral y alquiler anual, o el NIF del colegio mayor o residencia.",
+      "Que la apliques en la declaración del año en que empieza el curso."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-guarderia",
+   "nombre": "Gastos de guardería de niños menores de 3 años",
+   "situaciones": [
+    "guarderia"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/gastos-guarderia.html",
+     "como": 2023
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/gastos-guarderia.html",
+     "cuantia": "18 % de lo pagado, con un máximo de 480 € al año por niño; el año en que cumple 3, en proporción a los meses",
+     "requisitos": [
+      "Que seas progenitor o tutor del niño y conviva contigo (también vale el acogimiento no remunerado).",
+      "Que el niño tuviera menos de 3 años.",
+      "Que la guardería esté autorizada por el Gobierno de Canarias.",
+      "Que tengas factura y la conserves.",
+      "Que tu renta no supere 42.900 € en individual o 57.200 € en conjunta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-estudios-educacion-infantil-primaria-gm",
+   "nombre": "Gastos de material y escolarización de los hijos",
+   "situaciones": [
+    "libros",
+    "uniforme"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/gastos-estudios-educacion-infantil-primaria-gm.html",
+     "como": 2023
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/gastos-estudios-educacion-infantil-primaria-gm.html",
+     "cuantia": "El 100 % de lo pagado, con un máximo de 120 € por el primer descendiente o adoptado y 60 € adicionales por cada uno de los restantes",
+     "requisitos": [
+      "Que pagaras material escolar, libros, transporte, uniforme, comedor o refuerzo educativo.",
+      "Que sean de hijos (o tutelados o acogidos) que te den derecho al mínimo por descendientes.",
+      "Que estudien infantil, primaria, ESO, bachillerato o FP de grado medio.",
+      "Que la suma de tu base imponible general y del ahorro no supere 42.900 € en individual o 57.200 € en conjunta.",
+      "Que la factura esté a tu nombre (en gananciales se reparte a medias) y la conserves.",
+      "Que no haya un pariente de grado más cercano con derecho a deducirlo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gasto-enfermedad",
+   "nombre": "Gastos médicos y sanitarios",
+   "situaciones": [
+    "salud"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/gasto-enfermedad.html",
+     "cuantia": "12 % de lo pagado, con un máximo de 600 € al año en individual u 840 € en conjunta; en individual, 100 € más si tienes una discapacidad del 65 % o más",
+     "requisitos": [
+      "Que hayas pagado a médicos u otros sanitarios (no farmacia), o gafas, lentillas y otros aparatos que solo sirvan para suplir una deficiencia física.",
+      "Que sean gastos tuyos o de familiares de tu mínimo familiar: enfermedad, dentista, embarazo y parto, accidentes o invalidez.",
+      "Que no sea asistencia estética (salvo daños por accidente, intervenciones que afecten a las personas o identidad sexual).",
+      "Que tengas factura y la conserves.",
+      "Que la factura esté a tu nombre y la pagaras tú (en gananciales se reparte a medias).",
+      "Que pagaras con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 42.900 € en individual o 57.200 € en conjunta.",
+      "Que no apliques la deducción por gastos de enfermedad para residentes en La Palma (son incompatibles para un mismo contribuyente)."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/gasto-enfermedad.html",
+     "cuantia": "12 % de lo pagado, con un máximo de 600 € al año en individual u 840 € en conjunta; en individual, 100 € más si tienes una discapacidad del 65 % o más",
+     "requisitos": [
+      "Que hayas pagado a médicos u otros sanitarios (no farmacia), o gafas, lentillas y otros aparatos que solo sirvan para suplir una deficiencia física.",
+      "Que sean gastos tuyos o de familiares de tu mínimo familiar: enfermedad, dentista, embarazo y parto, accidentes o invalidez.",
+      "Que no sea asistencia estética (salvo daños por accidente, intervenciones que afecten a las personas o identidad sexual).",
+      "Que tengas factura y la conserves.",
+      "Que la factura esté a tu nombre y la pagaras tú (en gananciales se reparte a medias).",
+      "Que pagaras con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 42.900 € en individual o 57.200 € en conjunta."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/gasto-enfermedad.html",
+     "cuantia": "12 % de lo pagado. Si tu renta no pasa de 45.500 € (60.500 € en conjunta), hasta 500 € (700 € en conjunta), con 100 € más en individual si eres mayor de 65 años o tienes discapacidad del 65 % o más. Si la superas, hasta 150 €",
+     "requisitos": [
+      "Que hayas pagado a médicos u otros sanitarios (no farmacia), o gafas, lentillas y otros aparatos que solo sirvan para suplir una deficiencia física.",
+      "Que sean gastos tuyos o de familiares de tu mínimo familiar: enfermedad, dentista, embarazo y parto, accidentes o invalidez.",
+      "Que no sea estética (salvo daños por accidente, intervenciones que afecten a las personas o identidad sexual), ni primas de seguro médico, ni gastos reintegrables por la Seguridad Social.",
+      "Que tengas factura y la conserves.",
+      "Que la factura esté a tu nombre y la pagaras tú (en gananciales se reparte a medias).",
+      "Que declares el NIF de cada profesional y el importe.",
+      "Que restes las ayudas públicas exentas que cubran esos gastos."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/gasto-enfermedad.html",
+     "cuantia": "12 % de lo pagado. Si tu renta no pasa de 46.455 € (61.770 € en conjunta), hasta 500 € (700 € en conjunta), con 100 € más en individual si eres mayor de 65 años o tienes discapacidad del 65 % o más. Si la superas, hasta 150 €",
+     "requisitos": [
+      "Que hayas pagado a médicos u otros sanitarios (no farmacia), o gafas, lentillas y otros aparatos que solo sirvan para suplir una deficiencia física.",
+      "Que sean gastos tuyos o de familiares de tu mínimo familiar: enfermedad, dentista, embarazo y parto, accidentes o invalidez.",
+      "Que no sea estética (salvo daños por accidente, intervenciones que afecten a las personas o identidad sexual), ni primas de seguro médico, ni gastos reintegrables por la Seguridad Social.",
+      "Que tengas factura y la conserves.",
+      "Que la factura esté a tu nombre y la pagaras tú (en gananciales se reparte a medias).",
+      "Que declares el NIF de cada profesional y el importe.",
+      "Que restes las ayudas públicas exentas que cubran esos gastos."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-derivados-adecuacion-inmueble-destino-arrendamiento",
+   "nombre": "Gastos para adaptar mi vivienda al alquiler",
+   "situaciones": [
+    "casero"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/gastos-derivados-adecuacion-inmueble-destino-arrendamiento.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/gastos-derivados-adecuacion-inmueble-destino-arrendamiento.html",
+     "cuantia": "10 % de las cantidades satisfechas, con un máximo de 150 € por inmueble arrendado",
+     "requisitos": [
+      "Que alquiles la vivienda para que alguien viva en ella.",
+      "Que pagaras reparación, conservación u otro gasto necesario para poder alquilarla, formalizar el contrato, seguros de daños e impagos o el certificado energético.",
+      "Que tengas factura y la conserves.",
+      "Si son reparaciones: que declares el NIF de quien las hizo y el importe.",
+      "Que restes las ayudas públicas exentas que cubran esos gastos.",
+      "Que no deduzcas lo mismo como seguro de impago de alquiler."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-custodia-guarderias",
+   "nombre": "Guarderías",
+   "situaciones": [
+    "guarderia"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/gastos-custodia-guarderias.html",
+     "cuantia": "18 % de lo pagado, con un máximo de 530 € al año por cada niño; el año en que cumple 3, en proporción a los meses",
+     "requisitos": [
+      "Que seas progenitor o tutor y convivas con el niño (también vale el acogimiento no remunerado).",
+      "Que el niño tuviera menos de 3 años.",
+      "Que la guardería esté autorizada.",
+      "Que tengas factura y la conserves.",
+      "Que tu renta no supere 45.500 € en individual o 60.500 € en conjunta.",
+      "Que declares el NIF de la guardería y lo pagado.",
+      "Que restes las ayudas públicas exentas que cubran esos gastos."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/gastos-custodia-guarderias.html",
+     "cuantia": "18 % de lo pagado, con un máximo de 530 € al año por cada niño; el año en que cumple 3, en proporción a los meses",
+     "requisitos": [
+      "Que seas progenitor o tutor y convivas con el niño (también vale el acogimiento no remunerado).",
+      "Que el niño tuviera menos de 3 años.",
+      "Que la guardería esté autorizada.",
+      "Que tengas factura y la conserves.",
+      "Que tu renta no supere 46.455 € en individual o 61.770 € en conjunta.",
+      "Que declares el NIF de la guardería y lo pagado.",
+      "Que restes las ayudas públicas exentas que cubran esos gastos."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-adquisicion-acciones-participaciones-sociales",
+   "nombre": "Inversión en acciones de entidades nuevas de Canarias",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "cuantia": "20 % de lo invertido, con un máximo de 4.000 € al año. En sociedades creadas o participadas por universidades o centros de investigación, y en sociedades anónimas laborales, de responsabilidad limitada laborales y cooperativas, 30 % de lo invertido, con un máximo de 6.000 € al año",
+     "requisitos": [
+      "Que inviertas al constituirse o ampliar capital una sociedad anónima, limitada, laboral o cooperativa (comprar acciones ya emitidas no vale).",
+      "Que la entidad tenga domicilio social y fiscal en Canarias y una actividad económica (no solo gestionar patrimonio).",
+      "Que tú y tu familia hasta tercer grado (y pareja) no paséis del 40 % del capital o votos ningún día del año.",
+      "Que no tengas funciones ejecutivas ni de dirección.",
+      "Que mantengas la participación al menos tres años.",
+      "Si es al constituirse: que tenga desde el primer año alguien contratado a jornada completa (no en laborales ni cooperativas).",
+      "Si es ampliación: que la sociedad tenga como mucho tres años y suba su plantilla en una persona los dos años siguientes, manteniéndolo veinticuatro meses más.",
+      "Que no deduzcas las mismas acciones como donación a empresa de base tecnológica."
+     ]
+    }
+   }
+  },
+  {
+   "id": "trasladar-residencia-habitual-otra-isla-ae",
+   "nombre": "Mudanza a otra isla de Canarias para trabajar",
+   "situaciones": [
+    "mudanzaTrabajo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/trasladar-residencia-habitual-otra-isla-ae.html",
+     "cuantia": "300 € en el año del cambio de residencia y en el año siguiente, sin superar la parte autonómica de la cuota íntegra de tus rendimientos del trabajo y de actividades económicas",
+     "requisitos": [
+      "Que te mudaras a otra isla de Canarias para trabajar por cuenta ajena o ejercer una actividad económica.",
+      "Que te quedes en la isla de destino el año del traslado y los tres siguientes.",
+      "Que en el año del traslado tu base general más la del ahorro no superase 39.000 € en individual o 52.000 en conjunta."
+     ],
+     "sigue": 1
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/trasladar-residencia-habitual-otra-isla-ae.html",
+     "cuantia": "300 € en el año del cambio de residencia y en el año siguiente, sin superar la parte autonómica de la cuota íntegra de tus rendimientos del trabajo y de actividades económicas",
+     "requisitos": [
+      "Que te mudaras a otra isla de Canarias para trabajar por cuenta ajena o ejercer una actividad económica.",
+      "Que te quedes en la isla de destino el año del traslado y los tres siguientes.",
+      "Que en el año del traslado tu base general más la del ahorro no superase 39.000 € en individual o 52.000 en conjunta."
+     ],
+     "sigue": 1
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/trasladar-residencia-habitual-otra-isla-ae.html",
+     "cuantia": "300 € en el año del cambio de residencia y en el año siguiente, sin superar la parte autonómica de la cuota íntegra de tus rendimientos del trabajo y de actividades económicas",
+     "requisitos": [
+      "Que te mudaras a otra isla de Canarias para trabajar por cuenta ajena o ejercer una actividad económica.",
+      "Que te quedes en la isla de destino el año del traslado y los tres siguientes.",
+      "Que en el año del traslado tu base general más la del ahorro no superase 45.500 € en individual o 60.500 en conjunta (si te mudaste en 2023: 39.000 y 52.000)."
+     ],
+     "sigue": 1
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/trasladar-residencia-habitual-otra-isla-ae.html",
+     "cuantia": "300 € en el año del cambio de residencia y en el año siguiente, sin superar la parte autonómica de la cuota íntegra de tus rendimientos del trabajo y de actividades económicas",
+     "requisitos": [
+      "Que te mudaras a otra isla de Canarias para trabajar por cuenta ajena o ejercer una actividad económica.",
+      "Que te quedes en la isla de destino el año del traslado y los tres siguientes.",
+      "Que en el año del traslado tu base general más la del ahorro no superase 46.455 € en individual o 61.770 en conjunta (si te mudaste en 2024: 45.500 y 60.500)."
+     ],
+     "sigue": 1
+    }
+   }
+  },
+  {
+   "id": "nacimiento-adopcion-hijos",
+   "nombre": "Nacimiento o adopción de hijos",
+   "situaciones": [
+    "nacimiento"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/nacimiento-adopcion-hijos.html",
+     "cuantia": "240 € por el primero o segundo hijo, 480 € por el tercero, 720 € por el cuarto y 840 € por el quinto o sucesivos. Si el hijo tiene discapacidad igual o superior al 65 %, se añaden 480 € (primer o segundo) o 960 € (tercero o posteriores)",
+     "requisitos": [
+      "Que hayas tenido o adoptado un hijo ese año y conviva contigo.",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 42.900 € en individual o 57.200 € en conjunta.",
+      "Para el extra por discapacidad: que el hijo la tenga del 65 % o más y haya convivido contigo sin interrupción desde su nacimiento o adopción hasta fin de año.",
+      "Para los 960 €: que sobrevivan los anteriores hijos con discapacidad."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/nacimiento-adopcion-hijos.html",
+     "cuantia": "240 € por el primero o segundo hijo, 480 € por el tercero, 720 € por el cuarto y 840 € por el quinto o sucesivos. Si el hijo tiene discapacidad igual o superior al 65 %, se añaden 480 € (primer o segundo) o 960 € (tercero o posteriores)",
+     "requisitos": [
+      "Que hayas tenido o adoptado un hijo ese año y conviva contigo.",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 42.900 € en individual o 57.200 € en conjunta.",
+      "Para el extra por discapacidad: que el hijo la tenga del 65 % o más y haya convivido contigo sin interrupción desde el nacimiento o adopción hasta fin de año.",
+      "Para los 960 €: que sobrevivan los anteriores hijos con discapacidad."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/nacimiento-adopcion-hijos.html",
+     "cuantia": "265 € por el primero o segundo hijo, 530 € por el tercero, 796 € por el cuarto y 928 € por el quinto o sucesivos. Si el hijo tiene discapacidad igual o superior al 65 %, se añaden 600 € (primer o segundo) o 1.100 € (tercero o posteriores)",
+     "requisitos": [
+      "Que hayas tenido o adoptado un hijo ese año y conviva contigo.",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 45.500 € en individual o 60.500 € en conjunta.",
+      "Para el extra por discapacidad: que el hijo la tenga del 65 % o más y haya convivido contigo sin interrupción hasta fin de año.",
+      "Para los 1.100 €: que sobrevivan los anteriores hijos con discapacidad."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/nacimiento-adopcion-hijos.html",
+     "cuantia": "265 € por el primero o segundo hijo, 530 € por el tercero, 796 € por el cuarto y 928 € por el quinto o sucesivos. Si el hijo tiene discapacidad igual o superior al 65 %, se añaden 600 € (primer o segundo) o 1.100 € (tercero o posteriores)",
+     "requisitos": [
+      "Que hayas tenido o adoptado un hijo ese año y conviva contigo.",
+      "Que la suma de tu base imponible general y del ahorro no sea superior a 46.455 € en individual o 61.770 € en conjunta.",
+      "Para el extra por discapacidad: que el hijo la tenga del 65 % o más y haya convivido contigo sin interrupción hasta fin de año.",
+      "Para los 1.100 €: que sobrevivan los anteriores hijos con discapacidad."
+     ]
+    }
+   }
+  },
+  {
+   "id": "obras-rehabilitacion-energetica-reforma-vivienda-habitual",
+   "nombre": "Obras de rehabilitación energética de la vivienda habitual",
+   "situaciones": [
+    "obras",
+    "reforma"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/obras-rehabilitacion-energetica-reforma-vivienda-habitual.html",
+     "como": 2023
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/obras-rehabilitacion-energetica-reforma-vivienda-habitual.html",
+     "cuantia": "12 % de lo pagado por las obras, con una base máxima anual de 7.000 € por contribuyente y un límite de la deducción del 10 % de la cuota íntegra autonómica (15 % sumando otras deducciones de vivienda)",
+     "requisitos": [
+      "Que la vivienda habitual sea tuya.",
+      "Que las obras mejoren el comportamiento energético o las instalaciones térmicas, incorporen renovables o mejoren el ahorro y reutilización del agua.",
+      "Que no sean en garajes, jardines, parques, piscinas o instalaciones deportivas, ni compres muebles o electrodomésticos.",
+      "Que tengas certificados energéticos de antes y después, registrados.",
+      "Que pagaras con tarjeta, transferencia, cheque nominativo o ingreso en cuenta (en efectivo no vale).",
+      "Que guardes la factura o, si contrató la comunidad, su certificación.",
+      "Que no deduzcas lo mismo como inversión en vivienda o rehabilitación de bienes de interés cultural."
+     ]
+    }
+   }
+  },
+  {
+   "id": "obras-rehabilitacion-energetica-vivienda-habitual",
+   "nombre": "Obras de rehabilitación energética de la vivienda habitual",
+   "situaciones": [
+    "obras",
+    "reforma"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/obras-rehabilitacion-energetica-vivienda-habitual.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/obras-rehabilitacion-energetica-vivienda-habitual.html",
+     "cuantia": "12 % de lo pagado, contando hasta 7.000 € al año, sin pasar del 10 % de la cuota íntegra autonómica (15 % sumando otras deducciones de vivienda)",
+     "requisitos": [
+      "Que la vivienda habitual sea tuya.",
+      "Que las obras mejoren el comportamiento energético o las instalaciones térmicas, incorporen renovables o mejoren el ahorro y reutilización del agua.",
+      "Que no sean en garajes, jardines, parques, piscinas o instalaciones deportivas, ni compres muebles o electrodomésticos.",
+      "Que tengas certificados energéticos de antes y después, registrados.",
+      "Que pagaras con tarjeta, transferencia, cheque nominativo o ingreso en cuenta (en efectivo no vale).",
+      "Que guardes la factura o, si contrató la comunidad, su certificación.",
+      "Que restes las ayudas públicas exentas que cubran las obras.",
+      "Que no deduzcas lo mismo como inversión en vivienda o rehabilitación de bienes de interés cultural."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cantidades-restaur-rehabilitacion-rep-inmuebles-cultural",
+   "nombre": "Obras de restauración de inmuebles de interés cultural",
+   "situaciones": [
+    "cultura"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/cantidades-restaur-rehabilitacion-rep-inmuebles-cultural.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/cantidades-restaur-rehabilitacion-rep-inmuebles-cultural.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/cantidades-restaur-rehabilitacion-rep-inmuebles-cultural.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/cantidades-restaur-rehabilitacion-rep-inmuebles-cultural.html",
+     "cuantia": "10 % de las cantidades destinadas a la restauración, rehabilitación o reparación, con un máximo del 10 % de la cuota íntegra autonómica; sumando las deducciones por vivienda habitual, el tope es el 15 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que seas titular de un inmueble situado en Canarias.",
+      "Que esté inscrito en el registro canario de bienes de interés cultural o afectado por la declaración de bien de interés cultural.",
+      "Que las obras estén autorizadas por la comunidad autónoma, el cabildo o el ayuntamiento, según corresponda."
+     ]
+    }
+   }
+  },
+  {
+   "id": "contribuyentes-desempleados",
+   "nombre": "Prestaciones por desempleo",
+   "situaciones": [
+    "paro"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/contribuyentes-desempleados.html",
+     "cuantia": "120 € para los contribuyentes que perciban prestaciones de desempleo",
+     "requisitos": [
+      "Que cobraras prestación por desempleo.",
+      "Que estuvieras en paro más de seis meses del año.",
+      "Que tus ingresos íntegros del trabajo sean superiores a 11.200 € y no pasen de 22.000 € (igual en individual o conjunta).",
+      "Que la suma de tu base imponible general y del ahorro, sin contar la parte del trabajo, no supere 1.600 €."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/contribuyentes-desempleados.html",
+     "cuantia": "120 € para los contribuyentes que perciban prestaciones de desempleo",
+     "requisitos": [
+      "Que cobraras prestación por desempleo.",
+      "Que estuvieras en paro más de seis meses del año.",
+      "Que tus ingresos íntegros del trabajo sean superiores a 11.200 € y no pasen de 22.000 € (igual en individual o conjunta).",
+      "Que la suma de tu base imponible general y del ahorro, sin contar la parte del trabajo, no supere 1.600 €."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/contribuyentes-desempleados.html",
+     "cuantia": "120 € para los contribuyentes que perciban prestaciones de desempleo",
+     "requisitos": [
+      "Que cobraras prestación por desempleo.",
+      "Que estuvieras en paro más de seis meses del año.",
+      "Que tus ingresos íntegros del trabajo sean superiores a 11.200 € y no pasen de 22.000 € (igual en individual o conjunta).",
+      "Que la suma de tu base imponible general y del ahorro, sin contar la parte del trabajo, no supere 1.600 €."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/contribuyentes-desempleados.html",
+     "cuantia": "120 € para los contribuyentes que perciban prestaciones de desempleo",
+     "requisitos": [
+      "Que cobraras prestación por desempleo.",
+      "Que estuvieras en paro más de seis meses del año.",
+      "Que tus ingresos íntegros del trabajo sean superiores a 15.876 € y no pasen de 22.000 € (igual en individual o conjunta).",
+      "Que la suma de tu base imponible general y del ahorro, sin contar la parte del trabajo, no supere 1.600 €."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-primas-seguros-credito-cubrir-impagos",
+   "nombre": "Primas de seguros de crédito contra impagos del alquiler",
+   "situaciones": [
+    "casero"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/gastos-primas-seguros-credito-cubrir-impagos.html",
+     "cuantia": "75 % de las primas pagadas, con un máximo de 150 € al año, tanto en tributación individual como en conjunta",
+     "requisitos": [
+      "Que el contrato de arrendamiento con el mismo inquilino dure un año o más.",
+      "Que el inmueble esté situado en Canarias y sea destinado a vivienda.",
+      "Que las primas del seguro cubran total o parcialmente el impago de esas rentas.",
+      "Que hayas constituido el depósito de la fianza a favor del órgano competente de la Administración de Canarias en el plazo establecido.",
+      "Que declares en el IRPF las rentas del alquiler como rendimientos del capital inmobiliario.",
+      "Que estés al corriente de tus obligaciones fiscales e indiques en tus declaraciones de IRPF el NIF del arrendatario y el número de referencia catastral del bien arrendado.",
+      "Que el importe mensual del arrendamiento no sea superior a 800 €."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/gastos-primas-seguros-credito-cubrir-impagos.html",
+     "cuantia": "75 % de las primas pagadas, con un máximo de 150 € al año, tanto en tributación individual como en conjunta",
+     "requisitos": [
+      "Que el contrato de arrendamiento con el mismo inquilino dure un año o más.",
+      "Que el inmueble esté situado en Canarias y sea destinado a vivienda.",
+      "Que las primas del seguro cubran total o parcialmente el impago de esas rentas.",
+      "Que hayas constituido el depósito de la fianza a favor del órgano competente de la Administración de Canarias en el plazo establecido.",
+      "Que declares en el IRPF las rentas del alquiler como rendimientos del capital inmobiliario.",
+      "Que estés al corriente de tus obligaciones fiscales e indiques en tus declaraciones de IRPF el NIF del arrendatario y el número de referencia catastral del bien arrendado.",
+      "Que el importe mensual del arrendamiento no sea superior a 800 €."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/gastos-primas-seguros-credito-cubrir-impagos.html",
+     "cuantia": "75 % de las primas pagadas, con un máximo de 150 € al año, tanto en tributación individual como en conjunta",
+     "requisitos": [
+      "Que el contrato de arrendamiento con el mismo inquilino dure un año o más.",
+      "Que el inmueble esté situado en Canarias y sea destinado a vivienda.",
+      "Que las primas del seguro cubran total o parcialmente el impago de esas rentas.",
+      "Que hayas constituido el depósito de la fianza a favor del órgano competente de la Administración de Canarias en el plazo establecido.",
+      "Que declares en el IRPF las rentas del alquiler como rendimientos del capital inmobiliario.",
+      "Que estés al corriente de tus obligaciones fiscales e indiques en tus declaraciones de IRPF el NIF del arrendatario y el número de referencia catastral del bien arrendado.",
+      "Que el importe mensual del arrendamiento no sea superior a 800 €.",
+      "Que no apliques sobre las mismas cantidades la deducción por gastos de adecuación del inmueble para arrendarlo como vivienda habitual."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/gastos-primas-seguros-credito-cubrir-impagos.html",
+     "cuantia": "75 % de las primas pagadas, con un máximo de 150 € al año por contribuyente",
+     "requisitos": [
+      "Que el contrato de arrendamiento con el mismo inquilino dure un año o más.",
+      "Que el inmueble esté situado en Canarias y sea destinado a vivienda.",
+      "Que las primas del seguro cubran total o parcialmente el impago de esas rentas.",
+      "Que hayas constituido el depósito de la fianza a favor del órgano competente de la Administración de Canarias en el plazo establecido.",
+      "Que declares en el IRPF las rentas del alquiler como rendimientos del capital inmobiliario.",
+      "Que estés al corriente de tus obligaciones fiscales e indiques en tus declaraciones de IRPF el NIF del arrendatario y el número de referencia catastral del bien arrendado.",
+      "Que el importe mensual del arrendamiento no sea superior a 800 €.",
+      "Que no apliques sobre las mismas cantidades la deducción por gastos de adecuación del inmueble para arrendarlo como vivienda habitual."
+     ]
+    }
+   }
+  },
+  {
+   "id": "puesta-viviendas-mercado-arrendamiento-viviendas-habituales",
+   "nombre": "Puesta de viviendas en el mercado de alquiler (Canarias)",
+   "situaciones": [
+    "vacia",
+    "casero"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/puesta-viviendas-mercado-arrendamiento-viviendas-habituales.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/puesta-viviendas-mercado-arrendamiento-viviendas-habituales.html",
+     "cuantia": "1.000 € por cada vivienda, una sola vez (el año del contrato), con un máximo de cinco viviendas",
+     "requisitos": [
+      "Que seas propietario o usufructuario de una vivienda en Canarias y la alquiles para vivir en ella.",
+      "Que cumplas al menos una: el año anterior entero tributó como renta imputada (no alquilada); o la acabas de adquirir, no estuvo alquilada el año anterior y la alquilas en seis meses como máximo.",
+      "Que el contrato dure al menos tres años (vale sumar contratos si vuelves a alquilar en seis meses).",
+      "Que el alquiler no sea una actividad económica.",
+      "Que el inquilino no sea tu cónyuge, pareja de hecho ni pariente hasta el tercer grado."
+     ]
+    }
+   }
+  }
+ ]
+}

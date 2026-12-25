@@ -1,0 +1,52 @@
+---
+import Base from '../layouts/Base.astro';
+import huellas from '../data/huellas.json';
+import lectura from '../data/segunda-lectura.json';
+import { ANIOS, REGLAS, type Fuente } from '../data/madrid.ts';
+import { ESTATALES } from '../data/estatales.ts';
+import { OTRAS } from '../data/otras.ts';
+import { fechaLarga } from '../lib/informe.ts';
+
+type Entrada = [string, { nombre: string; anios: Partial<Record<number, Fuente | null>> }];
+const grupos = [
+  { titulo: 'Estatales', reglas: Object.entries(ESTATALES) as Entrada[] },
+  { titulo: 'Comunidad de Madrid', reglas: Object.entries({ ...REGLAS, ...OTRAS }) as Entrada[] },
+];
+const fechas = huellas as Record<string, { fecha: string }>;
+const lecturas = Object.values(lectura.lecturas) as { fecha: string; error?: string }[];
+const ultima = lecturas.filter((l) => !l.error).map((l) => l.fecha).sort().at(-1);
+const fichas = Object.keys(huellas).length;
+---
+<Base titulo="Reglas y fuentes · Rentas anteriores" descripcion="Todas las deducciones que comprobamos, año por año, con la frase literal de la Agencia Tributaria en la que se basa cada una.">
+  <div class="ancho texto">
+    <h1>Reglas y fuentes</h1>
+    <p class="guia">{grupos[0]!.reglas.length} deducciones estatales y {grupos[1]!.reglas.length} de Madrid: {fichas} reglas, una por deducción y año. Las reglas cambian: el límite de edad del alquiler, por ejemplo, subió en 2024.</p>
+    <p>Las de las otras comunidades están en <a href="/comunidades/">Comunidades</a> y se han hecho de otra forma, que explicamos <a href="#otras">al final</a>.</p>
+    <h2>Cómo se comprueban</h2>
+    <ul>
+      <li>Cada cifra sale de una frase literal de la ficha de ese año.</li>
+      <li>Un programa comprueba que esas frases siguen en la web de la Agencia Tributaria y avisa si una ficha cambia.</li>
+      <li>Dos modelos de inteligencia artificial, {lectura.modelos.join(' y ')}, han comparado por separado lo que dice la web con cada ficha.{ultima && ` Última lectura: ${fechaLarga(ultima)}.`}</li>
+      <li>Ningún asesor fiscal las ha revisado. Si algo no coincide, vale la ficha oficial.</li>
+    </ul>
+    <p>¿Ves un error? Avísanos citando la ficha. <strong>No publiques datos de tu declaración.</strong></p>
+    {grupos.map((grupo) => (<><h2>{grupo.titulo}</h2>
+    {grupo.reglas.map(([id, r]) => (
+      <details class="tarjeta">
+        <summary>{r.nombre}</summary>
+        {ANIOS.map((a) => {
+          const g = r.anios[a];
+          return g ? (
+            <section>
+              <h3>{a}</h3>
+              <ul>{g.citas.map((c) => <li>«{c}»</li>)}</ul>
+              <p><a href={g.url} target="_blank" rel="noopener noreferrer">Ficha oficial de {a}</a>, actualizada el {fechaLarga(fechas[`${id}-${a}`]!.fecha)}{g.tambien?.length ? <>. También: {g.tambien.map((u, i) => <>{i > 0 && ', '}<a href={u} target="_blank" rel="noopener noreferrer" aria-label={`Página ${i + 2} de la ficha de ${r.nombre}, ${a}`}>página {i + 2}</a></>)}</> : ''}</p>
+            </section>
+          ) : <section><h3>{a}</h3><p class="ayuda">No aparece en el manual de ese año.</p></section>;
+        })}
+      </details>
+    ))}</>))}
+    <h2 id="otras">Las otras comunidades</h2>
+    <p>Un modelo de inteligencia artificial resumió cada ficha y otro revisó el resumen con la ficha delante. Un programa comprueba que cada cifra aparece en la ficha de su año y avisa si el texto oficial cambia. Ninguna persona experta las ha revisado, así que no descartamos por tus ingresos: te enseñamos los requisitos para que los compruebes tú.</p>
+  </div>
+</Base>

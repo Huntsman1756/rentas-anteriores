@@ -1,0 +1,850 @@
+{
+ "id": "cantabria",
+ "nombre": "Cantabria",
+ "deducciones": [
+  {
+   "id": "acogimiento-familiar-menores",
+   "nombre": "Acogimiento familiar de menores",
+   "situaciones": [
+    "acogerMenores"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/acogimiento-familiar-menores.html",
+     "cuantia": "360 € por menor acogido de forma simultánea, con un máximo de 1.800 €",
+     "requisitos": [
+      "Que tengas menores en acogimiento familiar, o conviva contigo un mayor de edad que acogiste hasta la mayoría de edad, sin interrupción y con supervisión de la entidad pública.",
+      "Que el acogimiento sea administrativo o judicial y te hubiera seleccionado antes una entidad pública de protección de menores.",
+      "Que no seas pariente de los acogidos.",
+      "Que no los adoptes durante el año."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/acogimiento-familiar-menores.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/acogimiento-familiar-menores.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/acogimiento-familiar-menores.html",
+     "cuantia": "240 € por menor acogido de forma simultánea, con un máximo de 1.200 €",
+     "requisitos": [
+      "Que tengas menores en acogimiento familiar, o conviva contigo un mayor de edad que acogiste hasta la mayoría de edad, sin interrupción y con supervisión de la entidad pública.",
+      "Que el acogimiento sea administrativo o judicial y te hubiera seleccionado antes una entidad pública de protección de menores.",
+      "Que no seas pariente de los acogidos.",
+      "Que no los adoptes durante el año."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-habitual-jovenes-mayores-discapacidad",
+   "nombre": "Alquiler de la vivienda habitual para jóvenes, mayores y personas con discapacidad",
+   "situaciones": [
+    "alquiler"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/arrendamiento-vivienda-habitual-jovenes-mayores-discapacidad.html",
+     "cuantia": "10 % de las cantidades satisfechas por el alquiler, con un máximo de 300 € al año en tributación individual y 600 € al año en tributación conjunta",
+     "requisitos": [
+      "Que seas el titular o los titulares del contrato de arrendamiento de tu vivienda habitual.",
+      "Que cumplas al menos una de estas: tener menos de 35 años cumplidos; tener 65 años o más; tener una discapacidad física, psíquica o sensorial con un grado igual o superior al 65 por 100.",
+      "Que tu base liquidable (general más del ahorro, menos el mínimo personal y familiar) sea inferior a 22.946 € en tributación individual o a 31.485 € en tributación conjunta.",
+      "Que lo pagado por el alquiler exceda del 10 por 100 de tu renta.",
+      "Que puedas justificar el pago con factura o recibo.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuenta; nunca en efectivo.",
+      "Que no apliques por la misma vivienda la deducción por arrendamiento de viviendas situadas en municipios afectados por riesgo de despoblamiento en Cantabria."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/arrendamiento-vivienda-habitual-jovenes-mayores-discapacidad.html",
+     "cuantia": "10 % de las cantidades satisfechas por el alquiler, con un máximo de 300 € al año en tributación individual y 600 € al año en tributación conjunta",
+     "requisitos": [
+      "Que seas el titular o los titulares del contrato de arrendamiento de tu vivienda habitual.",
+      "Que cumplas al menos una de estas: tener menos de 35 años cumplidos; tener 65 años o más; tener una discapacidad física, psíquica o sensorial con un grado igual o superior al 65 por 100.",
+      "Que tu base liquidable (general más la del ahorro, menos el mínimo personal y familiar) sea inferior a 22.946 € en tributación individual o a 31.485 € en tributación conjunta.",
+      "Que lo pagado por el alquiler exceda del 10 por 100 de tu renta.",
+      "Que puedas justificar el pago con factura o recibo.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuenta; nunca en efectivo.",
+      "Que no apliques por la misma vivienda la deducción por arrendamiento de viviendas situadas en municipios afectados por riesgo de despoblamiento en Cantabria."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/arrendamiento-vivienda-habitual-jovenes-mayores-discapacidad.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/arrendamiento-vivienda-habitual-jovenes-mayores-discapacidad.html",
+     "cuantia": "10 % de las cantidades satisfechas por el alquiler, con un máximo de 300 € al año en tributación individual y 600 € al año en tributación conjunta",
+     "requisitos": [
+      "Que seas el titular o los titulares del contrato de arrendamiento de tu vivienda habitual.",
+      "Que cumplas al menos una de estas: tener menos de 36 años cumplidos; tener 65 años o más; tener una discapacidad física, psíquica o sensorial con un grado igual o superior al 65 por 100.",
+      "Que lo pagado por el alquiler exceda del 10 por 100 de tu renta.",
+      "Que puedas justificar el pago con factura o recibo.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuenta; nunca en efectivo.",
+      "Que no apliques por la misma vivienda la deducción por arrendamiento de viviendas situadas en municipios afectados por riesgo de despoblamiento en Cantabria."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-viviendas-situadas-municipios-afectados-despoblamiento",
+   "nombre": "Alquiler de vivienda en municipios con riesgo de despoblamiento de Cantabria",
+   "situaciones": [
+    "alquiler&vivirPueblo"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/arrendamiento-viviendas-situadas-municipios-afectados-despoblamiento.html",
+     "cuantia": "20 % de las cantidades satisfechas por el alquiler, con un máximo de 600 € en tributación individual y 1.200 € en tributación conjunta",
+     "requisitos": [
+      "Que la vivienda alquilada esté en un municipio afectado por riesgo de despoblamiento en Cantabria.",
+      "Que esa vivienda sea tu residencia habitual.",
+      "Que justifiques lo pagado con facturas o recibos.",
+      "Que pagues al arrendador con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que no apliques por la misma vivienda la deducción por arrendamiento de vivienda habitual por jóvenes, mayores y personas con discapacidad."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-viviendas-situadas-zonas-cantabria-riesgo",
+   "nombre": "Alquiler de vivienda en zonas rurales de Cantabria con reto demográfico",
+   "situaciones": [
+    "alquiler&vivirPueblo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/arrendamiento-viviendas-situadas-zonas-cantabria-riesgo.html",
+     "cuantia": "20 % de las cantidades pagadas por el alquiler de tu vivienda habitual, con un máximo de 600 € en tributación individual y 1.200 € en tributación conjunta",
+     "requisitos": [
+      "Que la vivienda alquilada esté en un municipio rural de Cantabria con reto demográfico (cumple uno: menos de 2.000 habitantes, menos de 12,5 habitantes por kilómetro cuadrado o envejecimiento superior al 30 %).",
+      "Que sea tu residencia habitual.",
+      "Que la suma de tu base liquidable general y del ahorro, menos el mínimo personal y familiar, sea inferior a 22.946 € en individual o 31.485 € en conjunta.",
+      "Que no apliques por la misma vivienda la deducción de alquiler para jóvenes, mayores y personas con discapacidad."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/arrendamiento-viviendas-situadas-zonas-cantabria-riesgo.html",
+     "cuantia": "20 % de las cantidades pagadas por el alquiler de tu vivienda habitual, con un máximo de 600 € en tributación individual y 1.200 € en tributación conjunta",
+     "requisitos": [
+      "Que la vivienda alquilada esté en un municipio rural de Cantabria con reto demográfico (cumple uno: menos de 2.000 habitantes, menos de 12,5 habitantes por kilómetro cuadrado o envejecimiento superior al 30 %).",
+      "Que sea tu residencia habitual.",
+      "Que la suma de tu base liquidable general y del ahorro, menos el mínimo personal y familiar, sea inferior a 22.946 € en individual o 31.485 € en conjunta.",
+      "Que tengas facturas o recibos y pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que no apliques por la misma vivienda la deducción de alquiler para jóvenes, mayores y personas con discapacidad."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-viviendas-situadas-zonas-cantabria-demografico",
+   "nombre": "Alquiler de vivienda en zonas rurales de Cantabria con reto demográfico",
+   "situaciones": [
+    "alquiler&vivirPueblo"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/arrendamiento-viviendas-situadas-zonas-cantabria-demografico.html",
+     "cuantia": "20 % de las cantidades satisfechas por el alquiler, con un máximo de 600 € en tributación individual y 1.200 € en tributación conjunta",
+     "requisitos": [
+      "Que la vivienda alquilada esté situada en una zona rural de Cantabria con reto demográfico.",
+      "Que cumplas al menos uno de estos criterios del municipio: población inferior a 2.000 habitantes; densidad de población inferior a 12,5 habitantes por kilómetro cuadrado; tasa de envejecimiento superior al 30 %.",
+      "Que esa vivienda sea tu residencia habitual.",
+      "Que puedas justificar lo pagado con facturas o recibos.",
+      "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuenta; nunca en efectivo.",
+      "Que no apliques por la misma vivienda la deducción por arrendamiento de vivienda habitual de jóvenes, mayores y personas con discapacidad."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-viviendas-vacias",
+   "nombre": "Alquiler de viviendas vacías",
+   "situaciones": [
+    "vacia"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/arrendamiento-viviendas-vacias.html",
+     "cuantia": "500 € por cada inmueble destinado al arrendamiento de vivienda",
+     "requisitos": [
+      "Que seas propietario o usufructuario de la vivienda.",
+      "Que la vivienda haya estado vacía al menos un año antes de firmar el contrato de alquiler.",
+      "Que el contrato sea de una vivienda y dure al menos tres años, o que se firme otro contrato en los seis meses siguientes y entre los dos sumen tres años.",
+      "Que el inquilino no sea tu cónyuge ni un pariente por sangre o afinidad hasta el tercer grado.",
+      "Que el precio mensual del alquiler no supere 1.000 €.",
+      "Que seas titular de un máximo de 3 viviendas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "mitigar-impacto-inflacion",
+   "nombre": "Ayuda por la inflación en 2022",
+   "situaciones": [
+    "pocosIngresos"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/mitigar-impacto-inflacion.html",
+     "cuantia": "100 € si tributas individual y 200 € si tributas en conjunto",
+     "requisitos": [
+      "Que la suma de tu base liquidable general y del ahorro, menos el mínimo personal y familiar, sea inferior a 22.946 € en individual o 31.485 € en conjunta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cuidado-familiares",
+   "nombre": "Cuidado de familiares",
+   "situaciones": [
+    "ascendientes",
+    "discapacidad"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/cuidado-familiares.html",
+     "cuantia": "150 € por cada familiar. Por un descendiente menor de 3 años con discapacidad del 65 % o más (y de forma análoga por un ascendiente): 100 € por el familiar y otros 100 € por la discapacidad",
+     "requisitos": [
+      "Que cuides a una de estas personas: descendiente menor de 3 años; ascendiente mayor de 70; o ascendiente, descendiente, cónyuge o hermano con discapacidad del 65 % o más (vale por sangre o afinidad).",
+      "Que conviva contigo más de 183 días al año (no se exige a menores de tres años).",
+      "Que, si es ascendiente o descendiente sin discapacidad, sus rentas brutas no superen 6.000 €.",
+      "Que, si tiene discapacidad, sus rentas no superen 1,5 veces el IPREM."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/cuidado-familiares.html",
+     "cuantia": "100 € por cada familiar; un descendiente menor de 3 años o un ascendiente mayor de 70 con discapacidad del 65 % o más cuenta dos veces",
+     "requisitos": [
+      "Que cuides a una de estas personas: descendiente menor de 3 años; ascendiente mayor de 70; o ascendiente, descendiente, cónyuge o hermano con discapacidad del 65 % o más (vale por sangre o afinidad).",
+      "Que conviva contigo más de 183 días al año (no se exige a menores de tres años).",
+      "Que, si es ascendiente o descendiente sin discapacidad, sus rentas brutas no superen 6.000 €.",
+      "Que, si tiene discapacidad, sus rentas no superen 1,5 veces el IPREM (8.400 € en 2023)."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/cuidado-familiares.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/cuidado-familiares.html",
+     "cuantia": "100 € por cada familiar; un descendiente menor de 3 años o un ascendiente mayor de 70 con discapacidad del 65 % o más cuenta dos veces",
+     "requisitos": [
+      "Que cuides a una de estas personas: descendiente menor de 3 años; ascendiente mayor de 70; o ascendiente, descendiente, cónyuge o hermano con discapacidad del 65 % o más (vale por sangre o afinidad).",
+      "Que conviva contigo más de 183 días al año (no se exige a menores de tres años).",
+      "Que, si es ascendiente o descendiente sin discapacidad, sus rentas brutas no superen 6.000 €.",
+      "Que, si tiene discapacidad, sus rentas no superen 1,5 veces el IPREM (8.400 €).",
+      "Que no apliques por el mismo hijo la deducción por nacimiento o adopción (salvo menor de 3 años con discapacidad del 65 % o más)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donativos-fundaciones-fondo-cantabria-coopera-disc",
+   "nombre": "Donativos a fundaciones y asociaciones de Cantabria",
+   "situaciones": [
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/donativos-fundaciones-fondo-cantabria-coopera-disc.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/donativos-fundaciones-fondo-cantabria-coopera-disc.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/donativos-fundaciones-fondo-cantabria-coopera-disc.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/donativos-fundaciones-fondo-cantabria-coopera-disc.html",
+     "cuantia": "15 % de lo donado a fundaciones de Cantabria y a asociaciones de apoyo a personas con discapacidad, y 12 % de lo donado al fondo Cantabria Coopera. El total de donativos con derecho a deducción no puede superar el 10 % de tu base liquidable general y del ahorro",
+     "requisitos": [
+      "Que dones a una de estas: una fundación de Cantabria; una asociación de Cantabria de apoyo a personas con discapacidad; o el fondo Cantabria Coopera.",
+      "Que, si es una fundación, cumpla la Ley 50/2002, tenga fines culturales, asistenciales, sanitarios, deportivos o análogos, esté inscrita y rinda cuentas al protectorado.",
+      "Que, si es una asociación, cumpla la Ley 49/2002.",
+      "Que no apliques por las mismas cantidades la deducción por entidades de economía social."
+     ]
+    }
+   }
+  },
+  {
+   "id": "ayuda-domestica",
+   "nombre": "Empleada del hogar familiar con hijos o mayores de 75 años",
+   "situaciones": [
+    "empleada"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/ayuda-domestica.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/ayuda-domestica.html",
+     "cuantia": "20 % de la cotización anual de la empleada de hogar, con un máximo de 300 € al año (si cotizaste a la vez por varias, solo cuenta una)",
+     "requisitos": [
+      "Que seas el titular del hogar familiar.",
+      "Que cumplas una de estas: tú o tu cónyuge o pareja inscrita tenéis hijos menores y los dos cobráis por trabajo o actividad; familia monoparental con hijos y trabajas; o tú o tu cónyuge o pareja inscrita tenéis 75 años o más.",
+      "Que la persona trabaje en tu vivienda habitual.",
+      "Que esté afiliada en Cantabria al sistema especial de empleados de hogar.",
+      "Que, si declaras individualmente, figures tú como empleador en la Seguridad Social."
+     ]
+    }
+   }
+  },
+  {
+   "id": "familias-monoparentales",
+   "nombre": "Familia monoparental en Cantabria",
+   "situaciones": [
+    "sola"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/familias-monoparentales.html",
+     "cuantia": "300 € anuales para el titular de la familia monoparental",
+     "requisitos": [
+      "Que no estés casado o estés separado legalmente.",
+      "Que convivas con tus hijos.",
+      "Que tus hijos sean menores de edad (salvo los que vivan independientes con consentimiento de los padres), o mayores incapacitados judicialmente o con curatela representativa.",
+      "Que la suma de tu base liquidable general y del ahorro, menos el mínimo personal y familiar, sea inferior a 31.485 €."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/familias-monoparentales.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/familias-monoparentales.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/familias-monoparentales.html",
+     "cuantia": "200 € anuales para el titular de la familia monoparental",
+     "requisitos": [
+      "Que no estés casado o estés separado legalmente.",
+      "Que convivas con tus hijos.",
+      "Que tus hijos sean menores de edad (salvo los que vivan independientes con consentimiento de los padres), o mayores incapacitados judicialmente o con curatela representativa.",
+      "Que la suma de tu base liquidable general y del ahorro, menos el mínimo personal y familiar, sea inferior a 31.485 €."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-enfermedad",
+   "nombre": "Gastos de enfermedad, dentista y embarazo",
+   "situaciones": [
+    "salud"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/gastos-enfermedad.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/gastos-enfermedad.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/gastos-enfermedad.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/gastos-enfermedad.html",
+     "cuantia": "10 % de los gastos y honorarios pagados, con un máximo de 500 € en tributación individual y 700 € en tributación conjunta, que sube 100 € si hay discapacidad igual o superior al 65 %",
+     "requisitos": [
+      "Que la suma de tu base liquidable general y del ahorro, menos el mínimo personal y familiar, sea inferior a 22.946 € en individual o 31.485 € en conjunta.",
+      "Que los gastos sean tuyos o de las personas incluidas en tu mínimo familiar.",
+      "Que sean servicios sanitarios por enfermedad, salud dental, embarazo y nacimiento de hijos, accidentes o invalidez.",
+      "Que no los cubra la Seguridad Social, tu mutua o tu aseguradora.",
+      "Que tengas factura y pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-guarderia",
+   "nombre": "Gastos de guardería",
+   "situaciones": [
+    "guarderia"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/gastos-guarderia.html",
+     "cuantia": "15 % de los gastos de guardería, con un máximo de 450 € anuales por hijo menor de tres años",
+     "requisitos": [
+      "Que el gasto sea de guardería de un hijo biológico o adoptado menor de tres años (el año que los cumple, hasta ese día).",
+      "Que la suma de tu base liquidable general y del ahorro, menos el mínimo personal y familiar, sea inferior a 22.946 € en tributación individual o a 31.485 € en conjunta.",
+      "Que tu residencia habitual no esté en un municipio de Cantabria con riesgo de despoblamiento (ahí se aplica otra deducción).",
+      "Que la factura esté a tu nombre (en gananciales vale a nombre de cualquiera de los dos).",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/gastos-guarderia.html",
+     "cuantia": "15 % de los gastos de guardería, con un máximo de 300 € anuales por hijo menor de tres años",
+     "requisitos": [
+      "Que el gasto sea de guardería de un hijo biológico o adoptado menor de tres años (el año que los cumple, hasta ese día).",
+      "Que tu residencia habitual no esté en un municipio de Cantabria con riesgo de despoblamiento (ahí se aplica otra deducción).",
+      "Que la suma de tus bases liquidable general y del ahorro, menos el mínimo personal y familiar, sea inferior a 22.946 € en tributación individual o a 31.485 € en conjunta.",
+      "Que la factura esté a tu nombre (en gananciales vale a nombre de cualquiera de los dos).",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/gastos-guarderia.html",
+     "cuantia": "15 % de los gastos de guardería, con un máximo de 300 € anuales por hijo menor de tres años",
+     "requisitos": [
+      "Que el gasto sea de guardería de un hijo biológico o adoptado menor de tres años (el año que los cumple, hasta ese día).",
+      "Que tu residencia habitual no esté en un municipio de Cantabria con riesgo de despoblamiento (ahí se aplica otra deducción).",
+      "Que la factura esté a tu nombre (en gananciales vale a nombre de cualquiera de los dos).",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/gastos-guarderia.html",
+     "cuantia": "15 % de los gastos de guardería, con un máximo de 300 € anuales por hijo menor de tres años",
+     "requisitos": [
+      "Que el gasto sea de guardería de un hijo biológico o adoptado menor de tres años (el año que los cumple, hasta ese día).",
+      "Que tu residencia habitual no esté en un municipio de Cantabria con riesgo de despoblamiento (ahí se aplica otra deducción).",
+      "Que la factura esté a tu nombre (en gananciales vale a nombre de cualquiera de los dos).",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-guarderia-contribytes-residencia-zonas-riesgo",
+   "nombre": "Gastos de guardería en zonas rurales con reto demográfico de Cantabria",
+   "situaciones": [
+    "guarderia&vivirPueblo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/gastos-guarderia-contribytes-residencia-zonas-riesgo.html",
+     "cuantia": "30 % de lo pagado por los gastos de guardería, con un máximo de 900 € al año por hijo menor de tres años",
+     "requisitos": [
+      "Que tu residencia habitual esté en un municipio rural de Cantabria con reto demográfico (cumple uno: menos de 2.000 habitantes, menos de 12,5 habitantes por kilómetro cuadrado o envejecimiento superior al 30 %).",
+      "Que el gasto sea de guardería de hijos o adoptados menores de tres años.",
+      "Que la suma de tu base liquidable general y del ahorro, menos el mínimo personal y familiar, sea inferior a 22.946 € en tributación individual o a 31.485 € en conjunta.",
+      "Que tengas facturas o recibos y pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que no apliques por lo mismo la deducción general por gastos de guardería."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/gastos-guarderia-contribytes-residencia-zonas-riesgo.html",
+     "cuantia": "30 % de lo pagado por los gastos de guardería, con un máximo de 600 € al año por hijo menor de tres años",
+     "requisitos": [
+      "Que tu residencia habitual esté en un municipio rural de Cantabria con reto demográfico (cumple uno: menos de 2.000 habitantes, menos de 12,5 habitantes por kilómetro cuadrado o envejecimiento superior al 30 %).",
+      "Que tu base liquidable sumada (general y del ahorro, menos el mínimo personal y familiar) sea inferior a 22.946 € en tributación individual o a 31.485 € en conjunta.",
+      "Que el gasto sea de guardería de hijos o adoptados menores de tres años.",
+      "Que tengas facturas o recibos y pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que no apliques por lo mismo la deducción general por gastos de guardería."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/gastos-guarderia-contribytes-residencia-zonas-riesgo.html",
+     "cuantia": "30 % de lo pagado por los gastos de guardería, con un máximo de 600 € al año por hijo menor de tres años",
+     "requisitos": [
+      "Que tu residencia habitual esté en un municipio rural de Cantabria con reto demográfico (cumple uno: menos de 2.000 habitantes, menos de 12,5 habitantes por kilómetro cuadrado o envejecimiento superior al 30 %).",
+      "Que el gasto sea de guardería de hijos o adoptados menores de tres años.",
+      "Que tengas facturas o recibos y pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que no apliques por lo mismo la deducción general por gastos de guardería."
+     ]
+    }
+   }
+  },
+  {
+   "id": "compensar-gastos-desplazamiento-permanencia-nuevos-residentes",
+   "nombre": "Gastos de mudanza al trasladarse a Cantabria",
+   "situaciones": [
+    "mudanzaTrabajo",
+    "otra"
+   ],
+   "otra": "Me mudé a Cantabria desde otra comunidad",
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/compensar-gastos-desplazamiento-permanencia-nuevos-residentes.html",
+     "cuantia": "10 % de los gastos del traslado, hasta 1.000 € al año por persona; 25 %, hasta 1.500 €, si es por trabajo. Se aplica el año del traslado y los 3 siguientes",
+     "requisitos": [
+      "Que traslades tu residencia a Cantabria desde otra comunidad, Ceuta o Melilla (no vale desde el extranjero).",
+      "Que no hayas residido en Cantabria los 4 años anteriores al traslado.",
+      "Que mantengas la residencia en Cantabria al menos los 3 años siguientes al de hacerte residente.",
+      "Que los gastos sean de viaje y mudanza, escolarización de tus hijos en etapa obligatoria o bachillerato, o alquiler y contratación de suministros de tu vivienda (sin el consumo).",
+      "Que hayas pagado tú esos gastos."
+     ],
+     "sigue": 3
+    }
+   }
+  },
+  {
+   "id": "gastos-traslado-razon-estudios-municipios-despoblamiento",
+   "nombre": "Gastos de traslado por estudios en municipios con riesgo de despoblamiento de Cantabria",
+   "situaciones": [
+    "fuera&vivirPueblo"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/gastos-traslado-razon-estudios-municipios-despoblamiento.html",
+     "cuantia": "200 € por cada hijo que cumpla los requisitos",
+     "requisitos": [
+      "Que tu residencia habitual esté en un municipio afectado por riesgo de despoblamiento en Cantabria.",
+      "Que tus hijos cursen estudios de bachillerato, formación profesional o enseñanzas universitarias fuera del municipio.",
+      "Que tus hijos sean menores de 25 años.",
+      "Que tus hijos no hayan obtenido rentas anuales en el ejercicio por importe superior a 8.000 €."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-traslado-razon-estudios-zonas-demografico",
+   "nombre": "Gastos de traslado por estudios en zonas rurales de Cantabria",
+   "situaciones": [
+    "fuera&vivirPueblo"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/gastos-traslado-razon-estudios-zonas-demografico.html",
+     "cuantia": "200 € por cada hijo que cumpla los requisitos",
+     "requisitos": [
+      "Que tu residencia habitual esté en un municipio de zonas rurales de Cantabria con reto demográfico.",
+      "Que tu municipio cumpla alguno de estos: población inferior a 2.000 habitantes; densidad de población inferior a 12,5 habitantes por kilómetro cuadrado; tasa de envejecimiento superior al 30 por 100.",
+      "Que tus hijos cursen estudios de bachillerato, formación profesional o enseñanzas universitarias fuera del municipio.",
+      "Que tus hijos sean menores de 25 años.",
+      "Que tus hijos no hayan obtenido rentas anuales en el ejercicio por importe superior a 8.000 €."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-guarderia-contribytes-residencia-municipios-despoblamiento",
+   "nombre": "Guardería en municipios de Cantabria con riesgo de despoblamiento",
+   "situaciones": [
+    "guarderia&vivirPueblo"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/gastos-guarderia-contribytes-residencia-municipios-despoblamiento.html",
+     "cuantia": "30 % de lo pagado por los gastos de guardería, con un máximo de 600 € al año por hijo menor de tres años",
+     "requisitos": [
+      "Que tu residencia habitual esté en un municipio de Cantabria con riesgo de despoblamiento.",
+      "Que el gasto sea de guardería de hijos o adoptados menores de tres años.",
+      "Que tengas facturas o recibos y pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que no apliques por lo mismo la deducción general por gastos de guardería."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-adquisicion-acciones-particip-nuevas-reciente",
+   "nombre": "Inversión en acciones de empresas nuevas de Cantabria",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/inversion-adquisicion-acciones-particip-nuevas-reciente.html",
+     "cuantia": "15 % de lo invertido en la adquisición de acciones o participaciones, con un máximo de 1.000 € al año, tanto en tributación individual como en conjunta",
+     "requisitos": [
+      "Que compres acciones o participaciones al constituirse la sociedad o en una ampliación de capital.",
+      "Que, con tu cónyuge y parientes hasta tercer grado, no pases del 40 % del capital ni de los votos ningún día del año.",
+      "Que sea una pyme anónima, limitada o laboral, con domicilio social y fiscal en Cantabria y actividad económica (no gestión de patrimonio).",
+      "Que, si se constituye, tenga desde el primer ejercicio una persona a jornada completa, en la Seguridad Social y residente en Cantabria.",
+      "Que, si es ampliación, la entidad tenga como máximo tres años y aumente su plantilla en una persona así, manteniéndola otros veinticuatro meses.",
+      "Que no ejerzas funciones ejecutivas o de dirección ni tengas relación laboral con ella.",
+      "Que conste en escritura pública.",
+      "Que mantengas las participaciones al menos tres años.",
+      "Que no apliques a lo mismo la deducción por inversiones o donaciones a entidades de la economía social de Cantabria."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/inversion-adquisicion-acciones-particip-nuevas-reciente.html",
+     "cuantia": "15 % de lo invertido en la adquisición de acciones o participaciones, con un máximo de 1.000 € al año, tanto en tributación individual como en conjunta",
+     "requisitos": [
+      "Que compres acciones o participaciones al constituirse la sociedad o en una ampliación de capital.",
+      "Que, con tu cónyuge y parientes hasta tercer grado, no pases del 40 % del capital ni de los votos ningún día del año.",
+      "Que sea una pyme anónima, limitada o laboral, con domicilio social y fiscal en Cantabria y actividad económica (no gestión de patrimonio).",
+      "Que, si se constituye, tenga desde el primer ejercicio una persona a jornada completa, en la Seguridad Social y residente en Cantabria.",
+      "Que, si es ampliación, la entidad tenga como máximo tres años y aumente su plantilla en una persona así, manteniéndola otros veinticuatro meses.",
+      "Que no ejerzas funciones ejecutivas o de dirección ni tengas relación laboral con ella.",
+      "Que conste en escritura pública.",
+      "Que mantengas las participaciones al menos tres años.",
+      "Que no apliques a lo mismo la deducción por inversiones o donaciones a entidades de la economía social de Cantabria."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/inversion-adquisicion-acciones-particip-nuevas-reciente.html",
+     "cuantia": "15 % de lo invertido en la adquisición de acciones o participaciones, con un máximo de 1.000 € al año, tanto en tributación individual como en conjunta",
+     "requisitos": [
+      "Que compres acciones o participaciones al constituirse la sociedad o en una ampliación de capital.",
+      "Que, con tu cónyuge y parientes hasta tercer grado, no pases del 40 % del capital ni de los votos ningún día del año.",
+      "Que sea una pyme anónima, limitada o laboral, con domicilio social y fiscal en Cantabria y actividad económica (no gestión de patrimonio).",
+      "Que, si se constituye, tenga desde el primer ejercicio una persona a jornada completa, en la Seguridad Social y residente en Cantabria.",
+      "Que, si es ampliación, la entidad tenga como máximo tres años y aumente su plantilla en una persona así, manteniéndola otros veinticuatro meses.",
+      "Que no ejerzas funciones ejecutivas o de dirección ni tengas relación laboral con ella.",
+      "Que conste en escritura pública.",
+      "Que mantengas las participaciones al menos tres años.",
+      "Que no apliques a lo mismo la deducción por inversiones o donaciones a entidades de la economía social de Cantabria."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/inversion-adquisicion-acciones-particip-nuevas-reciente.html",
+     "cuantia": "15 % de lo invertido en la adquisición de acciones o participaciones, con un máximo de 1.000 € al año, tanto en tributación individual como en conjunta",
+     "requisitos": [
+      "Que compres acciones o participaciones al constituirse la sociedad o en una ampliación de capital.",
+      "Que, con tu cónyuge y parientes hasta tercer grado, no pases del 40 % del capital ni de los votos ningún día del año.",
+      "Que sea una pyme anónima, limitada o laboral, con domicilio social y fiscal en Cantabria y actividad económica (no gestión de patrimonio).",
+      "Que, si se constituye, tenga desde el primer ejercicio una persona a jornada completa, en la Seguridad Social y residente en Cantabria.",
+      "Que, si es ampliación, la entidad tenga como máximo tres años y aumente su plantilla en una persona así, manteniéndola otros veinticuatro meses.",
+      "Que no ejerzas funciones ejecutivas o de dirección ni tengas relación laboral con ella.",
+      "Que conste en escritura pública.",
+      "Que mantengas las participaciones al menos tres años.",
+      "Que no apliques a lo mismo la deducción por economía social ni la de nuevos contribuyentes del extranjero."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversiones-nuevos-contribuyentes-procedentes-extranjero",
+   "nombre": "Inversiones de nuevos contribuyentes procedentes del extranjero",
+   "situaciones": [
+    "extranjero"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/inversiones-nuevos-contribuyentes-procedentes-extranjero.html",
+     "cuantia": "El 20 % del valor de adquisición, incluyendo los gastos y tributos inherentes a dicha adquisición y excluidos los intereses",
+     "requisitos": [
+      "Que no hayas residido en España los cinco años anteriores y te traslades a Cantabria, tributando allí en el IRPF desde el 1 de enero de 2025 o después.",
+      "Que inviertas el año en que te haces residente o el siguiente (para valores de entidades españolas vale también el anterior).",
+      "Que inviertas en valores o en inmuebles de Cantabria que no sean vivienda ni estén afectos a una actividad.",
+      "Que, si son valores, la entidad tenga domicilio social y fiscal en Cantabria y actividad económica (no gestión de patrimonio).",
+      "Que, si son valores, con tu cónyuge y parientes hasta segundo grado no pases del 40 % del capital ni de los votos.",
+      "Que no ejerzas funciones ejecutivas o de dirección ni tengas relación laboral con la entidad.",
+      "Que mantengas la inversión 6 años (puedes vender si reinviertes todo en un mes).",
+      "Que sigas tributando en Cantabria durante ese periodo.",
+      "Que no apliques a lo mismo la deducción por inversión en nuevas entidades."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversiones-donaciones-entidades-economia-social",
+   "nombre": "Inversiones y donaciones a entidades de economía social de Cantabria",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/inversiones-donaciones-entidades-economia-social.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/inversiones-donaciones-entidades-economia-social.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/inversiones-donaciones-entidades-economia-social.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/inversiones-donaciones-entidades-economia-social.html",
+     "cuantia": "20 % de lo aportado para ser socio, 50 % de las donaciones para actividades económicas y 25 % de las donaciones para fomentar y difundir la economía social, con un máximo conjunto de 3.000 € al año",
+     "requisitos": [
+      "Que aportes dinero para ser socio, o dones, a una entidad de economía social inscrita, con domicilio social y fiscal en Cantabria y al menos una persona contratada de media.",
+      "Que la entidad mantenga esos requisitos al menos tres años.",
+      "Que tu participación, con la de tu cónyuge y parientes hasta tercer grado, no pase del 40 % del capital.",
+      "Que la operación conste en escritura pública.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Para las donaciones: que tengas certificado de la entidad.",
+      "Para el 20 %: que mantengas la participación al menos cinco años.",
+      "Que no apliques a lo mismo la deducción por donativos a fundaciones o Cantabria Coopera, ni por inversión en nuevas entidades."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-educacion",
+   "nombre": "Libros de texto y clases de idiomas de los hijos",
+   "situaciones": [
+    "libros",
+    "idiomas"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/gastos-educacion.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/gastos-educacion.html",
+     "cuantia": "100 % de lo pagado por libros de texto y 15 % de lo pagado por la enseñanza de idiomas extraescolar, con un máximo de 200 € por unidad familiar",
+     "requisitos": [
+      "Que los gastos sean de tus hijos o descendientes.",
+      "Para los libros: que sean libros de texto de las enseñanzas obligatorias.",
+      "Para los idiomas: que sean clases extraescolares durante la enseñanza obligatoria.",
+      "Para los idiomas: que las dé un centro docente, otro centro o una persona dada de alta en el IAE.",
+      "Que tengas factura y pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "nacimiento-adopcion-hijos",
+   "nombre": "Nacimiento o adopción de hijos",
+   "situaciones": [
+    "nacimiento"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/nacimiento-adopcion-hijos.html",
+     "cuantia": "150 € por cada hijo nacido o adoptado durante el periodo impositivo",
+     "requisitos": [
+      "Que la suma de la base liquidable general y la base liquidable del ahorro, minorada en el mínimo personal y familiar, sea inferior a 31.485 €.",
+      "Que convivas con el hijo nacido o adoptado en la fecha de devengo del impuesto.",
+      "Que el hijo no haya fallecido en el año en un día distinto al 31 de diciembre.",
+      "Que, si más de una persona tiene derecho, el importe se prorratee a partes iguales en la declaración de cada uno."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/nacimiento-adopcion-hijos.html",
+     "cuantia": "100 € por cada hijo nacido o adoptado durante el periodo impositivo. Cuando más de una persona tenga derecho, el importe se prorratea a partes iguales en la declaración de cada uno",
+     "requisitos": [
+      "Que el hijo nacido o adoptado conviva contigo a la fecha de devengo del impuesto (normalmente, el 31 de diciembre).",
+      "Que no haya fallecido el hijo en el año en un día distinto al 31 de diciembre.",
+      "Que la suma de la base liquidable general y la base liquidable del ahorro, minorada en el mínimo personal y familiar, sea inferior a 31.485 €."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/nacimiento-adopcion-hijos.html",
+     "como": 2025,
+     "sigue": 2
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/nacimiento-adopcion-hijos.html",
+     "cuantia": "1.400 € por nacimiento o adopción, aplicables el año en que ocurre y en los dos siguientes. En declaración individual se reparte a medias entre los progenitores",
+     "requisitos": [
+      "Que el nacimiento o la adopción sea a partir del 1 de enero de 2024.",
+      "Que no apliques por el mismo hijo la deducción por cuidado de familiares (salvo menor de 3 años con discapacidad del 65 % o más)."
+     ],
+     "sigue": 2
+    }
+   }
+  },
+  {
+   "id": "obras-mejora",
+   "nombre": "Obras de mejora en tu vivienda de Cantabria",
+   "situaciones": [
+    "reforma",
+    "obras"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/obras-mejora.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/obras-mejora.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/obras-mejora.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/obras-mejora.html",
+     "cuantia": "15 % de lo pagado, hasta 1.000 € al año (1.500 € en conjunta), más 500 € por cada contribuyente con discapacidad del 65 % o más. Lo que exceda se deduce en los dos años siguientes",
+     "requisitos": [
+      "Que la vivienda sea de tu propiedad y esté en Cantabria (valen obras en su edificio).",
+      "Que las obras sean: rehabilitación calificada por Vivienda de Cantabria; eficiencia energética, higiene, salud, medio ambiente o accesibilidad; renovables, seguridad o estanqueidad (instalaciones de luz, agua, gas, calefacción); o telecomunicaciones para internet y televisión digital.",
+      "Que no sean en inmuebles afectos a una actividad económica, garajes, jardines, parques, piscinas, instalaciones deportivas o similares.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que por esas cantidades no tengas derecho a la deducción estatal por vivienda habitual o por mejora energética, ni procedan de subvenciones exentas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "residencia-habitual-municipio-afectado-riesgo-despoblamiento",
+   "nombre": "Residencia habitual en un municipio de Cantabria con riesgo de despoblamiento",
+   "situaciones": [
+    "vivirPueblo"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/residencia-habitual-municipio-afectado-riesgo-despoblamiento.html",
+     "cuantia": "El 20 % de la cuota íntegra autonómica, con un máximo de 500 €",
+     "requisitos": [
+      "Que tengas menos de 40 años al final del año.",
+      "Que hayas tenido todo el año tu residencia habitual en un municipio de Cantabria con riesgo de despoblamiento."
+     ],
+     "menorDe": 40
+    }
+   }
+  },
+  {
+   "id": "gastos-traslado-residencia-municipio-afectado-despoblamiento",
+   "nombre": "Traslado de residencia a municipios de Cantabria con riesgo de despoblamiento",
+   "situaciones": [
+    "mudanza"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/gastos-traslado-residencia-municipio-afectado-despoblamiento.html",
+     "cuantia": "500 € en el año del traslado y en el siguiente, con el límite de la parte autonómica de la cuota íntegra de tus rendimientos del trabajo y de actividades económicas",
+     "requisitos": [
+      "Que te mudes desde cualquier punto de España a un municipio de Cantabria con riesgo de despoblamiento.",
+      "Que te mudes para trabajar, por cuenta ajena o propia.",
+      "Que sigas viviendo allí el año del traslado y los tres siguientes."
+     ],
+     "sigue": 1
+    }
+   }
+  },
+  {
+   "id": "trasladar-residencia-zona-riesgo-motivos-laborales",
+   "nombre": "Traslado de residencia a zonas de Cantabria con reto demográfico",
+   "situaciones": [
+    "mudanza"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/trasladar-residencia-zona-riesgo-motivos-laborales.html",
+     "cuantia": "500 € el año del traslado y el siguiente, sin pasar de la parte autonómica de la cuota de tu trabajo y actividades económicas",
+     "requisitos": [
+      "Que te mudes desde cualquier punto de España a un municipio rural de Cantabria con reto demográfico (cumple uno: menos de 2.000 habitantes, menos de 12,5 habitantes por kilómetro cuadrado o envejecimiento superior al 30 %).",
+      "Que te mudes para trabajar, por cuenta ajena o propia.",
+      "Que la suma de tu base liquidable general y la del ahorro, restándole el mínimo personal y familiar, sea inferior a 22.946 € si declaras individual o a 31.485 € si declaras conjunta.",
+      "Que sigas viviendo allí el año del traslado y los tres siguientes."
+     ],
+     "sigue": 1
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-cantabria/trasladar-residencia-zona-riesgo-motivos-laborales.html",
+     "cuantia": "500 € el año del traslado y el siguiente, sin pasar de la parte autonómica de la cuota de tu trabajo y actividades económicas",
+     "requisitos": [
+      "Que te mudes desde cualquier punto de España a un municipio rural de Cantabria con reto demográfico (cumple uno: menos de 2.000 habitantes, menos de 12,5 habitantes por kilómetro cuadrado o envejecimiento superior al 30 %).",
+      "Que te mudes para trabajar, por cuenta ajena o propia.",
+      "Que la suma de tu base liquidable general y del ahorro, menos el mínimo personal y familiar, sea inferior a 22.946 € en tributación individual o a 31.485 € en conjunta.",
+      "Que sigas viviendo allí el año del traslado y los tres siguientes."
+     ],
+     "sigue": 1
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/trasladar-residencia-zona-riesgo-motivos-laborales.html",
+     "cuantia": "500 € el año del traslado y el siguiente, sin pasar de la parte autonómica de la cuota de tu trabajo y actividades económicas",
+     "requisitos": [
+      "Que te mudes desde cualquier punto de España a un municipio rural de Cantabria con reto demográfico (cumple uno: menos de 2.000 habitantes, menos de 12,5 habitantes por kilómetro cuadrado o envejecimiento superior al 30 %).",
+      "Que te mudes para trabajar, por cuenta ajena o propia.",
+      "Que sigas viviendo allí el año del traslado y los tres siguientes."
+     ],
+     "sigue": 1
+    }
+   }
+  }
+ ]
+}

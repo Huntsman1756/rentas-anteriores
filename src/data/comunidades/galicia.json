@@ -1,0 +1,866 @@
+{
+ "id": "galicia",
+ "nombre": "Galicia",
+ "deducciones": [
+  {
+   "id": "acogimiento-menores",
+   "nombre": "Acogimiento de menores",
+   "situaciones": [
+    "acogerMenores"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/acogimiento-menores.html",
+     "cuantia": "300 € por cada menor acogido con el que convivas 183 días o más en el año; 150 € si la convivencia dura más de 90 días pero menos de 183",
+     "requisitos": [
+      "Que tengas a un menor en acogimiento familiar (de urgencia, temporal o permanente) o en guarda para la convivencia preadoptiva.",
+      "Que convivas con el menor durante el año: 183 días o más para la cuantía completa, más de 90 días para la reducida.",
+      "Que el acogimiento esté formalizado por el órgano competente en menores de la Xunta de Galicia.",
+      "Que, si era preadoptivo, la adopción no se haya producido ese mismo año."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/acogimiento-menores.html",
+     "cuantia": "300 € por cada menor acogido con el que convivas 183 días o más en el año; 150 € si la convivencia dura más de 90 días pero menos de 183",
+     "requisitos": [
+      "Que tengas a un menor en acogimiento familiar (de urgencia, temporal o permanente) o en guarda para la convivencia preadoptiva.",
+      "Que convivas con el menor durante el año: 183 días o más para la cuantía completa, más de 90 días para la reducida.",
+      "Que el acogimiento esté formalizado por el órgano competente en menores de la Xunta de Galicia.",
+      "Que, si era preadoptivo, la adopción no se haya producido ese mismo año."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/acogimiento-menores.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/acogimiento-menores.html",
+     "cuantia": "300 € por cada menor acogido",
+     "requisitos": [
+      "Que tengas a un menor en acogimiento familiar (de urgencia, temporal o permanente) o en guarda para la convivencia preadoptiva.",
+      "Que el acogimiento esté formalizado por el órgano competente en menores de la Xunta de Galicia.",
+      "Que, si era preadoptivo, la adopción no se haya producido ese mismo año."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adquisicion-rehabilitacion-viviendas-proyectos-aldeas-modelo",
+   "nombre": "Adquisición y rehabilitación de viviendas en aldeas modelo",
+   "situaciones": [
+    "compraPueblo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/adquisicion-rehabilitacion-viviendas-proyectos-aldeas-modelo.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/adquisicion-rehabilitacion-viviendas-proyectos-aldeas-modelo.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/adquisicion-rehabilitacion-viviendas-proyectos-aldeas-modelo.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/adquisicion-rehabilitacion-viviendas-proyectos-aldeas-modelo.html",
+     "cuantia": "15 % de lo satisfecho, con base máxima de 9.000 € anuales si es tu vivienda habitual y de 4.500 € anuales en otro caso",
+     "requisitos": [
+      "Que la vivienda esté en terrenos integrados en un proyecto de aldea modelo de Galicia.",
+      "Que la uses como residencia tuya, habitual o de temporada.",
+      "Que la hayas comprado desde el 1 de enero de 2021, o que las obras de rehabilitación hayan empezado desde esa fecha.",
+      "Para la rehabilitación: que las obras tengan los permisos administrativos.",
+      "Para la rehabilitación: que sirvan sobre todo para reconstruir estructuras, fachadas o cubiertas.",
+      "Para la rehabilitación: que cuesten más del 25 % del precio de compra (si compraste en los dos años anteriores a las obras) o, si no, del valor de mercado, sin contar el suelo.",
+      "Que no apliques a esa inversión las deducciones por energías renovables o por eficiencia energética."
+     ]
+    }
+   }
+  },
+  {
+   "id": "alquiler-vivienda-habitual",
+   "nombre": "Alquiler de la vivienda habitual (Galicia)",
+   "situaciones": [
+    "alquiler"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/alquiler-vivienda-habitual.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/alquiler-vivienda-habitual.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/alquiler-vivienda-habitual.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/alquiler-vivienda-habitual.html",
+     "cuantia": "10 % de lo pagado por el alquiler, con un máximo de 300 € por contrato y año; si tienes dos o más hijos menores de edad, 20 % con un máximo de 600 € por contrato y año. Esas cuantías se duplican si tú tienes un grado de discapacidad igual o superior al 33 %",
+     "requisitos": [
+      "Que tengas 35 años o menos al final del año; en declaración conjunta basta con que lo cumpla uno de los cónyuges o el padre o la madre.",
+      "Que el contrato de alquiler de tu vivienda habitual sea posterior al 1 de enero de 2003.",
+      "Que la fianza esté depositada en el Instituto Gallego de la Vivienda y Suelo, o tengas copia compulsada de tu denuncia porque el casero no te dio el justificante.",
+      "Que la suma de tus bases imponibles general y del ahorro no supere 22.000 €, también en declaración conjunta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-viviendas-vacias",
+   "nombre": "Alquiler de viviendas vacías",
+   "situaciones": [
+    "vacia"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/arrendamiento-viviendas-vacias.html",
+     "cuantia": "500 € por cada inmueble destinado al arrendamiento de vivienda",
+     "requisitos": [
+      "Que hayas firmado ese año el contrato de alquiler de una vivienda en Galicia.",
+      "Que la vivienda llevara vacía al menos un año antes del contrato.",
+      "Que el contrato dure al menos tres años.",
+      "Que el inquilino no sea tu cónyuge ni pariente hasta el tercer grado.",
+      "Que el alquiler mensual pactado, con anejos, no pase de 700 €.",
+      "Que seas propietario o usufructuario de tres viviendas como máximo, sin contar la habitual, garajes ni trasteros."
+     ]
+    }
+   }
+  },
+  {
+   "id": "ayudas-subvenciones-recibidas-personas-diagnostico-ela",
+   "nombre": "Ayudas por esclerosis lateral amiotrófica",
+   "situaciones": [
+    "ayuda"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/ayudas-subvenciones-recibidas-personas-diagnostico-ela.html",
+     "cuantia": "Compensa el impuesto que pagaste por esa ayuda",
+     "requisitos": [
+      "Que hayas cobrado una ayuda pública para personas con diagnóstico de esclerosis lateral amiotrófica (ELA) o sus fenotipos.",
+      "Que la hayas incluido en tu base imponible general."
+     ]
+    }
+   }
+  },
+  {
+   "id": "ayudas-recibidas-personas-afectadas-talidomida-1985",
+   "nombre": "Ayudas por la talidomida",
+   "situaciones": [
+    "ayuda"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/ayudas-recibidas-personas-afectadas-talidomida-1985.html",
+     "cuantia": "Compensa el impuesto que pagaste por esa ayuda",
+     "requisitos": [
+      "Que hayas cobrado la ayuda pública para afectados por la talidomida en España entre 1950 y 1985.",
+      "Que la hayas incluido en tu base imponible general de 2023 o de un año posterior."
+     ]
+    }
+   }
+  },
+  {
+   "id": "determinadas-subvenciones-y_o-ayudas-obtenidas-consecuencia",
+   "nombre": "Ayudas por los incendios de Galicia de 2017",
+   "situaciones": [
+    "ayuda&catastrofe"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/determinadas-subvenciones-y_o-ayudas-obtenidas-consecuencia.html",
+     "como": 2024
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/determinadas-subvenciones-y_o-ayudas-obtenidas-consecuencia.html",
+     "como": 2024
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/determinadas-subvenciones-y_o-ayudas-obtenidas-consecuencia.html",
+     "cuantia": "Compensa el impuesto que pagaste por esa ayuda",
+     "requisitos": [
+      "Que hayas cobrado una ayuda de la Comunidad Autónoma de Galicia de las del Decreto 102/2017, por daños de los incendios de octubre de 2017.",
+      "Que hayas incluido esa ayuda en tu base imponible general."
+     ]
+    }
+   }
+  },
+  {
+   "id": "subvenciones-ayudas-obtenidas-x-danos-forestales",
+   "nombre": "Ayudas por los incendios forestales de Galicia",
+   "situaciones": [
+    "ayuda&catastrofe"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/subvenciones-ayudas-obtenidas-x-danos-forestales.html",
+     "cuantia": "Compensa el impuesto que pagaste por esa ayuda",
+     "requisitos": [
+      "Que hayas cobrado una ayuda de la Administración general de la Xunta de las del Decreto 76/2025, por los incendios forestales de 2025 en Galicia (PEIFOGA en situación 2).",
+      "Que la hayas incluido en tu base imponible general."
+     ]
+    }
+   }
+  },
+  {
+   "id": "ayudas-subvenciones-recibidas-deportistas-alto-nivel",
+   "nombre": "Ayudas y subvenciones para deportistas de alto nivel de Galicia",
+   "situaciones": [
+    "ayuda"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/ayudas-subvenciones-recibidas-deportistas-alto-nivel.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/ayudas-subvenciones-recibidas-deportistas-alto-nivel.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/ayudas-subvenciones-recibidas-deportistas-alto-nivel.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/ayudas-subvenciones-recibidas-deportistas-alto-nivel.html",
+     "cuantia": "Compensa el impuesto que pagaste por esa ayuda",
+     "requisitos": [
+      "Que hayas cobrado una ayuda pública de la Xunta o del sector público autonómico de Galicia para tu actividad deportiva.",
+      "Que tengas reconocida por la Xunta la condición de deportista de alto nivel.",
+      "Que esa actividad deportiva no te genere rendimientos de actividades económicas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cuidado-hijos-menores",
+   "nombre": "Cuidado de hijos menores de tres años",
+   "situaciones": [
+    "guarderia",
+    "empleada"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/cuidado-hijos-menores.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/cuidado-hijos-menores.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/cuidado-hijos-menores.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/cuidado-hijos-menores.html",
+     "cuantia": "30 % de las cantidades satisfechas, con un máximo de 400 € al año, o de 600 € si tienes dos o más hijos de 3 años o menos",
+     "requisitos": [
+      "Que por tu trabajo dejes a tus hijos con una persona empleada de hogar o en una escuela infantil de 0 a 3 años, y lo pagues.",
+      "Que tus hijos tengan 3 años o menos al final del año.",
+      "Que ambos padres trabajen, por cuenta propia o ajena, y estén de alta en la Seguridad Social o mutualidad.",
+      "Para gastos de empleada de hogar: que esté de alta en el sistema especial de empleados del hogar.",
+      "Que tus bases imponibles general y del ahorro, restado el mínimo personal y familiar, no pasen de 22.000 € (31.000 € en conjunta)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "paliar-danos-causados-explosion-material-pirotecnico",
+   "nombre": "Daños por la explosión de pirotecnia en Tui",
+   "situaciones": [
+    "ayuda&catastrofe"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/paliar-danos-causados-explosion-material-pirotecnico.html",
+     "como": 2024
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/paliar-danos-causados-explosion-material-pirotecnico.html",
+     "como": 2024
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/paliar-danos-causados-explosion-material-pirotecnico.html",
+     "cuantia": "Por la ayuda: compensa el impuesto que pagaste por ella. Por inversiones: lo que gastaste en paliar los daños y no cubrieron las ayudas ni el seguro",
+     "requisitos": [
+      "Que te afectara la explosión de material pirotécnico de Tui del 23 de mayo de 2018.",
+      "Que cumplas al menos una de estas: que hayas incluido en tu base imponible general una ayuda de Galicia del Decreto 55/2018; o que hayas hecho inversiones no empresariales para paliar los daños.",
+      "Para las inversiones: que solo cuentes la parte no cubierta por esas ayudas o por seguros, sin superar la diferencia entre el daño y lo cobrado."
+     ]
+    }
+   }
+  },
+  {
+   "id": "contribuyentes-discapacidad-edad-igual-superior-anos",
+   "nombre": "Discapacidad y ayuda de terceras personas a partir de 65 años",
+   "situaciones": [
+    "discapacidadPropia",
+    "mayor"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/contribuyentes-discapacidad-edad-igual-superior-anos.html",
+     "cuantia": "10 % de las cantidades satisfechas a terceros, con un máximo de 600 €",
+     "requisitos": [
+      "Que tengas 65 años o más.",
+      "Que tengas un grado de discapacidad del 65 % o más (también vale la incapacidad declarada judicialmente, la dependencia severa o la gran dependencia).",
+      "Que necesites ayuda de otras personas, puedas acreditarlo y pagues por ella.",
+      "Que no seas usuario de residencias públicas o concertadas de Galicia ni beneficiario del cheque asistencial de la Xunta de Galicia.",
+      "Que tus bases imponibles general y del ahorro, restado el mínimo personal y familiar, no pasen de 22.000 € (31.000 € en conjunta)."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/contribuyentes-discapacidad-edad-igual-superior-anos.html",
+     "cuantia": "10 % de las cantidades satisfechas a terceros, con un máximo de 600 €",
+     "requisitos": [
+      "Que tengas 65 años o más.",
+      "Que tengas un grado de discapacidad del 65 % o más (también vale la incapacidad declarada judicialmente, la dependencia severa o la gran dependencia).",
+      "Que necesites ayuda de otras personas, puedas acreditarlo y pagues por ella.",
+      "Que no seas usuario de residencias públicas o concertadas de Galicia ni beneficiario del cheque asistencial de la Xunta.",
+      "Que tus bases imponibles general y del ahorro, restado el mínimo personal y familiar, no pasen de 22.000 € (31.000 € en conjunta)."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/contribuyentes-discapacidad-edad-igual-superior-anos.html",
+     "cuantia": "10 % de las cantidades satisfechas a terceros, con un máximo de 600 €",
+     "requisitos": [
+      "Que tengas 65 años o más.",
+      "Que tengas un grado de discapacidad del 65 % o más (también vale la incapacidad declarada judicialmente, la dependencia severa o la gran dependencia).",
+      "Que necesites ayuda de otras personas, puedas acreditarlo y pagues por ella.",
+      "Que no seas usuario de residencias públicas o concertadas de Galicia ni beneficiario del cheque asistencial de la Xunta.",
+      "Que tus bases imponibles general y del ahorro, restado el mínimo personal y familiar, no pasen de 22.000 € (31.000 € en conjunta)."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/contribuyentes-discapacidad-edad-igual-superior-anos.html",
+     "cuantia": "10 % de las cantidades satisfechas a terceros, con un máximo de 600 €",
+     "requisitos": [
+      "Que tengas 65 años o más.",
+      "Que tengas un grado de discapacidad del 65 % o más (también vale la incapacidad declarada judicialmente, la dependencia severa o la gran dependencia).",
+      "Que necesites ayuda de otras personas, puedas acreditarlo y pagues por ella.",
+      "Que no seas usuario de residencias públicas o concertadas de Galicia.",
+      "Que tus bases imponibles general y del ahorro, restado el mínimo personal y familiar, no pasen de 22.000 € (31.000 € en conjunta)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-finalidad-investigacion-desarrollo-cientifico",
+   "nombre": "Donaciones a la investigación y la innovación tecnológica",
+   "situaciones": [
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/donaciones-finalidad-investigacion-desarrollo-cientifico.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/donaciones-finalidad-investigacion-desarrollo-cientifico.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/donaciones-finalidad-investigacion-desarrollo-cientifico.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/donaciones-finalidad-investigacion-desarrollo-cientifico.html",
+     "cuantia": "25 % de los donativos monetarios hechos, con un máximo del 10 % de la cuota íntegra autonómica del IRPF",
+     "requisitos": [
+      "Que hayas donado dinero, no bienes.",
+      "Que lo hayas donado a una de estas: un centro de investigación adscrito a una universidad gallega o promovido o participado por la Xunta; o una entidad sin ánimo de lucro de la ley 49/2002 que sea organismo de investigación y difusión de conocimientos."
+     ]
+    }
+   }
+  },
+  {
+   "id": "familia-numerosa",
+   "nombre": "Familia numerosa",
+   "situaciones": [
+    "titulo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/familia-numerosa.html",
+     "cuantia": "250 € si la familia numerosa es de categoría general y 400 € si es especial. Con una discapacidad del 65 % o más en la familia: 500 € en general y 800 € en especial",
+     "requisitos": [
+      "Que tengas el título de familia numerosa en la fecha de devengo del impuesto (normalmente, el 31 de diciembre).",
+      "Para el importe doble: que tú, tu cónyuge o algún descendiente que dé derecho al mínimo tenga una discapacidad del 65 % o más.",
+      "Que los demás miembros de la familia numerosa convivan contigo; si los hijos conviven con más de un contribuyente, se reparte a partes iguales."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/familia-numerosa.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/familia-numerosa.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/familia-numerosa.html",
+     "cuantia": "250 € si la familia tiene hasta dos hijos/as, y 400 € si el título es de categoría especial con hasta dos hijos/as; en familias con más de dos hijos/as, 250 € más por cada hijo/a. Si tú o alguno de los descendientes tienes un grado de discapacidad igual o superior al 65 %, la cuantía se duplica: 500 €, 800 € o 500 € más por cada hijo/a",
+     "requisitos": [
+      "Que tengas el título de familia numerosa al final del año.",
+      "Para el importe doble: que tú o alguno de los descendientes tengáis una discapacidad del 65 % o más.",
+      "Que no apliques la deducción para familias con dos hijos, porque son incompatibles."
+     ]
+    }
+   }
+  },
+  {
+   "id": "familias-dos-hijos-hijas",
+   "nombre": "Familias con dos hijos",
+   "situaciones": [
+    "hijosACargo"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/familias-dos-hijos-hijas.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/familias-dos-hijos-hijas.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/familias-dos-hijos-hijas.html",
+     "cuantia": "250 €; 500 € si tú o alguno de tus hijos tiene un grado de discapacidad igual o superior al 65 por 100",
+     "requisitos": [
+      "Que al final del año tengas dos hijos que te den derecho al mínimo por descendientes.",
+      "Para los 500 €: que tú o alguno de esos hijos tengáis una discapacidad del 65 % o más.",
+      "Que no apliques la deducción por familia numerosa, porque son incompatibles."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-derivados-adecuacion-inmueble-vacio-vivienda",
+   "nombre": "Gastos para dejar lista una vivienda vacía y alquilarla",
+   "situaciones": [
+    "vacia"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/gastos-derivados-adecuacion-inmueble-vacio-vivienda.html",
+     "cuantia": "15 % de lo pagado en obras y gastos, con una base máxima de 9.000 € por vivienda y de 3.000 € al año por vivienda; si aplicas la deducción en 2 o 3 viviendas, el máximo total anual es de 6.000 €. Lo que no puedas deducir por superar el límite puedes deducirlo en los 2 ejercicios siguientes (o en los 4 si son 2 o 3 viviendas)",
+     "requisitos": [
+      "Que el inmueble esté en Galicia y lo alquiles como vivienda.",
+      "Que la vivienda haya estado vacía al menos un año antes de empezar las obras.",
+      "Que termines las obras en un plazo máximo de dos años.",
+      "Que alquiles la vivienda en un plazo máximo de 6 meses desde que terminen las obras.",
+      "Que el contrato de arrendamiento dure al menos tres años.",
+      "Que el valor del inmueble no supere los 250.000 €.",
+      "Que el inquilino no sea tu cónyuge ni un familiar tuyo hasta el tercer grado.",
+      "Que seas propietario de un máximo de tres viviendas destinadas a alquilar, sin contar tu vivienda habitual, los garajes ni los trasteros.",
+      "Que tengas factura de todos los gastos y declares el NIF de quien te los hizo y lo pagado a cada uno."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-instalaciones-climatizacion-y_o-agua-sanitaria",
+   "nombre": "Instalaciones de climatización con energías renovables",
+   "situaciones": [
+    "obras"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/inversion-instalaciones-climatizacion-y_o-agua-sanitaria.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/inversion-instalaciones-climatizacion-y_o-agua-sanitaria.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/inversion-instalaciones-climatizacion-y_o-agua-sanitaria.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/inversion-instalaciones-climatizacion-y_o-agua-sanitaria.html",
+     "cuantia": "5 % de lo pagado por la instalación, con un máximo de 280 € por contribuyente al año",
+     "requisitos": [
+      "Que la instalación sea en tu vivienda habitual y se destine solo a tu autoconsumo.",
+      "Que sea de climatización y/o agua caliente sanitaria y funcione con energías renovables.",
+      "Que pagues a un instalador habilitado con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuenta; nunca en efectivo.",
+      "Que el instalador habilitado registre la instalación en la oficina virtual de industria (OVI) y te dé un código de verificación.",
+      "Que aportes a través de la OVI el presupuesto, las facturas del instalador y los justificantes de pago de todo el coste.",
+      "Que eso sea antes de que expire el plazo para presentar la autoliquidación del año en que pagaste la instalación.",
+      "Que, si pagó la comunidad de propietarios, aportes un certificado de su representante legal con tu aportación económica.",
+      "Que no apliques por esas mismas cantidades las deducciones por obras de mejora de eficiencia energética ni por adquisición y rehabilitación de viviendas en aldeas modelo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-dirigidos-uso-nuevas-tecnologias-gallegos",
+   "nombre": "Internet de alta velocidad en el hogar",
+   "situaciones": [
+    "internet"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/gastos-dirigidos-uso-nuevas-tecnologias-gallegos.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/gastos-dirigidos-uso-nuevas-tecnologias-gallegos.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/gastos-dirigidos-uso-nuevas-tecnologias-gallegos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/gastos-dirigidos-uso-nuevas-tecnologias-gallegos.html",
+     "cuantia": "30 % de lo pagado, con un máximo de 100 € al año",
+     "requisitos": [
+      "Que hayas contratado ese mismo año internet de alta velocidad.",
+      "Que la línea sea solo para tu hogar, sin vincularla a una actividad empresarial o profesional.",
+      "Que no sea un simple cambio de compañía de un contrato hecho otro año.",
+      "Que no mantengas a la vez otras líneas contratadas en años anteriores."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-acciones-entidades-que-cotizan-segmento",
+   "nombre": "Inversión en acciones de empresas en expansión",
+   "situaciones": [
+    "expansion"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/inversion-acciones-entidades-que-cotizan-segmento.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/inversion-acciones-entidades-que-cotizan-segmento.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/inversion-acciones-entidades-que-cotizan-segmento.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/inversion-acciones-entidades-que-cotizan-segmento.html",
+     "cuantia": "15 % de las cantidades invertidas en la adquisición de acciones en ampliaciones de capital, con un máximo de 4.000 €; se prorratea en el año de la inversión y en los tres siguientes",
+     "requisitos": [
+      "Que hayas comprado acciones en una ampliación de capital hecha a través del segmento de empresas en expansión del mercado alternativo bolsista.",
+      "Que la sociedad tenga el domicilio social y fiscal en Galicia.",
+      "Que su actividad principal no sea gestionar patrimonio mobiliario o inmobiliario.",
+      "Que tu participación no pase del 10 % del capital.",
+      "Que mantengas las acciones al menos tres años, y durante ese plazo se sigan cumpliendo los requisitos anteriores.",
+      "Que la operación conste en escritura pública, con tu identidad y el importe.",
+      "Que no apliques a esa inversión otra deducción autonómica por invertir en empresas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-adquisicion-acciones-participaciones-sociales",
+   "nombre": "Inversión en acciones de empresas nuevas de Galicia",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/inversion-adquisicion-acciones-participaciones-sociales.html",
+     "cuantia": "30 % de lo invertido, con un máximo de 6.000 €; 45 % con un máximo de 9.000 € si la empresa es pyme innovadora, promueve una iniciativa de empleo de base tecnológica o está participada por universidades u organismos de investigación",
+     "requisitos": [
+      "Que inviertas al constituirse o ampliar capital una sociedad anónima, limitada, laboral o cooperativa.",
+      "Que la sociedad tenga su domicilio social y fiscal en Galicia durante tres años.",
+      "Que tenga actividad económica esos tres años y no se dedique principalmente a gestionar patrimonio.",
+      "Que durante tres años tenga al menos una persona contratada a jornada completa, de alta en la Seguridad Social y residente en Galicia.",
+      "Que, con tus familiares hasta tercer grado y tu cónyuge, tengas entre el 1 % y el 40 % (el tope no rige en laborales o cooperativas de solo dos socios).",
+      "Para ampliaciones de capital: que la sociedad tenga como máximo tres años y aumente su plantilla en Galicia en al menos una persona.",
+      "Que la operación conste en escritura pública, con tu identidad y el importe.",
+      "Que mantengas las participaciones al menos tres años.",
+      "Que no apliques a esa inversión otra deducción autonómica por invertir en empresas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-adquisicion-acciones-participaciones-sociales-interes",
+   "nombre": "Inversión en acciones de entidades con proyectos de especial interés",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/inversion-adquisicion-acciones-participaciones-sociales-interes.html",
+     "cuantia": "20 % de las cantidades invertidas, con una base máxima de 10.000 € por entidad",
+     "requisitos": [
+      "Que hayas comprado acciones o participaciones al constituirse la sociedad o en una ampliación de capital.",
+      "Que la entidad se dedique exclusivamente a proyectos declarados de especial interés público, social o económico según la ley gallega 2/2024 (por ejemplo, de energías renovables).",
+      "Que no apliques otra deducción autonómica por la misma inversión.",
+      "Que hayas invertido desde el 12 de noviembre de 2024; no se aplica a fallecidos antes de esa fecha."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/inversion-adquisicion-acciones-participaciones-sociales-interes.html",
+     "cuantia": "20 % de las cantidades invertidas, con una base máxima de 10.000 € por entidad",
+     "requisitos": [
+      "Que hayas comprado acciones o participaciones al constituirse la sociedad o en una ampliación de capital.",
+      "Que la entidad se dedique exclusivamente a proyectos declarados de especial interés público, social o económico según la ley gallega 2/2024 (por ejemplo, de energías renovables).",
+      "Que no apliques otra deducción autonómica por la misma inversión."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-empresas-que-desarrollen-actividades-agrarias",
+   "nombre": "Inversión en empresas del sector agrario",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/inversion-empresas-que-desarrollen-actividades-agrarias.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/inversion-empresas-que-desarrollen-actividades-agrarias.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/inversion-empresas-que-desarrollen-actividades-agrarias.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/inversion-empresas-que-desarrollen-actividades-agrarias.html",
+     "cuantia": "El 20 % de lo invertido (o del valor de los bienes aportados), con un máximo conjunto de 20.000 €",
+     "requisitos": [
+      "Que aportes capital o reservas, prestes dinero, des garantías o participes en cuentas en participación.",
+      "Que sea en una de estas: sociedad de fomento forestal o de gestión conjunta; entidad o cooperativa agraria o de explotación comunitaria dedicada solo a actividades agrarias; o entidad para recuperar tierras agrarias de Galicia.",
+      "Que la operación conste en escritura pública, con tu identidad y el importe.",
+      "Que mantengas la inversión y las garantías al menos cinco años.",
+      "Para préstamos: que venzan a cinco años o más y no se amortice más del 20 % del principal al año.",
+      "Que no hagas funciones ejecutivas ni de dirección en la entidad durante diez años.",
+      "Que no tengas relación laboral con ella en diez años, salvo en sociedades laborales o cooperativas.",
+      "Que no apliques a esa inversión otra deducción autonómica por invertir en empresas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-adquisicion-acciones-participaciones",
+   "nombre": "Invertir en acciones de empresas nuevas de Galicia y financiarlas",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/inversion-adquisicion-acciones-participaciones.html",
+     "cuantia": "30 % de lo invertido en capital, prestado o garantizado, con un límite conjunto de 20.000 €. En compra de capital de una pyme innovadora, empresa de base tecnológica o participada por universidades u organismos de investigación: 45 %, límite 35.000 €",
+     "requisitos": [
+      "Que inviertas en capital de una sociedad anónima, limitada, laboral o cooperativa, o le prestes o garantices dinero el año en que se constituye o amplía capital.",
+      "Que la sociedad tenga domicilio en Galicia y actividad económica (no gestionar patrimonio) durante tres años.",
+      "Que tenga una persona residente en Galicia a jornada completa, con contrato de un año como mínimo, formalizado dentro de los dos años siguientes a la constitución o ampliación (el contrato no se exige así en laborales y cooperativas).",
+      "Para ampliaciones: que la sociedad tenga como máximo tres años y aumente su plantilla en Galicia.",
+      "Para capital: que con tus familiares hasta tercer grado tengas entre el 1 % y el 40 %; si prestas o garantizas no hace falta participar, pero no puedes pasar del 40 %.",
+      "Para préstamos o garantías: que superen el 1 % del patrimonio neto, duren al menos cinco años y no se amortice más del 20 % al año.",
+      "Que conste en escritura pública y mantengas las participaciones al menos tres años.",
+      "Que en diez años no dirijas la sociedad ni trabajes en ella (trabajar sí se admite en laborales y cooperativas).",
+      "Que no apliques a esa inversión otra deducción autonómica por invertir en empresas."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/inversion-adquisicion-acciones-participaciones.html",
+     "cuantia": "30 % de lo invertido en capital, prestado o garantizado, con un límite conjunto de 20.000 €. En compra de capital de una pyme innovadora, empresa de base tecnológica o participada por universidades u organismos de investigación: 45 %, límite 35.000 €",
+     "requisitos": [
+      "Que inviertas en capital de una sociedad anónima, limitada, laboral o cooperativa, o le prestes o garantices dinero el año en que se constituye o amplía capital.",
+      "Que la sociedad tenga domicilio en Galicia y actividad económica (no gestionar patrimonio) durante tres años.",
+      "Que tenga una persona residente en Galicia a jornada completa, con contrato de un año como mínimo, formalizado dentro de los dos años siguientes a la constitución o ampliación (el contrato no se exige así en laborales y cooperativas).",
+      "Para ampliaciones: que la sociedad tenga como máximo tres años y aumente su plantilla en Galicia.",
+      "Para capital: que con tus familiares hasta tercer grado tengas entre el 1 % y el 40 %; si prestas o garantizas no hace falta participar, pero no puedes pasar del 40 %.",
+      "Para préstamos o garantías: que superen el 1 % del patrimonio neto, duren al menos cinco años y no se amortice más del 20 % al año.",
+      "Que conste en escritura pública y mantengas las participaciones al menos tres años.",
+      "Que en diez años no dirijas la sociedad ni trabajes en ella (trabajar sí se admite en laborales y cooperativas).",
+      "Que no apliques a esa inversión otra deducción autonómica por invertir en empresas."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/inversion-adquisicion-acciones-participaciones.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/inversion-adquisicion-acciones-participaciones.html",
+     "cuantia": "30 % de lo invertido en capital, prestado o garantizado, con un límite conjunto de 20.000 €. En compra de capital de una pyme innovadora, empresa de base tecnológica o participada por universidades u organismos de investigación: 45 %, límite 35.000 €",
+     "requisitos": [
+      "Que inviertas en capital de una sociedad anónima, limitada, laboral o cooperativa, o le prestes o garantices dinero el año en que se constituye o amplía capital.",
+      "Que la sociedad tenga domicilio en Galicia y actividad económica (no gestionar patrimonio) durante tres años.",
+      "Que tenga una persona residente en Galicia a jornada completa, con contrato de un año como mínimo, formalizado dentro de los dos años siguientes a la constitución o ampliación (el contrato no se exige así en laborales y cooperativas).",
+      "Para ampliaciones: que la sociedad tenga como máximo tres años y aumente su plantilla en Galicia.",
+      "Para capital: que con tus familiares hasta tercer grado tengas entre el 1 % y el 40 %; si prestas o garantizas no hace falta participar, pero no puedes pasar del 40 %.",
+      "Para préstamos o garantías: que superen el 1 % del patrimonio neto, duren al menos cinco años y no se amortice más del 20 % al año.",
+      "Que conste en escritura pública y mantengas las participaciones al menos tres años.",
+      "Que en diez años no dirijas la sociedad ni trabajes en ella (trabajar sí se admite en laborales y cooperativas).",
+      "Que no apliques a esa inversión otra deducción autonómica por invertir en empresas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adquisicion-libros-texto-material-escolar",
+   "nombre": "Libros de texto y material escolar",
+   "situaciones": [
+    "libros"
+   ],
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/adquisicion-libros-texto-material-escolar.html",
+     "cuantia": "15 % de lo pagado, con un máximo de 105 € por cada descendiente matriculado. El gasto en material escolar tiene un límite de 300 € al año y de 150 € si es deportivo",
+     "requisitos": [
+      "Que hayas comprado libros de texto o material escolar de primaria, ESO o educación especial para tus hijos o descendientes.",
+      "Que te den derecho al mínimo por descendientes (salvo que pagues tú las facturas siendo el progenitor sin ese derecho).",
+      "Que estén matriculados en centros sostenidos con fondos públicos.",
+      "Que la renta de 2024 por miembro de la unidad familiar no pase de 30.000 €.",
+      "Que las facturas sean de entre el 1 de julio y el 31 de diciembre.",
+      "Que guardes factura detallada y justificante del pago (en 2025 también vale haber pagado en efectivo).",
+      "Que ese hijo no haya tenido beca, ayuda o fondo solidario de libros que cubra ese curso."
+     ]
+    }
+   }
+  },
+  {
+   "id": "nacimiento-adopcion-hijos",
+   "nombre": "Nacimiento o adopción de hijos",
+   "situaciones": [
+    "nacimiento"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/nacimiento-adopcion-hijos.html",
+     "cuantia": "Hasta 360 € por el primer hijo, 1.200 € por el segundo y 2.400 € por el tercero y siguientes si tu base imponible menos el mínimo personal y familiar es de 22.000 € o menos; a partir de 22.000,01 € son 300 € por hijo (360 € en caso de parto múltiple). En los dos años siguientes: 360 €, 1.200 € y 2.400 € hasta 22.000 €; 300 € por hijo entre 22.000,01 y 31.000 €; y 0 € por encima de 31.000 €. Las cuantías suben un 20 % en municipios de menos de 5.000 habitantes y se duplican si el hijo tiene un grado de discapacidad igual o superior al 33 %",
+     "requisitos": [
+      "Que hayas tenido o adoptado un hijo ese año, o en 2020 o 2021.",
+      "Que el hijo conviva contigo al final de cada año en que apliques la deducción.",
+      "Para los dos años siguientes: que tus bases imponibles, restado el mínimo personal y familiar, no pasen de 31.000 € (el año del nacimiento no hay tope de renta).",
+      "Para las cuantías mayores del primero, segundo o tercer hijo: que esa renta no pase de 22.000 €.",
+      "Para el 20 % más: que residas en un municipio de menos de 5.000 habitantes o resultante de una fusión o incorporación.",
+      "Para el doble: que el hijo tenga reconocida una discapacidad del 33 % o más."
+     ],
+     "sigue": 2
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/nacimiento-adopcion-hijos.html",
+     "cuantia": "Hasta 360 € por el primer hijo, 1.200 € por el segundo y 2.400 € por el tercero y siguientes si tu base imponible menos el mínimo personal y familiar es de 22.000 € o menos; a partir de 22.000,01 € son 300 € por hijo (360 € en caso de parto múltiple). En los dos años siguientes: 360 €, 1.200 € y 2.400 € hasta 22.000 €; 300 € por hijo entre 22.000,01 y 31.000 €; y 0 € por encima de 31.000 €. Las cuantías suben un 20 % en municipios de menos de 5.000 habitantes y se duplican si el hijo tiene un grado de discapacidad igual o superior al 33 %",
+     "requisitos": [
+      "Que hayas tenido o adoptado un hijo ese año, o en 2021 o 2022.",
+      "Que el hijo conviva contigo al final de cada año en que apliques la deducción.",
+      "Para los dos años siguientes: que tus bases imponibles, restado el mínimo personal y familiar, no pasen de 31.000 € (el año del nacimiento no hay tope de renta).",
+      "Para las cuantías mayores del primero, segundo o tercer hijo: que esa renta no pase de 22.000 €.",
+      "Para el 20 % más: que residas en un municipio de menos de 5.000 habitantes o resultante de una fusión o incorporación.",
+      "Para el doble: que el hijo tenga reconocida una discapacidad del 33 % o más."
+     ],
+     "sigue": 2
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/nacimiento-adopcion-hijos.html",
+     "como": 2025,
+     "sigue": 2
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/nacimiento-adopcion-hijos.html",
+     "cuantia": "Hasta 360 € por el primer hijo, 1.200 € por el segundo y 2.400 € por el tercero y siguientes si tu base imponible menos el mínimo personal y familiar es de 22.000 € o menos; a partir de 22.000,01 € son 300 € por hijo (360 € en caso de parto múltiple). En los dos años siguientes: 360 €, 1.200 € y 2.400 € hasta 22.000 €; 300 € por hijo entre 22.000,01 y 31.000 €; y 0 € por encima de 31.000 €. Las cuantías suben un 20 % en municipios de menos de 5.000 habitantes y se duplican si el hijo tiene un grado de discapacidad igual o superior al 33 %",
+     "requisitos": [
+      "Que hayas tenido o adoptado un hijo ese año, o en 2023 o 2024.",
+      "Que el hijo conviva contigo al final de cada año en que apliques la deducción.",
+      "Para los dos años siguientes: que tus bases imponibles, restado el mínimo personal y familiar, no pasen de 31.000 € (el año del nacimiento no hay tope de renta).",
+      "Para las cuantías mayores del primero, segundo o tercer hijo: que esa renta no pase de 22.000 €.",
+      "Para el 20 % más: que residas en un municipio de menos de 5.000 habitantes o resultante de una fusión o incorporación.",
+      "Para el doble: que el hijo tenga reconocida una discapacidad del 33 % o más."
+     ],
+     "sigue": 2
+    }
+   }
+  },
+  {
+   "id": "obras-mejora-eficiencia-energetica-edificios-viviendas",
+   "nombre": "Obras de eficiencia energética en viviendas",
+   "situaciones": [
+    "obras"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/obras-mejora-eficiencia-energetica-edificios-viviendas.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/obras-mejora-eficiencia-energetica-edificios-viviendas.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/obras-mejora-eficiencia-energetica-edificios-viviendas.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/obras-mejora-eficiencia-energetica-edificios-viviendas.html",
+     "cuantia": "15 % de lo invertido en las obras, con una base máxima de 9.000 € por contribuyente. Además, el 100 % del coste del certificado y de las tasas de inscripción, con un límite único de 150 €",
+     "requisitos": [
+      "Que seas pleno propietario o nudo propietario y pagues las obras (no vale ser inquilino o usufructuario).",
+      "Que sea una vivienda: habitual, segunda residencia, vacía o alquilada (si el alquiler no tributa como actividad económica).",
+      "Que las obras hayan terminado ese año y tengan los permisos necesarios.",
+      "Que mejoren la eficiencia y suban al menos una letra en la calificación energética, en emisiones y en consumo de energía primaria no renovable.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
+      "Que antes de acabar el plazo de la declaración se presente en el registro de Galicia el certificado energético inscrito y un informe técnico del salto de letra.",
+      "Que se presenten también las facturas y sus justificantes de pago.",
+      "Que no apliques a las mismas cantidades las deducciones por energías renovables o por aldeas modelo."
+     ]
+    }
+   }
+  },
+  {
+   "id": "rehabilitacion-bienes-inmuebles-situados-centros-historicos",
+   "nombre": "Rehabilitación de inmuebles en centros históricos",
+   "situaciones": [
+    "reforma"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/rehabilitacion-bienes-inmuebles-situados-centros-historicos.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-galicia/rehabilitacion-bienes-inmuebles-situados-centros-historicos.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/rehabilitacion-bienes-inmuebles-situados-centros-historicos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/rehabilitacion-bienes-inmuebles-situados-centros-historicos.html",
+     "cuantia": "15 % de lo invertido en la rehabilitación, con un máximo de 9.000 €",
+     "requisitos": [
+      "Que el inmueble sea tuyo.",
+      "Que esté en uno de los centros históricos de Galicia fijados por la orden de 1 de marzo de 2018, con certificado del ayuntamiento.",
+      "Que las obras tengan los permisos administrativos.",
+      "Que sirvan sobre todo para reconstruirlo (estructuras, fachadas, cubiertas y similares).",
+      "Que cuesten más del 25 % del precio de compra (si compraste en los dos años anteriores a las obras) o, si no, del valor de mercado, sin contar el suelo."
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,997 @@
+{
+ "id": "illes-balears",
+ "nombre": "Illes Balears",
+ "deducciones": [
+  {
+   "id": "acogida-personas-desplazadas-conflicto-ucrania",
+   "nombre": "Acogida de personas desplazadas por el conflicto de Ucrania",
+   "situaciones": [
+    "ucrania"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/acogida-personas-desplazadas-conflicto-ucrania.html",
+     "cuantia": "150 € por cada persona acogida, con un máximo de 600 € por contribuyente",
+     "requisitos": [
+      "Que acogieras a personas desplazadas por el conflicto de Ucrania.",
+      "Que la acogida durara al menos tres meses (cuenta también el tiempo anterior al 31 de marzo de 2022).",
+      "Que la persona acogida no fuera familiar tuya hasta el segundo grado, ni de sangre ni por afinidad.",
+      "Que tengas a tu nombre el certificado del órgano que gestiona las acogidas, con el número de personas y la duración."
+     ]
+    }
+   }
+  },
+  {
+   "id": "adopcion",
+   "nombre": "Adopción de un hijo o hija",
+   "situaciones": [
+    "nacimiento"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/adopcion.html",
+     "cuantia": "800 € por el primer hijo o hija, 1.000 € por el segundo, 1.200 € por el tercero y 1.400 € por el cuarto y siguientes",
+     "requisitos": [
+      "Que hayas adoptado un hijo que te dé derecho al mínimo por descendientes.",
+      "Que la adopción se inscribiera en el registro civil ese año.",
+      "Que no sea hijo de tu cónyuge o pareja de hecho.",
+      "Que la suma de tu base imponible general y del ahorro no supere: 33.000 € en individual o 52.800 € en conjunta; 39.600 € o 63.360 € con familia numerosa o monoparental con dos o más hijos.",
+      "Que no cobres ayudas públicas de las Illes Balears por causa de adopción."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/adopcion.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/adopcion.html",
+     "cuantia": "800 € por el primer hijo o hija, 1.000 € por el segundo, 1.200 € por el tercero y 1.400 € por el cuarto y siguientes",
+     "requisitos": [
+      "Que hayas adoptado un hijo que te dé derecho al mínimo por descendientes.",
+      "Que la adopción se inscribiera en el registro civil ese año.",
+      "Que no sea hijo de tu cónyuge o pareja de hecho.",
+      "Que la suma de tu base imponible general y del ahorro no supere: 33.000 € en individual o 52.800 € en conjunta; 39.600 € o 63.360 € con familia numerosa o monoparental con dos o más hijos.",
+      "Que no cobres ayudas públicas de las Illes Balears por causa de nacimiento."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-habitual-favor-determinados-colectivos",
+   "nombre": "Alquiler de la vivienda habitual en las Illes Balears",
+   "situaciones": [
+    "alquiler"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/arrendamiento-vivienda-habitual-favor-determinados-colectivos.html",
+     "cuantia": "15 % de lo que pagaste por el alquiler de tu vivienda habitual, con un máximo de 440 € al año",
+     "requisitos": [
+      "Que cumplas al menos una de estas: tener menos de 36 años; discapacidad física o sensorial del 65 % o más, o psíquica del 33 % o más; convivir con hijos en patria potestad en una familia numerosa (incluye la monoparental con un hijo con discapacidad del 33 % o más); o en una familia monoparental con dos o más hijos.",
+      "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual ni 52.800 € en conjunta.",
+      "Que sea tu vivienda habitual, la ocupes y el contrato dure un año o más.",
+      "Que tú firmes el contrato como arrendatario.",
+      "Que se haya depositado la fianza en el Instituto Balear de la Vivienda.",
+      "Que durante al menos medio año ni tú ni tu unidad familiar tuvierais otra vivienda a menos de 70 kilómetros (no cuenta si está fuera de Baleares o en otra isla).",
+      "Que no tengas derecho ese año a la deducción por inversión en vivienda habitual."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-vivienda-habitual",
+   "nombre": "Alquiler de la vivienda habitual en las Illes Balears",
+   "situaciones": [
+    "alquiler"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/arrendamiento-vivienda-habitual.html",
+     "cuantia": "15 % del alquiler, hasta 530 € al año; o 20 %, hasta 650 €, en los casos especiales",
+     "requisitos": [
+      "Que cumplas al menos una de estas: menos de 36 años; más de 65 sin actividad laboral; discapacidad del 33 % o más; mínimo por discapacidad de ascendientes o descendientes; familia numerosa; o monoparental con dos o más hijos.",
+      "Que la suma de tu base imponible general y del ahorro no supere: 33.000 € en individual o 52.800 € en conjunta; 39.600 € o 63.360 € con familia numerosa o monoparental.",
+      "Que sea tu vivienda habitual, la ocupes y el contrato dure un año o más.",
+      "Que durante al menos medio año ni tú ni tu unidad familiar tuvierais otra vivienda a menos de 70 kilómetros (salvo fuera de Baleares, en otra isla o si genera rentas de alquiler).",
+      "Que no tengas derecho ese año a la deducción por inversión en vivienda habitual.",
+      "Para el 20 %: que cumplas al menos una de estas: menos de 30 años; discapacidad del 33 % o más; mínimo por discapacidad de ascendientes o descendientes; familia numerosa; o monoparental con dos o más hijos."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/arrendamiento-vivienda-habitual.html",
+     "cuantia": "15 % del alquiler, hasta 530 € al año; o 20 %, hasta 650 €, en los casos especiales",
+     "requisitos": [
+      "Que cumplas al menos una de estas: menos de 36 años; más de 65 sin actividad laboral; discapacidad del 33 % o más; mínimo por discapacidad de ascendientes o descendientes; familia numerosa; o monoparental con dos o más hijos.",
+      "Que la suma de tu base imponible general y del ahorro no supere: 33.000 € en individual o 52.800 € en conjunta; 39.600 € o 63.360 € con familia numerosa o monoparental.",
+      "Que sea tu vivienda habitual, la ocupes y el contrato dure un año o más.",
+      "Que durante al menos medio año ni tú ni tu unidad familiar tuvierais otra vivienda a menos de 70 kilómetros (salvo fuera de Baleares, en otra isla o si genera rentas de alquiler).",
+      "Que no tengas derecho ese año a la deducción por inversión en vivienda habitual.",
+      "Para el 20 %: que cumplas al menos una de estas: menos de 30 años; discapacidad del 33 % o más; mínimo por discapacidad de ascendientes o descendientes; familia numerosa; o monoparental con dos o más hijos."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/arrendamiento-vivienda-habitual.html",
+     "cuantia": "15 % del alquiler, hasta 530 € al año; o 20 %, hasta 650 €, en los casos especiales",
+     "requisitos": [
+      "Que cumplas al menos una de estas: menos de 36 años; más de 65 sin actividad laboral; discapacidad del 33 % o más; mínimo por discapacidad de ascendientes o descendientes; familia numerosa; monoparental con dos o más hijos; o autónomo de alta al menos 183 días.",
+      "Que la suma de tu base imponible general y del ahorro no supere: 33.000 € en individual o 52.800 € en conjunta; 39.600 € o 63.360 € con familia numerosa general o monoparental con dos o más hijos; 42.900 € o 68.640 € con numerosa especial.",
+      "Que sea tu vivienda habitual, la ocupes y el contrato dure un año o más.",
+      "Que durante al menos medio año ni tú ni tu unidad familiar tuvierais otra vivienda a menos de 70 kilómetros (salvo fuera de Baleares, en otra isla o si genera rentas de alquiler).",
+      "Que no tengas derecho ese año a la deducción por inversión en vivienda habitual.",
+      "Para el 20 %: que cumplas al menos una de estas: menos de 30 años; discapacidad del 33 % o más; mínimo por discapacidad de ascendientes o descendientes; familia numerosa; monoparental con dos o más hijos; o autónomo de alta al menos 183 días."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-illes-balears-derivado-traslado-laboral",
+   "nombre": "Alquiler de la vivienda por un traslado de trabajo entre islas",
+   "situaciones": [
+    "alquiler&mudanzaTrabajo"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/arrendamiento-illes-balears-derivado-traslado-laboral.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/arrendamiento-illes-balears-derivado-traslado-laboral.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/arrendamiento-illes-balears-derivado-traslado-laboral.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/arrendamiento-illes-balears-derivado-traslado-laboral.html",
+     "cuantia": "15 % de los gastos de alquiler pagados, con un máximo de 440 € al año por contribuyente",
+     "requisitos": [
+      "Que sea el alquiler de un inmueble destinado a vivienda y que lo ocupes efectivamente.",
+      "Que el traslado sea de tu isla de residencia a otra isla del archipiélago balear, dentro de una misma relación laboral por cuenta ajena.",
+      "Que hayas constituido el depósito de la fianza a favor del Instituto Balear de la Vivienda.",
+      "Que la suma de tu base imponible general y tu base imponible del ahorro no supere 33.000 € en tributación individual ni 52.800 € en tributación conjunta.",
+      "Que identifiques al arrendador en la autoliquidación, indicando su NIF/NIE.",
+      "Que puedas justificar documentalmente el gasto y el resto de requisitos (recibo, factura, contrato, justificante de la fianza y certificado de empresa del cambio de centro de trabajo a otra isla).",
+      "Que el traslado temporal no rebase los tres años de duración."
+     ]
+    }
+   }
+  },
+  {
+   "id": "fomento-autoocupacion",
+   "nombre": "Alta como autónomo por primera vez en Baleares",
+   "situaciones": [
+    "autonomo"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/fomento-autoocupacion.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/fomento-autoocupacion.html",
+     "cuantia": "1.000 € por cada contribuyente que cause el alta por primera vez",
+     "requisitos": [
+      "Que te des de alta por primera vez en el censo de empresarios, profesionales y retenedores.",
+      "Que desarrolles la actividad principalmente en las Illes Balears.",
+      "Que sigas en ese censo al menos un año desde el alta.",
+      "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual ni 52.800 € en conjunta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "subvenciones-ayudas-paliar-inflacion-ano-2023",
+   "nombre": "Ayudas de las Illes Balears por la inflación de 2023",
+   "situaciones": [
+    "ayuda"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/subvenciones-ayudas-paliar-inflacion-ano-2023.html",
+     "cuantia": "Compensa el impuesto autonómico que pagaste por esa ayuda",
+     "requisitos": [
+      "Que la subvención o ayuda te la hubiera otorgado la comunidad autónoma de las Illes Balears.",
+      "Que la subvención o ayuda tuviera por objeto paliar el impacto provocado por la inflación durante el año 2023.",
+      "Que la subvención o ayuda no forme parte, en ningún caso, de los rendimientos de tus actividades económicas.",
+      "Que la subvención o ayuda se integre en la parte autonómica de la base liquidable general."
+     ]
+    }
+   }
+  },
+  {
+   "id": "subvenciones-ayudas-declaracion-zona-afectada-emergencia",
+   "nombre": "Ayudas por zonas afectadas gravemente por una emergencia",
+   "situaciones": [
+    "ayuda&catastrofe"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/subvenciones-ayudas-declaracion-zona-afectada-emergencia.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/subvenciones-ayudas-declaracion-zona-afectada-emergencia.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/subvenciones-ayudas-declaracion-zona-afectada-emergencia.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/subvenciones-ayudas-declaracion-zona-afectada-emergencia.html",
+     "cuantia": "Compensa el impuesto que pagaste por esa ayuda",
+     "requisitos": [
+      "Que las subvenciones o ayudas públicas te las otorgue la comunidad autónoma de las Illes Balears.",
+      "Que esas subvenciones o ayudas sean por daños de emergencias.",
+      "Que el Consejo de Ministros haya declarado esas zonas afectadas gravemente por una emergencia de protección civil, de acuerdo con el artículo 23 de la ley 17/2015, de 9 de julio.",
+      "Que esos rendimientos de la subvención o ayuda estén en tu base imponible general."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-aprendizaje-extraescolar-idiomas-extranjeros",
+   "nombre": "Clases extraescolares de idiomas de los hijos",
+   "situaciones": [
+    "idiomas"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/gastos-aprendizaje-extraescolar-idiomas-extranjeros.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/gastos-aprendizaje-extraescolar-idiomas-extranjeros.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/gastos-aprendizaje-extraescolar-idiomas-extranjeros.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/gastos-aprendizaje-extraescolar-idiomas-extranjeros.html",
+     "cuantia": "15 % de los importes destinados al aprendizaje extraescolar de idiomas, con un límite de 110 € por hijo (puede aplicarse de forma global al conjunto de hijos)",
+     "requisitos": [
+      "Que los gastos sean por hijos que den derecho al mínimo por descendientes.",
+      "Que los hijos cursen estudios del segundo ciclo de educación infantil, educación primaria, educación secundaria obligatoria, bachillerato o ciclos formativos de formación profesional específica.",
+      "Que sea aprendizaje de lengua extranjera fuera del horario correspondiente a su currículo (escuela oficial de idiomas, academia de idiomas o actividad extraescolar en colegio bilingüe).",
+      "Que no se trate de estudios cursados en el extranjero ni de campamentos de verano, en el extranjero o en territorio nacional.",
+      "Que la suma de la base imponible general y la base imponible del ahorro no supere 33.000 € en tributación individual o 52.800 € en tributación conjunta.",
+      "Que conserves las facturas o los documentos equivalentes a disposición de la administración tributaria."
+     ]
+    }
+   }
+  },
+  {
+   "id": "declarantes-discapacidad-descendientes-condicion",
+   "nombre": "Discapacidad propia o de los descendientes",
+   "situaciones": [
+    "discapacidadPropia",
+    "discapacidad"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/declarantes-discapacidad-descendientes-condicion.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/declarantes-discapacidad-descendientes-condicion.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/declarantes-discapacidad-descendientes-condicion.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/declarantes-discapacidad-descendientes-condicion.html",
+     "cuantia": "88 € si la discapacidad física o sensorial es de grado igual o superior al 33 % e inferior al 65 %; 165 € si es de grado igual o superior al 65 %, y 165 € si la discapacidad psíquica es de grado igual o superior al 33 %",
+     "requisitos": [
+      "Que tengas reconocida una discapacidad tú, tu cónyuge u otro miembro de tu unidad familiar, o tus descendientes.",
+      "Que quien tiene la discapacidad resida en las Illes Balears.",
+      "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual ni 52.800 € en conjunta."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-determinadas-entidades-destinadas-investigacion",
+   "nombre": "Donaciones a entidades de investigación, ciencia o innovación",
+   "situaciones": [
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/donaciones-determinadas-entidades-destinadas-investigacion.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/donaciones-determinadas-entidades-destinadas-investigacion.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/donaciones-determinadas-entidades-destinadas-investigacion.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/donaciones-determinadas-entidades-destinadas-investigacion.html",
+     "cuantia": "25 % de las donaciones dinerarias, con un máximo del 15 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que dones dinero, no bienes, para financiar investigación, desarrollo científico o tecnológico o innovación.",
+      "Que dones a una de estas: la Administración balear o sus entes dedicados a la investigación; la Universidad de las Illes Balears; una entidad sin fines lucrativos de la ley 49/2002; o una entidad parcialmente exenta del impuesto sobre sociedades (artículo 9.3).",
+      "Que, si es una entidad de la ley 49/2002, su fin principal sea la investigación o innovación en las Illes Balears y esté inscrita en el registro balear de fundaciones.",
+      "Que, en ese mismo caso, la consejería haya declarado por resolución que la entidad cumple los requisitos.",
+      "Que tengas el certificado de la entidad que recibe la donación."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-entidades-tercer-sector",
+   "nombre": "Donaciones a entidades del tercer sector",
+   "situaciones": [
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/donaciones-entidades-tercer-sector.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/donaciones-entidades-tercer-sector.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/donaciones-entidades-tercer-sector.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/donaciones-entidades-tercer-sector.html",
+     "cuantia": "25 % del importe de las donaciones dinerarias, con una base máxima de deducción de 165 € al año",
+     "requisitos": [
+      "Que la donación sea en dinero y la hagas durante el periodo impositivo.",
+      "Que dones a una entidad sin ánimo de lucro del tercer sector de acción social.",
+      "Que la entidad esté inscrita en el registro correspondiente de la consejería de familias y asuntos sociales.",
+      "Que la entidad cumpla los requisitos de los artículos 2 y 3 de la ley 49/2002, de régimen fiscal de las entidades sin fines lucrativos, o esté parcialmente exenta del impuesto sobre sociedades según el artículo 9.3 de la lis.",
+      "Que la entidad beneficiaria te expida el certificado que acredite la donación."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-paliar-efectos-conflicto-ucrania",
+   "nombre": "Donaciones para ayudar a las personas afectadas por el conflicto de Ucrania",
+   "situaciones": [
+    "ucrania",
+    "ong"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/donaciones-paliar-efectos-conflicto-ucrania.html",
+     "cuantia": "El 50 % del valor de los bienes o de las cantidades donadas, con un máximo de 150 € por declaración",
+     "requisitos": [
+      "Que donaras dinero o bienes a una entidad sin fines lucrativos de la ley 49/2002.",
+      "Que la donación fuera para paliar los efectos de la invasión de Ucrania sobre las personas.",
+      "Que tengas el certificado de la entidad que la recibió."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-entidades-objeto-fomento-lengua-catalana",
+   "nombre": "Donaciones para fomentar la lengua catalana",
+   "situaciones": [
+    "ong",
+    "cultura"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/donaciones-entidades-objeto-fomento-lengua-catalana.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/donaciones-entidades-objeto-fomento-lengua-catalana.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/donaciones-entidades-objeto-fomento-lengua-catalana.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/donaciones-entidades-objeto-fomento-lengua-catalana.html",
+     "cuantia": "15 % de las donaciones dinerarias, sin superar el 10 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que dones dinero.",
+      "Que dones a una de estas: la Administración balear o sus entes dedicados a fomentar la lengua catalana; la Universidad de las Illes Balears, un centro de investigación o un centro superior de enseñanzas artísticas balear; una entidad sin fines lucrativos de la ley 49/2002; o una entidad parcialmente exenta del impuesto sobre sociedades (artículo 9.3).",
+      "Que, si es una entidad de la ley 49/2002, su fin principal sea fomentar la lengua catalana y esté inscrita en el registro balear de fundaciones.",
+      "Que, en ese mismo caso, la consejería de política lingüística haya declarado por resolución que cumple los requisitos.",
+      "Que tengas el certificado de la entidad que recibe la donación.",
+      "Que no apliques por las mismas cantidades la deducción por mecenazgo cultural."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-cesiones-comodato-cv-colaboracion-deportivo",
+   "nombre": "Donaciones y convenios de mecenazgo deportivo",
+   "situaciones": [
+    "ong",
+    "deporte"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/donaciones-cesiones-comodato-cv-colaboracion-deportivo.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/donaciones-cesiones-comodato-cv-colaboracion-deportivo.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/donaciones-cesiones-comodato-cv-colaboracion-deportivo.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/donaciones-cesiones-comodato-cv-colaboracion-deportivo.html",
+     "cuantia": "15 % de las donaciones, cesiones de uso, comodatos y convenios de colaboración, con un máximo de 660 € al año",
+     "requisitos": [
+      "Que la donación, cesión de uso, contrato de comodato o convenio de colaboración se refiera al mecenazgo deportivo.",
+      "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en tributación individual o 52.800 € en tributación conjunta.",
+      "Que si la cesión de uso o el comodato dura menos de un año, se prorratee la deducción en función del número de días del periodo anual.",
+      "Que si la duración es superior a un año, apliques la deducción solo durante un máximo de tres ejercicios."
+     ]
+    }
+   }
+  },
+  {
+   "id": "cursar-estudios-educacion-superior-fuera-habitual",
+   "nombre": "Estudios de educación superior fuera de la isla para descendientes",
+   "situaciones": [
+    "fuera"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/cursar-estudios-educacion-superior-fuera-habitual.html",
+     "cuantia": "1.760 € por cada descendiente, sin superar el 50 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que tus descendientes dependan económicamente de ti.",
+      "Que cursen fuera de la isla de las Baleares donde resides habitualmente estudios universitarios, enseñanzas artísticas superiores, formación profesional de grado superior, enseñanzas profesionales de artes plásticas y diseño de grado superior, enseñanzas deportivas de grado superior o cualquier otro estudio considerado educación superior.",
+      "Que los estudios abarquen un curso académico completo o un mínimo de 30 créditos.",
+      "Que no haya oferta educativa pública, distinta de la virtual o a distancia, en la isla de Mallorca para realizar esos estudios, o que, existiendo, hayas solicitado el ingreso y te hayan inadmitido por los criterios de admisión.",
+      "Que la suma de tu base imponible general y tu base imponible del ahorro no supere 33.000 € en tributación individual o 52.800 € en tributación conjunta.",
+      "Que tu descendiente no haya obtenido rentas en el ejercicio por importe superior a 8.000 €.",
+      "Que tu descendiente dé derecho al mínimo por descendientes."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/cursar-estudios-educacion-superior-fuera-habitual.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/cursar-estudios-educacion-superior-fuera-habitual.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/cursar-estudios-educacion-superior-fuera-habitual.html",
+     "cuantia": "1.800 € por cada descendiente, sin superar el 50 % de la cuota íntegra autonómica",
+     "requisitos": [
+      "Que tus descendientes dependan económicamente de ti.",
+      "Que cursen fuera de la isla de las Baleares donde resides habitualmente estudios universitarios, enseñanzas artísticas superiores, formación profesional de grado superior, enseñanzas profesionales de artes plásticas y diseño de grado superior, enseñanzas deportivas de grado superior o cualquier otro estudio considerado educación superior.",
+      "Que los estudios abarquen un curso académico completo o un mínimo de 30 créditos.",
+      "Que la suma de tu base imponible general y tu base imponible del ahorro no supere 33.000 € en tributación individual o 52.800 € en tributación conjunta.",
+      "Que tu descendiente no haya obtenido rentas en el ejercicio por importe superior a 8.000 €.",
+      "Que tu descendiente dé derecho al mínimo por descendientes."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-bienes-inmuebles-otros-gastos",
+   "nombre": "Gastos del arrendador de vivienda en las Illes Balears",
+   "situaciones": [
+    "casero"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/arrendamiento-bienes-inmuebles-otros-gastos.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/arrendamiento-bienes-inmuebles-otros-gastos.html",
+     "cuantia": "50 % de seguros de daños, reparaciones, comunidad, tributos, gastos del contrato y certificado energético, hasta 1.500 € al año (1.800 € si alquilas a la Administración balear o a su sector público)",
+     "requisitos": [
+      "Que la vivienda esté situada en las Illes Balears.",
+      "Que el contrato de arrendamiento con un mismo arrendatario dure un año o más.",
+      "Que hayas constituido el depósito de la fianza a favor del Instituto Balear de la Vivienda.",
+      "Que declares en el IRPF las rentas de ese alquiler como rendimientos del capital inmobiliario.",
+      "Que la suma de tu base imponible general y la del ahorro no supere 84.480 € si tributas en conjunto, ni 52.800 € si tributas individualmente.",
+      "Que la vivienda no se haya alquilado en los dos ejercicios fiscales inmediatamente anteriores.",
+      "Que la renta del arrendamiento no sea superior a 15 € mensuales por metro cuadrado de superficie útil de la vivienda.",
+      "Que pagues los gastos en el mismo periodo impositivo y los guardes con facturas o documentos equivalentes, a disposición de la administración tributaria.",
+      "Que apliques la deducción solo una vez, en el primer ejercicio en que cumplas todos los requisitos."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-relativos-ascendentes-mayores-65-anos",
+   "nombre": "Gastos por ascendientes mayores de 65 años",
+   "situaciones": [
+    "ascendientes"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/gastos-relativos-ascendentes-mayores-65-anos.html",
+     "cuantia": "40 % del importe anual satisfecho por esos gastos, con un máximo de 3.600 € al año por contribuyente y por ascendiente",
+     "requisitos": [
+      "Que la declaración sea de una persona fallecida antes del 13 de diciembre de 2024.",
+      "Que el ascendiente sea mayor de 65 años y dé derecho al mínimo por ascendientes.",
+      "Que el gasto sea centro de día, custodia, comedor, actividades en el centro de día o una persona contratada para cuidarle.",
+      "Que la persona contratada esté de alta en la Seguridad Social."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-derivados-esclerosis-lateral-amiotrofica",
+   "nombre": "Gastos por esclerosis lateral amiotrófica (ELA)",
+   "situaciones": [
+    "salud"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/gastos-derivados-esclerosis-lateral-amiotrofica.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/gastos-derivados-esclerosis-lateral-amiotrofica.html",
+     "cuantia": "100 % de los gastos por la ELA, con un máximo de 3.500 € (compartido entre quienes puedan aplicar el mínimo por la misma persona)",
+     "requisitos": [
+      "Que los gastos se deban a la ELA que tienes tú, o un descendiente o ascendiente que te dé derecho a su mínimo.",
+      "Que la suma de tu base imponible general y del ahorro no supere 52.800 € en individual ni 84.480 € en conjunta.",
+      "Que no incluyas primas de seguros de salud ni gastos ajenos a la ELA.",
+      "Que guardes las facturas de los gastos."
+     ]
+    }
+   }
+  },
+  {
+   "id": "determinados-gastos-relativos-personas-mayores-discapacidad",
+   "nombre": "Gastos por personas mayores de 65 años o con discapacidad",
+   "situaciones": [
+    "ascendientes",
+    "discapacidad"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/determinados-gastos-relativos-personas-mayores-discapacidad.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/determinados-gastos-relativos-personas-mayores-discapacidad.html",
+     "cuantia": "40 % de los gastos satisfechos, con un máximo de 660 € al año por cada persona atendida",
+     "requisitos": [
+      "Que la persona atendida seas tú (si tienes más de 65 años o una discapacidad del 33 % o más) o un familiar de los del requisito siguiente.",
+      "Que, si no eres tú, sea un ascendiente o descendiente a tu cargo con discapacidad del 33 % o más, o un ascendiente mayor de 65 años, con derecho al mínimo correspondiente.",
+      "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual ni 52.800 € en conjunta.",
+      "Que el gasto sea residencia o centro de día, custodia, comedor, actividades en centros de día o una persona contratada para cuidar.",
+      "Que, si contratas a alguien, esté de alta en la Seguridad Social.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Que no apliques por ello la deducción de conciliación de menores de seis años."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-descendientes-acogidos-menores-seis-conciliacion",
+   "nombre": "Guardería, comedor y extraescolares de menores de seis años",
+   "situaciones": [
+    "guarderia",
+    "empleada"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/gastos-descendientes-acogidos-menores-seis-conciliacion.html",
+     "cuantia": "40 % de lo pagado, con un máximo de 660 € al año",
+     "requisitos": [
+      "Que tengas descendientes o acogidos menores de seis años.",
+      "Que trabajes por cuenta ajena o propia.",
+      "Que la suma de tu base imponible general y del ahorro no supere: 33.000 € en individual o 52.800 € en conjunta.",
+      "Que el gasto sea: guardería o escuela infantil de 0 a 3 años; custodia, comedor o extraescolares de 3 a 6 años en centros educativos; o una persona contratada para cuidarle.",
+      "Que, si contratas a alguien, esté de alta en el régimen de empleados del hogar.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/gastos-descendientes-acogidos-menores-seis-conciliacion.html",
+     "cuantia": "40 % de lo pagado, con un máximo de 660 € al año; si cumples alguno de los supuestos especiales, 50 % de lo pagado, con un máximo de 900 € al año",
+     "requisitos": [
+      "Que tengas descendientes o acogidos menores de seis años.",
+      "Que trabajes por cuenta ajena o propia.",
+      "Que la suma de tu base imponible general y del ahorro no supere: 33.000 € en individual o 52.800 € en conjunta; 39.600 € o 63.360 € con familia numerosa o monoparental.",
+      "Que el gasto sea: guardería o escuela infantil de 0 a 3 años; custodia, comedor o extraescolares de 3 a 6 años en centros educativos; o una persona contratada para cuidarle.",
+      "Que, si contratas a alguien, esté de alta en el régimen de empleados del hogar.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Para el 50 %: que tú cumplas al menos una de estas: menos de 36 años; discapacidad del 33 % o más; mínimo por discapacidad de ascendientes o descendientes; familia numerosa; o monoparental con dos o más hijos."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/gastos-descendientes-acogidos-menores-seis-conciliacion.html",
+     "cuantia": "40 % de lo pagado, con un máximo de 660 € al año; si cumples alguno de los supuestos especiales, 50 % de lo pagado, con un máximo de 900 € al año",
+     "requisitos": [
+      "Que tengas descendientes o acogidos menores de seis años.",
+      "Que trabajes por cuenta ajena o propia.",
+      "Que la suma de tu base imponible general y del ahorro no supere: 33.000 € en individual o 52.800 € en conjunta; 39.600 € o 63.360 € con familia numerosa o monoparental.",
+      "Que el gasto sea: guardería o escuela infantil de 0 a 3 años; custodia, comedor o extraescolares de 3 a 6 años en centros educativos; o una persona contratada para cuidarle.",
+      "Que, si contratas a alguien, esté de alta en el régimen de empleados del hogar.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Para el 50 %: que tú cumplas al menos una de estas: menos de 36 años; discapacidad del 33 % o más; mínimo por discapacidad de ascendientes o descendientes; familia numerosa; o monoparental con dos o más hijos.",
+      "Que no apliques por ello la deducción de gastos de personas mayores o con discapacidad."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/gastos-descendientes-acogidos-menores-seis-conciliacion.html",
+     "cuantia": "40 % de lo pagado, con un máximo de 660 € al año; si cumples alguno de los supuestos especiales, 50 % de lo pagado, con un máximo de 900 € al año",
+     "requisitos": [
+      "Que tengas descendientes o acogidos menores de seis años.",
+      "Que trabajes por cuenta ajena o propia.",
+      "Que la suma de tu base imponible general y del ahorro no supere: 33.000 € en individual o 52.800 € en conjunta; 39.600 € o 63.360 € con familia numerosa general o monoparental; 42.900 € o 68.640 € con numerosa especial.",
+      "Que el gasto sea: guardería o escuela infantil de 0 a 3 años; custodia, comedor o extraescolares de 3 a 6 años en centros educativos; o una persona contratada para cuidarle.",
+      "Que, si contratas a alguien, esté de alta en el régimen de empleados del hogar.",
+      "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
+      "Para el 50 %: que tú cumplas al menos una de estas: menos de 36 años; discapacidad del 33 % o más; mínimo por discapacidad de ascendientes o descendientes; familia numerosa; monoparental con dos o más hijos; o autónomo de alta al menos 183 días.",
+      "Que no apliques la deducción por gastos de mayores de 65 años o personas con discapacidad."
+     ]
+    }
+   }
+  },
+  {
+   "id": "inversion-adquisicion-acciones-nuevas-entidades-creacion",
+   "nombre": "Inversión en acciones de empresas nuevas o de reciente creación",
+   "situaciones": [
+    "empresa"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/inversion-adquisicion-acciones-nuevas-entidades-creacion.html",
+     "cuantia": "30 % de lo invertido, con un máximo de 6.600 € al año. En sociedades participadas por centros de investigación o universidades, 50 %, con un máximo de 13.200 € por ejercicio",
+     "requisitos": [
+      "Que tu participación, sumada a la de tu cónyuge y parientes hasta tercer grado, no pase del 40 % del capital ni de los votos.",
+      "Que sea una sociedad anónima, limitada o laboral (no cooperativa) con domicilio social y fiscal en las Illes Balears.",
+      "Que tenga actividad económica y no se dedique a gestionar patrimonio ni a alquilar inmuebles.",
+      "Que emplee al menos a una persona a jornada completa, con domicilio fiscal en Baleares, en el régimen general y que no sea socia.",
+      "Que, si entras en una ampliación de capital, la sociedad se creara en los dos años anteriores (salvo empresa con sello de pyme innovadora).",
+      "Que mantenga la plantilla media y no supere 2.000.000 de € de cifra de negocios.",
+      "Que no ejerzas funciones ejecutivas o de dirección ni tengas relación laboral con ella.",
+      "Que la inversión conste en escritura pública.",
+      "Que mantengas las participaciones al menos cuatro años."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/inversion-adquisicion-acciones-nuevas-entidades-creacion.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/inversion-adquisicion-acciones-nuevas-entidades-creacion.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/inversion-adquisicion-acciones-nuevas-entidades-creacion.html",
+     "cuantia": "30 % de lo invertido, con un máximo de 6.000 € al año. En sociedades participadas por centros de investigación o universidades, 50 % de lo invertido, con un máximo de 12.000 € por ejercicio",
+     "requisitos": [
+      "Que tu participación, sumada a la de tu cónyuge y parientes hasta tercer grado, no pase del 40 % del capital ni de los votos.",
+      "Que sea una sociedad anónima, limitada, laboral o cooperativa con domicilio social y fiscal en las Illes Balears.",
+      "Que tenga actividad económica y no se dedique a gestionar patrimonio ni a alquilar inmuebles.",
+      "Que emplee al menos a una persona a jornada completa, con domicilio fiscal en Baleares, en el régimen general y que no sea socia.",
+      "Que, si entras en una ampliación de capital, la sociedad se creara en los dos años anteriores (salvo empresa con sello de pyme innovadora).",
+      "Que mantenga la plantilla media y no supere 2.000.000 de € de cifra de negocios.",
+      "Que no ejerzas funciones ejecutivas o de dirección ni tengas relación laboral con ella.",
+      "Que la inversión conste en escritura pública.",
+      "Que mantengas las participaciones al menos cuatro años."
+     ]
+    }
+   }
+  },
+  {
+   "id": "gastos-adquisicion-libros-texto",
+   "nombre": "Libros de texto de los hijos",
+   "situaciones": [
+    "libros"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/gastos-adquisicion-libros-texto.html",
+     "cuantia": "100 % de lo gastado en libros de texto, hasta 220 € por hijo",
+     "requisitos": [
+      "Que la suma de tu base imponible general y del ahorro no supere: 33.000 € en individual o 52.800 € en conjunta.",
+      "Que los libros sean de segundo ciclo de infantil, primaria, ESO, bachillerato o formación profesional específica.",
+      "Que tus hijos te den derecho al mínimo por descendientes.",
+      "Que convivas con ellos al final del año (vale la custodia compartida).",
+      "Que conserves las facturas."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/gastos-adquisicion-libros-texto.html",
+     "cuantia": "100 % de lo gastado en libros de texto, hasta 220 € por hijo, o hasta 350 € en los casos especiales",
+     "requisitos": [
+      "Que la suma de tu base imponible general y del ahorro no supere: 33.000 € en individual o 52.800 € en conjunta; 39.600 € o 63.360 € con familia numerosa o monoparental.",
+      "Que los libros sean de segundo ciclo de infantil, primaria, ESO, bachillerato o formación profesional específica.",
+      "Que tus hijos te den derecho al mínimo por descendientes.",
+      "Que convivas con ellos al final del año (vale la custodia compartida).",
+      "Para 350 €: que tú cumplas al menos una de estas: menos de 30 años; discapacidad del 33 % o más; derecho al mínimo por discapacidad de ascendientes o descendientes; familia numerosa; o monoparental con dos o más hijos.",
+      "Que conserves las facturas."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/gastos-adquisicion-libros-texto.html",
+     "cuantia": "100 % de lo gastado en libros de texto, hasta 220 € por hijo, o hasta 350 € en los casos especiales",
+     "requisitos": [
+      "Que la suma de tu base imponible general y del ahorro no supere: 33.000 € en individual o 52.800 € en conjunta; 39.600 € o 63.360 € con familia numerosa o monoparental.",
+      "Que los libros sean de segundo ciclo de infantil, primaria, ESO, bachillerato o formación profesional específica.",
+      "Que tus hijos te den derecho al mínimo por descendientes.",
+      "Que convivas con ellos al final del año (vale la custodia compartida).",
+      "Para 350 €: que tú cumplas al menos una de estas: menos de 30 años; discapacidad del 33 % o más; derecho al mínimo por discapacidad de ascendientes o descendientes; familia numerosa; o monoparental con dos o más hijos.",
+      "Que conserves las facturas."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/gastos-adquisicion-libros-texto.html",
+     "cuantia": "100 % de lo gastado en libros de texto, hasta 220 € por hijo, o hasta 350 € en los casos especiales",
+     "requisitos": [
+      "Que la suma de tu base imponible general y del ahorro no supere: 33.000 € en individual o 52.800 € en conjunta; 39.600 € o 63.360 € con familia numerosa general o monoparental con dos o más hijos; 42.900 € o 68.640 € con numerosa especial.",
+      "Que los libros sean de segundo ciclo de infantil, primaria, ESO, bachillerato o formación profesional específica.",
+      "Que tus hijos te den derecho al mínimo por descendientes.",
+      "Que convivas con ellos al final del año (vale la custodia compartida).",
+      "Para 350 €: que tú cumplas al menos una de estas: menos de 30 años; discapacidad del 33 % o más; derecho al mínimo por discapacidad de ascendientes o descendientes; familia numerosa; monoparental con dos o más hijos; o autónomo de alta al menos 183 días.",
+      "Que conserves las facturas."
+     ]
+    }
+   }
+  },
+  {
+   "id": "donaciones-cesiones-comodato-cv-colaboracion-cultural",
+   "nombre": "Mecenazgo cultural y consumo cultural",
+   "situaciones": [
+    "cultura"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/donaciones-cesiones-comodato-cv-colaboracion-cultural.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/donaciones-cesiones-comodato-cv-colaboracion-cultural.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/donaciones-cesiones-comodato-cv-colaboracion-cultural.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/donaciones-cesiones-comodato-cv-colaboracion-cultural.html",
+     "cuantia": "15 % de lo donado o cedido, hasta 660 € al año. Sube al 25 %, hasta 1.200 €, si es para un proyecto propio de la Administración balear o de sus entes",
+     "requisitos": [
+      "Que sea una donación, cesión de uso, comodato o convenio de colaboración empresarial para mecenazgo cultural, científico o tecnológico, o consumo cultural.",
+      "Para el 15 %: que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual ni 52.800 € en conjunta.",
+      "Para el 25 %: que el beneficiario sea la Administración balear o sus organismos, fundaciones, empresas públicas o consorcios (sin límite de renta).",
+      "Para el 25 %: que el proyecto sea propio de la Administración balear o de sus entes.",
+      "Que no apliques por las mismas cantidades la deducción por fomento de la lengua catalana."
+     ]
+    }
+   }
+  },
+  {
+   "id": "nacimiento",
+   "nombre": "Nacimiento de un hijo en las Illes Balears",
+   "situaciones": [
+    "nacimiento"
+   ],
+   "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/nacimiento.html",
+     "cuantia": "800 € por el primer hijo, 1.000 € por el segundo, 1.200 € por el tercero y 1.400 € desde el cuarto",
+     "requisitos": [
+      "Que hayas tenido un hijo que te dé derecho al mínimo por descendientes.",
+      "Que fueras residente fiscal en las Illes Balears el año anterior al nacimiento.",
+      "Que no cobres ayudas públicas de las Illes Balears por causa de nacimiento.",
+      "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual o 52.800 € en conjunta (39.600 € o 63.360 € con familia numerosa o monoparental con dos o más hijos)."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/nacimiento.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/nacimiento.html",
+     "cuantia": "800 € por el primer hijo, 1.000 € por el segundo, 1.200 € por el tercero y 1.400 € desde el cuarto. Si superas el límite de renta, te corresponde el 50 %",
+     "requisitos": [
+      "Que hayas tenido un hijo que te dé derecho al mínimo por descendientes.",
+      "Que fueras residente fiscal en las Illes Balears el año anterior al nacimiento.",
+      "Que no cobres ayudas públicas de las Illes Balears por causa de nacimiento.",
+      "Para el importe completo: que la suma de tu base imponible general y del ahorro no supere 52.800 € en individual o 84.480 € en conjunta (63.360 € o 101.376 € con familia numerosa o monoparental con dos o más hijos)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "determinadas-inversiones-mejora-sostenibilidad-vivienda-habitual",
+   "nombre": "Obras de sostenibilidad y ahorro en la vivienda habitual",
+   "situaciones": [
+    "obras"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/determinadas-inversiones-mejora-sostenibilidad-vivienda-habitual.html",
+     "como": 2025
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/determinadas-inversiones-mejora-sostenibilidad-vivienda-habitual.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/determinadas-inversiones-mejora-sostenibilidad-vivienda-habitual.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/determinadas-inversiones-mejora-sostenibilidad-vivienda-habitual.html",
+     "cuantia": "50 % de lo invertido, sobre un máximo de 10.000 € de gasto al año",
+     "requisitos": [
+      "Que el inmueble esté situado en las Illes Balears.",
+      "Que la vivienda sea tu vivienda habitual o la de un arrendatario con el que tengas suscrito un contrato de alquiler.",
+      "Que seas el propietario o el arrendador de la vivienda.",
+      "Que las inversiones mejoren la calidad y la sostenibilidad: energías renovables (solar, biomasa, geotermia), ahorro de agua, saneamiento separativo o reutilización de aguas.",
+      "Que la calificación de eficiencia energética de la vivienda mejore al menos un nivel con las obras.",
+      "Que registres los certificados de eficiencia energética antes y después de las obras.",
+      "Que tu base imponible total no supere 33.000 € en tributación individual ni 52.800 € en tributación conjunta.",
+      "Que justifiques lo pagado con facturas o documento sustitutivo equivalente.",
+      "Que, si eres el arrendador de la vivienda, cumplas todas estas: contrato con el mismo arrendatario de un año o más; depósito de la fianza a favor del Instituto Balear de la Vivienda; declares las rentas como rendimientos del capital inmobiliario; no repercutas al arrendatario el coste de las obras."
+     ]
+    }
+   }
+  },
+  {
+   "id": "ocupacion-plazas-declaradas-dificil-cobertura-balears",
+   "nombre": "Plazas de difícil cobertura en las islas Baleares",
+   "situaciones": [
+    "otra"
+   ],
+   "otra": "Cobré el complemento de difícil cobertura",
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/ocupacion-plazas-declaradas-dificil-cobertura-balears.html",
+     "cuantia": "40 % de los gastos. Máximo 2.000 € si tu renta (base general más del ahorro) no supera 33.000 € en individual o 52.800 € en conjunta, y 1.000 € por encima de eso. Policía Nacional y Guardia Civil: en Mallorca 1.400 € o 700 €, y en Formentera 2.600 € o 1.300 €, con los mismos tramos",
+     "requisitos": [
+      "Que cobres el complemento de difícil o muy difícil cobertura de la Administración balear, o seas policía nacional o guardia civil destinado en Baleares.",
+      "Que ese complemento o destino dure más de medio año.",
+      "Que la suma de tu base imponible general y del ahorro no supere 52.800 € en individual ni 84.480 € en conjunta.",
+      "Que el gasto sea alquiler, compra o construcción de vivienda en Baleares, o transporte aéreo o marítimo entre islas.",
+      "Que, si compras o construyes, sea tu vivienda habitual (solo cuentan los intereses hipotecarios)."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/ocupacion-plazas-declaradas-dificil-cobertura-balears.html",
+     "cuantia": "40 % de los gastos, hasta 2.000 € (1.000 € con rentas más altas). Policía y Guardia Civil: en Mallorca hasta 1.400 € o 700 €, y en Formentera hasta 2.600 € o 1.300 €",
+     "requisitos": [
+      "Que cobres el complemento de difícil o muy difícil cobertura de la Administración balear, o seas policía nacional o guardia civil destinado en Baleares.",
+      "Que ese complemento o destino dure más de medio año.",
+      "Que la suma de tu base imponible general y del ahorro no supere 52.800 € en individual ni 84.480 € en conjunta.",
+      "Que el gasto sea alquiler, compra o construcción de vivienda en Baleares, o transporte aéreo o marítimo entre islas.",
+      "Que, si compras o construyes, sea tu vivienda habitual (solo cuentan los intereses hipotecarios)."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-bienes-inmuebles-illes-balears-vivienda",
+   "nombre": "Seguro de impago de alquiler que pagabas como casero",
+   "situaciones": [
+    "casero"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/arrendamiento-bienes-inmuebles-illes-balears-vivienda.html",
+     "como": 2023
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/arrendamiento-bienes-inmuebles-illes-balears-vivienda.html",
+     "cuantia": "75 % de las primas del seguro pagadas en el año, con un máximo de 440 € anuales",
+     "requisitos": [
+      "Que pagues primas de seguros de crédito que cubran total o parcialmente el impago de las rentas del alquiler.",
+      "Que el inmueble arrendado esté situado en las Illes Balears y se destine a vivienda.",
+      "Que el contrato de arrendamiento con un mismo arrendatario dure un año o más.",
+      "Que hayas constituido el depósito de la fianza a favor del Instituto Balear de la Vivienda.",
+      "Que declares en el IRPF las rentas de ese alquiler como rendimientos del capital inmobiliario."
+     ]
+    }
+   }
+  },
+  {
+   "id": "arrendamiento-bienes-inmuebles-primas-seguros",
+   "nombre": "Seguros de impago de alquiler en las Illes Balears",
+   "situaciones": [
+    "casero"
+   ],
+   "anios": {
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/arrendamiento-bienes-inmuebles-primas-seguros.html",
+     "como": 2025
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/arrendamiento-bienes-inmuebles-primas-seguros.html",
+     "cuantia": "75 % de las primas de seguros pagadas, con un máximo de 440 € al año",
+     "requisitos": [
+      "Que el inmueble que alquilas esté en las Illes Balears y sea para vivienda.",
+      "Que el contrato de arrendamiento con un mismo arrendatario dure un año o más.",
+      "Que hayas constituido el depósito de la fianza a favor del Instituto Balear de la Vivienda.",
+      "Que declares en el IRPF las rentas del alquiler como rendimientos del capital inmobiliario.",
+      "Que la suma de tu base imponible general y la del ahorro no supere 84.480 € en tributación conjunta y 52.800 € en individual.",
+      "Que guardes las facturas o documentos equivalentes que acrediten los gastos, por si la Administración te los pide."
+     ]
+    }
+   }
+  },
+  {
+   "id": "compensar-incremento-coste-prestamos-tipo-variable",
+   "nombre": "Subida de los intereses de tu hipoteca a tipo variable",
+   "situaciones": [
+    "hipoteca"
+   ],
+   "anios": {
+    "2022": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/compensar-incremento-coste-prestamos-tipo-variable.html",
+     "cuantia": "Lo que pagaste de intereses en 2022 más que en 2021, con un máximo de 250 € al año por contribuyente",
+     "requisitos": [
+      "Que tu préstamo o crédito con garantía hipotecaria sea a tipo variable y lo pidieras para comprar vivienda.",
+      "Que la vivienda comprada con esa hipoteca sea tu vivienda habitual.",
+      "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual ni 52.800 € en conjunta.",
+      "Que no apliques la deducción estatal por inversión en vivienda habitual.",
+      "Que justifiques la subida respecto de 2021 con un certificado bancario."
+     ]
+    },
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-illes-balears/compensar-incremento-coste-prestamos-tipo-variable.html",
+     "cuantia": "Lo que pagaste de intereses en 2023 más que en 2021, con un máximo de 400 € al año por contribuyente",
+     "requisitos": [
+      "Que tu préstamo o crédito con garantía hipotecaria sea a tipo variable y lo pidieras para comprar vivienda.",
+      "Que la vivienda comprada con esa hipoteca sea tu vivienda habitual.",
+      "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual ni 52.800 € en conjunta.",
+      "Que no apliques la deducción estatal por inversión en vivienda habitual.",
+      "Que justifiques la subida respecto de 2021 con un certificado bancario."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-illes-balears/compensar-incremento-coste-prestamos-tipo-variable.html",
+     "cuantia": "Lo que pagaste de intereses en 2024 más que en 2021, con un máximo de 400 € al año por contribuyente",
+     "requisitos": [
+      "Que tu préstamo o crédito con garantía hipotecaria sea a tipo variable y lo pidieras para comprar vivienda.",
+      "Que la vivienda comprada con esa hipoteca sea tu vivienda habitual.",
+      "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual ni 52.800 € en conjunta.",
+      "Que no apliques la deducción estatal por inversión en vivienda habitual.",
+      "Que justifiques la subida respecto de 2021 con un certificado bancario."
+     ]
+    }
+   }
+  },
+  {
+   "id": "compensar-gastos-derivados-vivienda-ocupada-ilegalmente",
+   "nombre": "Vivienda ocupada ilegalmente",
+   "situaciones": [
+    "otra"
+   ],
+   "otra": "Me ocuparon ilegalmente una vivienda",
+   "anios": {
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-illes-balears/compensar-gastos-derivados-vivienda-ocupada-ilegalmente.html",
+     "cuantia": "40 % de los gastos satisfechos, con un máximo de 500 € por declaración",
+     "requisitos": [
+      "Que seas propietario de una vivienda y hayas pagado tú los gastos.",
+      "Que cumpla una de estas: estuvo ocupada ilegalmente; o se suspendió el desahucio por vulnerabilidad económica del inquilino y puedes deducir su deuda como saldo de dudoso cobro.",
+      "Que no sea un local, despacho u otro inmueble sin uso urbanístico de vivienda.",
+      "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual ni 52.800 € en conjunta.",
+      "Para deducir obras posteriores: que puedas acreditar que la vivienda no era utilizable."
+     ]
+    }
+   }
+  }
+ ]
+}
