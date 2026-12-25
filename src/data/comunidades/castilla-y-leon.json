@@ -16,7 +16,10 @@
       "Que la adopción se inscriba en el registro civil en ese año.",
       "Que el hijo adoptado te dé derecho al mínimo por descendientes.",
       "Que tu base imponible total menos el mínimo personal y familiar no supere 18.900 € en tributación individual o 31.500 € en conjunta.",
-      "Para los 3.625 €: que sea una adopción internacional, hecha según la ley y los convenios firmados por España."
+      "Para los 3.625 €: que sea una adopción internacional, hecha según la ley y los convenios firmados por España.",
+      "Si varias personas tienen derecho por la misma adopción, repartid la deducción a partes iguales.",
+      "Si tu cónyuge supera el límite de renta, solo te corresponde la mitad.",
+      "Si tu cuota autonómica no dio para toda la deducción, el resto se podía aplicar en las tres declaraciones siguientes: comprueba si ya lo hiciste antes de rectificar."
      ]
     },
     "2023": {
@@ -26,7 +29,9 @@
       "Que la adopción se inscriba en el registro civil en ese año.",
       "Que el hijo adoptado te dé derecho al mínimo por descendientes.",
       "Que no te hayan concedido ayudas similares de la Junta de Castilla y León.",
-      "Para los 3.625 €: que sea una adopción internacional, hecha según la ley y los convenios firmados por España."
+      "Para los 3.625 €: que sea una adopción internacional, hecha según la ley y los convenios firmados por España.",
+      "Si varias personas tienen derecho por la misma adopción, repartid la deducción a partes iguales.",
+      "Si de los dos cónyuges solo tú tienes derecho, te corresponde la mitad."
      ]
     },
     "2024": {
@@ -223,7 +228,11 @@
       "Que dejes a tu hijo al cuidado de otros por trabajo y ambos padres estéis dados de alta en la Seguridad Social o mutualidad.",
       "Que tu base imponible general más la del ahorro, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta.",
       "Para empleada de hogar: que esté dada de alta en el sistema especial de empleados del hogar.",
-      "Para guardería: que sea de Castilla y León y esté inscrita en el registro de centros para la conciliación."
+      "Para guardería: que sea de Castilla y León y esté inscrita en el registro de centros para la conciliación.",
+      "Si varias personas tienen derecho por los mismos hijos, repartid los gastos a partes iguales y respetad el límite de la deducción.",
+      "En guardería cuentan la preinscripción, la matrícula, la asistencia y la alimentación por meses completos. Resta las subvenciones del gasto antes de calcular la deducción.",
+      "Si contrataste a una persona en casa, reduce la deducción solo en lo necesario para que, sumada a las subvenciones, no supere el gasto real.",
+      "Si tu cuota autonómica no dio para toda la deducción, el resto se podía aplicar en las tres declaraciones siguientes: comprueba si ya lo hiciste antes de rectificar."
      ]
     },
     "2023": {
@@ -235,7 +244,10 @@
       "Que tu base imponible general más la del ahorro, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta.",
       "Para empleada de hogar: que esté dada de alta en el sistema especial de empleados del hogar.",
       "Para guardería: que sea de Castilla y León y esté inscrita en el registro de centros para la conciliación.",
-      "Que no te hayan concedido ayudas de la Junta similares por cuidado de hijos (el bono concilia sí es compatible)."
+      "Que no te hayan concedido ayudas de la Junta similares por cuidado de hijos (el bono concilia sí es compatible).",
+      "Si varias personas tienen derecho por los mismos hijos, repartid los gastos a partes iguales y respetad el límite de la deducción.",
+      "En guardería cuentan la preinscripción, la matrícula, la asistencia y la alimentación por meses completos. Resta las subvenciones del gasto antes de calcular la deducción.",
+      "Si contrataste a una persona en casa, reduce la deducción solo en lo necesario para que, sumada a las subvenciones, no supere el gasto real."
      ]
     },
     "2024": {
@@ -274,7 +286,9 @@
      "requisitos": [
       "Que al final del año tengas un hijo menor de 4 años con derecho al mínimo por descendientes.",
       "Que pagues cuotas a la Seguridad Social de un empleado de hogar del sistema especial.",
-      "Que tu base imponible total, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta."
+      "Que tu base imponible total, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta.",
+      "Las cuotas corresponden a quien figura como empleador. Si estáis casados en gananciales, se reparten a partes iguales.",
+      "Si tu cuota autonómica no dio para toda la deducción, el resto se podía aplicar en las tres declaraciones siguientes: comprueba si ya lo hiciste antes de rectificar."
      ]
     },
     "2023": {
@@ -284,7 +298,8 @@
       "Que al final del año tengas un hijo menor de 4 años con derecho al mínimo por descendientes.",
       "Que pagues cuotas a la Seguridad Social de un empleado de hogar del sistema especial.",
       "Que tu base imponible total, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta.",
-      "Que no te hayan concedido ayudas de la Junta similares por cuidado de hijos (el bono concilia sí es compatible)."
+      "Que no te hayan concedido ayudas de la Junta similares por cuidado de hijos (el bono concilia sí es compatible).",
+      "Las cuotas corresponden a quien figura como empleador. Si estáis casados en gananciales, se reparten a partes iguales."
      ]
     },
     "2024": {
@@ -436,7 +451,10 @@
       "Que los demás miembros de la familia numerosa convivan contigo.",
       "Que tu base imponible total, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta.",
       "Que tengas el documento de familia numerosa expedido por Castilla y León.",
-      "Para los 1.000 €: que un cónyuge o descendiente tenga una discapacidad del 65 % o más (o incapacidad declarada judicialmente)."
+      "Para los 1.000 €: que un cónyuge o descendiente tenga una discapacidad del 65 % o más (o incapacidad declarada judicialmente).",
+      "Si la familia convive con varios contribuyentes con derecho y declaráis por separado, repartid la deducción a partes iguales.",
+      "Si tu cónyuge supera el límite de renta o no residió en Castilla y León, solo te corresponde la mitad.",
+      "Si tu cuota autonómica no dio para toda la deducción, el resto se podía aplicar en las tres declaraciones siguientes: comprueba si ya lo hiciste antes de rectificar."
      ]
     },
     "2023": {
@@ -446,7 +464,10 @@
       "Que seas miembro de una familia numerosa el 31 de diciembre.",
       "Que los demás miembros de la familia numerosa convivan contigo.",
       "Que tengas el documento de familia numerosa expedido por Castilla y León.",
-      "Para el incremento de 600 €: que un cónyuge o descendiente tenga una discapacidad del 65 % o más (o incapacidad declarada judicialmente)."
+      "Para el incremento de 600 €: que un cónyuge o descendiente tenga una discapacidad del 65 % o más (o incapacidad declarada judicialmente).",
+      "Si la familia convive con varios contribuyentes con derecho y declaráis por separado, repartid la deducción a partes iguales.",
+      "Si estáis divorciados con custodia compartida y ambos sois titulares de familia numerosa, el reparto incluye a todos los contribuyentes con derecho.",
+      "Si de los dos cónyuges solo tú tienes derecho, o el otro no residió en Castilla y León, te corresponde la mitad."
      ]
     },
     "2024": {
@@ -587,7 +608,10 @@
       "Que residas en Castilla y León.",
       "Que el hijo haya nacido o sido adoptado en 2022.",
       "Que el hijo te dé derecho al mínimo por descendientes.",
-      "Que tu base imponible total menos el mínimo personal y familiar no supere 18.900 € en tributación individual o 31.500 € en conjunta."
+      "Que tu base imponible total menos el mínimo personal y familiar no supere 18.900 € en tributación individual o 31.500 € en conjunta.",
+      "Si ambos progenitores o adoptantes tenéis derecho y declaráis por separado, repartid la deducción a partes iguales.",
+      "Si tu cónyuge supera el límite de renta o no residió en Castilla y León, solo te corresponde la mitad.",
+      "Si tu cuota autonómica no dio para toda la deducción, el resto se podía aplicar en las tres declaraciones siguientes: comprueba si ya lo hiciste antes de rectificar."
      ]
     },
     "2023": {
@@ -597,7 +621,9 @@
       "Que residas en Castilla y León.",
       "Que el hijo haya nacido o sido adoptado en 2023.",
       "Que el hijo te dé derecho al mínimo por descendientes.",
-      "Que no te hayan concedido ayudas similares de la Junta por el nacimiento o la adopción, como el bono nacimiento."
+      "Que no te hayan concedido ayudas similares de la Junta por el nacimiento o la adopción, como el bono nacimiento.",
+      "Si ambos progenitores o adoptantes tenéis derecho y declaráis por separado, repartid la deducción a partes iguales.",
+      "Si de los dos cónyuges solo tú tienes derecho, o el otro no residió en Castilla y León, te corresponde la mitad."
      ]
     },
     "2024": {
@@ -695,7 +721,10 @@
       "Que esos hijos te den derecho al mínimo por descendientes.",
       "Para uno nacido en 2021 y otro en 2022: que hayas convivido con ellos en 2021 y en 2022.",
       "Para los 901 €: que el parto múltiple o la adopción simultánea sea de 2020 o 2021.",
-      "Que tu base imponible total, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta."
+      "Que tu base imponible total, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta.",
+      "Si ambos progenitores o adoptantes tenéis derecho y declaráis por separado, repartid la deducción a partes iguales.",
+      "Si tu cónyuge supera el límite de renta o no residió en Castilla y León, solo te corresponde la mitad.",
+      "Si tu cuota autonómica no dio para toda la deducción, el resto se podía aplicar en las tres declaraciones siguientes: comprueba si ya lo hiciste antes de rectificar."
      ],
      "sigue": 2
     },
@@ -707,7 +736,9 @@
       "Que esos hijos te den derecho al mínimo por descendientes.",
       "Para uno nacido en 2022 y otro en 2023: que hayas convivido con ellos en 2022 y en 2023.",
       "Para los 901 €: que el parto múltiple o la adopción simultánea sea de 2021 o 2022.",
-      "Que no te hayan concedido ayudas similares de la Junta, como el bono nacimiento."
+      "Que no te hayan concedido ayudas similares de la Junta, como el bono nacimiento.",
+      "Si ambos progenitores o adoptantes tenéis derecho y declaráis por separado, repartid la deducción a partes iguales.",
+      "Si de los dos cónyuges solo tú tienes derecho, o el otro no residió en Castilla y León, te corresponde la mitad."
      ],
      "sigue": 2
     },

@@ -15,6 +15,23 @@ const cada = (f: (t: Territorio, d: DeduccionAutonomica, a: Anio) => void) => {
 };
 
 describe('datos de las comunidades', () => {
+  test.each([2022, 2023] as const)('reparto familiar en Castilla y León en %i', (anio) => {
+    const resumen = (id: string) => {
+      const d = datos['castilla-y-leon'].deducciones.find((d) => d.id === id)!;
+      return contenido(d, anio).requisitos.join(' ');
+    };
+    for (const id of ['gastos-adopcion', 'familia-numerosa', 'nacimiento-adopcion-hijos', 'partos-adopciones-multiples']) {
+      expect(resumen(id)).toContain('a partes iguales');
+      expect(resumen(id)).toContain('la mitad');
+      expect(resumen(id)).toContain(anio === 2022 ? 'límite de renta' : 'solo tú tienes derecho');
+    }
+    // Lo no aplicado por falta de cuota solo se arrastra si se generó hasta 2022.
+    expect(/tres declaraciones siguientes/.test(resumen('familia-numerosa'))).toBe(anio === 2022);
+    for (const id of ['familia-numerosa', 'nacimiento-adopcion-hijos', 'partos-adopciones-multiples']) expect(resumen(id)).toContain('no residió en Castilla y León');
+    expect(resumen('cuidado-hijos-menores')).toContain('gastos a partes iguales');
+    expect(resumen('cuotas-seguridad-social-empleados-hogar')).toMatch(/empleador.*gananciales/);
+  });
+
   test('están las catorce', () => expect(Object.keys(datos).sort()).toEqual([...OTRAS].sort()));
   test('cada año tiene su ficha oficial y contenido, o dice que falta', () => {
     cada((t, d, a) => {
