@@ -105,6 +105,10 @@
       "Que el contrato de alquiler de tu vivienda habitual sea posterior al 1 de enero de 2003.",
       "Que la fianza esté depositada en el Instituto Gallego de la Vivienda y Suelo, o tengas copia compulsada de tu denuncia porque el casero no te dio el justificante.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 22.000 €, también en declaración conjunta."
+     ],
+     "limite": [
+      22000,
+      22000
      ]
     }
    }

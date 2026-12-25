@@ -39,6 +39,9 @@ const DERIVADAS: Record<string, number[]> = {
   'canarias/contribuyentes-discapacidad-mayores-65-anos': [360 + 144, 400 + 160],
   'canarias/gasto-enfermedad': [600 + 100, 500 + 100],
   'cantabria/obras-mejora': [1500 + 500, 1500 + 1000],
+  // Un menor o varios, más un ascendiente o varios.
+  'comunitat-valenciana/contratar-manera-indefinida-personas-afiliadas': [660 + 330, 660 + 550, 1100 + 330, 1100 + 550],
+  'comunitat-valenciana/residir-habitualmente-municipio-riesgo-despoblamiento': [330 + 132, 330 + 198, 330 + 264],
   // La mitad.
   'castilla-y-leon/partos-adopciones-multiples': [901 / 2],
   // El 20 % más de los municipios pequeños.

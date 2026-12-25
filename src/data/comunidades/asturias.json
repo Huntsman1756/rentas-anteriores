@@ -18,6 +18,10 @@
       "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € si declaras individual, ni 45.000 € si declaras conjunta.",
       "Que guardes la factura o cualquier otro medio admitido en derecho que acredite el gasto.",
       "Si quieres el extra por descendientes, que tu descendiente dé derecho al mínimo por descendientes y curse bachillerato, formación profesional o enseñanzas universitarias fuera del concejo en riesgo de despoblación."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     }
    }
@@ -48,6 +52,10 @@
       "Que guardes la factura o cualquier otro justificante del gasto.",
       "Que, para el extra por descendientes, tu descendiente o adoptado genere derecho al mínimo por descendientes.",
       "Que, para el extra por descendientes, curse estudios de bachillerato, formación profesional o universitarios fuera del concejo en riesgo de despoblación."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     }
    }
@@ -80,6 +88,10 @@
       "Que la persona acogida no esté ligada a ti por un vínculo de parentesco de consanguinidad o de afinidad de grado igual o inferior al tercero.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 26.000 € en tributación individual o 37.000 € en tributación conjunta.",
       "Que tengas el documento acreditativo del acogimiento no remunerado, expedido por la consejería competente en materia de asuntos sociales."
+     ],
+     "limite": [
+      26000,
+      37000
      ]
     }
    }
@@ -188,6 +200,10 @@
       "Si está en uno de esos concejos: que mantengas allí tu domicilio fiscal al menos tres años.",
       "Para el 10 %: que esté en uno de esos concejos y tengas hasta 35 años, o seas familia numerosa o monoparental.",
       "Que justifiques los gastos con factura u otro medio admitido en derecho."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     },
     "2025": {
@@ -200,6 +216,10 @@
       "Si está en uno de esos concejos: que mantengas allí tu domicilio fiscal al menos tres años.",
       "Para el 10 %: que esté en uno de esos concejos y tengas hasta 35 años (o cumplas 36 ese año), o seas familia numerosa o monoparental.",
       "Que justifiques los gastos con factura u otro medio admitido en derecho."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     }
    }
@@ -220,6 +240,10 @@
       "Que lo que pagues de alquiler supere el 10 % de tu base imponible.",
       "Que seas titular del contrato de alquiler (en un matrimonio solo cuenta lo que paga quien lo firmó).",
       "Para el 20 %: que vivas en un concejo en riesgo de despoblación (hasta 20.000 habitantes con una caída de al menos un 10 % desde 2000)."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     },
     "2023": {
@@ -231,6 +255,10 @@
       "Que lo que pagues de alquiler supere el 10 % de tu base imponible.",
       "Que seas titular del contrato de alquiler (en un matrimonio solo cuenta lo que paga quien lo firmó).",
       "Para el 20 %: que tengas hasta 35 años, o que vivas en un concejo en riesgo de despoblación (hasta 20.000 habitantes con la población reducida al menos un 10 % desde 2000)."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     },
     "2024": {
@@ -241,6 +269,10 @@
       "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en individual o 45.000 € en conjunta.",
       "Que seas titular del contrato de alquiler (en un matrimonio solo cuenta lo que paga quien lo firmó).",
       "Para el 30 %: que tengas hasta 35 años, seas familia numerosa o monoparental o mujer víctima de violencia de género, o vivas en un concejo en riesgo de despoblamiento."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     },
     "2025": {
@@ -251,6 +283,10 @@
       "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en individual o 45.000 € en conjunta.",
       "Que seas titular del contrato de alquiler (en un matrimonio solo cuenta lo que paga quien lo firmó).",
       "Para el 30 %: que tengas hasta 35 años (vale el año en que cumples 36), seas familia numerosa o monoparental o mujer víctima de violencia de género, o vivas en un concejo en riesgo de despoblamiento o en crisis demográfica."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     }
    }
@@ -272,6 +308,10 @@
       "Que la suma de tu base imponible general y del ahorro no superase 35.000 € si tributas individual o 45.000 € si tributas conjuntamente.",
       "Que no fueras autónomo colaborador ni socio de sociedades mercantiles de capital.",
       "Que no hubieras cesado en esa misma actividad en los seis meses anteriores a su inicio."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     }
    }
@@ -446,6 +486,10 @@
       "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en tributación individual ni 45.000 € en tributación conjunta.",
       "Que justifiques los gastos mediante factura o cualquier otro medio admitido en derecho.",
       "Que no apliques la deducción por inversión en vivienda habitual que tenga la consideración de protegida."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     }
    }
@@ -466,6 +510,10 @@
       "Que te dé derecho al mínimo por descendientes, o que solo lo pierda por la edad.",
       "Que conviváis al final del año.",
       "Que no apliques por ese hijo la deducción de guardería (centros de cero a tres años)."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     },
     "2023": {
@@ -477,6 +525,10 @@
       "Que te dé derecho al mínimo por descendientes, o que solo lo pierda por la edad.",
       "Que conviváis al final del año.",
       "Que no apliques por ese hijo la deducción de guardería (centros de cero a tres años)."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     },
     "2024": {
@@ -488,6 +540,10 @@
       "Que te dé derecho al mínimo por descendientes, o que solo lo pierda por la edad.",
       "Que conviváis al final del año.",
       "Que no apliques por ese hijo la deducción de guardería (centros de cero a tres años)."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     },
     "2025": {
@@ -499,6 +555,10 @@
       "Que te dé derecho al mínimo por descendientes, o que solo lo pierda por la edad.",
       "Que conviváis al final del año.",
       "Que no apliques por ese hijo la deducción de guardería (centros de cero a tres años)."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     }
    }
@@ -551,7 +611,11 @@
       "Que no vuelvas al hogar familiar antes de tres años.",
       "Que acredites los gastos con factura u otro medio admitido en derecho."
      ],
-     "menorDe": 37
+     "menorDe": 37,
+     "limite": [
+      35000,
+      45000
+     ]
     }
    }
   },
@@ -621,6 +685,10 @@
       "Que convivan contigo, o que dependan de ti y estén internados en un centro especializado.",
       "Que los que conviven contigo no tengan rentas anuales, sin contar las exentas, superiores a 8.000 €.",
       "Si tu situación familiar cambió durante el año: que la convivencia haya durado al menos 183 días."
+     ],
+     "limite": [
+      45000,
+      null
      ]
     }
    }
@@ -705,6 +773,10 @@
       "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en individual o 45.000 € en conjunta.",
       "Que hayas pagado tú los gastos.",
       "Que tengas un informe médico oficial con el diagnóstico definitivo, de la sanidad pública o, si tienes seguro privado, de un médico de tu aseguradora."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     }
    }
@@ -731,7 +803,11 @@
       "Que los gastos sean de vivienda y suministros, educación, transporte y movilidad, tecnología, deporte o cultura.",
       "Que puedas acreditar los gastos con factura o cualquier otro medio admitido en derecho."
      ],
-     "menorDe": 36
+     "menorDe": 36,
+     "limite": [
+      28000,
+      null
+     ]
     }
    }
   },
@@ -764,6 +840,10 @@
       "Que no apliques por ese hijo la deducción por cuidado de descendientes de hasta 25 años.",
       "Que restes las ayudas del Principado recibidas para ese cuidado.",
       "Que puedas justificar el pago con factura u otro medio de prueba."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     }
    }
@@ -902,6 +982,10 @@
       "Que los hayas pagado tú para un descendiente (o un menor tutelado o acogido), aunque no conviva contigo.",
       "Que restes las becas y ayudas recibidas en el año para esos gastos.",
       "Que puedas justificar la compra con factura u otro medio admitido en derecho."
+     ],
+     "limite": [
+      26000,
+      37000
      ]
     }
    }
@@ -923,6 +1007,10 @@
       "Que tengas tu residencia habitual en un concejo en riesgo de despoblamiento o en crisis demográfica.",
       "Que convivas con el resto de tu unidad familiar.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en tributación individual ni 45.000 € en tributación conjunta."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     }
    }
@@ -984,6 +1072,10 @@
       "Que ese concejo tenga hasta 20.000 habitantes y haya perdido al menos un 10 por 100 de población desde el año 2000.",
       "Que convivas con el resto de tu unidad familiar.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € en tributación individual ni 45.000 € en tributación conjunta."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     }
    }
@@ -1006,6 +1098,10 @@
       "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € si declaras por individual, ni 45.000 € si declaras de forma conjunta.",
       "Que no seas autónomo colaborador ni socio de sociedades mercantiles de capital.",
       "Que no hayas cesado en esa misma actividad en los seis meses anteriores a su inicio."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     },
     "2023": {
@@ -1019,6 +1115,10 @@
       "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € si declaras por individual, ni 45.000 € si declaras de forma conjunta.",
       "Que no seas autónomo colaborador ni socio de sociedades mercantiles de capital.",
       "Que no hayas cesado en esa misma actividad en los seis meses anteriores a su inicio."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     },
     "2024": {
@@ -1032,6 +1132,10 @@
       "Que la suma de tus bases imponibles general y del ahorro no supere 35.000 € si declaras por individual, ni 45.000 € si declaras de forma conjunta.",
       "Que no seas autónomo colaborador ni socio de sociedades mercantiles de capital.",
       "Que no hayas cesado en esa misma actividad en los seis meses anteriores a su inicio."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     }
    }
@@ -1118,6 +1222,10 @@
       "Que mantengas tu domicilio fiscal en ese concejo al menos tres años.",
       "Que no apliques la deducción por inversión en vivienda habitual protegida.",
       "Que justifiques los gastos con factura u otro medio admitido en derecho."
+     ],
+     "limite": [
+      35000,
+      45000
      ]
     }
    }

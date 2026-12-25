@@ -1,12 +1,22 @@
 import { contenido, idOtra, nombreComunidad, tributa, type DeduccionAutonomica, type Residencia, type Territorio, type Territorios } from '../data/comunidades.ts';
 import type { Anio } from '../data/madrid.ts';
-import { edadFinDeAnio, type Hijo, type Resultado, type ResultadoAnio } from './motor.ts';
+import { comprobarIngresos, edadFinDeAnio, euros, type Hijo, type Ingresos, type Resultado, type ResultadoAnio } from './motor.ts';
 
 export interface Marcas {
   /** Años de cada situación, por su clave autonómica. */
   anios: Record<string, Anio[]>;
   hijos: Hijo[];
   nacimiento: number | null;
+  ingresos?: Partial<Record<Anio, Ingresos>>;
+}
+
+/** Solo descarta si se pasa seguro. Si depende de cómo se declaró, lo dice. */
+function porIngresos(limite: [number, number | null] | null, i: Ingresos = {}): { descarta: string | null; duda: string | null } {
+  if (!limite) return { descarta: null, duda: null };
+  const [individual, conjunta] = limite;
+  if (conjunta !== null) return comprobarIngresos({ tipo: 'doble', individual, conjunta, familia: null }, i);
+  const pasa = i.modalidad === 'individual' && i.base != null && i.base > individual;
+  return { descarta: pasa ? `Tu base (${euros(i.base!)}) supera el límite de ${euros(individual)}.` : null, duda: null };
 }
 
 /** Hechos que activan la deducción ese año: el propio año o alguno anterior si la deducción dura varios. */
@@ -27,16 +37,18 @@ function mirar(t: Territorio, d: DeduccionAutonomica, anio: Anio, m: Marcas): Re
     const soloPueblo = opciones.some((o) => o.every((x) => x.si.length || x.k === 'vivirPueblo') && o.some((x) => x.si.length && x.k !== 'vivirPueblo'));
     return soloPueblo ? no('Es para pueblos pequeños o en riesgo de despoblación, y no has marcado que vivieras en uno.') : null;
   }
-  const { cuantia, requisitos, menorDe } = contenido(d, anio);
+  const { cuantia, requisitos, menorDe, limite } = contenido(d, anio);
   const hecho = Math.max(...completa.flatMap((x) => x.si));
   if (menorDe !== null && m.nacimiento !== null) {
     const edad = edadFinDeAnio(hecho, m.nacimiento);
     if (edad >= menorDe) return no(`Tenías ${edad} años a 31 de diciembre de ${hecho}, y había que tener menos de ${menorDe}.`);
   }
+  const { descarta, duda } = porIngresos(limite, m.ingresos?.[anio]);
+  if (descarta) return no(descarta);
   return {
     ...base,
     estado: 'mirar',
-    motivo: g.sinConfirmar ? 'No hemos confirmado qué pedía ese año. Míralo en la ficha oficial.' : '',
+    motivo: g.sinConfirmar ? 'No hemos confirmado qué pedía ese año. Míralo en la ficha oficial.' : duda ?? '',
     porque: hecho < anio ? `Se aplica también en años posteriores, por lo que marcaste en ${hecho}.` : null,
     faltaEdad: menorDe !== null && m.nacimiento === null,
     maximo: cuantia,

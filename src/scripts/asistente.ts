@@ -5,7 +5,7 @@ import { conAutonomicas } from '../lib/autonomicas.ts';
 import { leerImporte } from '../lib/importe.ts';
 import { fechaLarga, utiles } from '../lib/informe.ts';
 import { evaluar, type Hijo, type Ingresos } from '../lib/motor.ts';
-import { aRespuestas, type Estado } from '../lib/respuestas.ts';
+import { aMarcas, aRespuestas, type Estado } from '../lib/respuestas.ts';
 import { leerGuardado, type Anotaciones, type Guardado } from '../lib/seguimiento.ts';
 import { el, hoyLocal, porId } from './dom.ts';
 import { pintar, ponerDeclaraciones } from './resultado.ts';
@@ -263,6 +263,7 @@ function leerIngresos(): Estado['ingresos'] {
 /** Las casillas copiadas de cada declaración, para los topes. Lo que no se entiende se marca y no se usa. */
 function leerDeclaraciones(): Declaraciones {
   const todas: Declaraciones = {};
+  const ingresos = leerIngresos();
   for (const f of form.querySelectorAll<HTMLElement>('.declaracion')) {
     const valor = (n: string) => {
       const c = f.querySelector<HTMLInputElement>(`[name="${n}"]`)!;
@@ -279,6 +280,7 @@ function leerDeclaraciones(): Declaraciones {
       ...(integra != null ? { integra } : {}), ...(estatal != null ? { estatal } : {}), ...(autonomica != null ? { autonomica } : {}),
     };
   }
+  for (const [a, i] of Object.entries(ingresos)) if (i.base != null) { const anio = Number(a) as Anio; todas[anio] = { ...todas[anio], imponible: i.base }; }
   return todas;
 }
 function calcular() {
@@ -290,12 +292,7 @@ function calcular() {
     dependiente: anios('dependiente'),
     ingresos: leerIngresos(),
   };
-  const marcas = {
-    anios: Object.fromEntries(elegidas().filter((s) => s.autonomica && s.cuando).map((s) => [s.autonomica!, estado.elegidas[s.id]!])),
-    hijos: estado.hijos,
-    nacimiento: estado.nacimiento,
-  };
-  const resultado = conAutonomicas(evaluar(aRespuestas(estado), hoyLocal()), donde(), datos, marcas);
+  const resultado = conAutonomicas(evaluar(aRespuestas(estado), hoyLocal()), donde(), datos, aMarcas(estado, situaciones));
   const sinEdad = new Set(utiles(resultado).filter((r) => r.faltaEdad).map((r) => r.regla)).size;
   porId('falta-edad').hidden = !sinEdad && !edadAqui;
   porId('ayuda-edad').textContent = sinEdad

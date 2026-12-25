@@ -1,5 +1,6 @@
 import { ANIOS, type Anio } from '../data/madrid.ts';
-import { SITUACIONES } from '../data/situaciones.ts';
+import { SITUACIONES, type Situacion } from '../data/situaciones.ts';
+import type { Marcas } from './autonomicas.ts';
 import type { DatosAnio, Hijo, Ingresos, Respuestas } from './motor.ts';
 
 /** Lo que la persona ha marcado, sin nada de la interfaz. */
@@ -34,3 +35,11 @@ export function aRespuestas(e: Estado): Respuestas {
   }
   return { nacimiento: e.nacimiento, hijos: e.hijos, anios };
 }
+
+/** Lo mismo, para las otras comunidades. `situaciones` incluye las propias de las comunidades elegidas. */
+export const aMarcas = (e: Estado, situaciones: Situacion[] = SITUACIONES): Marcas => ({
+  anios: Object.fromEntries(situaciones.filter((s) => s.autonomica && s.cuando && e.elegidas[s.id]).map((s) => [s.autonomica!, e.elegidas[s.id]!])),
+  hijos: e.hijos,
+  nacimiento: e.nacimiento,
+  ingresos: e.ingresos,
+});

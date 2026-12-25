@@ -13,7 +13,12 @@ Qué hemos decidido donde la ficha oficial no lo deja claro o donde la cuenta es
 
 1. Un programa buscó cada cifra de las reglas en la ficha oficial de su año.
 2. Un segundo lector (modelos de IA, sin ver el razonamiento del primero) cotejó las 278 reglas con sus textos: primero 234 y después las 44 de vivienda, obras, sueldo y vehículos, estas también con la ley autonómica (salvo Canarias). Los porcentajes y las cantidades coincidían. Señaló repartos, límites por persona, arrastres y avisos que faltaban, que se han corregido tras mirar la ficha. Aparte, las fichas estatales y de Madrid las leyeron por separado `gemma4` y `qwen4-35b-a3b`; cada lectura, con su fecha, está en `src/data/segunda-lectura.json`.
-3. El ejemplo de donativos del manual sale igual: 867,50 € en 2022 y 1.000 € en 2024.
+3. Los ejemplos resueltos de los manuales se pasan de principio a fin en `tests/evaluacion-oficial.test.ts`, con su página. Lo que salió:
+   - Corregido: el alquiler anterior a 2015 baja con la base imponible; en la Comunitat Valenciana, las ayudas para la bici se restan de la base ya con su máximo, y los máximos por hijos y por ascendientes de la empleada de hogar se suman.
+   - Añadido: los 600 € por hijo de más en familia numerosa, los 150 € de maternidad por alta después del parto y los hijos en los pueblos valencianos en riesgo de despoblación.
+   - No sale igual, y se avisa: en Extremadura, el cuidado de hijos se reparte según lo que pagó cada uno (261,54 € y 138,46 € en el ejemplo). No se pregunta lo que pagó el otro: se da la mitad del máximo como mucho.
+   - No se calcula: en los pueblos valencianos, los hijos que también cuentan en la declaración de otra persona (495 € y 396 €), y la inversión en empresas nuevas.
+4. Los límites de ingresos de las otras comunidades se cotejaron con la ficha de cada año y con la ley autonómica.
 
 ## Cuota
 
@@ -23,6 +28,14 @@ Qué hemos decidido donde la ficha oficial no lo deja claro o donde la cuenta es
 - Maternidad, guardería estatal, familia numerosa y discapacidad a cargo pueden salir a devolver: no tienen tope de cuota.
 - Si no cabe todo, primero entra lo calculado y después lo condicionado. El orden legal puede ser otro, pero no cambia el total.
 - Lo que no cabe se puede aprovechar otros años solo donde lo dice la ficha de ese año. En Castilla y León, solo lo generado en 2022.
+
+## Límites de ingresos en las otras comunidades
+
+- Solo se descarta con un tope claro de 0435 + 0460. No se hace si se restan mínimos o se mira la base liquidable (Cantabria, Castilla y León, Cataluña, Comunitat Valenciana, La Rioja).
+- Extremadura: ninguna. En los pueblos pequeños no hay tope para familias numerosas, y el artículo 12 bis de su ley alcanza también, al menos desde 2026, a las de residencia e intereses, aunque las fichas no lo digan.
+- Si hay varios topes, como el de familia numerosa, se usa el más alto. Puede salir alguna de más; no se quita ninguna que toque.
+- Si la ficha da una sola cifra y no aclara cómo se mira en conjunta, solo se descarta en individual.
+- Illes Balears, 2022 y 2025: las personas fallecidas antes de cierta fecha tienen otros topes. No se contemplan.
 
 ## Donativos
 

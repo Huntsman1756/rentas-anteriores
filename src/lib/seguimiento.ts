@@ -25,6 +25,8 @@ export interface Anotacion {
   hijos?: GastosHijo[];
   /** Lo que hay que restar de la deducción: ayudas, u otra deducción por lo mismo. */
   resta?: number;
+  /** Cuántos dan derecho a la cantidad que se suma aparte, en las que la tienen. */
+  extra?: number;
 }
 export const MAX_UNIDADES = 9;
 /** Cuatro hijos, doce meses. Ninguna regla cuenta más. */
@@ -101,6 +103,7 @@ export function leerGuardado(crudo: string | null): Guardado | null {
       if (hasta(v.unidades, MAX_CUENTA)) a.unidades = v.unidades;
       if (hasta(v.entre, MAX_ENTRE)) a.entre = v.entre;
       if (hasta(v.meses, MAX_CUENTA)) a.meses = v.meses;
+      if (hasta(v.extra, MAX_UNIDADES)) a.extra = v.extra;
       if (importe(v.resta)) a.resta = v.resta;
       if (objeto(v.gastos)) a.gastos = mapa(v.gastos, (g) => (importe(g) ? g : null));
       if (Array.isArray(v.hijos)) a.hijos = v.hijos.filter(objeto).slice(0, MAX_UNIDADES).map((h) => ({

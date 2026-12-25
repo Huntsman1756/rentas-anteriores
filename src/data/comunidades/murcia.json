@@ -142,6 +142,10 @@
       "Que tus hijos den derecho al mínimo por descendientes.",
       "Que la suma de tu base imponible general y tu base imponible del ahorro no supere 20.000 € en tributación individual o 40.000 € en tributación conjunta.",
       "Que tengas los justificantes que acrediten el pago de las enseñanzas."
+     ],
+     "limite": [
+      20000,
+      40000
      ]
     },
     "2025": {
@@ -153,6 +157,10 @@
       "Que tus hijos den derecho al mínimo por descendientes.",
       "Que la suma de tu base imponible general y tu base imponible del ahorro sea inferior a 25.000 € en tributación individual o a 40.000 € en tributación conjunta.",
       "Que tengas los justificantes que acrediten el pago de las enseñanzas."
+     ],
+     "limite": [
+      25000,
+      40000
      ]
     }
    }
@@ -176,6 +184,10 @@
       "Que no lo uses en una actividad económica.",
       "Que mantengas la titularidad al menos cinco años, o en renting el contrato al menos dos (salvo fallecimiento o siniestro total).",
       "Que solo deduzcas un vehículo al año."
+     ],
+     "limite": [
+      60000,
+      95000
      ]
     }
    }
@@ -389,6 +401,10 @@
       "Que tengas un hijo menor de 12 años por el que apliques el mínimo por descendientes, o un menor de esa edad tutelado o acogido.",
       "Que tengas rendimientos del trabajo o de actividades económicas (también tu cónyuge o pareja de hecho).",
       "Que la suma de tus bases imponibles general y del ahorro no supere 34.000 € (sumando las de tu cónyuge o pareja de hecho)."
+     ],
+     "limite": [
+      34000,
+      34000
      ]
     },
     "2023": {
@@ -400,6 +416,10 @@
       "Que tengas un hijo menor de 12 años por el que apliques el mínimo por descendientes, o un menor de esa edad tutelado o acogido.",
       "Que tengas rendimientos del trabajo o de actividades económicas (para cuidar hijos, también tu cónyuge o pareja de hecho).",
       "Que la suma de tus bases imponibles general y del ahorro no supere 34.000 € (sumando las de tu cónyuge o pareja de hecho)."
+     ],
+     "limite": [
+      34000,
+      34000
      ]
     },
     "2024": {
@@ -417,6 +437,10 @@
       "Que tengas rendimientos del trabajo o de actividades económicas (para cuidar hijos, también tu cónyuge o pareja de hecho).",
       "Que la suma de tus bases imponibles general y del ahorro no supere 34.000 € (para cuidar hijos, sumando las de tu cónyuge o pareja de hecho).",
       "Para aplicar las dos: que sean personas distintas para cada cuidado, o una sola que los preste de forma sucesiva, no simultánea."
+     ],
+     "limite": [
+      34000,
+      34000
      ]
     }
    }
@@ -442,6 +466,10 @@
       "Que no vivas con nadie más, salvo ascendientes que den derecho al mínimo u otros descendientes con rentas no superiores a 8.000 €.",
       "Que la suma de tus bases general y del ahorro, más las pensiones por alimentos exentas de tus hijos, no supere 35.240 €.",
       "Que, si tu situación familiar cambió durante el año, hayas estado así al menos 183 días."
+     ],
+     "limite": [
+      35240,
+      null
      ]
     }
    }
@@ -507,6 +535,10 @@
       "Que el gasto sea tuyo, de tu cónyuge o de descendientes o ascendientes por los que tengas derecho al mínimo.",
       "Que no sean cuotas periódicas de clubes sociales o entidades deportivas sin ánimo de lucro.",
       "Que tengas factura."
+     ],
+     "limite": [
+      25000,
+      40000
      ]
     }
    }
@@ -539,6 +571,10 @@
       "Que la suma de tus bases imponibles general y del ahorro no supere 30.000 € (individual) o 50.000 € (conjunta).",
       "Que convivas con el menor en la fecha de devengo (con custodia compartida vale aunque ese día no esté contigo, si pagaste parte).",
       "Que hayas pagado custodia, matrícula, comida o uniforme; se restan las becas y ayudas públicas."
+     ],
+     "limite": [
+      30000,
+      50000
      ]
     }
    }
@@ -575,6 +611,10 @@
       "Que la suma de tu base imponible general y del ahorro no supere 25.000 € en declaraciones individuales ni 40.000 € en declaraciones conjuntas.",
       "Que hayas pagado servicios veterinarios a tus animales domésticos.",
       "Que puedas justificar los gastos con la correspondiente factura."
+     ],
+     "limite": [
+      25000,
+      40000
      ]
     }
    }
@@ -592,6 +632,10 @@
      "requisitos": [
       "Que tengas acreditado un grado de discapacidad igual o superior al 33 por 100.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € en tributación individual o 24.000 € en tributación conjunta."
+     ],
+     "limite": [
+      19000,
+      24000
      ]
     },
     "2023": {
@@ -600,6 +644,10 @@
      "requisitos": [
       "Que tengas acreditado un grado de discapacidad igual o superior al 33 por 100.",
       "Que la suma de tus bases imponibles general y del ahorro no sea superior a 19.000 € en tributación individual o a 24.000 € en tributación conjunta."
+     ],
+     "limite": [
+      19000,
+      24000
      ]
     },
     "2024": {
@@ -608,6 +656,10 @@
      "requisitos": [
       "Que tengas acreditado un grado de discapacidad igual o superior al 33 por 100.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € en tributación individual o 24.000 € en tributación conjunta."
+     ],
+     "limite": [
+      19000,
+      24000
      ]
     },
     "2025": {
@@ -616,6 +668,10 @@
      "requisitos": [
       "Que tengas acreditado un grado de discapacidad igual o superior al 33 por 100.",
       "Que la suma de tus bases imponibles general y del ahorro no sea superior a 40.000 €, en tributación individual o conjunta."
+     ],
+     "limite": [
+      40000,
+      40000
      ]
     }
    }
@@ -680,6 +736,10 @@
       "Que tengas factura de un instalador habilitado.",
       "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
       "Que, si la instalación es de tu comunidad de propietarios, tengas certificado con tu coeficiente y tus aportaciones."
+     ],
+     "limite": [
+      60000,
+      95000
      ]
     },
     "2025": {
@@ -694,6 +754,10 @@
       "Que tengas factura de un instalador habilitado.",
       "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta, nunca en efectivo.",
       "Que, si la instalación es de tu comunidad de propietarios, tengas certificado con tu coeficiente y tus aportaciones."
+     ],
+     "limite": [
+      60000,
+      95000
      ]
     }
    }
@@ -920,7 +984,11 @@
       "Que tu patrimonio aumente durante el año al menos en lo invertido.",
       "Que las cantidades con derecho a deducción no superen 9.040 € menos la base de la deducción estatal por vivienda habitual."
      ],
-     "menorDe": 36
+     "menorDe": 36,
+     "limite": [
+      24107.2,
+      null
+     ]
     },
     "2023": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/inversion-vivienda-habitual-jovenes-edad-anos.html",
@@ -934,7 +1002,11 @@
       "Que el importe de las cantidades a deducir no supere 9.040 € menos la base de la deducción estatal por vivienda habitual.",
       "Que tu patrimonio aumente durante el año al menos en lo invertido."
      ],
-     "menorDe": 36
+     "menorDe": 36,
+     "limite": [
+      24107.2,
+      null
+     ]
     },
     "2024": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/inversion-vivienda-habitual-jovenes-edad-anos.html",
@@ -952,7 +1024,11 @@
       "Que tu patrimonio aumente durante el año al menos en lo invertido.",
       "Que no apliques por la misma vivienda la deducción de familias numerosas."
      ],
-     "menorDe": 41
+     "menorDe": 41,
+     "limite": [
+      40000,
+      null
+     ]
     }
    }
   },
@@ -984,6 +1060,10 @@
       "Que te den derecho al mínimo por descendientes.",
       "Que hayas pagado tú los libros de texto y el material escolar.",
       "Que restes de la deducción las becas y ayudas públicas que hayan cubierto esos gastos."
+     ],
+     "limite": [
+      33000,
+      53000
      ]
     }
    }
@@ -1015,6 +1095,10 @@
       "Que esa persona dependiente conviva contigo durante más de ciento ochenta y tres días al año.",
       "Que la suma de tu base imponible general y de tu base imponible del ahorro no sea superior a 20.000 € en tributación individual o 40.000 € en tributación conjunta.",
       "Que no cuentes el mismo hijo o la misma persona dependiente dos veces, como hijo y como persona dependiente."
+     ],
+     "limite": [
+      20000,
+      40000
      ]
     }
    }
@@ -1037,6 +1121,10 @@
       "Que esa persona dependiente conviva contigo más de ciento ochenta y tres días al año.",
       "Que la suma de la base imponible general y de la base imponible del ahorro no sea superior a 20.000 € en tributación individual o 40.000 € en tributación conjunta.",
       "Que no apliques dos cuantías distintas por el mismo hijo o por la misma persona dependiente a cargo."
+     ],
+     "limite": [
+      20000,
+      40000
      ]
     }
    }
@@ -1066,6 +1154,10 @@
      "requisitos": [
       "Que tu hijo haya nacido o sido adoptado en ese año (el período impositivo).",
       "Que la suma de tus bases imponibles general y del ahorro no supere 30.000 € en declaración individual ni 50.000 € en declaración conjunta."
+     ],
+     "limite": [
+      30000,
+      50000
      ]
     }
    }

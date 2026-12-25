@@ -1,0 +1,171 @@
+// Examen con los ejemplos resueltos de los manuales de Renta de la Agencia Tributaria (docs/manuales.json).
+// De principio a fin: lo que marcaría esa persona → deducciones que salen → lo que se calcula con lo que anota.
+// El resultado esperado es el del manual, nunca el nuestro. Si uno falla, se corrige la regla, no el ejemplo.
+import { describe, expect, test } from 'vitest';
+import { COMUNIDADES, cargar } from '../src/data/comunidades.ts';
+import { ANIOS, type Anio } from '../src/data/madrid.ts';
+import { revisar, type Declaracion, type Linea } from '../src/lib/ahorro.ts';
+import { conAutonomicas } from '../src/lib/autonomicas.ts';
+import { evaluar, type Hijo, type Ingresos } from '../src/lib/motor.ts';
+import { aMarcas, aRespuestas, type Estado } from '../src/lib/respuestas.ts';
+import { clave, type Anotacion } from '../src/lib/seguimiento.ts';
+
+const datos = await cargar(COMUNIDADES.map(([id]) => id));
+const HOY = '2026-12-25';
+
+interface Persona {
+  /** Lo que marca en el asistente. */
+  marca: string[];
+  anio: Anio;
+  vive?: string;
+  hijos?: Hijo[];
+  ingresos?: Ingresos;
+  casillas?: Declaracion;
+}
+type Nota = Omit<Anotacion, 'marca'> & { marca?: Anotacion['marca'] };
+
+function responder(p: Persona, notas: Record<string, Nota>) {
+  const estado: Estado = {
+    madrid: p.vive === 'madrid' ? [p.anio] : [], nacimiento: 1980, elegidas: Object.fromEntries(p.marca.map((m) => [m, [p.anio]])),
+    hijos: p.hijos ?? [], dependiente: [], ingresos: p.ingresos ? { [p.anio]: p.ingresos } : {},
+  };
+  const donde = Object.fromEntries(ANIOS.map((a) => [a, p.vive ?? 'ceuta-melilla']));
+  const anios = conAutonomicas(evaluar(aRespuestas(estado), HOY), donde, datos, aMarcas(estado)).filter((a) => a.anio === p.anio);
+  const as = Object.fromEntries(Object.entries(notas).map(([k, a]) => [clave(k, p.anio), { marca: 'no' as const, ...a }]));
+  const r = revisar(anios, as, { [p.anio]: { ...p.casillas, ...(p.ingresos?.base != null ? { imponible: p.ingresos.base } : {}) } });
+  return { anios, fila: r.filas[0], linea: (k: string): Linea | undefined => r.lineas[clave(k, p.anio)] };
+}
+/** Lo que se recupera por esa deducción, según la web. */
+function sale(p: Persona, regla: string, nota: Nota): number | null | undefined {
+  const { anios, linea } = responder(p, { [regla]: nota });
+  const r = anios[0]!.resultados.find((x) => x.regla === regla);
+  expect(r?.estado, `${regla} ${p.anio}: tiene que salir en la lista`).toMatch(/mirar|comprobar|podria/);
+  return linea(regla)?.importe;
+}
+const cada = (paginas: Partial<Record<Anio, string>>) => ANIOS.filter((a) => paginas[a]).map((anio) => ({ anio, pagina: paginas[anio]! }));
+
+describe('estatales', () => {
+  test.each(cada({ 2022: 'p. 1103', 2023: 'p. 1303', 2024: 'tomo 1, p. 1398', 2025: 'parte 1, p. 1286' }))('donativos: 1.000 € a una ONG nueva y 1.000 € a una fundación de siempre, prioritaria · $anio, $pagina', ({ anio }) => {
+    expect(sale({ marca: ['ong'], anio }, 'donativosOng', { gastos: { general: 1000, reiteradoPrioritario: 1000 } })).toBe(anio < 2024 ? 867.5 : 1000);
+  });
+
+  test.each(cada({ 2022: 'p. 1117', 2023: 'p. 1317', 2024: 'tomo 1, p. 1414', 2025: 'parte 1, p. 1303' }))('alquiler anterior a 2015 con una base de 22.100 € · $anio, $pagina', ({ anio }) => {
+    const p: Persona = { marca: ['alquilerAntiguo'], anio, ingresos: { modalidad: 'individual', base: 21500 + 600 } };
+    expect(sale(p, 'alquilerAntes2015', { gasto: 6900 })).toBeCloseTo(284.93, 2);
+    // Sin la base no se puede afinar: sale el máximo, y avisado.
+    const sin = responder({ ...p, ingresos: {} }, { alquilerAntes2015: { gasto: 6900 } }).linea('alquilerAntes2015')!;
+    expect([sin.nivel, sin.avisos.some((x) => x.includes('17.707,20'))]).toEqual(['condicionada', true]);
+  });
+
+  test.each(cada({ 2022: 'p. 1130', 2023: 'p. 1331', 2024: 'tomo 1, p. 1428', 2025: 'parte 1, p. 1316' }))('obras en la vivienda, por demanda y por consumo · $anio, $pagina', ({ anio }) => {
+    const p: Persona = { marca: ['obras'], anio };
+    const total = anio === 2025 ? 8900 + 3500 + 100 - 1500 : 8900 + 100 - 1500;
+    const obra = (caso: string, gasto: number) => sale(p, 'obrasVivienda', { caso, gasto });
+    expect([obra('demanda', total / 2), obra('demanda', total)]).toEqual([anio === 2025 ? 1000 : 750, 1000]);
+    expect([obra('consumo', (28000 - 8000) / 2), obra('consumo', 28000 - 8000)]).toEqual([3000, 3000]);
+  });
+
+  test.each(cada({ 2022: 'p. 1137', 2023: 'p. 1339', 2024: 'tomo 1, p. 1436', 2025: 'parte 1, p. 1325' }))('obras en el edificio: 12.000 € entre dos o en conjunta · $anio, $pagina', ({ anio }) => {
+    const obra = (gasto: number) => sale({ marca: ['edificio'], anio }, 'obrasEdificio', { gasto });
+    // 3.000 € cada uno, y los 1.000 € que sobran, otro año: 600 €.
+    expect([obra(6000), obra(12000), obra(1000)]).toEqual([3000, 3000, 600]);
+  });
+
+  test.each(cada({ 2023: 'pp. 1352-1353', 2024: 'tomo 1, pp. 1452-1453', 2025: 'parte 1, pp. 1341-1342' }))('coche eléctrico y punto de recarga · $anio, $pagina', ({ anio }) => {
+    expect(sale({ marca: ['coche'], anio }, 'cocheElectrico', { gasto: 48000 - 4500 })).toBe(3000);
+    expect(sale({ marca: ['recarga'], anio }, 'puntoRecarga', { gasto: 2500 })).toBe(375);
+  });
+
+  describe('sueldo bajo · 2025, parte 1, pp. 1372-1374', () => {
+    const p = (casillas?: Declaracion): Persona => ({ marca: ['sueldo'], anio: 2025, vive: 'madrid', ...(casillas ? { casillas } : {}) });
+    test('ejemplo 1: 340 €, que se quedan en los 187,19 € de cuota', () => {
+      expect(sale(p(), 'sueldoBajo', { gasto: 16500 })).toBe(340);
+      const f = responder(p({ estatal: 100, autonomica: 87.19 }), { sueldoBajo: { gasto: 16500 } }).fila!;
+      expect(f.calculada + f.condicionada).toBeCloseTo(187.19, 2);
+    });
+    test('ejemplo 2: con otras rentas de más de 6.500 € no hay derecho. No se preguntan: se avisa', () => {
+      const r = responder(p(), {}).anios[0]!.resultados.find((x) => x.regla === 'sueldoBajo')!;
+      expect(r.comprobar.join(' ')).toContain('6.500');
+    });
+    test('ejemplo 3: 17.500 € de sueldo', () => expect(sale(p(), 'sueldoBajo', { gasto: 17500 })).toBe(155.2));
+  });
+});
+
+describe('las que se cobran aunque no haya cuota', () => {
+  const hijos = (anio: Anio): Persona => ({ marca: ['nacimiento', 'guarderia'], anio, hijos: [{ nacimiento: anio }, { nacimiento: anio }, { nacimiento: anio - 2 }] });
+
+  test('maternidad y guardería · 2022, p. 1622', () => {
+    const p: Persona = { marca: ['nacimiento', 'guarderia'], anio: 2022, hijos: [{ nacimiento: 2020 }, { nacimiento: 2022 }] };
+    expect(sale(p, 'maternidad', { unidades: 12 + 5 })).toBe(1700);
+    // El manual redondea cada mes: 666,64 €.
+    expect(sale(p, 'guarderia', { hijos: [{ gastos: { guarderia: 2050 }, meses: 8 }] })).toBeCloseTo(666.64, 1);
+  });
+  const PAGINAS = { 2023: 'pp. 1860-1863', 2024: 'tomo 1, pp. 1502-1505', 2025: 'parte 1, pp. 1389-1394' };
+  test.each(cada(PAGINAS))('caso a: mellizos y otro hijo, alta después del parto · $anio, $pagina', ({ anio }) => {
+    expect(sale(hijos(anio), 'maternidad', { unidades: 8 + 8 + 4, extra: 3 })).toBe(2450);
+    expect(sale(hijos(anio), 'guarderia', { hijos: [{ gastos: { guarderia: 2290 }, meses: 2 }] })).toBe(166.67);
+  });
+  test.each(cada(PAGINAS))('caso b: en paro · $anio, $pagina', ({ anio }) => {
+    expect(sale(hijos(anio), 'maternidad', { unidades: 12 + 12 + 8 })).toBe(3200);
+    expect(sale(hijos(anio), 'guarderia', { hijos: [{ gastos: { guarderia: 2290 }, meses: 6 }] })).toBe(500);
+  });
+
+  const CARGO = cada({ 2022: 'pp. 1636-1641', 2023: 'pp. 1878-1883', 2024: 'tomo 1, pp. 1519-1525', 2025: 'parte 1, pp. 1407-1412' });
+  test.each(CARGO)('discapacidad a cargo: hijo, padre entre dos hermanos y cónyuge · $anio, $pagina', ({ anio }) => {
+    const da = (n: Nota) => sale({ marca: ['discapacidad'], anio }, 'discapacidadACargo', n);
+    // Lo cobrado por adelantado se cuenta como ya declarado.
+    expect(da({ marca: 'parte', importe: 600, meses: 12 })).toBe(600);
+    expect([da({ meses: 10, entre: 2 }), da({ meses: 12, entre: 2 })]).toEqual([500, 600]);
+    expect(da({ marca: 'parte', importe: 300, meses: 12 })).toBe(900);
+  });
+  test.each(CARGO)('familia numerosa con un hijo más del mínimo · $anio, $pagina', ({ anio }) => {
+    const da = (n: Nota) => sale({ marca: ['titulo'], anio }, 'familiaNumerosa', { caso: 'general', meses: 12, extra: 1, ...n });
+    expect([da({}), da({ marca: 'parte', importe: 1500 })]).toEqual([1800, 300]);
+  });
+  test.each(CARGO)('dos hijos sin pensión, todo cobrado por adelantado · $anio, $pagina', ({ anio }) => {
+    const p: Persona = { marca: ['sola', 'discapacidad'], anio };
+    expect(sale(p, 'dosHijosSinPension', { marca: 'parte', importe: 1200, meses: 12 })).toBe(0);
+    expect(sale(p, 'discapacidadACargo', { marca: 'parte', importe: 1200, meses: 12 })).toBe(0);
+    // Las dos se suman; ninguna excluye a la otra.
+    const { fila } = responder(p, { dosHijosSinPension: { meses: 12 }, discapacidadACargo: { meses: 12 } });
+    expect(fila!.calculada + fila!.condicionada).toBe(2400);
+  });
+});
+
+describe('autonómicas', () => {
+  test.each(cada({ 2022: 'p. 1466', 2023: 'p. 1703', 2024: 'tomo 2, p. 431', 2025: 'parte 2, p. 483' }))('La Rioja, nacimiento del primer y el segundo hijo · $anio, $pagina', ({ anio }) => {
+    const da = (caso: string, entre: number) => sale({ marca: ['nacimiento'], hijos: [{ nacimiento: anio }], anio, vive: 'la-rioja' }, 'la-rioja/nacimiento-adopcion-hijos', { caso, entre });
+    expect([da('h1', 2), da('h2', 2)]).toEqual([300, 375]);
+  });
+  test.each(cada({ 2022: 'p. 1470', 2023: 'p. 1707', 2024: 'tomo 2, p. 436', 2025: 'parte 2, p. 488' }))('La Rioja, acogimientos de 120, 210 y 200 días · $anio, $pagina', ({ anio }) => {
+    const p: Persona = { marca: ['acogerMenores'], anio, vive: 'la-rioja' };
+    const da = (caso: string) => sale(p, 'la-rioja/menor-regimen-acogimiento-familiar-urgencia', { caso, unidades: 1, entre: 1 });
+    expect([da('medio'), da('entero')]).toEqual([150, 300]);
+  });
+  test.each(cada({ 2022: 'p. 1388', 2023: 'p. 1607', 2024: 'tomo 2, p. 314', 2025: 'parte 2, pp. 338-339' }))('Extremadura, cuidado de hijos: 400 € para los dos · $anio, $pagina', ({ anio }) => {
+    const p: Persona = { marca: ['guarderia'], anio, vive: 'extremadura' };
+    const k = 'extremadura/cuidado-hijos-menores-hasta-14-inclusive';
+    expect(sale(p, k, { gasto: 1600 + 3600, entre: 1 })).toBe(400);
+    // El manual reparte los 400 € según lo pagado (261,54 y 138,46). No sabemos lo que pagó el otro: se da la mitad como máximo y se avisa.
+    const suya = responder(p, { [k]: { gasto: 1600 + 1800, entre: 2 } }).linea(k)!;
+    expect([suya.importe, suya.nivel, suya.avisos.some((x) => x.includes('pagó cada uno'))]).toEqual([200, 'condicionada', true]);
+  });
+
+  const cv = (marca: string, anio: Anio): Persona => ({ marca: [marca], anio, vive: 'comunitat-valenciana' });
+  test.each(cada({ 2022: 'p. 1525', 2023: 'p. 1761', 2024: 'tomo 2, p. 491', 2025: 'parte 2, p. 558' }))('C. Valenciana, empleada para dos hijos y un abuelo · $anio, $pagina', ({ anio }) => {
+    const da = (gasto: number) => sale(cv('empleada', anio), 'comunitat-valenciana/contratar-manera-indefinida-personas-afiliadas', { caso: 'm2a1', gasto, entre: 1 });
+    expect([da(2541.42), da(9000)]).toEqual([1270.71, 1430]);
+  });
+  test.each(cada({ 2022: 'p. 1569', 2023: 'p. 1804', 2024: 'tomo 2, p. 535', 2025: 'parte 2, pp. 604-605' }))('C. Valenciana, bicicletas · $anio, $pagina', ({ anio }) => {
+    const da = (caso: string, gasto: number, resta = 0) => sale(cv('bici', anio), 'comunitat-valenciana/adquisicion-vehiculos-nuevos-pertenecientes-categorias-2020', { caso, gasto, resta, entre: 1 })!;
+    expect(da('electrica', 1600) * 2).toBe(308);
+    expect([da('electrica', 1600, 200), da('urbana', 700)]).toEqual([134, 55]);
+    expect(da('electrica', 1200) + da('urbana', 350)).toBe(155);
+  });
+  test('C. Valenciana, pueblo en riesgo de despoblamiento · 2025, parte 2, pp. 611-612', () => {
+    const k = 'comunitat-valenciana/residir-habitualmente-municipio-riesgo-despoblamiento';
+    const da = (caso: string) => sale(cv('vivirPueblo', 2025), k, { caso });
+    // En conjunta, 528 €. Con hijos que comparte con quien declara aparte (495 y 396 €) no se calcula.
+    expect([da('sin'), da('h2'), da('con')]).toEqual([330, 528, null]);
+  });
+});

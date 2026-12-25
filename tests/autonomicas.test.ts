@@ -1,5 +1,5 @@
 import { describe, expect, test } from 'vitest';
-import { COMUNIDADES, cargar, contenido, tributa, type DeduccionAutonomica, type Residencia, type Territorio } from '../src/data/comunidades.ts';
+import { COMUNIDADES, cargar, contenido, idOtra, tributa, type DeduccionAutonomica, type Residencia, type Territorio } from '../src/data/comunidades.ts';
 import { ANIOS, type Anio } from '../src/data/madrid.ts';
 import { SITUACIONES, aniosUtiles, propias } from '../src/data/situaciones.ts';
 import { conAutonomicas, type Marcas } from '../src/lib/autonomicas.ts';
@@ -57,6 +57,48 @@ describe('datos de las comunidades', () => {
       for (const d of t.deducciones) for (const k of d.situaciones.flatMap((s) => s.split('&'))) expect(claves.has(k === 'otra' ? `otra:${d.otra}` : k), `${t.id}/${d.id}: ${k}`).toBe(true);
     }
   });
+});
+
+describe('límites de ingresos', () => {
+  const con = (t: Territorio, d: DeduccionAutonomica, a: Anio, modalidad: 'individual' | 'conjunta' | null, base: number) => {
+    // Marca todo lo que la activa: lo único que puede descartarla es la base.
+    const claves = d.situaciones.flatMap((s) => s.split('&')).map((k) => (k === 'otra' ? idOtra(d.otra!) : k));
+    const m: Marcas = { anios: Object.fromEntries(claves.map((k) => [k, [a]])), hijos: [{ nacimiento: a }], nacimiento: null, ingresos: { [a]: { modalidad, base } } };
+    return conAutonomicas(vacios(), siempre(t.id), datos, m).find((x) => x.anio === a)!.resultados.find((r) => r.regla === `${t.id}/${d.id}`)!;
+  };
+  const numero = (n: number) => n.toFixed(2).replace('.', ',').replace(/\B(?=(\d{3})+(?!\d))/g, '.').replace(/,00$/, '');
+
+  test('justo en el límite sale; un céntimo por encima, no. En las dos modalidades', () => {
+    let vistos = 0;
+    cada((t, d, a) => {
+      const { limite } = contenido(d, a);
+      if (!limite) return;
+      vistos++;
+      const [individual, conjunta] = limite;
+      expect([con(t, d, a, 'individual', individual).estado, con(t, d, a, 'individual', individual + 0.01).estado], `${t.id}/${d.id} ${a}`).toEqual(['mirar', 'no']);
+      if (conjunta === null) expect(con(t, d, a, 'conjunta', 1e6).estado).toBe('mirar');
+      else expect([con(t, d, a, 'conjunta', conjunta).estado, con(t, d, a, 'conjunta', conjunta + 0.01).estado], `${t.id}/${d.id} ${a}`).toEqual(['mirar', 'no']);
+      // Sin saber cómo declaró, solo descarta lo que no cabe de ninguna forma.
+      expect(con(t, d, a, null, individual + 0.01).estado).toBe(conjunta === individual ? 'no' : 'mirar');
+    });
+    expect(vistos).toBeGreaterThan(250);
+  });
+  test('la cifra está entre los requisitos de ese año, y es la más alta', () => cada((t, d, a) => {
+    const { limite, requisitos } = contenido(d, a);
+    if (!limite) return;
+    const [individual, conjunta] = limite;
+    const suyo = requisitos.filter((r) => r.includes(numero(individual)) && (conjunta === null || r.includes(numero(conjunta))));
+    expect(suyo.length, `${t.id}/${d.id} ${a}`).toBeGreaterThan(0);
+    const cifras = [...suyo[0]!.matchAll(/\d{1,3}(?:\.\d{3})+/g)].map((x) => Number(x[0].replaceAll('.', '')));
+    expect(Math.max(...cifras), `${t.id}/${d.id} ${a}`).toBe(Math.floor(conjunta ?? individual));
+  }));
+  test('no hay límite si depende de otra casilla o tiene excepciones', () => cada((t, d, a) => {
+    const { limite, requisitos } = contenido(d, a);
+    if (!limite) return;
+    const suyo = requisitos.filter((r) => r.includes(numero(limite[0])));
+    for (const r of suyo) expect(r, `${t.id}/${d.id} ${a}`).not.toMatch(/liquidable|menos el mínimo|restado el mínimo|^Para |año del traslado/);
+    for (const r of requisitos) expect(r, `${t.id}/${d.id} ${a}`).not.toMatch(/no hay límite/);
+  }));
 });
 
 describe('qué se enseña', () => {

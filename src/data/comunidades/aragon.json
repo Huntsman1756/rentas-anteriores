@@ -108,6 +108,10 @@
       "Que firmaras un alquiler con opción de compra de esa misma vivienda.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 15.000 € en individual o 25.000 € en conjunta.",
       "Que la fianza del alquiler se depositara en plazo ante el órgano de vivienda de Aragón."
+     ],
+     "limite": [
+      15000,
+      25000
      ]
     }
    }
@@ -162,6 +166,10 @@
       "Que pagaras tú, con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
       "Que restes las ayudas públicas recibidas para esas clases.",
       "Que tengas factura u otro justificante."
+     ],
+     "limite": [
+      30000,
+      40000
      ]
     }
    }
@@ -359,6 +367,10 @@
       "Que puedas acreditar el gasto con factura o cualquier otro medio admitido en derecho.",
       "Que pagues con tarjeta de crédito o débito, transferencia bancaria, cheque nominativo o ingreso en cuenta bancaria.",
       "Que hayas sido tú quien pagó esas cantidades destinadas a la formación."
+     ],
+     "limite": [
+      30000,
+      40000
      ]
     }
    }
@@ -527,6 +539,10 @@
       "Que sean libros o material escolar de primaria o secundaria obligatoria (ordenadores o tabletas solo si el centro usa únicamente material digital).",
       "Que restes las becas y ayudas recibidas para esos gastos.",
       "Que tengas factura u otro justificante."
+     ],
+     "limite": [
+      30000,
+      40000
      ]
     },
     "2023": {
@@ -539,6 +555,10 @@
       "Que restes las becas y ayudas recibidas para esos gastos.",
       "Que tengas factura u otro justificante.",
       "Para los importes mayores: que residas en un asentamiento rural de alto o extremo riesgo de despoblación (índice de desarrollo territorial inferior a 100) ese año y los cuatro siguientes."
+     ],
+     "limite": [
+      30000,
+      40000
      ]
     },
     "2024": {
@@ -556,6 +576,10 @@
       "Que restes las becas y ayudas recibidas para esos gastos.",
       "Que tengas factura u otro justificante.",
       "Para los importes mayores: que residas en un asentamiento rural de alto o extremo riesgo de despoblación (índice de desarrollo territorial inferior a 100) ese año y los cuatro siguientes."
+     ],
+     "limite": [
+      30000,
+      40000
      ]
     }
    }
@@ -586,6 +610,10 @@
       "Que tengas 70 años o más.",
       "Que tengas algún ingreso del trabajo o de actividades económicas (no vale si solo son rentas del capital).",
       "Que la suma de tus bases imponibles general y del ahorro no supere 23.000 € en individual o 35.000 € en conjunta."
+     ],
+     "limite": [
+      23000,
+      35000
      ]
     }
    }

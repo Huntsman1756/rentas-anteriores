@@ -37,6 +37,10 @@
       "Que no sea hijo de tu cónyuge o pareja de hecho.",
       "Que la suma de tu base imponible general y del ahorro no supere: 33.000 € en individual o 52.800 € en conjunta; 39.600 € o 63.360 € con familia numerosa o monoparental con dos o más hijos.",
       "Que no cobres ayudas públicas de las Illes Balears por causa de adopción."
+     ],
+     "limite": [
+      39600,
+      63360
      ]
     },
     "2024": {
@@ -52,6 +56,10 @@
       "Que no sea hijo de tu cónyuge o pareja de hecho.",
       "Que la suma de tu base imponible general y del ahorro no supere: 33.000 € en individual o 52.800 € en conjunta; 39.600 € o 63.360 € con familia numerosa o monoparental con dos o más hijos.",
       "Que no cobres ayudas públicas de las Illes Balears por causa de nacimiento."
+     ],
+     "limite": [
+      39600,
+      63360
      ]
     }
    }
@@ -74,6 +82,10 @@
       "Que se haya depositado la fianza en el Instituto Balear de la Vivienda.",
       "Que durante al menos medio año ni tú ni tu unidad familiar tuvierais otra vivienda a menos de 70 kilómetros (no cuenta si está fuera de Baleares o en otra isla).",
       "Que no tengas derecho ese año a la deducción por inversión en vivienda habitual."
+     ],
+     "limite": [
+      33000,
+      52800
      ]
     }
    }
@@ -95,6 +107,10 @@
       "Que durante al menos medio año ni tú ni tu unidad familiar tuvierais otra vivienda a menos de 70 kilómetros (salvo fuera de Baleares, en otra isla o si genera rentas de alquiler).",
       "Que no tengas derecho ese año a la deducción por inversión en vivienda habitual.",
       "Para el 20 %: que cumplas al menos una de estas: menos de 30 años; discapacidad del 33 % o más; mínimo por discapacidad de ascendientes o descendientes; familia numerosa; o monoparental con dos o más hijos."
+     ],
+     "limite": [
+      39600,
+      63360
      ]
     },
     "2024": {
@@ -107,6 +123,10 @@
       "Que durante al menos medio año ni tú ni tu unidad familiar tuvierais otra vivienda a menos de 70 kilómetros (salvo fuera de Baleares, en otra isla o si genera rentas de alquiler).",
       "Que no tengas derecho ese año a la deducción por inversión en vivienda habitual.",
       "Para el 20 %: que cumplas al menos una de estas: menos de 30 años; discapacidad del 33 % o más; mínimo por discapacidad de ascendientes o descendientes; familia numerosa; o monoparental con dos o más hijos."
+     ],
+     "limite": [
+      39600,
+      63360
      ]
     },
     "2025": {
@@ -119,6 +139,10 @@
       "Que durante al menos medio año ni tú ni tu unidad familiar tuvierais otra vivienda a menos de 70 kilómetros (salvo fuera de Baleares, en otra isla o si genera rentas de alquiler).",
       "Que no tengas derecho ese año a la deducción por inversión en vivienda habitual.",
       "Para el 20 %: que cumplas al menos una de estas: menos de 30 años; discapacidad del 33 % o más; mínimo por discapacidad de ascendientes o descendientes; familia numerosa; monoparental con dos o más hijos; o autónomo de alta al menos 183 días."
+     ],
+     "limite": [
+      42900,
+      68640
      ]
     }
    }
@@ -153,6 +177,10 @@
       "Que identifiques al arrendador en la autoliquidación, indicando su NIF/NIE.",
       "Que puedas justificar documentalmente el gasto y el resto de requisitos (recibo, factura, contrato, justificante de la fianza y certificado de empresa del cambio de centro de trabajo a otra isla).",
       "Que el traslado temporal no rebase los tres años de duración."
+     ],
+     "limite": [
+      33000,
+      52800
      ]
     }
    }
@@ -176,6 +204,10 @@
       "Que desarrolles la actividad principalmente en las Illes Balears.",
       "Que sigas en ese censo al menos un año desde el alta.",
       "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual ni 52.800 € en conjunta."
+     ],
+     "limite": [
+      33000,
+      52800
      ]
     }
    }
@@ -259,6 +291,10 @@
       "Que no se trate de estudios cursados en el extranjero ni de campamentos de verano, en el extranjero o en territorio nacional.",
       "Que la suma de la base imponible general y la base imponible del ahorro no supere 33.000 € en tributación individual o 52.800 € en tributación conjunta.",
       "Que conserves las facturas o los documentos equivalentes a disposición de la administración tributaria."
+     ],
+     "limite": [
+      33000,
+      52800
      ]
     }
    }
@@ -290,6 +326,10 @@
       "Que tengas reconocida una discapacidad tú, tu cónyuge u otro miembro de tu unidad familiar, o tus descendientes.",
       "Que quien tiene la discapacidad resida en las Illes Balears.",
       "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual ni 52.800 € en conjunta."
+     ],
+     "limite": [
+      33000,
+      52800
      ]
     }
    }
@@ -439,6 +479,10 @@
       "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en tributación individual o 52.800 € en tributación conjunta.",
       "Que si la cesión de uso o el comodato dura menos de un año, se prorratee la deducción en función del número de días del periodo anual.",
       "Que si la duración es superior a un año, apliques la deducción solo durante un máximo de tres ejercicios."
+     ],
+     "limite": [
+      33000,
+      52800
      ]
     }
    }
@@ -461,6 +505,10 @@
       "Que la suma de tu base imponible general y tu base imponible del ahorro no supere 33.000 € en tributación individual o 52.800 € en tributación conjunta.",
       "Que tu descendiente no haya obtenido rentas en el ejercicio por importe superior a 8.000 €.",
       "Que tu descendiente dé derecho al mínimo por descendientes."
+     ],
+     "limite": [
+      33000,
+      52800
      ]
     },
     "2023": {
@@ -481,6 +529,10 @@
       "Que la suma de tu base imponible general y tu base imponible del ahorro no supere 33.000 € en tributación individual o 52.800 € en tributación conjunta.",
       "Que tu descendiente no haya obtenido rentas en el ejercicio por importe superior a 8.000 €.",
       "Que tu descendiente dé derecho al mínimo por descendientes."
+     ],
+     "limite": [
+      33000,
+      52800
      ]
     }
    }
@@ -509,6 +561,10 @@
       "Que la renta del arrendamiento no sea superior a 15 € mensuales por metro cuadrado de superficie útil de la vivienda.",
       "Que pagues los gastos en el mismo periodo impositivo y los guardes con facturas o documentos equivalentes, a disposición de la administración tributaria.",
       "Que apliques la deducción solo una vez, en el primer ejercicio en que cumplas todos los requisitos."
+     ],
+     "limite": [
+      52800,
+      84480
      ]
     }
    }
@@ -551,6 +607,10 @@
       "Que la suma de tu base imponible general y del ahorro no supere 52.800 € en individual ni 84.480 € en conjunta.",
       "Que no incluyas primas de seguros de salud ni gastos ajenos a la ELA.",
       "Que guardes las facturas de los gastos."
+     ],
+     "limite": [
+      52800,
+      84480
      ]
     }
    }
@@ -578,6 +638,10 @@
       "Que, si contratas a alguien, esté de alta en la Seguridad Social.",
       "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
       "Que no apliques por ello la deducción de conciliación de menores de seis años."
+     ],
+     "limite": [
+      33000,
+      52800
      ]
     }
    }
@@ -600,6 +664,10 @@
       "Que el gasto sea: guardería o escuela infantil de 0 a 3 años; custodia, comedor o extraescolares de 3 a 6 años en centros educativos; o una persona contratada para cuidarle.",
       "Que, si contratas a alguien, esté de alta en el régimen de empleados del hogar.",
       "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
+     ],
+     "limite": [
+      33000,
+      52800
      ]
     },
     "2023": {
@@ -613,6 +681,10 @@
       "Que, si contratas a alguien, esté de alta en el régimen de empleados del hogar.",
       "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
       "Para el 50 %: que tú cumplas al menos una de estas: menos de 36 años; discapacidad del 33 % o más; mínimo por discapacidad de ascendientes o descendientes; familia numerosa; o monoparental con dos o más hijos."
+     ],
+     "limite": [
+      39600,
+      63360
      ]
     },
     "2024": {
@@ -627,6 +699,10 @@
       "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
       "Para el 50 %: que tú cumplas al menos una de estas: menos de 36 años; discapacidad del 33 % o más; mínimo por discapacidad de ascendientes o descendientes; familia numerosa; o monoparental con dos o más hijos.",
       "Que no apliques por ello la deducción de gastos de personas mayores o con discapacidad."
+     ],
+     "limite": [
+      39600,
+      63360
      ]
     },
     "2025": {
@@ -641,6 +717,10 @@
       "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
       "Para el 50 %: que tú cumplas al menos una de estas: menos de 36 años; discapacidad del 33 % o más; mínimo por discapacidad de ascendientes o descendientes; familia numerosa; monoparental con dos o más hijos; o autónomo de alta al menos 183 días.",
       "Que no apliques la deducción por gastos de mayores de 65 años o personas con discapacidad."
+     ],
+     "limite": [
+      42900,
+      68640
      ]
     }
    }
@@ -708,6 +788,10 @@
       "Que tus hijos te den derecho al mínimo por descendientes.",
       "Que convivas con ellos al final del año (vale la custodia compartida).",
       "Que conserves las facturas."
+     ],
+     "limite": [
+      33000,
+      52800
      ]
     },
     "2023": {
@@ -720,6 +804,10 @@
       "Que convivas con ellos al final del año (vale la custodia compartida).",
       "Para 350 €: que tú cumplas al menos una de estas: menos de 30 años; discapacidad del 33 % o más; derecho al mínimo por discapacidad de ascendientes o descendientes; familia numerosa; o monoparental con dos o más hijos.",
       "Que conserves las facturas."
+     ],
+     "limite": [
+      39600,
+      63360
      ]
     },
     "2024": {
@@ -732,6 +820,10 @@
       "Que convivas con ellos al final del año (vale la custodia compartida).",
       "Para 350 €: que tú cumplas al menos una de estas: menos de 30 años; discapacidad del 33 % o más; derecho al mínimo por discapacidad de ascendientes o descendientes; familia numerosa; o monoparental con dos o más hijos.",
       "Que conserves las facturas."
+     ],
+     "limite": [
+      39600,
+      63360
      ]
     },
     "2025": {
@@ -744,6 +836,10 @@
       "Que convivas con ellos al final del año (vale la custodia compartida).",
       "Para 350 €: que tú cumplas al menos una de estas: menos de 30 años; discapacidad del 33 % o más; derecho al mínimo por discapacidad de ascendientes o descendientes; familia numerosa; monoparental con dos o más hijos; o autónomo de alta al menos 183 días.",
       "Que conserves las facturas."
+     ],
+     "limite": [
+      42900,
+      68640
      ]
     }
    }
@@ -795,6 +891,10 @@
       "Que fueras residente fiscal en las Illes Balears el año anterior al nacimiento.",
       "Que no cobres ayudas públicas de las Illes Balears por causa de nacimiento.",
       "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual o 52.800 € en conjunta (39.600 € o 63.360 € con familia numerosa o monoparental con dos o más hijos)."
+     ],
+     "limite": [
+      39600,
+      63360
      ]
     },
     "2024": {
@@ -845,6 +945,10 @@
       "Que tu base imponible total no supere 33.000 € en tributación individual ni 52.800 € en tributación conjunta.",
       "Que justifiques lo pagado con facturas o documento sustitutivo equivalente.",
       "Que, si eres el arrendador de la vivienda, cumplas todas estas: contrato con el mismo arrendatario de un año o más; depósito de la fianza a favor del Instituto Balear de la Vivienda; declares las rentas como rendimientos del capital inmobiliario; no repercutas al arrendatario el coste de las obras."
+     ],
+     "limite": [
+      33000,
+      52800
      ]
     }
    }
@@ -866,6 +970,10 @@
       "Que la suma de tu base imponible general y del ahorro no supere 52.800 € en individual ni 84.480 € en conjunta.",
       "Que el gasto sea alquiler, compra o construcción de vivienda en Baleares, o transporte aéreo o marítimo entre islas.",
       "Que, si compras o construyes, sea tu vivienda habitual (solo cuentan los intereses hipotecarios)."
+     ],
+     "limite": [
+      52800,
+      84480
      ]
     },
     "2025": {
@@ -877,6 +985,10 @@
       "Que la suma de tu base imponible general y del ahorro no supere 52.800 € en individual ni 84.480 € en conjunta.",
       "Que el gasto sea alquiler, compra o construcción de vivienda en Baleares, o transporte aéreo o marítimo entre islas.",
       "Que, si compras o construyes, sea tu vivienda habitual (solo cuentan los intereses hipotecarios)."
+     ],
+     "limite": [
+      52800,
+      84480
      ]
     }
    }
@@ -926,6 +1038,10 @@
       "Que declares en el IRPF las rentas del alquiler como rendimientos del capital inmobiliario.",
       "Que la suma de tu base imponible general y la del ahorro no supere 84.480 € en tributación conjunta y 52.800 € en individual.",
       "Que guardes las facturas o documentos equivalentes que acrediten los gastos, por si la Administración te los pide."
+     ],
+     "limite": [
+      52800,
+      84480
      ]
     }
    }
@@ -946,6 +1062,10 @@
       "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual ni 52.800 € en conjunta.",
       "Que no apliques la deducción estatal por inversión en vivienda habitual.",
       "Que justifiques la subida respecto de 2021 con un certificado bancario."
+     ],
+     "limite": [
+      33000,
+      52800
      ]
     },
     "2023": {
@@ -957,6 +1077,10 @@
       "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual ni 52.800 € en conjunta.",
       "Que no apliques la deducción estatal por inversión en vivienda habitual.",
       "Que justifiques la subida respecto de 2021 con un certificado bancario."
+     ],
+     "limite": [
+      33000,
+      52800
      ]
     },
     "2024": {
@@ -968,6 +1092,10 @@
       "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual ni 52.800 € en conjunta.",
       "Que no apliques la deducción estatal por inversión en vivienda habitual.",
       "Que justifiques la subida respecto de 2021 con un certificado bancario."
+     ],
+     "limite": [
+      33000,
+      52800
      ]
     }
    }
@@ -989,6 +1117,10 @@
       "Que no sea un local, despacho u otro inmueble sin uso urbanístico de vivienda.",
       "Que la suma de tu base imponible general y del ahorro no supere 33.000 € en individual ni 52.800 € en conjunta.",
       "Para deducir obras posteriores: que puedas acreditar que la vivienda no era utilizable."
+     ],
+     "limite": [
+      33000,
+      52800
      ]
     }
    }

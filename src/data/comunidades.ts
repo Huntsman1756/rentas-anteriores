@@ -12,6 +12,8 @@ export interface AnioAutonomico {
   sigue?: number;
   /** Solo si la edad es la de quien declara y no hay alternativa. */
   menorDe?: number;
+  /** Tope de 0435 + 0460 en individual y en conjunta, el más alto si hay varios. Solo si la ficha lo dice sin excepciones; `null` si no aclara cómo se mira en conjunta. */
+  limite?: [number, number | null];
   /** La ficha existe, pero aún no se ha confirmado qué cambia ese año. */
   sinConfirmar?: boolean;
 }
@@ -57,5 +59,5 @@ export function claves(t: Territorio | undefined, anio: Anio): Set<string> {
 export function contenido(d: DeduccionAutonomica, anio: Anio) {
   const g = d.anios[anio]!;
   const c = g.como ? d.anios[g.como]! : g;
-  return { cuantia: c.cuantia ?? null, requisitos: c.requisitos ?? [], menorDe: c.menorDe ?? null };
+  return { cuantia: c.cuantia ?? null, requisitos: c.requisitos ?? [], menorDe: c.menorDe ?? null, limite: c.limite ?? null };
 }

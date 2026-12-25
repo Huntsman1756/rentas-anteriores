@@ -97,7 +97,7 @@ Cada casilla cuenta deducciones de ese ejercicio: las que se calculan (enteras o
 | Castilla y León | Familia numerosa | Cuatro o más descendientes; Seis o más, o discapacidad del 65 % en la familia |
 | Castilla y León | Nacimiento o adopción de hijos | El hijo tiene una discapacidad del 33 % o más |
 | Castilla y León | Partos múltiples o adopciones simultáneas | Fue ese mismo año |
-| Comunitat Valenciana | Residir en un municipio en riesgo de despoblamiento | Con hijos |
+| Comunitat Valenciana | Residir en un municipio en riesgo de despoblamiento | Con hijos que también cuentan en la declaración de otra persona |
 | Galicia | Alquiler de la vivienda habitual (Galicia) | Tienes una discapacidad del 33 % o más |
 | Galicia | Familia numerosa | Discapacidad del 65 % o más en la familia; Más de dos hijos, o discapacidad del 65 % en la familia |
 | Galicia | Nacimiento o adopción de hijos | El hijo tiene una discapacidad del 33 % o más |

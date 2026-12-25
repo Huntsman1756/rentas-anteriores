@@ -29,6 +29,10 @@
       "Que la adopción se inscriba en el registro civil en ese período impositivo.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 80.000 € si tributas individual, o 100.000 € si tributas en conjunto.",
       "Que no apliques la deducción autonómica por nacimiento o adopción de hijos o acogimiento familiar de menores respecto de esos mismos hijos."
+     ],
+     "limite": [
+      80000,
+      100000
      ]
     }
    }
@@ -49,6 +53,10 @@
       "Que el contrato de alquiler esté a tu nombre; si estás casado, solo cuenta lo que paga quien firma.",
       "Que la vivienda haya sido o vaya a ser tu residencia al menos tres años seguidos.",
       "Que pongas el NIF del casero en la declaración."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     },
     "2023": {
@@ -60,6 +68,10 @@
       "Que el contrato de alquiler esté a tu nombre; si estás casado, solo cuenta lo que paga quien firma.",
       "Que la vivienda haya sido o vaya a ser tu residencia al menos tres años seguidos.",
       "Que pongas el NIF del casero en la declaración."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     },
     "2024": {
@@ -71,6 +83,10 @@
       "Que el contrato de alquiler esté a tu nombre; si estás casado, solo cuenta lo que paga quien firma.",
       "Que la vivienda haya sido o vaya a ser tu residencia al menos tres años seguidos.",
       "Que pongas el NIF del casero en la declaración."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     },
     "2025": {
@@ -82,6 +98,10 @@
       "Que el contrato de alquiler esté a tu nombre; si estás casado, solo cuenta lo que paga quien firma.",
       "Que la vivienda haya sido o vaya a ser tu residencia al menos tres años seguidos.",
       "Que pongas el NIF del casero en la declaración."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     }
    }
@@ -114,6 +134,10 @@
       "Para el 20 %: que esa persona necesite ayuda de terceros y genere el mínimo por gastos de asistencia.",
       "Para el 20 %: que seas el titular del hogar familiar en la Seguridad Social, con la empleada afiliada en Andalucía al sistema de empleados del hogar.",
       "Para el 20 %: que no apliques la deducción por ayuda doméstica por esa misma empleada."
+     ],
+     "limite": [
+      80000,
+      100000
      ]
     }
    }
@@ -132,6 +156,10 @@
       "Que tengas una discapacidad del 33 % o más, o una pensión de la Seguridad Social por incapacidad permanente total, absoluta o gran invalidez, o de clases pasivas por incapacidad o inutilidad, o una incapacidad declarada por un juez antes de 2022.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
       "Que tengas en cuenta que, en declaración conjunta por un hijo con discapacidad, las fichas posteriores ya no la admiten: Hacienda puede aplicar ese criterio también a años anteriores."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     },
     "2023": {
@@ -141,6 +169,10 @@
       "Que tengas una discapacidad del 33 % o más, o una pensión de la Seguridad Social por incapacidad permanente total, absoluta o gran invalidez, o de clases pasivas por incapacidad o inutilidad, o una incapacidad declarada por un juez antes de 2022.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
       "Que tengas en cuenta que, en declaración conjunta por un hijo con discapacidad, las fichas posteriores ya no la admiten: Hacienda puede aplicar ese criterio también a años anteriores."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     },
     "2024": {
@@ -150,6 +182,10 @@
       "Que tengas una discapacidad del 33 % o más, o una pensión de la Seguridad Social por incapacidad permanente total, absoluta o gran invalidez, o de clases pasivas por incapacidad o inutilidad, o una incapacidad declarada por un juez antes de 2022.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
       "Que tengas en cuenta que, en declaración conjunta por un hijo con discapacidad, las fichas posteriores ya no la admiten: Hacienda puede aplicar ese criterio también a años anteriores."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     },
     "2025": {
@@ -159,6 +195,10 @@
       "Que tengas una discapacidad del 33 % o más, o una pensión de la Seguridad Social por incapacidad permanente total, absoluta o gran invalidez, o de clases pasivas por incapacidad o inutilidad, o una incapacidad declarada por un juez antes de 2022.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
       "Que, si tributáis en conjunta, no sea por un hijo con discapacidad: por él solo vale la deducción por asistencia a personas con discapacidad."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     }
    }
@@ -180,6 +220,10 @@
       "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
       "Que tu cónyuge o pareja no haya aplicado la deducción para contribuyentes con discapacidad.",
       "Que tengas en cuenta que la ficha de este año dice que tu cónyuge o pareja no puede ser «declarante del IRPF», sin aclarar si eso excluye también la declaración conjunta."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     },
     "2023": {
@@ -192,6 +236,10 @@
       "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
       "Que tu cónyuge o pareja no haya aplicado la deducción para contribuyentes con discapacidad.",
       "Que tengas en cuenta que la ficha de este año dice que tu cónyuge o pareja no puede ser «declarante del IRPF», sin aclarar si eso excluye también la declaración conjunta."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     },
     "2024": {
@@ -204,6 +252,10 @@
       "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
       "Que tu cónyuge o pareja no haya aplicado la deducción para contribuyentes con discapacidad.",
       "Que tengas en cuenta que la ficha de este año dice que tu cónyuge o pareja no puede ser «declarante del IRPF», sin aclarar si eso excluye también la declaración conjunta."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     },
     "2025": {
@@ -215,6 +267,10 @@
       "Que, si sois pareja de hecho, estéis inscritos en el registro de Andalucía o uno análogo.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
       "Que tu cónyuge o pareja no haya aplicado la deducción para contribuyentes con discapacidad."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     }
    }
@@ -357,6 +413,10 @@
       "Que todos los hijos que convivan contigo sean menores (no independizados con tu permiso), o mayores incapacitados por un juez antes de 2022, o mayores con discapacidad y curador judicial.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 80.000 € en individual o 100.000 € en conjunta.",
       "Para los 100 € extra: que el ascendiente conviva contigo y dé derecho al mínimo por ascendientes mayores de 75 años."
+     ],
+     "limite": [
+      80000,
+      100000
      ]
     }
    }
@@ -388,6 +448,10 @@
       "Que tengas el título de familia numerosa al cierre del año.",
       "Que la suma de tus bases imponibles general y del ahorro no sea superior a 25.000 € en individual o 30.000 € en conjunta (si tu cónyuge la supera, tú puedes deducir el total).",
       "Que no apliques la deducción por nacimiento, adopción o acogimiento, que es incompatible."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     }
    }
@@ -447,6 +511,10 @@
       "Que los gastos sean de enseñanza escolar o extraescolar de idiomas o de informática (centros docentes, academias, escuelas oficiales de idiomas o clases particulares de personas dadas de alta en el IAE).",
       "Que pagues tú de forma efectiva esos gastos.",
       "Que guardes las facturas, documentos sustitutivos, justificantes o recibos durante el plazo máximo de prescripción."
+     ],
+     "limite": [
+      80000,
+      100000
      ]
     }
    }
@@ -466,6 +534,10 @@
       "Que la suma de tus bases imponibles general y del ahorro no sea superior a 80.000 € en tributación individual ni a 100.000 € en tributación conjunta.",
       "Que pagues tú de forma efectiva esos gastos.",
       "Que guardes las facturas, documentos sustitutivos, justificantes o recibos durante el plazo máximo de prescripción."
+     ],
+     "limite": [
+      80000,
+      100000
      ]
     }
    }
@@ -487,6 +559,10 @@
       "Que sean gastos del año siguiente a tenerlo; de los tres años siguientes si lo adoptaste; o de cualquier año si es perro de asistencia.",
       "Que la suma de tu base imponible general y del ahorro no supere 80.000 € en individual o 100.000 € en conjunta.",
       "Que tengas factura de un veterinario o centro autorizado."
+     ],
+     "limite": [
+      80000,
+      100000
      ]
     }
    }
@@ -544,6 +620,10 @@
       "Si vendiste la anterior con ganancia exenta por reinversión: que superes además esa ganancia, que se resta de la base.",
       "Si es rehabilitación: que sean obras subvencionadas del plan de vivienda o de reconstrucción que superen el 25 % del valor.",
       "Que no sea para construirla ni para ampliarla: esos pagos no cuentan."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     },
     "2023": {
@@ -557,6 +637,10 @@
       "Si vendiste la anterior con ganancia exenta por reinversión: que superes además esa ganancia, que se resta de la base.",
       "Si es rehabilitación: que sean obras subvencionadas del plan de vivienda o de reconstrucción que superen el 25 % del valor.",
       "Que no sea para construirla ni para ampliarla: esos pagos no cuentan."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     },
     "2024": {
@@ -569,6 +653,10 @@
       "Si ya dedujiste por otra vivienda: que lo invertido en la nueva supere lo de las anteriores.",
       "Si vendiste la anterior con ganancia exenta por reinversión: que superes además esa ganancia, que se resta de la base.",
       "Si es rehabilitación: que sean obras subvencionadas del plan de vivienda o de reconstrucción que superen el 25 % del valor."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     },
     "2025": {
@@ -581,6 +669,10 @@
       "Si ya dedujiste por otra vivienda: que lo invertido en la nueva supere lo de las anteriores.",
       "Si vendiste la anterior con ganancia exenta por reinversión: que superes además esa ganancia, que se resta de la base.",
       "Si es rehabilitación: que sean obras subvencionadas del plan de vivienda o de reconstrucción que superen el 25 % del valor."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     }
    }
@@ -603,6 +695,10 @@
       "Para acogimiento: que no hayas recibido ayudas de la Junta de Andalucía vinculadas a él.",
       "Para acogimiento preadoptivo: que no lo adoptes ese mismo año.",
       "Que no apliques por los mismos hijos la deducción por adopción internacional ni la de familia numerosa."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     },
     "2023": {
@@ -616,6 +712,10 @@
       "Para acogimiento preadoptivo: que no lo adoptes ese mismo año.",
       "Que no apliques por los mismos hijos la deducción por adopción internacional.",
       "Que no apliques la deducción para familia numerosa."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     },
     "2024": {
@@ -629,6 +729,10 @@
       "Para acogimiento preadoptivo: que no lo adoptes ese mismo año.",
       "Que no apliques por los mismos hijos la deducción por adopción internacional.",
       "Que no apliques la deducción para familia numerosa."
+     ],
+     "limite": [
+      25000,
+      30000
      ]
     },
     "2025": {

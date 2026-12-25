@@ -31,6 +31,10 @@
       "Que la suma de tu base imponible general y la del ahorro no supere 12.500 € en tributación individual o 25.000 € en tributación conjunta.",
       "Que la consejería competente acredite la formalización del acogimiento.",
       "Que no hayas recibido ayudas de la Junta de Comunidades de Castilla-La Mancha vinculadas con el acogimiento."
+     ],
+     "limite": [
+      12500,
+      25000
      ]
     }
    }
@@ -63,6 +67,10 @@
       "Que la suma de tu base imponible general y la del ahorro no supere 12.500 € en individual o 25.000 € en conjunta.",
       "Que, si la acoges por ser mayor de 65 años, no sea pariente tuyo (de consanguinidad o afinidad) hasta el cuarto grado incluido.",
       "Que ni tú ni la persona acogida hayáis recibido ayudas de la Junta de Castilla-La Mancha por el acogimiento (lo acredita la consejería)."
+     ],
+     "limite": [
+      12500,
+      25000
      ]
     }
    }
@@ -86,7 +94,11 @@
       "Que al final del año el saldo haya subido respecto al año anterior al menos lo que te dio derecho a deducir.",
       "Que ocupes la vivienda de forma efectiva y permanente en los doce meses siguientes a la compra o al fin de las obras."
      ],
-     "menorDe": 37
+     "menorDe": 37,
+     "limite": [
+      27000,
+      36000
+     ]
     }
    }
   },
@@ -410,6 +422,10 @@
       "Que tu suma de base imponible general y base imponible del ahorro sea inferior a 30.000 €.",
       "Que los gastos sean de estos grupos del índice de precios de consumo: 01 (alimentos y bebidas no alcohólicas), 03 (vestido y calzado), 04 (vivienda, agua, electricidad, gas y otros combustibles) y 06 (sanidad).",
       "Que el extra por hijo a cargo solo cuente para hijas, hijos o descendientes que den derecho al mínimo por descendientes."
+     ],
+     "limite": [
+      30000,
+      null
      ]
     }
    }
@@ -476,6 +492,10 @@
       "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en individual o 36.000 € en conjunta.",
       "Que no hayas vivido más de 30 días del año en residencias de mayores de la Junta o en plazas concertadas o subvencionadas por ella (no cuentan las estancias temporales por convalecencia acreditada).",
       "Que no tengas una discapacidad del 65 % o más: en ese caso te corresponde la deducción por discapacidad, no esta."
+     ],
+     "limite": [
+      27000,
+      36000
      ]
     }
    }
@@ -508,6 +528,10 @@
       "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en individual o 36.000 € en conjunta.",
       "Que esa persona no haya vivido más de 30 días del año en residencias de mayores de la Junta o en plazas concertadas o subvencionadas por ella (no cuentan las estancias temporales por convalecencia acreditada).",
       "Que no tenga una discapacidad del 65 % o más: en ese caso te corresponde la deducción por discapacidad de ascendientes, no esta."
+     ],
+     "limite": [
+      27000,
+      36000
      ]
     }
    }
@@ -540,6 +564,10 @@
       "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en tributación individual o 36.000 € en tributación conjunta.",
       "Que no apliques la deducción por discapacidad del contribuyente respecto de esa misma persona.",
       "Que no apliques la deducción por el cuidado de ascendientes mayores de 75 años respecto de esa misma persona mayor de 75 años."
+     ],
+     "limite": [
+      27000,
+      36000
      ]
     }
    }
@@ -571,6 +599,10 @@
       "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en tributación individual ni 36.000 € en tributación conjunta.",
       "Que no apliques la deducción por discapacidad de ascendientes o descendientes respecto de la misma persona.",
       "Que no apliques la deducción por arrendamiento de vivienda habitual por personas con discapacidad."
+     ],
+     "limite": [
+      27000,
+      36000
      ]
     }
    }
@@ -703,6 +735,10 @@
       "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en tributación individual o 36.000 € en tributación conjunta.",
       "Que no apliques la deducción autonómica por arrendamiento de vivienda habitual por familias monoparentales.",
       "Que no seas persona viuda o en situación equiparada condenada por sentencia firme por un delito doloso de homicidio contra tu cónyuge, excónyuge o persona ligada por una análoga relación de afectividad."
+     ],
+     "limite": [
+      27000,
+      36000
      ]
     }
    }
@@ -734,6 +770,10 @@
       "Que acredites esa condición mediante el título oficial de familia numerosa.",
       "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en tributación individual ni 36.000 € en tributación conjunta.",
       "Que no apliques la deducción autonómica por arrendamiento de vivienda habitual por familias numerosas."
+     ],
+     "limite": [
+      27000,
+      36000
      ]
     }
    }
@@ -755,6 +795,10 @@
       "Que los gastos sean veterinarios obligatorios: vacunas, desparasitación, esterilización y demás tratamientos.",
       "Que tengas factura de un veterinario o centro autorizado.",
       "Que esos gastos no te los hayan subvencionado."
+     ],
+     "limite": [
+      27000,
+      36000
      ]
     }
    }
@@ -789,6 +833,10 @@
       "Que solo cuentes gastos de meses completos: preinscripción y matrícula, asistencia y alimentación.",
       "Que restes las becas o ayudas de cualquier administración pública que cubran esos gastos.",
       "Que no cuentes cantidades que sean rendimientos del trabajo en especie exentos, como guarderías o servicios que te ponga tu empleador."
+     ],
+     "limite": [
+      27000,
+      36000
      ]
     }
    }
@@ -822,7 +870,11 @@
       "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € en individual o 36.000 € en conjunta.",
       "Que los intereses los hayas pagado tú."
      ],
-     "menorDe": 40
+     "menorDe": 40,
+     "limite": [
+      27000,
+      36000
+     ]
     }
    }
   },
@@ -957,6 +1009,10 @@
       "Que hayas tenido o adoptado un hijo en el año.",
       "Que ese hijo genere derecho al mínimo por descendientes.",
       "Que la suma de tu base imponible general y la del ahorro no supere 27.000 € si tributas individual o 36.000 € si tributas en conjunto."
+     ],
+     "limite": [
+      27000,
+      36000
      ]
     }
    }

@@ -194,6 +194,8 @@ function revision(d: Deduccion, anio: Anio) {
   const gasto = campoEuros('4.800,00', previo?.gasto);
   const unidades = elegir([['', 'Elige una opción'], ...numeros(1, x?.regla.maxUnidades ?? MAX_UNIDADES, String)], previo?.unidades?.toString());
   const meses = elegir(mesesDe(x?.regla.maxMeses ?? 12), previo?.meses?.toString());
+  const mas = x?.regla.extra?.anios.includes(anio) ? x.regla.extra : null;
+  const extra = elegir([['', 'Ninguno'], ...numeros(1, MAX_UNIDADES, String)], previo?.extra?.toString());
   const resta = campoEuros('0', previo?.resta);
   const quita = x?.regla.resta?.texto ?? (x?.regla.ayudas === 'total' ? 'Becas y ayudas para lo mismo' : null);
   const campoResta = el('label', 'importe', `${quita}, en euros (0 si no hubo)`, resta);
@@ -216,6 +218,7 @@ function revision(d: Deduccion, anio: Anio) {
     ...(x?.regla.tipo === 'escala' ? [conceptos] : []),
     ...(x?.regla.unidad ? [el('label', 'importe', x.regla.unidad, unidades)] : []),
     ...(x?.regla.meses ? [el('label', 'importe', x.regla.meses, meses)] : []),
+    ...(mas ? [el('label', 'importe', mas.texto, extra)] : []),
     ...(quita ? [campoResta] : []),
     ...(x?.regla.reparto ? [el('label', 'importe', 'Personas con derecho a ella', entre),
       ...(x.regla.reparto !== 'limite' && x.regla.tipo !== 'fija' ? [el('p', 'ayuda', 'Si la repartís, escribe lo que pagasteis entre todos, no solo tu parte.')] : [])] : []));
@@ -242,6 +245,7 @@ function revision(d: Deduccion, anio: Anio) {
       if (unidades.value) a.unidades = Number(unidades.value);
       if (entre.value) a.entre = Number(entre.value);
       if (meses.value) a.meses = Number(meses.value);
+      if (extra.value) a.extra = Number(extra.value);
       if (quita && !campoResta.hidden && restado !== null && !Number.isNaN(restado)) a.resta = restado;
       if (deHijos?.hijos.length) a.hijos = deHijos.hijos;
       if (Object.keys(porConceptos.gastos).length) a.gastos = porConceptos.gastos;
@@ -261,7 +265,7 @@ function revision(d: Deduccion, anio: Anio) {
   gasto.addEventListener('input', cambiar);
   resta.addEventListener('input', cambiar);
   caso.addEventListener('change', () => { segunCaso(); cambiar(); });
-  for (const c of [unidades, entre, meses]) c.addEventListener('change', cambiar);
+  for (const c of [unidades, entre, meses, extra]) c.addEventListener('change', cambiar);
   return el('li', '', el('div', 'fila', anioDe(anio), lista), campo, datos, cuenta, ayuda);
 }
 

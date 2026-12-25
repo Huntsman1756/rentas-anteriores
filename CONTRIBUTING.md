@@ -22,6 +22,13 @@ Lee la ficha que ha cambiado. Si afecta a la regla, corrígela. Solo después ej
 
 Está en `src/data/comunidades/<comunidad>.json`. Cada año tiene su resumen, o `como` si pide lo mismo que otro. Edita solo el año que has leído, escribe cada requisito como «Que…» y no pongas ninguna cifra que no esté en la ficha. Comprueba también si las condiciones son «y» u «o»: es el error más común en los resúmenes automáticos.
 
+`limite` (tope de 0435 + 0460 en individual y en conjunta) solo se pone si la ficha lo dice sin excepciones. Si se restan mínimos, se mira la base liquidable o hay casos sin tope, no se pone: ante la duda no se descarta.
+
+## Las pruebas con casos
+
+- `tests/evaluacion-oficial.test.ts`: los ejemplos resueltos de los manuales de Hacienda. El resultado esperado es el del manual. Si uno falla, se corrige la regla, no el ejemplo.
+- `tests/perfiles.test.ts`: personas inventadas, de principio a fin. Cada error que se confirme en una incidencia se añade aquí, con datos inventados, antes de corregirlo.
+
 ## Usar la segunda lectura
 
 Lo que señale un modelo es una pista, no una corrección. Compruébalo en la ficha. Si la regla ya era correcta, no la cambies para contentarlo.

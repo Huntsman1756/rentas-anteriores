@@ -5,7 +5,7 @@
 ## Qué hace y qué no
 
 - Cubre 15 deducciones estatales, las más comunes, las 23 autonómicas de Madrid y 381 de las otras catorce comunidades de régimen común. País Vasco y Navarra tienen su propio IRPF y quedan fuera.
-- En las estatales y las de Madrid comprueba parte de los requisitos. En las demás solo señala que la deducción existe y enumera lo que pide cada año.
+- En las estatales y las de Madrid comprueba parte de los requisitos. En las demás señala que la deducción existe, enumera lo que pide cada año y solo descarta por edad o por ingresos si el límite es claro.
 - De las estatales faltan las de actividades económicas, patrimonio histórico, Ceuta, Melilla y La Palma, y la de familias con miembros en otros países europeos.
 - Señala lo que **podría** encajar y enumera lo que falta por comprobar. En las que tienen reglas numéricas propias (`src/data/calculo.ts`: porcentajes, máximos, gastos por hijo, tramos, reparto e incompatibilidades por año) estima cuánto se podría recuperar como mucho (`src/lib/ahorro.ts`), en tres niveles: calculada, condicionada y sin calcular. Lo ya declarado en una deducción incompatible se descuenta. Si se copian las casillas 0570 y 0571 de la declaración, también lo que no cabe en la cuota. Lo que no se calcula lleva su motivo (`src/data/pendientes.ts`); el detalle por comunidad y año está en `docs/cobertura.md`. No calcula la declaración completa ni mira reducciones, como la de planes de pensiones.
 - Incluir una deducción lo decide cada persona, por su cuenta o con su asesor. Esto no es asesoramiento fiscal ni una web de la Agencia Tributaria.
@@ -41,6 +41,7 @@ node scripts/servir.mjs  # abre la web compilada en http://127.0.0.1:4377
 |---|---|
 | Aplicar a un año la regla de otro | Una regla por deducción y año, con la ficha de ese año. Lo que solo aclara una ficha posterior se dice |
 | Una cifra mal copiada | Una prueba exige que cada cifra aparezca en una cita literal |
+| Una cuenta mal hecha | Los ejemplos resueltos de los manuales de Hacienda son pruebas, de principio a fin |
 | Una cita inventada o que ya no está | `npm run fuentes` la busca en la página oficial |
 | La AEAT cambia una ficha | Se compara la huella de su texto cada semana. Avisa, pero no cambia nada |
 | Fallos en los límites | Pruebas a ambos lados: 34/35, 39/40 años, un céntimo por encima |
