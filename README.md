@@ -7,7 +7,7 @@
 - Cubre 15 deducciones estatales, las más comunes, las 23 autonómicas de Madrid y 381 de las otras catorce comunidades de régimen común. País Vasco y Navarra tienen su propio IRPF y quedan fuera.
 - En las estatales y las de Madrid comprueba parte de los requisitos. En las demás solo señala que la deducción existe y enumera lo que pide cada año.
 - De las estatales faltan las de actividades económicas, patrimonio histórico, Ceuta, Melilla y La Palma, y la de familias con miembros en otros países europeos.
-- Señala lo que **podría** encajar y enumera lo que falta por comprobar. No calcula cuánto te devolverán ni mira reducciones, como la de planes de pensiones.
+- Señala lo que **podría** encajar y enumera lo que falta por comprobar. En las que son un porcentaje de lo pagado con un único máximo estima, si se escribe el gasto, cuánto se podría recuperar como mucho (`src/lib/ahorro.ts`). No calcula la declaración completa ni mira reducciones, como la de planes de pensiones.
 - Incluir una deducción lo decide cada persona, por su cuenta o con su asesor. Esto no es asesoramiento fiscal ni una web de la Agencia Tributaria.
 - No pide documentos ni datos identificativos. Las respuestas no salen del navegador: la política de seguridad de la página (`connect-src 'none'`) impide enviarlas.
 

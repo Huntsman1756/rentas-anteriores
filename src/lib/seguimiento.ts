@@ -4,8 +4,8 @@ import type { ResultadoAnio } from './motor.ts';
 
 export const MARCAS = { nose: 'No lo sé', si: 'Ya la apliqué', parte: 'La apliqué en parte', no: 'No la apliqué' } as const;
 export type Marca = keyof typeof MARCAS;
-/** `importe`: lo que se declaró, si se aplicó en parte. */
-export interface Anotacion { marca: Marca; importe?: number }
+/** `importe`: lo que se declaró, si se aplicó en parte. `gasto`: lo que se pagó, para calcular lo que falta. */
+export interface Anotacion { marca: Marca; importe?: number; gasto?: number }
 /** Por deducción y año. Lo que no está es «No lo sé». */
 export type Anotaciones = Record<string, Anotacion>;
 
@@ -69,6 +69,7 @@ export function leerGuardado(crudo: string | null): Guardado | null {
       if (!objeto(v) || !Object.hasOwn(MARCAS, texto(v.marca)) || v.marca === 'nose') return null;
       const a: Anotacion = { marca: v.marca as Marca };
       if (a.marca === 'parte' && typeof v.importe === 'number' && v.importe >= 0) a.importe = v.importe;
+      if (a.marca !== 'si' && typeof v.gasto === 'number' && v.gasto >= 0) a.gasto = v.gasto;
       return a;
     }),
   };

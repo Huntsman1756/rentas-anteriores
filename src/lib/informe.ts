@@ -2,6 +2,7 @@
 import casillas from '../data/casillas.json';
 import { nombreComunidad } from '../data/comunidades.ts';
 import type { Anio } from '../data/madrid.ts';
+import { ahorro, explicar, formula, fraseAhorro, LIMITES } from './ahorro.ts';
 import { enumerar, euros, type Estado, type Resultado, type ResultadoAnio } from './motor.ts';
 import { MARCAS, clave, marcaDe, type Anotaciones } from './seguimiento.ts';
 
@@ -99,6 +100,9 @@ export function resumen(anios: ResultadoAnio[], anotaciones: Anotaciones = {}): 
       lineas.push(`- ${r.nombre} (${nombreAmbito(r.ambito)}). ${ETIQUETA[r.estado]}.`);
       const nota = anotaciones[clave(r.regla, r.anio)];
       if (nota) lineas.push(`  En mi declaración: ${MARCAS[nota.marca].toLowerCase()}${nota.importe === undefined ? '' : `, declaré ${euros(nota.importe)}`}.`);
+      const f = formula(r.regla, r.maximo);
+      const cuenta = f && nota ? explicar(f, nota) : null;
+      if (cuenta) lineas.push(`  Posible ahorro: ${cuenta[0]!.toLowerCase()}${cuenta.slice(1)}`);
       if (r.estado !== 'podria' && r.motivo) lineas.push(`  ${r.motivo}`);
       if (r.porque) lineas.push(`  ${r.porque}`);
       if (r.maximo) lineas.push(`  Cuantía: ${r.maximo}.`);
@@ -113,6 +117,8 @@ export function resumen(anios: ResultadoAnio[], anotaciones: Anotaciones = {}): 
     if (ya.length) lineas.push(`Ya aplicadas: ${ya.map((r) => r.nombre).join('; ')}.`);
     lineas.push('');
   }
+  const total = fraseAhorro(ahorro(anios, anotaciones));
+  if (total) lineas.push(total, LIMITES);
   return lineas.join('\n').trim();
 }
 

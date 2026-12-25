@@ -1,8 +1,9 @@
 import { ANIOS, type Anio } from '../data/madrid.ts';
+import { ahorro, explicar, formula, fraseAhorro, LIMITES } from '../lib/ahorro.ts';
 import { casilla, COMO, ETIQUETA, GUIA, fechaLarga, nombreAmbito, porDeduccion, quedan, recordatorio, resumen, utiles, VENCIDO, VER, type Deduccion, type Tramo } from '../lib/informe.ts';
 import { enumerar, type ResultadoAnio } from '../lib/motor.ts';
 import { leerImporte } from '../lib/importe.ts';
-import { MARCAS, clave, contar, marcaDe, type Anotaciones, type Cuenta, type Marca } from '../lib/seguimiento.ts';
+import { MARCAS, clave, contar, marcaDe, type Anotacion, type Anotaciones, type Cuenta, type Marca } from '../lib/seguimiento.ts';
 import { el, enlace, hoyLocal, porId } from './dom.ts';
 
 const anioDe = (a: Anio) => el('span', `anio copia-${a}`, String(a));
@@ -52,7 +53,23 @@ function consejo(d: Deduccion, anio: Anio, m: Marca): (Node | string)[] {
     : ['Mira si hay un importe en ', ...donde, '. ', enlace('Cómo ver tu declaración', VER)];
 }
 
-/** Una fila por año: si se aplicó y, si fue en parte, cuánto se declaró. */
+function campoEuros(ejemplo: string, previo: number | undefined) {
+  const c = el('input');
+  c.type = 'text';
+  c.inputMode = 'decimal';
+  c.placeholder = ejemplo;
+  if (previo !== undefined) c.value = String(previo).replace('.', ',');
+  return c;
+}
+/** null si está vacío; NaN, y marcado como error, si no se entiende o es negativo. */
+function leer(c: HTMLInputElement) {
+  const v = leerImporte(c.value);
+  const mal = v !== null && !(v >= 0);
+  c.setAttribute('aria-invalid', String(mal));
+  return mal ? NaN : v;
+}
+
+/** Una fila por año: si se aplicó y, si queda algo pendiente, los importes para calcularlo. */
 function revision(d: Deduccion, anio: Anio) {
   const k = clave(d.regla, anio);
   const id = `rev-${k.replace(/[^\w-]/g, '_')}`;
@@ -66,24 +83,29 @@ function revision(d: Deduccion, anio: Anio) {
     lista.append(o);
   }
   lista.value = marcaDe(anotaciones, d.regla, anio);
-  const importe = el('input');
-  importe.type = 'text';
-  importe.inputMode = 'decimal';
-  importe.placeholder = '120,50';
-  const previo = anotaciones[k]?.importe;
-  if (previo !== undefined) importe.value = String(previo).replace('.', ',');
+  const f = formula(d.regla, d.tramos.find((t) => t.anios.includes(anio))!.maximo);
+  const importe = campoEuros('120,50', anotaciones[k]?.importe);
   const campo = el('label', 'importe', 'Importe que declaraste, en euros', importe);
+  const gasto = campoEuros('4.800,00', anotaciones[k]?.gasto);
+  const campoGasto = el('label', 'importe', `${f?.gasto}, en euros`, gasto);
+  const cuenta = el('p', 'cuenta');
   const ayuda = el('p', 'ayuda');
   ayuda.id = `${id}-ayuda`;
   const poner = () => {
     const m = lista.value as Marca;
     campo.hidden = m !== 'parte';
-    const v = leerImporte(importe.value);
-    const mal = Number.isNaN(v) || (v ?? 0) < 0;
-    importe.setAttribute('aria-invalid', String(mal));
-    ayuda.replaceChildren(...(m === 'parte' && mal ? ['Escribe el importe así: 1.120,50'] : consejo(d, anio, m)));
+    campoGasto.hidden = !f || (m !== 'parte' && m !== 'no');
+    const declarado = leer(importe);
+    const pagado = leer(gasto);
+    const mal = (!campo.hidden && Number.isNaN(declarado)) || (!campoGasto.hidden && Number.isNaN(pagado));
+    ayuda.replaceChildren(...(mal ? ['Escribe el importe así: 1.120,50'] : consejo(d, anio, m)));
+    const a: Anotacion = { marca: m };
+    if (!campo.hidden && declarado !== null && !Number.isNaN(declarado)) a.importe = declarado;
+    if (!campoGasto.hidden && pagado !== null && !Number.isNaN(pagado)) a.gasto = pagado;
     if (m === 'nose') delete anotaciones[k];
-    else anotaciones[k] = m === 'parte' && !mal && v !== null ? { marca: m, importe: v } : { marca: m };
+    else anotaciones[k] = a;
+    cuenta.textContent = (f && explicar(f, a)) ?? (a.gasto !== undefined && m === 'parte' && !mal ? 'Para calcular lo que falta, escribe también lo que declaraste.' : '');
+    cuenta.hidden = !cuenta.textContent;
   };
   poner();
   const cambiar = () => { poner(); recuento(); alAnotar(); };
@@ -93,7 +115,8 @@ function revision(d: Deduccion, anio: Anio) {
     porId('aviso-accion').textContent = `Pendientes: ${total.pendientes}. Sin mirar: ${total.sinComprobar}.`;
   });
   importe.addEventListener('input', cambiar);
-  return el('li', '', el('div', 'fila', anioDe(anio), lista), campo, ayuda);
+  gasto.addEventListener('input', cambiar);
+  return el('li', '', el('div', 'fila', anioDe(anio), lista), campo, campoGasto, cuenta, ayuda);
 }
 
 function tarjeta(d: Deduccion) {
@@ -181,6 +204,9 @@ function recuento() {
     return el('tr', '', th, ...[c.detectadas, c.aplicadas, c.pendientes, c.sinComprobar].map((n) => el('td', '', String(n))));
   };
   porId('recuento').replaceChildren(...filas.map((f) => fila(String(f.anio), f)), ...(filas.length > 1 ? [fila('Total', total)] : []));
+  const frase = fraseAhorro(ahorro(ultimos, anotaciones));
+  porId('ahorro').hidden = !frase;
+  porId('ahorro').replaceChildren(...(frase ? [el('strong', '', frase), ` ${LIMITES}`] : []));
 }
 /** `notas` se modifica al anotar; `avisarCambio` se llama después, para guardarlo si se ha pedido. */
 export function pintar(anios: ResultadoAnio[], notas: Anotaciones, avisarCambio: () => void) {
