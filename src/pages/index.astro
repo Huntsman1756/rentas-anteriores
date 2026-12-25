@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import Glosario from '../components/Glosario.astro';
 import { COMUNIDADES } from '../data/comunidades.ts';
 import { ANIOS } from '../data/madrid.ts';
 import { GRUPOS } from '../data/situaciones.ts';
@@ -145,6 +146,7 @@ import { caducidad } from '../lib/motor.ts';
                   <li>Pulsa <kbd>Ctrl</kbd> + <kbd>F</kbd> (en Mac, <kbd>⌘</kbd> + <kbd>F</kbd>) y busca el número, por ejemplo <strong>0571</strong>. En el móvil, usa «Buscar» o la lupa.</li>
                   <li>Copia el importe que tiene al lado. Si el número sale más veces, es el de la línea que empieza por el nombre de la casilla. Si está vacío, escribe 0.</li>
                 </ol>
+                <Glosario />
                 {ANIOS.map((a) => (
                   <fieldset class="declaracion" data-anio={a}>
                     <legend>Renta {a}</legend>

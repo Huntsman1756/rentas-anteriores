@@ -1,7 +1,7 @@
 // Recorre la web compilada en un Chrome sin ventana, a 360 px, comunidad por comunidad. Sin dependencias.
 //   npm run build && npm run recorrido            → todas
 //   npm run recorrido -- madrid galicia           → solo esas
-// Marca todas las situaciones, rellena todos los campos, limita la cuota, guarda, recarga y recupera.
+// Marca todas las situaciones, rellena todos los campos, limita la cuota, guarda, recarga y recupera. También prueba el buscador.
 import { spawn } from 'node:child_process';
 import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -54,9 +54,9 @@ try {
     if (error || result.exceptionDetails) throw new Error(error?.message ?? result.exceptionDetails.exception?.description);
     return result.result.value;
   };
-  const cargar = async () => {
+  const cargar = async (ruta = '') => {
     await js('window.vieja = true');
-    await cdp('Page.navigate', { url: WEB });
+    await cdp('Page.navigate', { url: WEB + ruta });
     await hasta('la portada', () => js(`return !window.vieja && document.readyState === 'complete'`));
   };
   for (const d of ['Page', 'Runtime', 'Log', 'Network']) await cdp(`${d}.enable`);
@@ -98,6 +98,15 @@ try {
       await cargar();
       const otra = await js(`$('#recuperar').click(); await hasta('lo guardado', () => document.body.dataset.pantalla === 'fin' && $('#ahorro-anios').innerText.includes('Total')); return $('#ahorro-anios').innerText;`);
       if (otra !== r.tabla) mal(`al recuperar lo guardado cambia la tabla:\n${r.tabla}\n---\n${otra}`);
+      for (const ruta of [`comunidades/${comunidad}/`, ...(comunidad === 'madrid' ? ['reglas/'] : [])]) {
+        await cargar(ruta);
+        const b = await js(`
+          const fichas = todos('.fichas > details'), nombre = (d) => d.querySelector('summary').firstChild.textContent;
+          const vistas = (q) => { pon($('#buscar'), q, 'input'); return todos('.fichas > details').filter((d) => d.offsetParent).map(nombre); };
+          const ultima = nombre(fichas.at(-1));
+          return { caja: !!$('#buscar').offsetParent, ultima, halla: vistas(ultima), nada: vistas('zzzz').length, todas: vistas('').length, total: fichas.length, ancho: document.documentElement.scrollWidth };`);
+        if (!b.caja || !b.halla.includes(b.ultima) || b.halla.length === b.total || b.nada || b.todas !== b.total || b.ancho > 360) mal(`falla el buscador de ${ruta}: ${JSON.stringify(b)}`);
+      }
       console.log(`${fallos.length === antes ? 'bien' : 'MAL '} ${comunidad}: ${r.con} de ${r.filas} con cuenta`);
     } catch (e) { mal(e.message); console.log(`MAL  ${comunidad}`); }
     await js('localStorage.clear()');

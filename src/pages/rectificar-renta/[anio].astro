@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Glosario from '../../components/Glosario.astro';
 import { ANIOS, type Anio } from '../../data/madrid.ts';
 import { COMO, GUIA, VER, fechaLarga } from '../../lib/informe.ts';
 import { caducidad } from '../../lib/motor.ts';
@@ -50,6 +51,7 @@ const limite = fechaLarga(caducidad(anio));
       <li><b>Mira si te quedaba cuota.</b> Casi todas las deducciones la bajan hasta cero y no más.</li>
       <li><b>Reúne los justificantes.</b> {solicitud ? 'El reglamento pide acompañar la solicitud de la documentación en que se basa.' : 'Al presentar la rectificativa no se pueden adjuntar documentos, pero Hacienda puede pedírtelos después.'}</li>
     </ol>
+    <Glosario />
 
     <h2>Cómo se hace</h2>
     <p>{solicitud

@@ -12,6 +12,7 @@
     "build": "astro build",
     "preview": "node scripts/servir.mjs",
     "test": "vitest run",
+    "compartir": "node scripts/compartir.mjs",
     "recorrido": "node scripts/recorrido.mjs",
     "tipos": "astro sync && tsc --noEmit",
     "fuentes": "node scripts/comprobar-fuentes.mjs",

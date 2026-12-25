@@ -1,5 +1,6 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Buscador from '../../components/Buscador.astro';
 import huellasMadrid from '../../data/huellas.json';
 import huellasOtras from '../../data/huellas-comunidades.json';
 import { COMUNIDADES, cargar, contenido, tributa, type DeduccionAutonomica } from '../../data/comunidades.ts';
@@ -77,7 +78,9 @@ const ultima = fechas.map((f) => f.fecha).sort().at(-1)!;
         <li class={`copia-${a}`}><b>Renta {a}</b><span>{fechaLarga(caducidad(a))}</span><a href={COMO[a].url} target="_blank" rel="noopener noreferrer">Cómo se corrige<span class="oculto"> la Renta {a}</span></a></li>
       ))}
     </ul>
+    <Buscador />
     <h2>Las deducciones</h2>
+    <div class="fichas">
     {entradas.map((e) => (
       <details class="tarjeta" id={e.id}>
         <summary>{e.nombre}<small>{e.fichas.length === ANIOS.length ? 'De 2022 a 2025' : enumerar(e.fichas.map(([a]) => a))}</small></summary>
@@ -94,6 +97,7 @@ const ultima = fechas.map((f) => f.fecha).sort().at(-1)!;
         <p>Fichas oficiales: {e.fichas.map(([a, url], i) => <>{i > 0 && ', '}<a href={url} target="_blank" rel="noopener noreferrer" aria-label={`Ficha oficial de ${e.nombre}, ${a}`}>{a}</a></>)}</p>
       </details>
     ))}
+    </div>
     <p class="ayuda">Resumen automático de las fichas de la Agencia Tributaria, la más reciente del {fechaLarga(ultima)}. Ningún asesor fiscal lo ha revisado. Si algo no coincide, vale la ficha oficial.</p>
     <p>Además de estas, en {nombre} se aplican las <a href="/reglas/">deducciones estatales</a>.</p>
   </div>

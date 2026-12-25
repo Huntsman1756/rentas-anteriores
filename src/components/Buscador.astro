@@ -1,0 +1,10 @@
+---
+interface Props { ejemplo?: string }
+const { ejemplo = 'alquiler' } = Astro.props;
+---
+<div id="buscador" class="buscador" hidden>
+  <label for="buscar">Buscar una deducción</label>
+  <input id="buscar" type="search" placeholder={ejemplo} autocomplete="off" enterkeyhint="search" />
+  <p class="ayuda" id="encontradas" role="status"></p>
+</div>
+<script>import '../scripts/buscador.ts';</script>

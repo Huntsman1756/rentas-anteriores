@@ -120,7 +120,7 @@ fieldset.tarjeta > legend ~ * { clear: both; }
 .con-error { border-color: var(--error); }
 #zona-residencia.con-error, #zona-nacimiento.con-error, #hijos.con-error { padding-left: 0.8rem; border-left: 3px solid var(--error); }
 .error { color: var(--error); font-weight: 650; margin: 0.75rem 0 0; }
-input[type='text'], select, textarea { font: inherit; font-size: 1.0625rem; color: inherit; background: var(--campo); border: 1px solid var(--suave); border-radius: var(--toque-esquina); padding: 0.6rem 0.75rem; min-height: 3rem; width: 100%; }
+input[type='text'], input[type='search'], select, textarea { font: inherit; font-size: 1.0625rem; color: inherit; background: var(--campo); border: 1px solid var(--suave); border-radius: var(--toque-esquina); padding: 0.6rem 0.75rem; min-height: 3rem; width: 100%; }
 input::placeholder { color: var(--suave); opacity: 0.75; }
 #nacimiento { max-width: 9rem; font-size: 1.35rem; font-variant-numeric: tabular-nums; }
 
@@ -256,6 +256,14 @@ kbd { padding: 0 0.35em; border: 1px solid var(--linea); border-radius: var(--pa
 .texto ul { padding-left: 1.2rem; }
 .texto li { margin-bottom: 0.4rem; }
 .texto .tarjeta { margin-bottom: 0.6rem; }
+.buscador { margin-top: 2rem; }
+.buscador label { display: block; font-weight: 650; margin-bottom: 0.4rem; }
+.buscador p { margin: 0.5rem 0 0; min-height: 1.5rem; }
+.glosario { margin-bottom: 1rem; }
+.glosario summary { text-decoration: underline; text-underline-offset: 0.18em; }
+.glosario dl { margin: 0.75rem 0 0; }
+.glosario dt { font-weight: 650; }
+.glosario dd { margin: 0 0 0.7rem; }
 a.boton { display: inline-flex; align-items: center; text-decoration: none; }
 .miga { margin-bottom: 0.5rem; }
 .tarjeta > summary small { display: block; margin-top: 0.15rem; font-weight: 400; font-size: 0.95rem; color: var(--suave); }
@@ -275,7 +283,7 @@ a.boton { display: inline-flex; align-items: center; text-decoration: none; }
 }
 @media print {
   :root { color-scheme: light; --fondo: #fff; --papel: #fff; --campo: #fff; --marcado: #fff; --sombra: none; --error: #000; --texto: #000; --suave: #333; --linea: #999; --accion: #000; --sobre-accion: #fff; }
-  .cabecera, .avance, .barra, .acciones, #afinar, #limites, #falta-edad, .hoja button, .descartadas, #texto-copia { display: none !important; }
+  .cabecera, .buscador, .avance, .barra, .acciones, #afinar, #limites, #falta-edad, .hoja button, .descartadas, #texto-copia { display: none !important; }
   .hoja .renta, .hoja .cuerpo, .hoja.proxima .cuerpo, .anio { background: none; color: #000; border: 1px solid #000; }
   .hoja .renta { border-bottom: 0; }
   .deduccion { padding: 1rem 0; border-top: 1px solid #999; }
