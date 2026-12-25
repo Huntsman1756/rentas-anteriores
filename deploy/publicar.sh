@@ -3,6 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 destino=${1:?falta el alias ssh del servidor} raiz=/srv/h1756/rentas version=$(date -u +%Y%m%d%H%M%S)
+node node_modules/astro/bin/astro.mjs sync
 node node_modules/typescript/bin/tsc --noEmit
 node node_modules/vitest/vitest.mjs run
 node node_modules/astro/bin/astro.mjs build
