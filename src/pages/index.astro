@@ -92,6 +92,7 @@ import { caducidad } from '../lib/motor.ts';
     </fieldset>
     <div class="barra" id="barra-grupos" hidden><button type="button" class="boton suave" data-atras>Atrás</button><span id="progreso" role="status"></span><button type="submit" class="boton" id="seguir">Seguir</button></div>
 
+    <p id="aviso-accion" class="oculto" aria-live="polite"></p>
     <div id="resultado" hidden>
       <div class="ancho">
         <h1 id="titulo-resultado" tabindex="-1"></h1>
@@ -179,7 +180,6 @@ import { caducidad } from '../lib/motor.ts';
           <p class="ayuda">El plazo puede ser otro si presentaste tarde. Si Hacienda ya te hizo una liquidación por ese mismo motivo, el camino es distinto.</p>
         </section>
       </div>
-      <p id="aviso-accion" class="oculto" aria-live="polite"></p>
       <div class="barra"><button type="button" class="boton suave" data-atras>Cambiar respuestas</button><button type="button" class="enlace" id="empezar-de-nuevo">Empezar de nuevo</button></div>
     </div>
   </form>

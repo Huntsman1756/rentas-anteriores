@@ -14,6 +14,7 @@
   --linea: #c9cce2;
   --accion: #262a83;
   --sobre-accion: #ffffff;
+  --accion-viva: #3b41b0;
   --marcado: #dadef8;
   --error: #b0123f;
   --c2022: #ffb3c7;
@@ -33,6 +34,7 @@
     --linea: #3d4175;
     --accion: #ffb3c7;
     --sobre-accion: #15173f;
+    --accion-viva: #ffd0dc;
     --marcado: #2a2d62;
     --error: #ff9db4;
   }
@@ -44,7 +46,7 @@ body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; back
 main { flex: 1; }
 h1, h2, h3, h4 { line-height: 1.12; margin: 0; text-wrap: balance; }
 h1, h2 { font-stretch: 88%; font-weight: 750; letter-spacing: -0.015em; }
-h1:focus, h2:focus { outline: none; }
+h1:focus, h2:focus, main:focus { outline: none; }
 p { margin: 0 0 0.9rem; text-wrap: pretty; }
 a { color: inherit; text-underline-offset: 0.18em; }
 fieldset { border: 0; margin: 0; padding: 0; }
@@ -61,6 +63,7 @@ summary { cursor: pointer; }
 /* Cabecera y portada */
 .cabecera { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; column-gap: 1.5rem; padding: 0.35rem max(1rem, env(safe-area-inset-right)) 0.35rem max(1rem, env(safe-area-inset-left)); background: var(--tinta-calco); color: #fff; }
 .cabecera a { display: inline-block; padding-block: 0.65rem; color: #fff; }
+.cabecera [aria-current] { font-weight: 700; text-decoration-color: #ffb3c7; text-decoration-thickness: 3px; }
 .cabecera :focus-visible, .portada :focus-visible { outline-color: #ffb3c7; }
 .cabecera nav { display: flex; gap: 1.25rem; font-size: 1rem; }
 .marca { font-weight: 750; font-stretch: 88%; font-size: 1.15rem; text-decoration: none; }
@@ -167,6 +170,18 @@ button { font: inherit; cursor: pointer; touch-action: manipulation; }
 .boton { min-height: 3rem; padding: 0.6rem 1.3rem; border: 2px solid var(--accion); border-radius: var(--toque-esquina); background: var(--accion); color: var(--sobre-accion); font-weight: 700; }
 .boton.suave { background: transparent; color: var(--accion); font-weight: 600; }
 .enlace { border: 0; background: none; padding: 0.6rem 0; min-height: 2.75rem; color: inherit; text-decoration: underline; text-underline-offset: 0.18em; }
+/* Al pasar el ratón, solo donde lo hay: en el móvil se quedaría pegado. Al pulsar, en todos. */
+@media (hover: hover) {
+  .boton:hover { background: var(--accion-viva); border-color: var(--accion-viva); }
+  .boton.suave:hover { background: var(--marcado); border-color: var(--accion); }
+  .enlace:hover { text-decoration-thickness: 2px; }
+  .situacion > label:hover input:not(:checked) + span { background: var(--papel); }
+  .anios label:hover input:not(:checked) + span { background: var(--marcado); border-color: var(--accion); }
+}
+.boton:active { background: var(--accion-viva); border-color: var(--accion-viva); }
+.boton.suave:active { background: var(--marcado); border-color: var(--accion); }
+.situacion > label:active input:not(:checked) + span, .anios label:active input:not(:checked) + span { background: var(--marcado); }
+.boton[aria-busy] { cursor: progress; }
 .barra { position: -webkit-sticky; position: sticky; bottom: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding: 0.75rem max(1rem, calc((100% - 42rem) / 2)); padding-bottom: calc(0.75rem + env(safe-area-inset-bottom)); background: var(--fondo); border-top: 1px solid var(--linea); }
 /* En la portada el botón va tras las preguntas: fijo, las taparía en un móvil */
 #inicio .barra { position: static; border: 0; padding-top: 0; padding-bottom: 2.5rem; margin-top: -1.5rem; background: none; }

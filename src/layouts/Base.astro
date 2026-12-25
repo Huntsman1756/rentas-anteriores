@@ -6,7 +6,9 @@ import { GUIA } from '../lib/informe.ts';
 
 interface Props { titulo: string; descripcion: string; indexar?: boolean }
 const { titulo, descripcion, indexar = true } = Astro.props;
-const direccion = new URL(Astro.url.pathname, Astro.site).href;
+const ruta = Astro.url.pathname;
+const SECCIONES = [['/comunidades/', 'Comunidades'], ['/reglas/', 'Reglas'], ['/aviso/', 'Aviso']] as const;
+const direccion = new URL(ruta, Astro.site).href;
 
 // `connect-src 'none'` y `form-action 'none'`: el navegador impide que la página envíe datos.
 // En desarrollo se omite porque la recarga en caliente necesita conexión.
@@ -45,9 +47,9 @@ const csp = [
     <a class="saltar" href="#contenido">Saltar al contenido</a>
     <header class="cabecera">
       <a class="marca" href="/">Rentas anteriores</a>
-      <nav aria-label="Principal"><a href="/comunidades/">Comunidades</a><a href="/reglas/">Reglas</a><a href="/aviso/">Aviso</a></nav>
+      <nav aria-label="Principal">{SECCIONES.map(([url, t]) => <a href={url} aria-current={ruta === url ? 'page' : ruta.startsWith(url) ? 'true' : undefined}>{t}</a>)}</nav>
     </header>
-    <main id="contenido"><slot /></main>
+    <main id="contenido" tabindex="-1"><slot /></main>
     <footer class="pie">
       <div>
         <p>Orientación automática y gratuita. No es asesoramiento fiscal ni una web de la Agencia Tributaria. Incluir o no una deducción lo decides tú, por tu cuenta o con tu asesor.</p>

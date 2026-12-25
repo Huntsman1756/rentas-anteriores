@@ -382,7 +382,7 @@ porId('recuperar').addEventListener('click', async () => {
   if (mudado.checked !== g.mudado) mudado.click();
   for (const [a, s] of porAnio) s.value = g.porAnio[a] ?? '';
   porId<HTMLInputElement>('nacimiento').value = g.nacimiento;
-  if (!valido() || !(await descargar())) return;
+  if (!valido() || !(await descargar(porId('recuperar')))) return;
   preparar();
   const marcar = (nombre: string, as: Anio[]) => {
     for (const c of form.querySelectorAll<HTMLInputElement>(`input[name="${nombre}"]`)) c.checked = !c.closest('label')!.hidden && as.includes(Number(c.value) as Anio);
@@ -436,8 +436,15 @@ function mostrar(n: number, foco = true) {
 }
 let ocupado = false;
 /** Trae las deducciones de las comunidades elegidas. Si no se puede, lo dice. */
-async function descargar(): Promise<boolean> {
+async function descargar(boton: HTMLElement): Promise<boolean> {
   ocupado = true;
+  const texto = boton.textContent;
+  // Con buena conexión no llega a verse; con mala, se nota que ha respondido.
+  const lento = window.setTimeout(() => {
+    boton.setAttribute('aria-busy', 'true');
+    boton.textContent = 'Cargando…';
+    porId('aviso-accion').textContent = 'Cargando las deducciones de tu comunidad.';
+  }, 150);
   try {
     datos = await cargar(Object.values(donde()).filter((c) => c && c !== 'madrid'));
     return true;
@@ -445,13 +452,16 @@ async function descargar(): Promise<boolean> {
     fallo(porId('zona-residencia'), 'No se han podido cargar las deducciones de tu comunidad. Revisa tu conexión y recarga la página.');
     return false;
   } finally {
+    clearTimeout(lento);
+    boton.removeAttribute('aria-busy');
+    boton.textContent = texto;
     ocupado = false;
   }
 }
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
   if (ocupado || pantallas()[pantalla] === fin || !valido()) return;
-  if (pantalla === 0 && !(await descargar())) return;
+  if (pantalla === 0 && !(await descargar(inicio.querySelector<HTMLElement>('button[type="submit"]')!))) return;
   history.pushState({ pantalla: pantalla + 1 }, '');
   mostrar(pantalla + 1);
 });
@@ -461,7 +471,25 @@ addEventListener('popstate', (e) => {
   mostrar(Math.min((e.state as { pantalla?: number } | null)?.pantalla ?? 0, pantalla + 1));
 });
 for (const b of document.querySelectorAll('[data-atras]')) b.addEventListener('click', () => history.back());
-porId('empezar-de-nuevo').addEventListener('click', () => location.replace(location.pathname));
+// Si no está guardado, se perdería todo con un toque: hay que pulsar dos veces.
+const denuevo = porId('empezar-de-nuevo');
+let avisado = 0;
+let desarmar = 0;
+function calmar() {
+  clearTimeout(desarmar);
+  avisado = 0;
+  denuevo.textContent = 'Empezar de nuevo';
+}
+denuevo.addEventListener('click', () => {
+  // Un doble toque sin querer no cuenta como confirmación.
+  if (avisado && Date.now() - avisado < 500) return;
+  if (quiere.checked || avisado) { location.replace(location.pathname); return; }
+  avisado = Date.now();
+  denuevo.textContent = '¿Borrar todo?';
+  porId('aviso-accion').textContent = 'Se borrará lo que has marcado. Pulsa otra vez para confirmarlo.';
+  desarmar = window.setTimeout(calmar, 6000);
+});
+denuevo.addEventListener('blur', calmar);
 
 form.noValidate = true;
 form.reset(); // algunos navegadores restauran lo escrito al recargar
