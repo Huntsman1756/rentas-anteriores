@@ -7,7 +7,7 @@
 - Cubre 15 deducciones estatales, las más comunes, las 23 autonómicas de Madrid y 381 de las otras catorce comunidades de régimen común. País Vasco y Navarra tienen su propio IRPF y quedan fuera.
 - En las estatales y las de Madrid comprueba parte de los requisitos. En las demás solo señala que la deducción existe y enumera lo que pide cada año.
 - De las estatales faltan las de actividades económicas, patrimonio histórico, Ceuta, Melilla y La Palma, y la de familias con miembros en otros países europeos.
-- Señala lo que **podría** encajar y enumera lo que falta por comprobar. En las que tienen reglas numéricas propias (`src/data/calculo.ts`: porcentajes, máximos, casos, reparto e incompatibilidades por año) estima cuánto se podría recuperar como mucho (`src/lib/ahorro.ts`), en tres niveles: calculada, condicionada y sin calcular. Lo ya declarado en una deducción incompatible se descuenta. No calcula la declaración completa ni mira reducciones, como la de planes de pensiones.
+- Señala lo que **podría** encajar y enumera lo que falta por comprobar. En las que tienen reglas numéricas propias (`src/data/calculo.ts`: porcentajes, máximos, gastos por hijo, tramos, reparto e incompatibilidades por año) estima cuánto se podría recuperar como mucho (`src/lib/ahorro.ts`), en tres niveles: calculada, condicionada y sin calcular. Lo ya declarado en una deducción incompatible se descuenta. Si se copian las casillas 0570 y 0571 de la declaración, también lo que no cabe en la cuota. Lo que no se calcula lleva su motivo (`src/data/pendientes.ts`); el detalle por comunidad y año está en `docs/cobertura.md`. No calcula la declaración completa ni mira reducciones, como la de planes de pensiones.
 - Incluir una deducción lo decide cada persona, por su cuenta o con su asesor. Esto no es asesoramiento fiscal ni una web de la Agencia Tributaria.
 - No pide documentos ni datos identificativos. Las respuestas no salen del navegador: la política de seguridad de la página (`connect-src 'none'`) impide enviarlas.
 
@@ -24,6 +24,8 @@ npm run fuentes  # compara las reglas con la web de la AEAT
 npm run fuentes -- comunidades  # lo mismo con las otras comunidades
 npm run segunda-lectura  # dos modelos contrastan reglas y fichas (necesita NAN_API_KEY)
 npm run build    # web estática en dist/
+node scripts/cobertura.mjs  # rehace docs/cobertura.md tras cambiar una regla
+python scripts/manuales.py  # inventario y páginas de los manuales (necesita pymupdf y los PDF en manuales/)
 node scripts/servir.mjs  # abre la web compilada en http://127.0.0.1:4377
 ```
 
@@ -52,6 +54,7 @@ Las catorce comunidades siguen otro camino: un modelo resume la ficha, otro revi
 - `src/data/casillas.json`: casilla de cada deducción en cada año, según el modelo 100 del BOE (BOE-A-2023-8118, BOE-A-2024-5721, BOE-A-2025-5049 y BOE-A-2026-7041). Un mismo número puede significar otra cosa al año siguiente.
 - `src/lib/`: lógica sin pantalla. `motor.ts` decide, `autonomicas.ts` añade las de otras comunidades, `respuestas.ts` traduce lo marcado, `informe.ts` redacta el resumen y el recordatorio.
 - `src/scripts/`: el asistente y el resultado en pantalla.
+- `docs/`: inventario de los manuales oficiales, página de cada deducción, cobertura del cálculo y dudas de interpretación. Los PDF van en `manuales/`, fuera del repositorio.
 - `tests/`: pruebas de `src/lib` y de los datos.
 
 ## Fuentes y licencia

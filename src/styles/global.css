@@ -167,13 +167,13 @@ button { font: inherit; cursor: pointer; touch-action: manipulation; }
 /* Resultado */
 .acciones { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 1.25rem 0; }
 #texto-copia { margin-bottom: 1rem; font-size: 1rem; }
-.ingresos { display: grid; gap: 0.75rem; padding-top: 1rem; margin-top: 1rem; border-top: 1px solid var(--linea); }
-.ingresos legend { float: left; width: 100%; margin: 0; }
-.ingresos label { display: block; }
-.ingresos em { display: none; font-style: normal; color: var(--error); }
-.ingresos .mal em { display: block; }
-.ingresos .mal input { border-color: var(--error); }
-@media (min-width: 36rem) { .ingresos { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: end; } .ingresos legend { grid-column: 1 / -1; } }
+.ingresos, .declaracion { display: grid; gap: 0.75rem; padding-top: 1rem; margin-top: 1rem; border-top: 1px solid var(--linea); }
+.ingresos legend, .declaracion legend { float: left; width: 100%; margin: 0; }
+.ingresos label, .declaracion label { display: block; }
+.ingresos em, .declaracion em { display: none; font-style: normal; color: var(--error); }
+.ingresos .mal em, .declaracion .mal em { display: block; }
+.ingresos .mal input, .declaracion .mal input { border-color: var(--error); }
+@media (min-width: 36rem) { .ingresos, .declaracion { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: end; } .ingresos legend, .declaracion legend { grid-column: 1 / -1; } }
 .hojas { list-style: none; margin: 1.5rem 0; padding: 0; display: grid; gap: 0.5rem; }
 @media (min-width: 36rem) { .hojas { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .hoja { padding: 0.8rem 1rem; background: var(--hoja); color: #15173f; border-radius: 0.3rem; }
@@ -212,10 +212,15 @@ button { font: inherit; cursor: pointer; touch-action: manipulation; }
 #revision thead th { font-size: 0.85rem; font-weight: 600; color: var(--suave); vertical-align: bottom; }
 @media (max-width: 27rem) { #revision { padding-inline: 0.75rem; } #revision thead th { font-size: 0.75rem; } #revision th, #revision td { padding-inline: 0.12rem; } }
 #revision p:last-child { margin-bottom: 0; }
+#limites { margin-bottom: 1.25rem; }
+#limites summary { padding-block: 0.4rem; }
 .deduccion h3 { margin: 1rem 0 0.5rem; font-size: 1.05rem; }
 .revision { list-style: none; margin: 0 0 0.75rem; padding: 0; display: grid; gap: 0.75rem; }
 .revision .fila { display: grid; grid-template-columns: auto minmax(0, 18rem); align-items: center; gap: 0.6rem; }
 .revision .importe { display: block; max-width: 18rem; margin-top: 0.5rem; }
+.revision .hijo-gastos { margin: 0.75rem 0 0; padding: 0 0 0 0.7rem; border: 0; border-left: 2px solid var(--linea); }
+.revision .hijo-gastos legend { padding: 0; font-weight: 650; }
+.revision .hijos-gastos > .ayuda { margin: 0.6rem 0 0; }
 .revision .cuenta { margin: 0.6rem 0 0; padding-left: 0.7rem; border-left: 4px solid var(--linea); }
 .revision .cuenta p { margin: 0; }
 .revision .cuenta ul { margin: 0.35rem 0 0; padding-left: 1.1rem; color: var(--suave); }
@@ -249,7 +254,7 @@ a.boton { display: inline-flex; align-items: center; text-decoration: none; }
 }
 @media print {
   :root { --fondo: #fff; --papel: #fff; --texto: #000; --suave: #333; --linea: #999; --accion: #000; --sobre-accion: #fff; }
-  .cabecera, .avance, .barra, .acciones, #afinar, #falta-edad, .hoja button, .descartadas, #texto-copia { display: none !important; }
+  .cabecera, .avance, .barra, .acciones, #afinar, #limites, #falta-edad, .hoja button, .descartadas, #texto-copia { display: none !important; }
   .hoja, .anio { background: none; border: 1px solid #000; }
   .hoja { break-inside: avoid; }
   .deduccion { break-inside: avoid; }

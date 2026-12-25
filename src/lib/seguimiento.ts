@@ -4,6 +4,8 @@ import type { ResultadoAnio } from './motor.ts';
 
 export const MARCAS = { nose: 'No lo sé', si: 'Ya la apliqué', parte: 'La apliqué en parte', no: 'No la apliqué' } as const;
 export type Marca = keyof typeof MARCAS;
+/** Lo pagado por un hijo, por conceptos de data/calculo.ts. */
+export interface GastosHijo { etapa?: string; gastos: Record<string, number>; meses?: number; ayudas?: number }
 export interface Anotacion {
   marca: Marca;
   /** Lo que se declaró, si se aplicó entera o en parte. */
@@ -16,8 +18,17 @@ export interface Anotacion {
   unidades?: number;
   /** Entre cuántas personas se reparte. Sin contestar, no se sabe. */
   entre?: number;
+  /** Meses con derecho, en las que se cuentan por meses. */
+  meses?: number;
+  /** Lo pagado por conceptos, en las que tienen varios porcentajes. */
+  gastos?: Record<string, number>;
+  hijos?: GastosHijo[];
+  /** Lo que hay que restar de la deducción: ayudas, u otra deducción por lo mismo. */
+  resta?: number;
 }
 export const MAX_UNIDADES = 9;
+/** Cuatro hijos, doce meses. Ninguna regla cuenta más. */
+const MAX_CUENTA = 48;
 export const MAX_ENTRE = 4;
 /** Por deducción y año. Lo que no está es «No lo sé». */
 export type Anotaciones = Record<string, Anotacion>;
@@ -57,6 +68,7 @@ const objeto = (x: unknown): x is Record<string, unknown> => typeof x === 'objec
 const texto = (x: unknown) => (typeof x === 'string' ? x : '');
 const hasta = (x: unknown, max: number): x is number => typeof x === 'number' && Number.isInteger(x) && x >= 1 && x <= max;
 const deAnios = (x: unknown): Anio[] => (Array.isArray(x) ? ANIOS.filter((a) => x.includes(a)) : []);
+const importe = (x: unknown): x is number => typeof x === 'number' && Number.isFinite(x) && x >= 0;
 function mapa<T>(x: unknown, f: (v: unknown) => T | null): Record<string, T> {
   const r: Record<string, T> = {};
   for (const [k, v] of Object.entries(objeto(x) ? x : {})) { const y = f(v); if (y !== null) r[k] = y; }
@@ -86,8 +98,15 @@ export function leerGuardado(crudo: string | null): Guardado | null {
       if (a.marca === 'si') return a;
       if (typeof v.gasto === 'number' && v.gasto >= 0) a.gasto = v.gasto;
       if (texto(v.caso)) a.caso = texto(v.caso);
-      if (hasta(v.unidades, MAX_UNIDADES)) a.unidades = v.unidades;
+      if (hasta(v.unidades, MAX_CUENTA)) a.unidades = v.unidades;
       if (hasta(v.entre, MAX_ENTRE)) a.entre = v.entre;
+      if (hasta(v.meses, MAX_CUENTA)) a.meses = v.meses;
+      if (importe(v.resta)) a.resta = v.resta;
+      if (objeto(v.gastos)) a.gastos = mapa(v.gastos, (g) => (importe(g) ? g : null));
+      if (Array.isArray(v.hijos)) a.hijos = v.hijos.filter(objeto).slice(0, MAX_UNIDADES).map((h) => ({
+        gastos: mapa(h.gastos, (g) => (importe(g) ? g : null)),
+        ...(texto(h.etapa) ? { etapa: texto(h.etapa) } : {}), ...(hasta(h.meses, 12) ? { meses: h.meses } : {}), ...(importe(h.ayudas) ? { ayudas: h.ayudas } : {}),
+      }));
       return a;
     }),
   };

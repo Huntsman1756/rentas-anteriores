@@ -102,8 +102,27 @@ import { caducidad } from '../lib/motor.ts';
               <thead><tr><th scope="col">Renta</th><th scope="col">Detectadas</th><th scope="col">Aplicadas</th><th scope="col">Pendientes</th><th scope="col">Sin mirar</th></tr></thead>
               <tbody id="recuento"></tbody>
             </table>
-            <div id="ahorro" hidden></div>
-            <p class="ayuda">Con tu declaración delante, di en cada deducción si ya la aplicaste. En muchas pendientes, como el alquiler o el nacimiento de un hijo, puedes dar algún dato más para calcular el ahorro posible. Que esté pendiente no quiere decir que te toque: depende de los requisitos.</p>
+            <div id="ahorro" hidden>
+              <h3>Ahorro posible</h3>
+              <table>
+                <thead><tr><th scope="col">Renta</th><th scope="col">Calculado</th><th scope="col">Condicionado</th><th scope="col">Sin calcular</th></tr></thead>
+                <tbody id="ahorro-anios"></tbody>
+              </table>
+              <div id="ahorro-avisos"></div>
+              <details id="limites">
+                <summary>Comprobar los límites con tu declaración</summary>
+                <p class="ayuda">Casi todas las deducciones bajan tu cuota hasta cero y no más. Copia estas casillas de la declaración que presentaste y descontaremos lo que no quepa. Rellena solo los años que te interesen.</p>
+                {ANIOS.map((a) => (
+                  <fieldset class="declaracion" data-anio={a}>
+                    <legend>Renta {a}</legend>
+                    {[['0571', 'Cuota líquida autonómica'], ['0570', 'Cuota líquida estatal'], ['0546', 'Cuota íntegra autonómica'], ['0500', 'Base liquidable general'], ['0510', 'Base liquidable del ahorro']].map(([n, t]) => (
+                      <label>{t}, casilla {n}<input name={`c${n}`} id={`c${n}-${a}`} type="text" inputmode="decimal" placeholder="1.850,00" autocomplete="off" /><em>Escríbelo así: 1.850,75</em></label>
+                    ))}
+                  </fieldset>
+                ))}
+              </details>
+            </div>
+            <p class="ayuda">Con tu declaración delante, di en cada deducción si ya la aplicaste. En la mayoría de las pendientes, como el alquiler, la guardería o los donativos, puedes dar algún dato más para calcular el ahorro posible. Que esté pendiente no quiere decir que te toque: depende de los requisitos.</p>
             <label class="casilla"><input type="checkbox" id="guardar" aria-describedby="ayuda-guardar" /><span>Guardar en este dispositivo para seguir otro día</span></label>
             <p class="ayuda" id="ayuda-guardar">Tus respuestas se guardan en este navegador y no salen de él. No lo marques si el dispositivo es compartido. Para borrarlas, desmárcalo.</p>
           </section>

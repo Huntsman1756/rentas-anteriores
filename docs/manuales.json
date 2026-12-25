@@ -1,0 +1,92 @@
+[
+ {
+  "nombre": "ManualRenta2020_es_es.pdf",
+  "ejercicio": 2020,
+  "uso": "antecedentes",
+  "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Biblioteca/Manual/Practicos/IRPF/IRPF-2020/ManualRenta2020_es_es.pdf",
+  "sha256": "2916a4ee52ec0cf6d5c68600fdc1de8604d2eda19db4a8aa3232e23ff34ef8ab",
+  "paginas": 1466,
+  "descargado": "2026-12-25",
+  "comprobado": "2026-12-25",
+  "copias": []
+ },
+ {
+  "nombre": "ManualRenta2021_es_es.pdf",
+  "ejercicio": 2021,
+  "uso": "antecedentes",
+  "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Biblioteca/Manual/Practicos/IRPF/IRPF-2021/ManualRenta2021_es_es.pdf",
+  "sha256": "76949adf843e46b4c552923cd268249c954d8761c983bac449479543533164e0",
+  "paginas": 1524,
+  "descargado": "2026-12-25",
+  "comprobado": "2026-12-25",
+  "copias": []
+ },
+ {
+  "nombre": "ManualRenta2022_es_es.pdf",
+  "ejercicio": 2022,
+  "uso": "estatales y autonómicas",
+  "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Biblioteca/Manual/Practicos/IRPF/IRPF-2022/ManualRenta2022_es_es.pdf",
+  "sha256": "b8ddf161891630ab5b130128257f9b1307fbfe7f8519b775d3022b41bd1316be",
+  "paginas": 1670,
+  "descargado": "2026-12-25",
+  "comprobado": "2026-12-25",
+  "copias": [
+   "ManualRenta2022_es_es (1).pdf"
+  ]
+ },
+ {
+  "nombre": "ManualRenta2023_es_es.pdf",
+  "ejercicio": 2023,
+  "uso": "estatales y autonómicas",
+  "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Biblioteca/Manual/Practicos/IRPF/IRPF-2023/ManualRenta2023_es_es.pdf",
+  "sha256": "c048be1b2fba82c5d8f99abe1eec9a8865a617aa99f6d3488c88540c59e6a0a0",
+  "paginas": 1921,
+  "descargado": "2026-12-25",
+  "comprobado": "2026-12-25",
+  "copias": []
+ },
+ {
+  "nombre": "ManualRenta2024Tomo1_es_es.pdf",
+  "ejercicio": 2024,
+  "uso": "estatales",
+  "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Biblioteca/Manual/Practicos/IRPF/IRPF-2024/ManualRenta2024Tomo1_es_es.pdf",
+  "sha256": "15ff0d1fa69b5a2b7094a6c498403b1c55aa89a0e6eed4d87a5a2632eab34923",
+  "paginas": 1558,
+  "descargado": "2026-12-25",
+  "comprobado": "2026-12-25",
+  "copias": []
+ },
+ {
+  "nombre": "ManualRenta2024Tomo2_es_es.pdf",
+  "ejercicio": 2024,
+  "uso": "autonómicas",
+  "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Biblioteca/Manual/Practicos/IRPF/IRPF-2024-Deducciones-autonomicas/ManualRenta2024Tomo2_es_es.pdf",
+  "sha256": "da4f56d3695d2afab7dbd5107d7a74673b543aca0c2ad9234c60135319eb9daa",
+  "paginas": 562,
+  "descargado": "2026-12-25",
+  "comprobado": "2026-12-25",
+  "copias": []
+ },
+ {
+  "nombre": "ManualRenta2025Parte1_es_es.pdf",
+  "ejercicio": 2025,
+  "uso": "estatales",
+  "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Biblioteca/Manual/Practicos/IRPF/IRPF-2025/ManualRenta2025Parte1_es_es.pdf",
+  "sha256": "02c6e8300a7f56c8c24aa947d4c39c5657c9a9eda6f5d727d44b4112d7de15d4",
+  "paginas": 1448,
+  "descargado": "2026-12-25",
+  "comprobado": "2026-12-25",
+  "copias": []
+ },
+ {
+  "nombre": "ManualRenta2025Parte2_es_es.pdf",
+  "ejercicio": 2025,
+  "uso": "autonómicas",
+  "url": "https://sede.agenciatributaria.gob.es/static_files/Sede/Biblioteca/Manual/Practicos/IRPF/IRPF-2025-Deducciones-autonomicas/ManualRenta2025Parte2_es_es.pdf",
+  "sha256": "765c89ade626abf9726835373d5f15c671b610b00e72109c547f66b8ef9a005c",
+  "paginas": 635,
+  "descargado": "2026-12-25",
+  "comprobado": "2026-12-25",
+  "copias": []
+ }
+]

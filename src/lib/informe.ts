@@ -2,7 +2,8 @@
 import casillas from '../data/casillas.json';
 import { nombreComunidad } from '../data/comunidades.ts';
 import type { Anio } from '../data/madrid.ts';
-import { frases, LIMITES, NIVEL, revisar } from './ahorro.ts';
+import { CALCULO } from '../data/calculo.ts';
+import { frases, LIMITES, NIVEL, revisar, type Declaraciones } from './ahorro.ts';
 import { enumerar, euros, type Estado, type Resultado, type ResultadoAnio } from './motor.ts';
 import { MARCAS, clave, marcaDe, type Anotaciones } from './seguimiento.ts';
 
@@ -22,6 +23,17 @@ const CASILLAS: Record<Anio, Record<string, string[]>> = casillas;
 export function casilla(regla: string, anio: Anio): string | null {
   const c = CASILLAS[anio][regla];
   return c ? `${c.length > 1 ? 'casillas' : 'casilla'} ${enumerar(c)}` : null;
+}
+/** Qué conviene guardar para poder justificarla. Los requisitos dicen si hace falta algo más. */
+export function documentos(regla: string): string {
+  const r = Object.hasOwn(CALCULO, regla) ? CALCULO[regla]! : null;
+  if (/dona|partidos/.test(regla)) return 'el certificado de la entidad con lo que donaste';
+  if (r?.tipo === 'hijos') return 'las facturas, los justificantes de pago y lo que recibiste en becas o ayudas';
+  if (r?.tipo === 'cuota') return 'el certificado de empadronamiento o el documento que demuestre tu situación';
+  if (r?.tipo === 'fija') return 'los documentos que demuestren tu situación, como el libro de familia, el título de familia numerosa o el certificado de discapacidad';
+  if (/alquiler|arrendamiento-vivienda/i.test(regla)) return 'el contrato y los justificantes de pago del alquiler';
+  if (/interes|hipoteca|prestamo/i.test(regla)) return 'el certificado del banco con lo que pagaste';
+  return 'las facturas y los justificantes de pago';
 }
 export const nombreAmbito = (id: string) => (id === 'estatal' ? 'Estatal' : nombreComunidad(id));
 export const ETIQUETA: Record<Estado, string> = {
@@ -87,8 +99,8 @@ export function mismosRequisitos(r: Resultado, anios: ResultadoAnio[]): Anio | n
   return igual && igual.anio < r.anio && r.comprobar.length ? igual.anio : null;
 }
 
-export function resumen(anios: ResultadoAnio[], anotaciones: Anotaciones = {}): string {
-  const cuentas = revisar(anios, anotaciones);
+export function resumen(anios: ResultadoAnio[], anotaciones: Anotaciones = {}, declaraciones: Declaraciones = {}): string {
+  const cuentas = revisar(anios, anotaciones, declaraciones);
   const lineas = ['Deducciones de la Renta para revisar', 'Orientación automática: hay que comprobar cada una antes de pedirla.', ''];
   for (const a of anios) {
     const todas = a.resultados.filter((r) => r.estado !== 'no');
@@ -111,6 +123,7 @@ export function resumen(anios: ResultadoAnio[], anotaciones: Anotaciones = {}): 
       if (mismos) lineas.push(`  [ ] Los mismos requisitos que en la Renta ${mismos}.`);
       else for (const c of r.comprobar) lineas.push(`  [ ] ${c}`);
       const c = casilla(r.regla, r.anio);
+      if (c && nota) lineas.push(`  Va en ${c.startsWith('casillas') ? 'las' : 'la'} ${c}. Guarda ${documentos(r.regla)}.`);
       if (c && !nota) lineas.push(`  Para saber si ya la aplicaste en ${r.anio}: ${c} de aquella declaración.`);
       if (r.url) lineas.push(`  Ficha oficial: ${r.url}`);
     }

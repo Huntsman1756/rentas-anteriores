@@ -8,7 +8,8 @@ import { evaluar, type Hijo, type Ingresos } from '../lib/motor.ts';
 import { aRespuestas, type Estado } from '../lib/respuestas.ts';
 import { leerGuardado, type Anotaciones, type Guardado } from '../lib/seguimiento.ts';
 import { el, hoyLocal, porId } from './dom.ts';
-import { pintar } from './resultado.ts';
+import { pintar, ponerDeclaraciones } from './resultado.ts';
+import type { Declaraciones } from '../lib/ahorro.ts';
 
 const form = porId<HTMLFormElement>('asistente');
 const inicio = porId('inicio');
@@ -259,6 +260,27 @@ function leerIngresos(): Estado['ingresos'] {
   }
   return todos;
 }
+/** Las casillas copiadas de cada declaración, para los topes. Lo que no se entiende se marca y no se usa. */
+function leerDeclaraciones(): Declaraciones {
+  const todas: Declaraciones = {};
+  for (const f of form.querySelectorAll<HTMLElement>('.declaracion')) {
+    const valor = (n: string) => {
+      const c = f.querySelector<HTMLInputElement>(`[name="${n}"]`)!;
+      const v = leerImporte(c.value);
+      const mal = v !== null && !(v >= 0);
+      c.setAttribute('aria-invalid', String(mal));
+      c.parentElement!.classList.toggle('mal', mal);
+      return mal ? null : v;
+    };
+    const [general, ahorro, integra, estatal, autonomica] = ['c0500', 'c0510', 'c0546', 'c0570', 'c0571'].map(valor);
+    todas[Number(f.dataset.anio) as Anio] = {
+      // Sin rentas del ahorro la 0510 está vacía, pero basta con la general para no pasarse.
+      ...(general != null ? { base: general + (ahorro ?? 0) } : {}),
+      ...(integra != null ? { integra } : {}), ...(estatal != null ? { estatal } : {}), ...(autonomica != null ? { autonomica } : {}),
+    };
+  }
+  return todas;
+}
 function calcular() {
   const estado: Estado = {
     madrid: aniosMadrid(),
@@ -279,7 +301,7 @@ function calcular() {
   porId('ayuda-edad').textContent = sinEdad
     ? `Así sabremos si cumples la edad en ${sinEdad === 1 ? 'una deducción' : `${sinEdad} deducciones`}.`
     : 'El resultado ya tiene en cuenta tu edad.';
-  const n = pintar(resultado, anotaciones, guardar);
+  const n = pintar(resultado, anotaciones, leerDeclaraciones(), guardar);
   guardar();
   return n;
 }
@@ -307,12 +329,14 @@ porId('afinar').addEventListener('input', () => {
   }, 400);
 });
 
+porId('limites').addEventListener('input', () => { ponerDeclaraciones(leerDeclaraciones()); guardar(); });
+
 // ------------------------------------------------------------------ Guardado
 // Solo si se pide, y solo en este navegador. La política de seguridad de la página impide enviarlo.
 const LLAVE = 'rentas-anteriores';
 const anotaciones: Anotaciones = {};
 const quiere = porId<HTMLInputElement>('guardar');
-const camposIngresos = () => [...form.querySelectorAll<HTMLInputElement | HTMLSelectElement>('.ingresos input, .ingresos select')];
+const camposIngresos = () => [...form.querySelectorAll<HTMLInputElement | HTMLSelectElement>('.ingresos input, .ingresos select, .declaracion input')];
 const campoHijo = (fila: Element, c: 'nacido' | 'adoptado') => fila.querySelector<HTMLInputElement>(`[data-campo="${c}"]`)!;
 function foto(): Guardado {
   return {

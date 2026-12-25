@@ -1,7 +1,10 @@
 import { describe, expect, test } from 'vitest';
-import { CALCULO, chocan, INCOMPATIBLES } from '../src/data/calculo.ts';
+import { CALCULO, chocan, INCOMPATIBLES, type Caso } from '../src/data/calculo.ts';
 import { COMUNIDADES, cargar, contenido } from '../src/data/comunidades.ts';
-import { alquiler, ANIOS, type Anio } from '../src/data/madrid.ts';
+import { ESTATALES } from '../src/data/estatales.ts';
+import { alquiler, ANIOS, REGLAS, type Anio } from '../src/data/madrid.ts';
+import { OTRAS } from '../src/data/otras.ts';
+import { PENDIENTES } from '../src/data/pendientes.ts';
 import { calcular, frases, LIMITES, revisar } from '../src/lib/ahorro.ts';
 import { resumen } from '../src/lib/informe.ts';
 import { evaluar, type Estado, type Resultado, type ResultadoAnio } from '../src/lib/motor.ts';
@@ -28,6 +31,22 @@ const bruto = (k: string, anio: Anio, a: Omit<Anotacion, 'marca'>) => {
   return 'bruto' in c ? c.bruto : null;
 };
 
+/** Todas las cifras de un caso. */
+const cifrasDe = (c: Caso): number[] => [c.pct, c.max, c.base, c.importe, c.global?.primero, c.global?.resto, c.tramo?.hasta, ...Object.values(c.tramo?.pct ?? {}), ...(c.conceptos ?? []).map((x) => x.pct),
+  ...(c.etapas ?? []).flatMap((e) => [e.max, e.sub?.max, ...e.conceptos.map((x) => x.pct)])].filter((x) => x !== undefined);
+/** Salen de sumar cifras de la ficha. Comprobadas a mano. */
+const DERIVADAS: Record<string, number[]> = {
+  'canarias/contribuyentes-discapacidad-mayores-65-anos': [360 + 144, 400 + 160],
+  'canarias/gasto-enfermedad': [600 + 100, 500 + 100],
+  'canarias/gastos-enfermedad-residentes-isla-palma': [500 + 100],
+};
+/** Están en la ficha oficial, pero el resumen que enseñamos no las detalla. */
+const SIN_DETALLAR: Record<string, number[]> = {
+  'aragon/adquisicion-libros-texto-material-escolar': [30, 45, 60, 90, 120, 180],
+  'castilla-la-mancha/gastos-adquisicion-libros-texto-ensenanza-idiomas': [75, 150, 200],
+  'castilla-la-mancha/residencia-habitual-zonas-rurales': [15, 20],
+};
+
 const CLM = (x: string) => `castilla-la-mancha/${x}`;
 const NUM = CLM('arrendamiento-vivienda-habitual-familias-numerosas');
 const DIS = CLM('arrendamiento-vivienda-habitual-personas-discapacidad');
@@ -46,16 +65,32 @@ describe('las reglas', () => {
     const n = (t: string) => Number(t.replace(/[.,]+$/, '').replace(/\./g, '').replace(',', '.'));
     for (const [k, r] of DE_COMUNIDAD) for (const [a, casos] of Object.entries(r.anios)) {
       const cifras = (contenido(deduccion(k)!, Number(a) as Anio).cuantia!.match(/\d[\d.,]*/g) ?? []).map(n);
-      for (const c of casos!) for (const x of [c.pct, c.max, c.base, c.importe]) if (x !== undefined) expect(cifras, `${k} ${a}`).toContain(x);
+      // El 100 % suele venir con palabras: «lo que pagaste», «los intereses».
+      for (const x of casos!.flatMap(cifrasDe)) if (x !== 100) expect([...cifras, ...(DERIVADAS[k] ?? []), ...(SIN_DETALLAR[k] ?? [])], `${k} ${a}`).toContain(x);
     }
   });
   test('los casos se distinguen y tienen con qué calcularse', () => {
     for (const [k, r] of Object.entries(CALCULO)) for (const casos of Object.values(r.anios)) {
       expect(new Set(casos.map((c) => c.id)).size, k).toBe(casos.length);
       if (casos.length > 1) for (const c of casos) expect(c.nombre, k).not.toBe('');
-      for (const c of casos) if (!c.sinCalcular) expect(r.tipo === 'fija' ? c.importe : c.pct && (c.max ?? c.base), k).toBeGreaterThan(0);
+      for (const c of casos) {
+        if (c.sinCalcular) continue;
+        expect({ fija: c.importe, porcentaje: c.pct, cuota: c.pct, hijos: c.etapas?.length, escala: c.conceptos?.length }[r.tipo], k).toBeGreaterThan(0);
+        for (const e of c.etapas ?? []) {
+          expect(e.max ?? c.global?.primero, k).toBeGreaterThan(0);
+          for (const x of e.sub?.de ?? []) expect(e.conceptos.map((y) => y.id), k).toContain(x);
+        }
+        for (const x of Object.keys(c.tramo?.pct ?? {})) expect(c.conceptos!.map((y) => y.id), k).toContain(x);
+      }
+      if (r.tipo === 'cuota') expect(r.de, k).toBeTruthy();
       if (r.tipo === 'porcentaje') expect(r.gasto, k).toBeTruthy();
     }
+  });
+  test('lo que no se calcula tiene un motivo, y nada tiene las dos cosas', () => {
+    const autonomicas = Object.entries(datos).flatMap(([c, t]) => t.deducciones.map((d) => `${c}/${d.id}`));
+    const todas = [...autonomicas, ...Object.keys({ ...ESTATALES, ...REGLAS, ...OTRAS })];
+    expect(todas.filter((k) => Object.hasOwn(CALCULO, k) === Object.hasOwn(PENDIENTES, k))).toEqual([]);
+    expect(Object.keys(PENDIENTES).filter((k) => !todas.includes(k))).toEqual([]);
   });
   test('las incompatibles existen', () => {
     for (const k of INCOMPATIBLES.flat().filter((x) => x.includes('/'))) expect(deduccion(k), k).toBeDefined();
@@ -63,8 +98,8 @@ describe('las reglas', () => {
   test('si los requisitos dicen que es incompatible, está en un grupo', () => {
     for (const [k] of DE_COMUNIDAD) for (const a of ANIOS) {
       if (!deduccion(k)!.anios[a]) continue;
-      const dice = contenido(deduccion(k)!, a).requisitos.some((q) => /que no apliques/i.test(q));
-      if (dice) expect(INCOMPATIBLES.some((g) => g.includes(k)) || CALCULO[k]!.condiciones?.some((c) => c.includes('no se suma')), `${k} ${a}`).toBe(true);
+      const dice = contenido(deduccion(k)!, a).requisitos.some((q) => /que no apliques(?! dos cuantías)/i.test(q));
+      if (dice) expect(INCOMPATIBLES.some((g) => g.includes(k)) || CALCULO[k]!.condiciones?.some((c) => /no se suma|no vale si/i.test(typeof c === 'string' ? c : c.texto)), `${k} ${a}`).toBe(true);
     }
   });
 });
@@ -187,7 +222,7 @@ describe('los tres niveles', () => {
     expect(caso(2024, { [k]: { marca: 'no', caso: 'general', entre: 1 } }).linea(k)!.nivel).toBe('condicionada');
   });
   test('sin datos, o si no sabemos calcularla, se dice y no suma', () => {
-    const r = caso(2024, Object.fromEntries(['donativosOng', 'constructor', 'alquiler'].map((k) => [k, { marca: 'no' } as const])));
+    const r = caso(2024, Object.fromEntries(['empresaNueva', 'constructor', 'alquiler'].map((k) => [k, { marca: 'no' } as const])));
     expect(Object.values(r.lineas).map((l) => l.nivel)).toEqual(['sin', 'sin', 'sin']);
     expect(r).toMatchObject({ calculadas: 0, pendientes: 3 });
   });
@@ -229,6 +264,11 @@ describe('lo guardado', () => {
   const leer = (a: object) => leerGuardado(JSON.stringify({ version: 1, fecha: HOY, anotaciones: { a } }))!.anotaciones.a;
   test('se conservan los datos de la cuenta', () => {
     for (const a of [{ marca: 'no', gasto: 2400, caso: 'rural', unidades: 2, entre: 3 }, { marca: 'si', importe: 300 }, { marca: 'parte', importe: 1, gasto: 2 }] as const) expect(leer(a)).toEqual(a);
+  });
+  test('también los datos por hijo, por concepto y por meses', () => {
+    const a = { marca: 'no', meses: 6, resta: 0, gastos: { general: 5 }, hijos: [{ gastos: { escolaridad: 10 }, etapa: 'ciclo', meses: 3, ayudas: 0 }] };
+    expect(leer(a)).toEqual(a);
+    expect(leer({ marca: 'no', meses: 0, resta: -1, gastos: { general: 'x' }, hijos: [{ gastos: { a: -1 }, meses: 13, ayudas: 'x' }, 7] })).toEqual({ marca: 'no', gastos: {}, hijos: [{ gastos: {} }] });
   });
   test('lo que no vale se descarta', () => {
     for (const x of [-1, 0, 1.5, 99, 'x', null]) expect(leer({ marca: 'no', unidades: x, entre: x })).toEqual({ marca: 'no' });

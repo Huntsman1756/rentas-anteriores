@@ -1,9 +1,10 @@
 import { ANIOS, type Anio } from '../data/madrid.ts';
-import { frases, incompatiblesDe, LIMITES, NIVEL, reglaDe, revisar } from '../lib/ahorro.ts';
-import { casilla, COMO, ETIQUETA, GUIA, fechaLarga, nombreAmbito, porDeduccion, quedan, recordatorio, resumen, utiles, VENCIDO, VER, type Deduccion, type Tramo } from '../lib/informe.ts';
-import { enumerar, type ResultadoAnio } from '../lib/motor.ts';
+import { avisosCuota, incompatiblesDe, LIMITES, NIVEL, reglaDe, revisar, type Declaraciones } from '../lib/ahorro.ts';
+import { casilla, COMO, documentos, ETIQUETA, GUIA, fechaLarga, nombreAmbito, porDeduccion, quedan, recordatorio, resumen, utiles, VENCIDO, VER, type Deduccion, type Tramo } from '../lib/informe.ts';
+import { enumerar, euros, type ResultadoAnio } from '../lib/motor.ts';
+import type { Caso, Concepto, ReglaCalculo } from '../data/calculo.ts';
 import { leerImporte } from '../lib/importe.ts';
-import { MARCAS, MAX_ENTRE, MAX_UNIDADES, clave, contar, marcaDe, type Anotacion, type Anotaciones, type Cuenta, type Marca } from '../lib/seguimiento.ts';
+import { MARCAS, MAX_ENTRE, MAX_UNIDADES, clave, contar, marcaDe, type Anotacion, type Anotaciones, type Cuenta, type GastosHijo, type Marca } from '../lib/seguimiento.ts';
 import { el, enlace, hoyLocal, porId } from './dom.ts';
 
 const anioDe = (a: Anio) => el('span', `anio copia-${a}`, String(a));
@@ -43,8 +44,15 @@ let alAnotar = () => {};
 /** Qué hacer según lo respondido. Ni una casilla vacía da derecho, ni una rellena prueba que se aplicara entera. */
 function consejo(d: Deduccion, anio: Anio, m: Marca): (Node | string)[] {
   if (m === 'si') return ['No cuenta como pendiente. Si el importe te parece bajo para lo que pagaste, elige «La apliqué en parte».'];
-  if (m === 'no') return ['Queda pendiente. Antes de pedirla, comprueba que cumples los requisitos.'];
   const c = casilla(d.regla, anio);
+  if (m === 'no') {
+    const { abierto, caduca } = ultimos.find((a) => a.anio === anio)!;
+    return [
+      'Queda pendiente. Antes de pedirla, comprueba que cumples los requisitos. ',
+      ...(abierto ? [`Se pide con una ${COMO[anio].nombre}${c ? `, en ${c.startsWith('casillas') ? 'las' : 'la'} ${c}` : ''}, hasta el ${fechaLarga(caduca)}. `] : []),
+      `Guarda ${documentos(d.regla)}. `, enlace('Cómo se pide', GUIA[anio]),
+    ];
+  }
   const donde = c
     ? [`${c.startsWith('casillas') ? 'las' : 'la'} `, el('strong', '', c), ` de tu declaración de ${anio}`]
     : [`el apartado de deducciones de tu declaración de ${anio}`];
@@ -81,6 +89,93 @@ function leer(c: HTMLInputElement) {
   return mal ? NaN : v;
 }
 
+const enTexto = (n: number | undefined) => (n === undefined ? '' : String(n).replace('.', ','));
+const mesesDe = (hasta: number): [string, string][] => [['', 'Elige una opción'], ...numeros(1, hasta, String)];
+
+/** Los importes de cada concepto. `valores` guarda lo escrito, para no perderlo al volver a pintar. */
+function camposConceptos(conceptos: Concepto[], valores: Record<string, string>, cambiar: () => void) {
+  return conceptos.map((c) => {
+    const i = campoEuros('300,00', undefined);
+    i.value = valores[c.id] ?? '';
+    leer(i);
+    i.addEventListener('input', () => { valores[c.id] = i.value; leer(i); cambiar(); });
+    return el('label', 'importe', `${c.nombre}, en euros`, i);
+  });
+}
+/** Solo lo que se entiende. Lo mal escrito se marca y no cuenta. */
+function importes(valores: Record<string, string>) {
+  const xs = Object.entries(valores).map(([k, v]) => [k, leerImporte(v)] as const).filter((x): x is readonly [string, number] => x[1] !== null);
+  return { gastos: Object.fromEntries(xs.filter(([, v]) => v >= 0)), mal: xs.some(([, v]) => !(v >= 0)) };
+}
+
+interface HijoEscrito { etapa: string; meses: string; ayudas: string; gastos: Record<string, string> }
+/** Un bloque por hijo, con los gastos que cuentan en su situación. */
+function camposHijos(regla: ReglaCalculo, casoElegido: () => Caso | undefined, previos: GastosHijo[], cambiar: () => void) {
+  const vacio = (): HijoEscrito => ({ etapa: '', meses: '', ayudas: '', gastos: {} });
+  const hijos: HijoEscrito[] = previos.map((h) => ({ etapa: h.etapa ?? '', meses: String(h.meses ?? ''), ayudas: enTexto(h.ayudas), gastos: Object.fromEntries(Object.entries(h.gastos).map(([k, v]) => [k, enTexto(v)])) }));
+  if (!hijos.length) hijos.push(vacio());
+  const nodo = el('div', 'hijos-gastos');
+  const etapaDe = (h: HijoEscrito) => { const es = casoElegido()?.etapas ?? []; return es.length === 1 ? es[0] : es.find((e) => e.id === h.etapa); };
+  const pintar = (foco?: number) => {
+    const etapas = casoElegido()?.etapas;
+    nodo.hidden = !etapas;
+    if (!etapas) return;
+    nodo.replaceChildren(...hijos.map((h, n) => {
+      const etapa = etapaDe(h);
+      const f = el('fieldset', 'hijo-gastos', el('legend', '', `Hijo ${n + 1}`));
+      f.tabIndex = -1;
+      if (etapas.length > 1) {
+        const s = elegir([['', 'Elige una opción'], ...etapas.map((e): [string, string] => [e.id, e.nombre])], h.etapa);
+        s.addEventListener('change', () => { h.etapa = s.value; pintar(); nodo.querySelectorAll('fieldset')[n]!.querySelector('select')!.focus(); cambiar(); });
+        f.append(el('label', 'importe', 'Su situación', s));
+      }
+      if (etapa) {
+        f.append(...camposConceptos(etapa.conceptos, h.gastos, cambiar));
+        if (etapa.meses) {
+          const s = elegir(mesesDe(12), h.meses);
+          s.addEventListener('change', () => { h.meses = s.value; cambiar(); });
+          f.append(el('label', 'importe', 'Meses con derecho ese año', s));
+        }
+        if (regla.ayudas === 'hijo') {
+          const i = campoEuros('0', undefined);
+          i.value = h.ayudas;
+          leer(i);
+          i.addEventListener('input', () => { h.ayudas = i.value; leer(i); cambiar(); });
+          f.append(el('label', 'importe', 'Becas y ayudas para lo mismo, en euros (0 si no hubo)', i));
+        }
+      }
+      if (hijos.length > 1) {
+        const b = el('button', 'enlace', `Quitar hijo ${n + 1}`);
+        b.type = 'button';
+        b.addEventListener('click', () => { hijos.splice(n, 1); pintar(Math.max(0, n - 1)); cambiar(); });
+        f.append(b);
+      }
+      return f;
+    }));
+    if (hijos.length < MAX_UNIDADES) {
+      const b = el('button', 'enlace', 'Añadir otro hijo');
+      b.type = 'button';
+      b.addEventListener('click', () => { hijos.push(vacio()); pintar(hijos.length - 1); cambiar(); });
+      nodo.append(b);
+    }
+    if (!regla.ayudas) nodo.prepend(el('p', 'ayuda', 'Escribe lo pagado ese año, menos las becas y ayudas que recibiste para lo mismo.'));
+    if (foco !== undefined) nodo.querySelectorAll('fieldset')[foco]?.focus();
+  };
+  const leerHijos = () => {
+    let mal = false;
+    const xs = hijos.map((h): GastosHijo => {
+      const etapa = etapaDe(h);
+      // Solo los gastos de su situación: los que ya no se ven no se guardan.
+      const g = importes(Object.fromEntries((etapa?.conceptos ?? []).map((c) => [c.id, h.gastos[c.id] ?? ''])));
+      const ay = leerImporte(h.ayudas);
+      if (g.mal || (ay !== null && !(ay >= 0))) mal = true;
+      return { gastos: g.gastos, ...(h.etapa ? { etapa: h.etapa } : {}), ...(h.meses && etapa?.meses ? { meses: Number(h.meses) } : {}), ...(ay !== null && ay >= 0 ? { ayudas: ay } : {}) };
+    });
+    return { hijos: xs.filter((h) => h.etapa || Object.keys(h.gastos).length), mal };
+  };
+  return { nodo, pintar, leer: leerHijos };
+}
+
 /** Una fila por año: si se aplicó y, si queda algo pendiente, los importes para calcularlo. */
 function revision(d: Deduccion, anio: Anio) {
   const k = clave(d.regla, anio);
@@ -97,14 +192,33 @@ function revision(d: Deduccion, anio: Anio) {
   const campo = el('label', 'importe', 'Importe que declaraste, en euros', importe);
   const caso = elegir([['', 'Elige una opción'], ...(x?.casos ?? []).map((c): [string, string] => [c.id, c.nombre])], previo?.caso);
   const gasto = campoEuros('4.800,00', previo?.gasto);
-  const unidades = elegir([['', 'Elige una opción'], ...numeros(1, MAX_UNIDADES, String)], previo?.unidades?.toString());
+  const unidades = elegir([['', 'Elige una opción'], ...numeros(1, x?.regla.maxUnidades ?? MAX_UNIDADES, String)], previo?.unidades?.toString());
+  const meses = elegir(mesesDe(x?.regla.maxMeses ?? 12), previo?.meses?.toString());
+  const resta = campoEuros('0', previo?.resta);
+  const quita = x?.regla.resta?.texto ?? (x?.regla.ayudas === 'total' ? 'Becas y ayudas para lo mismo' : null);
+  const campoResta = el('label', 'importe', `${quita}, en euros (0 si no hubo)`, resta);
+  const casoElegido = () => (x?.casos.length === 1 ? x.casos[0] : x?.casos.find((c) => c.id === caso.value));
+  const hijos = x?.regla.tipo === 'hijos' ? camposHijos(x.regla, casoElegido, previo?.hijos ?? [], () => cambiar()) : null;
+  const escrito: Record<string, string> = Object.fromEntries(Object.entries(previo?.gastos ?? {}).map(([c, v]) => [c, enTexto(v)]));
+  const conceptos = el('div', 'conceptos');
+  /** Los campos que dependen del caso elegido. */
+  const segunCaso = () => {
+    hijos?.pintar();
+    if (x?.regla.tipo === 'escala') conceptos.replaceChildren(...camposConceptos(casoElegido()?.conceptos ?? [], escrito, () => cambiar()));
+    campoResta.hidden = !!x?.regla.resta?.caso && x.regla.resta.caso !== casoElegido()?.id;
+  };
   const entre = elegir([['', 'No lo sé'], ['1', 'Solo yo, o en conjunta'], ...numeros(2, MAX_ENTRE, (n) => `Entre ${n}`)], previo?.entre?.toString());
   /** Solo se pregunta lo que esta regla necesita. */
   const datos = el('div', 'datos',
     ...(x && x.casos.length > 1 ? [el('label', 'importe', 'Tu caso', caso)] : []),
     ...(x?.regla.tipo === 'porcentaje' ? [el('label', 'importe', `${x.regla.gasto}, en euros`, gasto)] : []),
+    ...(hijos ? [hijos.nodo] : []),
+    ...(x?.regla.tipo === 'escala' ? [conceptos] : []),
     ...(x?.regla.unidad ? [el('label', 'importe', x.regla.unidad, unidades)] : []),
-    ...(x?.regla.reparto ? [el('label', 'importe', 'Personas con derecho a ella', entre)] : []));
+    ...(x?.regla.meses ? [el('label', 'importe', x.regla.meses, meses)] : []),
+    ...(quita ? [campoResta] : []),
+    ...(x?.regla.reparto ? [el('label', 'importe', 'Personas con derecho a ella', entre),
+      ...(x.regla.reparto !== 'limite' && x.regla.tipo !== 'fija' ? [el('p', 'ayuda', 'Si la repartís, escribe lo que pagasteis entre todos, no solo tu parte.')] : [])] : []));
   const cuenta = el('div', 'cuenta');
   cuentas.set(k, cuenta);
   const ayuda = el('p', 'ayuda');
@@ -115,7 +229,10 @@ function revision(d: Deduccion, anio: Anio) {
     datos.hidden = !datos.childElementCount || (m !== 'parte' && m !== 'no');
     const declarado = leer(importe);
     const pagado = leer(gasto);
-    const mal = (!campo.hidden && Number.isNaN(declarado)) || (!datos.hidden && Number.isNaN(pagado));
+    const restado = leer(resta);
+    const deHijos = hijos?.leer();
+    const porConceptos = importes(Object.fromEntries((casoElegido()?.conceptos ?? []).map((c) => [c.id, escrito[c.id] ?? ''])));
+    const mal = (!campo.hidden && Number.isNaN(declarado)) || (!datos.hidden && ([pagado, restado].some(Number.isNaN) || deHijos?.mal || porConceptos.mal));
     ayuda.replaceChildren(...(mal ? ['Escribe el importe así: 1.120,50'] : consejo(d, anio, m)));
     const a: Anotacion = { marca: m };
     if (!campo.hidden && declarado !== null && !Number.isNaN(declarado)) a.importe = declarado;
@@ -124,12 +241,17 @@ function revision(d: Deduccion, anio: Anio) {
       if (caso.value) a.caso = caso.value;
       if (unidades.value) a.unidades = Number(unidades.value);
       if (entre.value) a.entre = Number(entre.value);
+      if (meses.value) a.meses = Number(meses.value);
+      if (quita && !campoResta.hidden && restado !== null && !Number.isNaN(restado)) a.resta = restado;
+      if (deHijos?.hijos.length) a.hijos = deHijos.hijos;
+      if (Object.keys(porConceptos.gastos).length) a.gastos = porConceptos.gastos;
     }
     if (m === 'nose') delete anotaciones[k];
     else anotaciones[k] = a;
   };
+  function cambiar() { poner(); recuento(); alAnotar(); }
+  segunCaso();
   poner();
-  const cambiar = () => { poner(); recuento(); alAnotar(); };
   lista.addEventListener('change', () => {
     cambiar();
     const { total } = contar(ultimos, anotaciones);
@@ -137,7 +259,9 @@ function revision(d: Deduccion, anio: Anio) {
   });
   importe.addEventListener('input', cambiar);
   gasto.addEventListener('input', cambiar);
-  for (const c of [caso, unidades, entre]) c.addEventListener('change', cambiar);
+  resta.addEventListener('input', cambiar);
+  caso.addEventListener('change', () => { segunCaso(); cambiar(); });
+  for (const c of [unidades, entre, meses]) c.addEventListener('change', cambiar);
   return el('li', '', el('div', 'fila', anioDe(anio), lista), campo, datos, cuenta, ayuda);
 }
 
@@ -217,6 +341,12 @@ function hoja(a: ResultadoAnio, hoy: string) {
 }
 
 let ultimos: ResultadoAnio[] = [];
+let declaraciones: Declaraciones = {};
+/** Los topes de la declaración han cambiado: solo hay que rehacer las cuentas. */
+export function ponerDeclaraciones(ds: Declaraciones) {
+  declaraciones = ds;
+  recuento();
+}
 /** La línea de cálculo de cada deducción y año: anotar una puede cambiar la de otra incompatible. */
 const cuentas = new Map<string, HTMLElement>();
 /** Tabla por años de lo detectado, lo aplicado y lo que falta. */
@@ -228,19 +358,29 @@ function recuento() {
     return el('tr', '', th, ...[c.detectadas, c.aplicadas, c.pendientes, c.sinComprobar].map((n) => el('td', '', String(n))));
   };
   porId('recuento').replaceChildren(...filas.map((f) => fila(String(f.anio), f)), ...(filas.length > 1 ? [fila('Total', total)] : []));
-  const r = revisar(ultimos, anotaciones);
+  const r = revisar(ultimos, anotaciones, declaraciones);
   for (const [k, p] of cuentas) {
     const l = r.lineas[k];
     p.hidden = !l;
     p.className = `cuenta ${l?.nivel ?? ''}`;
     p.replaceChildren(...(l ? [el('p', '', el('strong', '', `${NIVEL[l.nivel]}.`), ` ${l.texto}`), ...(l.avisos.length ? [el('ul', '', ...l.avisos.map((x) => el('li', '', x)))] : [])] : []));
   }
-  const fs = frases(r);
-  porId('ahorro').hidden = !fs.length;
-  porId('ahorro').replaceChildren(...fs.map((f) => el('p', '', f)), el('p', 'ayuda', LIMITES));
+  porId('ahorro').hidden = !r.filas.length;
+  const importes = (nombre: string, calculada: number, condicionada: number, sin: number) => {
+    const th = el('th', '', nombre);
+    th.scope = 'row';
+    return el('tr', '', th, el('td', '', euros(calculada)), el('td', '', euros(condicionada)), el('td', '', String(sin)));
+  };
+  porId('ahorro-anios').replaceChildren(
+    ...r.filas.map((f) => importes(String(f.anio), f.calculada, f.condicionada, f.sin)),
+    ...(r.filas.length > 1 ? [importes('Total', r.total.calculada, r.total.condicionada, r.pendientes - r.calculadas)] : []));
+  porId('ahorro-avisos').replaceChildren(
+    ...avisosCuota(r.filas).map((t) => el('p', '', t)),
+    el('p', 'ayuda', `Son importes máximos. Lo condicionado puede quedar en menos, o en nada. ${LIMITES}`));
 }
 /** `notas` se modifica al anotar; `avisarCambio` se llama después, para guardarlo si se ha pedido. */
-export function pintar(anios: ResultadoAnio[], notas: Anotaciones, avisarCambio: () => void) {
+export function pintar(anios: ResultadoAnio[], notas: Anotaciones, ds: Declaraciones, avisarCambio: () => void) {
+  declaraciones = ds;
   ultimos = anios;
   anotaciones = notas;
   alAnotar = avisarCambio;
@@ -266,7 +406,7 @@ export function pintar(anios: ResultadoAnio[], notas: Anotaciones, avisarCambio:
 }
 
 porId('imprimir').addEventListener('click', () => window.print());
-porId('copiar').addEventListener('click', (e) => void copiar(resumen(ultimos, anotaciones), e.currentTarget as HTMLButtonElement));
+porId('copiar').addEventListener('click', (e) => void copiar(resumen(ultimos, anotaciones, declaraciones), e.currentTarget as HTMLButtonElement));
 // En papel no se puede desplegar nada: se abre todo y luego se deja como estaba.
 let cerrados: HTMLDetailsElement[] = [];
 addEventListener('beforeprint', () => {
