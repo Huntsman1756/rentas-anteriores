@@ -12,7 +12,7 @@ Qué hemos decidido donde la ficha oficial no lo deja claro o donde la cuenta es
 ## Cómo se ha comprobado
 
 1. Un programa buscó cada cifra de las reglas en la ficha oficial de su año.
-2. Un segundo lector (modelos de IA, sin ver el razonamiento del primero) cotejó las 278 reglas con sus textos: primero 234 y después las 44 de vivienda, obras, sueldo y vehículos, estas también con la ley autonómica (salvo Canarias). Los porcentajes y las cantidades coincidían. Señaló repartos, límites por persona, arrastres y avisos que faltaban, que se han corregido tras mirar la ficha.
+2. Un segundo lector (modelos de IA, sin ver el razonamiento del primero) cotejó las 278 reglas con sus textos: primero 234 y después las 44 de vivienda, obras, sueldo y vehículos, estas también con la ley autonómica (salvo Canarias). Los porcentajes y las cantidades coincidían. Señaló repartos, límites por persona, arrastres y avisos que faltaban, que se han corregido tras mirar la ficha. Aparte, las fichas estatales y de Madrid las leyeron por separado `gemma4` y `qwen4-35b-a3b`; cada lectura, con su fecha, está en `src/data/segunda-lectura.json`.
 3. El ejemplo de donativos del manual sale igual: 867,50 € en 2022 y 1.000 € en 2024.
 
 ## Cuota

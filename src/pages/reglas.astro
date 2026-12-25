@@ -2,7 +2,6 @@
 import Base from '../layouts/Base.astro';
 import Buscador from '../components/Buscador.astro';
 import huellas from '../data/huellas.json';
-import lectura from '../data/segunda-lectura.json';
 import { ANIOS, REGLAS, type Fuente } from '../data/madrid.ts';
 import { ESTATALES } from '../data/estatales.ts';
 import { OTRAS } from '../data/otras.ts';
@@ -15,8 +14,6 @@ const grupos = [
   { titulo: 'Comunidad de Madrid', reglas: Object.entries({ ...REGLAS, ...OTRAS }) as Entrada[] },
 ];
 const fechas = huellas as Record<string, { fecha: string }>;
-const lecturas = Object.values(lectura.lecturas) as { fecha: string; error?: string }[];
-const ultima = lecturas.filter((l) => !l.error).map((l) => l.fecha).sort().at(-1);
 const fichas = Object.keys(huellas).length;
 ---
 <Base titulo="Reglas y fuentes · Rentas anteriores" descripcion="Todas las deducciones que comprobamos, año por año, con la frase literal de la Agencia Tributaria en la que se basa cada una.">
@@ -28,7 +25,7 @@ const fichas = Object.keys(huellas).length;
     <ul>
       <li>Cada cifra sale de una frase literal de la ficha de ese año.</li>
       <li>Un programa comprueba que esas frases siguen en la web de la Agencia Tributaria y avisa si una ficha cambia.</li>
-      <li>Dos modelos de inteligencia artificial, {lectura.modelos.join(' y ')}, han comparado por separado lo que dice la web con cada ficha.{ultima && ` Última lectura: ${fechaLarga(ultima)}.`}</li>
+      <li>Varios modelos de inteligencia artificial han comparado por separado lo que dice la web con las fichas oficiales.</li>
       <li>Ningún asesor fiscal las ha revisado. Si algo no coincide, vale la ficha oficial.</li>
     </ul>
     <p>¿Ves un error? <a href={AVISAR} target="_blank" rel="noopener noreferrer">Avísanos en GitHub</a> citando la ficha. El aviso es público: <strong>no incluyas datos de tu declaración.</strong></p>
