@@ -18,7 +18,9 @@ Qué hemos decidido donde la ficha oficial no lo deja claro o donde la cuenta es
    - Añadido: los 600 € por hijo de más en familia numerosa, los 150 € de maternidad por alta después del parto y los hijos en los pueblos valencianos en riesgo de despoblación.
    - No sale igual, y se avisa: en Extremadura, el cuidado de hijos se reparte según lo que pagó cada uno (261,54 € y 138,46 € en el ejemplo). No se pregunta lo que pagó el otro: se da la mitad del máximo como mucho.
    - No se calcula: en los pueblos valencianos, los hijos que también cuentan en la declaración de otra persona (495 € y 396 €), y la inversión en empresas nuevas.
-4. Los límites de ingresos de las otras comunidades se cotejaron con la ficha de cada año y con la ley autonómica.
+4. Seis casos se han comparado con Renta WEB Open, el simulador de Hacienda, y coinciden al céntimo: tramos y límite de los donativos, tope de cada cuota, varias deducciones a la vez y una autonómica fuera de Madrid. Están en `tests/evaluacion-oficial.test.ts`.
+5. Las 1.341 casillas de `casillas.json` (2022 a 2025) se cruzaron el 25-12-2026 con el diccionario de datos que publica la AEAT para cada Renta (`diccionarioXSD_<año>.properties`): existen todas y están en la sección de su comunidad. Las que solo dicen «Importe de la deducción» se miraron por contexto.
+6. Los límites de ingresos de las otras comunidades se cotejaron con la ficha de cada año y con la ley autonómica.
 
 ## Cuota
 
@@ -62,6 +64,7 @@ Qué hemos decidido donde la ficha oficial no lo deja claro o donde la cuenta es
 
 - 340 € hasta 16.576 €; desde ahí, 340 menos el 20 % de lo que se pase. Baja la cuota líquida total, así que usa lo que quede de la estatal y la autonómica después de las demás.
 - No puede pasar de la parte de las cuotas íntegras que toca a ese sueldo. Se avisa, no se calcula.
+- En Renta WEB Open no apareció al rellenar solo la 0003. El diccionario de datos muestra que la 0414 tiene su propio apartado (importe íntegro, cotizaciones…). No se ha probado a rellenarlo.
 
 ## Hijos
 

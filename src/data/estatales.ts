@@ -285,6 +285,8 @@ const DATOS = {
     condiciones: [
       'Que tu sueldo bruto del año fuera de menos de 18.276 €. No cuentan aquí las pensiones ni el paro: tiene que venir de un trabajo.',
       'Que el resto de tus rentas no pasara de 6.500 €.',
+      // Diccionario de datos de Renta 2025 (AEAT): bloque RDTOTRABAJO, aparte de la casilla 0003.
+      'Puede no salir sola en Renta WEB: la casilla 0414 tiene su propio apartado, donde se indica qué parte del sueldo viene de un trabajo. Mira si está rellenado.',
       'No puede superar la parte de la cuota que corresponde a tu sueldo: si no pagabas IRPF, no hay nada que recuperar.',
     ],
   })), 2025),

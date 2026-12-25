@@ -18,6 +18,7 @@ interface Persona {
   marca: string[];
   anio: Anio;
   vive?: string;
+  nacimiento?: number;
   hijos?: Hijo[];
   ingresos?: Ingresos;
   casillas?: Declaracion;
@@ -26,7 +27,7 @@ type Nota = Omit<Anotacion, 'marca'> & { marca?: Anotacion['marca'] };
 
 function responder(p: Persona, notas: Record<string, Nota>) {
   const estado: Estado = {
-    madrid: p.vive === 'madrid' ? [p.anio] : [], nacimiento: 1980, elegidas: Object.fromEntries(p.marca.map((m) => [m, [p.anio]])),
+    madrid: p.vive === 'madrid' ? [p.anio] : [], nacimiento: p.nacimiento ?? 1980, elegidas: Object.fromEntries(p.marca.map((m) => [m, [p.anio]])),
     hijos: p.hijos ?? [], dependiente: [], ingresos: p.ingresos ? { [p.anio]: p.ingresos } : {},
   };
   const donde = Object.fromEntries(ANIOS.map((a) => [a, p.vive ?? 'ceuta-melilla']));
@@ -186,5 +187,30 @@ describe('doctrina de la DGT y del TEAC', () => {
     const { anios } = responder({ marca: ['discapacidad', 'titulo'], anio }, {});
     for (const regla of ['discapacidadACargo', 'familiaNumerosa'])
       expect(JSON.stringify(anios[0]!.resultados.find((r) => r.regla === regla)), regla).toContain('00/05409/2025');
+  });
+});
+
+// Resultados anotados a mano en Renta WEB Open, el simulador de Hacienda, el 25-12-2026: lo que bajan la 0570 y la 0571.
+describe('Renta WEB Open', () => {
+  const suma = (p: Persona, notas: Record<string, Nota>) => { const f = responder(p, notas).fila!; return f.calculada + f.condicionada; };
+  const justa: Declaracion = { estatal: 842.44, autonomica: 698.55 };
+  const madrid: Persona = { marca: ['alquiler', 'ong'], anio: 2024, vive: 'madrid', nacimiento: 1995, casillas: justa };
+
+  test.each([[2022, 417.5], [2024, 500]] as const)('donativo de 1.000 € · %i', (anio, sale) => {
+    expect(suma({ marca: ['ong'], anio, casillas: { estatal: 3000, autonomica: 3000 } }, { donativosOng: { gastos: { general: 1000 } } })).toBeCloseTo(sale, 2);
+  });
+  test('donativo de 2.000 € con una base liquidable de 8.707 €: solo cuenta el 10 %', () => {
+    expect(suma({ marca: ['ong'], anio: 2024, casillas: { estatal: 3000, autonomica: 3000, base: 8707 } }, { donativosOng: { gastos: { general: 2000 } } })).toBeCloseTo(448.28, 2);
+  });
+  test('alquiler en Madrid de 5.000 €: 1.237,20 € que se quedan en la cuota autonómica', () => {
+    expect(responder(madrid, { alquiler: { gasto: 5000 } }).linea('alquiler')?.importe).toBeCloseTo(1237.2, 2);
+    expect(suma(madrid, { alquiler: { gasto: 5000 } })).toBeCloseTo(698.55, 2);
+  });
+  test('el mismo alquiler y 600 € en donativos: de estos solo cabe la parte estatal', () => {
+    expect(suma(madrid, { alquiler: { gasto: 5000 }, donativosOng: { gastos: { general: 600 } } })).toBeCloseTo(868.55, 2);
+  });
+  test('alquiler en Andalucía de 4.500 €: el máximo, 600 €', () => {
+    const p: Persona = { marca: ['alquiler'], anio: 2024, vive: 'andalucia', nacimiento: 1995, casillas: { estatal: 3000, autonomica: 3000 } };
+    expect(suma(p, { 'andalucia/cantidades-invertidas-alquiler-vivienda-habitual': { caso: 'general', gasto: 4500 } })).toBeCloseTo(600, 2);
   });
 });
