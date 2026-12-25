@@ -1,108 +1,169 @@
-// Cuánto se podría recuperar, solo en las deducciones que son un porcentaje de lo pagado con un único máximo.
+// Cuánto se podría recuperar con lo que la persona ha anotado. Las cifras están en data/calculo.ts; aquí solo la cuenta.
+import { CALCULO, chocan, type Caso, type ReglaCalculo } from '../data/calculo.ts';
 import type { Anio } from '../data/madrid.ts';
-import { euros, type ResultadoAnio } from './motor.ts';
-import { clave, type Anotacion, type Anotaciones } from './seguimiento.ts';
+import { euros, type Resultado, type ResultadoAnio } from './motor.ts';
+import { clave, marcaDe, type Anotacion, type Anotaciones } from './seguimiento.ts';
 
-const ALQUILER = 'Alquiler que pagaste ese año, menos las ayudas';
-const CUOTAS = 'Cuotas a la Seguridad Social que pagaste por la empleada, menos las ayudas';
-const VETERINARIO = 'Gastos veterinarios que pagaste ese año';
-const SEGURO = 'Primas del seguro que pagaste ese año';
-/**
- * Elegidas a mano tras leer sus requisitos: qué gasto hay que sumar.
- * El porcentaje y el máximo no se repiten aquí: salen del texto de cada año, y si ese texto no es así de simple no se calcula.
- * `grupo`: incompatibles entre sí; en el total solo cuenta la mayor de cada año.
- */
-export const CALCULABLES: Record<string, { gasto: string; grupo?: string }> = {
-  alquiler: { gasto: ALQUILER },
-  intereses: { gasto: 'Intereses de la hipoteca que pagaste ese año' },
-  cuidado: { gasto: CUOTAS },
-  'andalucia/ayuda-domestica': { gasto: CUOTAS },
-  'andalucia/donativos-finalidad-ecologica-nueva': { gasto: 'Lo que donaste ese año' },
-  'andalucia/donativos-finalidad-ecologica': { gasto: 'Lo que donaste ese año' },
-  'andalucia/gastos-veterinarios-derivados-adquisicion-animales-compania': { gasto: VETERINARIO },
-  'canarias/alquiler-vivienda-habitual': { gasto: ALQUILER },
-  'canarias/cuotas-satisfechas-seguridad-social-contratacion-hogar': { gasto: CUOTAS },
-  'canarias/gastos-primas-seguros-credito-cubrir-impagos': { gasto: SEGURO },
-  'cantabria/ayuda-domestica': { gasto: CUOTAS },
-  'castilla-la-mancha/arrendamiento-vivienda-habitual-familias-monoparentales': { gasto: ALQUILER, grupo: 'alquiler' },
-  'castilla-la-mancha/arrendamiento-vivienda-habitual-familias-numerosas': { gasto: ALQUILER, grupo: 'alquiler' },
-  'castilla-la-mancha/arrendamiento-vivienda-habitual-vinculado-dacion-pago': { gasto: ALQUILER, grupo: 'alquiler' },
-  'castilla-la-mancha/arrendamiento-vivienda-habitual-personas-discapacidad': { gasto: ALQUILER, grupo: 'alquiler' },
-  'castilla-y-leon/cuotas-seguridad-social-empleados-hogar': { gasto: CUOTAS },
-  'extremadura/cuidado-hijos-menores-hasta-14-inclusive': { gasto: 'Lo que pagaste ese año por el cuidado de tus hijos' },
-  'galicia/contribuyentes-discapacidad-edad-igual-superior-anos': { gasto: 'Lo que pagaste ese año a quien te ayuda' },
-  'galicia/inversion-instalaciones-climatizacion-y_o-agua-sanitaria': { gasto: 'Lo que pagaste ese año por la instalación' },
-  'galicia/gastos-dirigidos-uso-nuevas-tecnologias-gallegos': { gasto: 'Lo que pagaste ese año por internet' },
-  'illes-balears/arrendamiento-vivienda-habitual-favor-determinados-colectivos': { gasto: ALQUILER },
-  'illes-balears/arrendamiento-illes-balears-derivado-traslado-laboral': { gasto: ALQUILER },
-  'illes-balears/arrendamiento-bienes-inmuebles-illes-balears-vivienda': { gasto: SEGURO },
-  'illes-balears/arrendamiento-bienes-inmuebles-primas-seguros': { gasto: SEGURO },
-  'la-rioja/destinada-enfermos-ela': { gasto: 'Gastos por la ELA que pagaste ese año' },
-  'murcia/conciliacion': { gasto: CUOTAS },
-  'murcia/cristales-graduados-lentes-contacto-soluciones-limpieza': { gasto: 'Lo que pagaste ese año en gafas y lentillas' },
-  'murcia/gastos-acceso-internet': { gasto: 'Lo que pagaste ese año por internet' },
-  'murcia/gastos-asociados-enfermedades-raras': { gasto: 'Gastos por la enfermedad que pagaste ese año' },
-  'murcia/gastos-veterinarios': { gasto: VETERINARIO },
-};
+/** calculada: con los datos aportados · condicionada: además hay algo que comprobar que puede bajarla · sin: falta un dato o no sabemos calcularla. */
+export type Nivel = 'calculada' | 'condicionada' | 'sin';
+export const NIVEL: Record<Nivel, string> = { calculada: 'Estimación calculada', condicionada: 'Estimación condicionada', sin: 'Sin calcular' };
 
-export interface Formula { gasto: string; pct: number; maximo: number }
-const NUMERO = String.raw`\d+(?:\.\d{3})*(?:,\d+)?`;
-/** Cualquier cola que no esté aquí («por hijo», «sobre una base de…», otro tramo) deja la deducción sin calcular. */
-const SIMPLE = new RegExp(String.raw`^(${NUMERO}) % de[^%€]+, con un (?:máximo|límite) de (${NUMERO})\s€(?: al año| anuales)?(?: por contribuyente(?: al año)?| por declaración| por unidad familiar| por cuidar hijos)?(?:, tanto en (?:tributación )?individual como en conjunta| \(si cotizaste a la vez por varias, solo cuenta una\))?$`);
-const numero = (t: string) => Number(t.replace(/\./g, '').replace(',', '.'));
+const centimos = (n: number) => Math.round((n + Number.EPSILON) * 100) / 100;
+const pct = (n: number) => `${String(n).replace('.', ',')} %`;
 
-export function formula(regla: string, cuantia: string | null): Formula | null {
-  const c = Object.hasOwn(CALCULABLES, regla) ? CALCULABLES[regla]! : null;
-  const m = c && cuantia?.match(SIMPLE);
-  return m ? { gasto: c.gasto, pct: numero(m[1]!), maximo: numero(m[2]!) } : null;
+/** Regla y casos de ese año, o null si no se calcula. */
+export function reglaDe(r: Pick<Resultado, 'regla' | 'fijo'>, anio: Anio): { regla: ReglaCalculo; casos: Caso[] } | null {
+  const regla = Object.hasOwn(CALCULO, r.regla) ? CALCULO[r.regla]! : null;
+  if (!regla) return null;
+  const casos = r.fijo ? [{ id: 'unico', nombre: '', importe: r.fijo }] : regla.anios[anio];
+  return casos ? { regla, casos } : null;
 }
 
-const centimos = (n: number) => Math.round(n * 100) / 100;
-/** Lo que falta por aplicar, como mucho. null si no está pendiente o falta algún importe. */
-export function posible(f: Formula | null, a: Anotacion | undefined): number | null {
-  if (!f || !a || a.gasto === undefined) return null;
-  if (a.marca !== 'no' && (a.marca !== 'parte' || a.importe === undefined)) return null;
-  return Math.max(0, centimos(Math.min(a.gasto * f.pct / 100, f.maximo) - (a.marca === 'parte' ? a.importe! : 0)));
+interface Cuenta { bruto: number; texto: string; condiciones: string[]; nota?: string }
+/** Lo que correspondería ese año en total, sin mirar lo ya declarado; o por qué no se puede decir. */
+export function calcular(r: Pick<Resultado, 'regla' | 'fijo' | 'estado'>, anio: Anio, a: Anotacion): Cuenta | { falta: string } {
+  const x = reglaDe(r, anio);
+  if (!x) return { falta: 'No sabemos calcular esta deducción. Mira la cuantía y la ficha oficial.' };
+  const { regla, casos } = x;
+  const caso = casos.length === 1 ? casos[0]! : casos.find((c) => c.id === a.caso);
+  if (!caso) return { falta: 'Para calcularla, elige tu caso.' };
+  if (caso.sinCalcular) return { falta: 'Ese caso no lo calculamos. Mira la cuantía y la ficha oficial.' };
+  const entre = regla.reparto ? (a.entre ?? 1) : 1;
+  const condiciones = [...(regla.condiciones ?? [])];
+  if (regla.reparto && a.entre === undefined) condiciones.push('Si hay que repartirla con otra persona, te tocará menos.');
+  if (r.estado === 'comprobar') condiciones.push('Antes hay que aclarar la duda que se indica arriba.');
+  const con = (bruto: number, texto: string): Cuenta => ({ bruto: centimos(bruto), texto, condiciones, ...(regla.nota ? { nota: regla.nota } : {}) });
+
+  if (regla.tipo === 'fija') {
+    if (regla.unidad && a.unidades === undefined) return { falta: 'Para calcularla, escribe cuántos.' };
+    const n = regla.unidad ? a.unidades! : 1;
+    return con(caso.importe! * n / entre, `${n > 1 ? `${n} × ` : ''}${euros(caso.importe!)}${entre > 1 ? `, entre ${entre}` : ''}`);
+  }
+  if (a.gasto === undefined) return { falta: 'Para calcularla, escribe lo que pagaste.' };
+  const max = caso.base !== undefined
+    ? caso.base * caso.pct! / 100
+    : entre > 1 ? Math.min(caso.max!, (caso.maxTotal ?? caso.max!) / entre) : caso.max!;
+  const sinTope = a.gasto * caso.pct! / 100;
+  const repartido = entre > 1 && max < caso.max!;
+  return con(Math.min(sinTope, max), `el ${pct(caso.pct!)} de ${euros(a.gasto)}${sinTope > max ? `, con el máximo de ${euros(centimos(max))}${repartido ? ` que te toca entre ${entre}` : ''}` : ''}`);
 }
 
-/** «Hasta 720 €: el 30 % de 2.400 €.» */
-export function explicar(f: Formula, a: Anotacion): string | null {
-  const n = posible(f, a);
-  if (n === null) return null;
-  const topa = a.gasto! * f.pct / 100 > f.maximo;
-  const cuenta = `el ${String(f.pct).replace('.', ',')} % de ${euros(a.gasto!)}${topa ? `, con el máximo de ${euros(f.maximo)}` : ''}${a.marca === 'parte' ? `, menos ${euros(a.importe!)} que ya declaraste` : ''}`;
-  return n ? `Hasta ${euros(n)}: ${cuenta}.` : `No queda nada por recuperar: ${cuenta}.`;
+export interface Linea { nivel: Nivel; importe: number | null; texto: string; /** Lo que hay que comprobar o tener en cuenta. */ avisos: string[] }
+interface Nodo { r: Resultado; a: Anotacion; cuenta: Cuenta | null; falta: string | null; declarado: number | undefined }
+interface Total { calculada: number; condicionada: number }
+export interface Revision { lineas: Record<string, Linea>; filas: (Total & { anio: Anio })[]; total: Total; calculadas: number; pendientes: number }
+
+/** ¿Hay en ese año otra deducción detectada con la que esta no se puede sumar? Entonces importa cuánto se declaró en cada una. */
+export const incompatiblesDe = (regla: string, a: ResultadoAnio) => a.resultados.filter((r) => r.estado !== 'no' && chocan(regla, r.regla, a.anio));
+
+/** La combinación de más valor en la que ninguna choca con otra. Los grupos son de media docena como mucho. */
+function mejorCombinacion(ns: { n: Nodo; valor: number }[], anio: Anio): { valor: number; elegidas: Nodo[] } {
+  const [x, ...resto] = ns;
+  if (!x) return { valor: 0, elegidas: [] };
+  const sin = mejorCombinacion(resto, anio);
+  const con = mejorCombinacion(resto.filter((y) => !chocan(x.n.r.regla, y.n.r.regla, anio)), anio);
+  return con.valor + x.valor >= sin.valor ? { valor: con.valor + x.valor, elegidas: [x.n, ...con.elegidas] } : sin;
 }
 
-export interface Ahorro { filas: { anio: Anio; importe: number }[]; importe: number; calculadas: number; pendientes: number }
-/** Solo años con el plazo general abierto. */
-export function ahorro(anios: ResultadoAnio[], as: Anotaciones): Ahorro {
-  const filas: Ahorro['filas'] = [];
+/** Nodos unidos, directa o indirectamente, por alguna incompatibilidad. */
+function grupos(nodos: Nodo[], anio: Anio): Nodo[][] {
+  const quedan = new Set(nodos);
+  const gs: Nodo[][] = [];
+  for (const n of nodos) {
+    if (!quedan.delete(n)) continue;
+    const g = [n];
+    for (const x of g) for (const y of [...quedan]) if (chocan(x.r.regla, y.r.regla, anio)) { quedan.delete(y); g.push(y); }
+    gs.push(g);
+  }
+  return gs;
+}
+
+const comillas = (ns: Pick<Nodo, 'r'>[]) => ns.map((n) => `«${n.r.nombre}»`).join(' y ');
+
+export function revisar(anios: ResultadoAnio[], as: Anotaciones): Revision {
+  const lineas: Record<string, Linea> = {};
+  const filas: Revision['filas'] = [];
   let calculadas = 0, pendientes = 0;
   for (const { anio, abierto, resultados } of anios) {
-    if (!abierto) continue;
-    const mejores = new Map<string, number>();
-    let alguna = false;
-    for (const r of resultados) {
+    const nodos: Nodo[] = resultados.flatMap((r) => {
       const a = as[clave(r.regla, anio)];
-      if (r.estado === 'no' || !a || a.marca === 'si') continue;
-      pendientes++;
-      const n = posible(formula(r.regla, r.maximo), a);
-      if (n === null) continue;
-      calculadas++;
+      if (r.estado === 'no' || !a || a.marca === 'nose') return [];
+      const c = a.marca === 'si' ? null : calcular(r, anio, a);
+      const sinMirar = resultados.filter((x) => x.estado !== 'no' && marcaDe(as, x.regla, anio) === 'nose' && chocan(r.regla, x.regla, anio));
+      if (c && 'bruto' in c && sinMirar.length) c.condiciones.push(`No se puede sumar a ${comillas(sinMirar.map((x) => ({ r: x })))}, y aún no has dicho si ${sinMirar.length > 1 ? 'las' : 'la'} aplicaste.`);
+      return [{ r, a, cuenta: c && 'bruto' in c ? c : null, falta: c && 'falta' in c ? c.falta : null, declarado: a.marca === 'no' ? 0 : a.importe }];
+    });
+    const t: Total = { calculada: 0, condicionada: 0 };
+    let alguna = false;
+    for (const g of grupos(nodos, anio)) {
+      const pend = g.filter((n) => n.a.marca !== 'si');
+      const poner = (n: Nodo, l: Omit<Linea, 'avisos'>, ...avisos: (string | undefined)[]) => { lineas[clave(n.r.regla, anio)] = { ...l, avisos: avisos.filter((x) => x !== undefined) }; };
+      if (abierto) pendientes += pend.length;
+      for (const n of pend) if (!n.cuenta) poner(n, { nivel: 'sin', importe: null, texto: n.falta! });
+      const listas = pend.filter((n) => n.cuenta);
+      if (!listas.length) continue;
+
+      // Sin saber cuánto se declaró en todo el grupo no se sabe cuánto se gana.
+      const ciegas = g.filter((n) => n.declarado === undefined);
+      if (ciegas.length) {
+        for (const n of listas) poner(n, { nivel: 'sin', importe: null, texto: ciegas.includes(n)
+          ? 'Para calcular lo que falta, escribe también lo que declaraste.'
+          : `No se puede sumar a ${comillas(ciegas)}. Escribe allí lo que declaraste para ver la diferencia.` });
+        continue;
+      }
+      const declarado = centimos(g.reduce((s, n) => s + n.declarado!, 0));
+      const { valor, elegidas } = mejorCombinacion(g.flatMap((n) => {
+        const v = Math.max(n.cuenta?.bruto ?? 0, n.declarado!);
+        return n.cuenta || v ? [{ n, valor: v }] : [];
+      }), anio);
+      const gana = Math.max(0, centimos(valor - declarado));
+      const pierde = g.filter((n) => n.declarado! > 0 && !elegidas.includes(n));
+      const condicionada = gana > 0 && (pierde.length > 0 || elegidas.some((n) => n.cuenta?.condiciones.length && n.cuenta.bruto > n.declarado!));
+      for (const n of listas) {
+        const { texto, condiciones, nota } = n.cuenta!;
+        const otras = g.filter((x) => x !== n && chocan(x.r.regla, n.r.regla, anio));
+        const suya = Math.max(0, centimos(n.cuenta!.bruto - n.declarado!));
+        const resta = n.declarado ? `, menos ${euros(n.declarado)} que ya declaraste` : '';
+        if (!otras.length) {
+          poner(n, { nivel: condiciones.length && suya ? 'condicionada' : 'calculada', importe: suya, texto: suya
+            ? `Hasta ${euros(suya)}: ${texto}${resta}.`
+            : `No queda nada por recuperar: ${texto}${resta}.` }, ...(suya ? [...condiciones, nota] : []));
+        } else if (!gana || !elegidas.includes(n)) {
+          poner(n, { nivel: 'calculada', importe: 0, texto: `No suma nada más: ${texto}${resta}, pero no se puede aplicar junto con ${comillas(otras)}.` });
+        } else {
+          const cambio = pierde.filter((x) => otras.includes(x));
+          poner(n, { nivel: condiciones.length || cambio.length ? 'condicionada' : 'calculada', importe: cambio.length ? gana : suya, texto: cambio.length
+              ? `Hasta ${euros(gana)} más: serían ${euros(n.cuenta!.bruto)} (${texto}) en lugar de los ${euros(declarado)} que ya declaraste en total.`
+              : `Hasta ${euros(suya)}: ${texto}${resta}.` },
+          cambio.length
+            ? `Es incompatible con ${comillas(cambio)}: habría que quitar esa para poner esta. Confirma antes con Hacienda que puedes cambiarla; si no, no ganas nada.`
+            : `No se puede sumar a ${comillas(otras)}: solo contamos la mejor opción.`,
+          ...condiciones, nota);
+        }
+      }
+      if (!abierto) continue;
+      calculadas += listas.length;
       alguna = true;
-      const grupo = CALCULABLES[r.regla]!.grupo;
-      const k = grupo ? `${r.ambito}:${grupo}` : r.regla;
-      mejores.set(k, Math.max(mejores.get(k) ?? 0, n));
+      t[condicionada ? 'condicionada' : 'calculada'] += gana;
     }
-    if (alguna) filas.push({ anio, importe: centimos([...mejores.values()].reduce((x, y) => x + y, 0)) });
+    if (alguna) filas.push({ anio, calculada: centimos(t.calculada), condicionada: centimos(t.condicionada) });
   }
-  return { filas, importe: centimos(filas.reduce((t, f) => t + f.importe, 0)), calculadas, pendientes };
+  const suma = (k: keyof Total) => centimos(filas.reduce((s, f) => s + f[k], 0));
+  return { lineas, filas, total: { calculada: suma('calculada'), condicionada: suma('condicionada') }, calculadas, pendientes };
 }
 
-export const LIMITES = 'Es una estimación. Será menos si no cumples algún requisito, si hay que repartirla con otra persona o si tu cuota autonómica no da para todo.';
-export function fraseAhorro(x: Ahorro): string | null {
-  if (!x.calculadas) return null;
-  const porAnio = x.filas.length > 1 ? ` (${x.filas.map((f) => `${f.anio}: ${euros(f.importe)}`).join('; ')})` : '';
-  return `Ahorro posible: hasta ${euros(x.importe)}${porAnio}. Calculado en ${x.calculadas} de ${x.pendientes} ${x.pendientes === 1 ? 'pendiente' : 'pendientes'} con el plazo abierto.`;
+export const LIMITES = 'No es lo que Hacienda te devolverá: depende de que cumplas los requisitos y de que tu cuota autonómica dé para todo.';
+/** Una frase por nivel, y cuántas quedan fuera. Vacío si no hay nada calculado. */
+export function frases({ filas, total, calculadas, pendientes }: Revision): string[] {
+  if (!calculadas) return [];
+  const de = (k: keyof Total) => {
+    const xs = filas.filter((f) => f[k]);
+    return `hasta ${euros(total[k])}${filas.length > 1 && xs.length ? ` (${xs.map((f) => `${f.anio}: ${euros(f[k])}`).join('; ')})` : ''}`;
+  };
+  const r: string[] = [];
+  if (total.calculada || !total.condicionada) r.push(`${NIVEL.calculada}: ${de('calculada')}, con los datos aportados.`);
+  if (total.condicionada) r.push(`${NIVEL.condicionada}: ${de('condicionada')}, pendiente de comprobar lo que se indica en cada una. Puede quedar en menos, o en nada.`);
+  const fuera = pendientes - calculadas;
+  if (fuera) r.push(`${NIVEL.sin}: ${fuera} ${fuera === 1 ? 'pendiente' : 'pendientes'}.`);
+  return r;
 }

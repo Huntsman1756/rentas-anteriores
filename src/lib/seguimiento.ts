@@ -4,8 +4,21 @@ import type { ResultadoAnio } from './motor.ts';
 
 export const MARCAS = { nose: 'No lo sé', si: 'Ya la apliqué', parte: 'La apliqué en parte', no: 'No la apliqué' } as const;
 export type Marca = keyof typeof MARCAS;
-/** `importe`: lo que se declaró, si se aplicó en parte. `gasto`: lo que se pagó, para calcular lo que falta. */
-export interface Anotacion { marca: Marca; importe?: number; gasto?: number }
+export interface Anotacion {
+  marca: Marca;
+  /** Lo que se declaró, si se aplicó entera o en parte. */
+  importe?: number;
+  /** Lo que se pagó. */
+  gasto?: number;
+  /** Caso de data/calculo.ts, si la regla tiene varios. */
+  caso?: string;
+  /** Cuántos hijos, en las que son por cada uno. */
+  unidades?: number;
+  /** Entre cuántas personas se reparte. Sin contestar, no se sabe. */
+  entre?: number;
+}
+export const MAX_UNIDADES = 9;
+export const MAX_ENTRE = 4;
 /** Por deducción y año. Lo que no está es «No lo sé». */
 export type Anotaciones = Record<string, Anotacion>;
 
@@ -42,6 +55,7 @@ export interface Guardado {
 
 const objeto = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
 const texto = (x: unknown) => (typeof x === 'string' ? x : '');
+const hasta = (x: unknown, max: number): x is number => typeof x === 'number' && Number.isInteger(x) && x >= 1 && x <= max;
 const deAnios = (x: unknown): Anio[] => (Array.isArray(x) ? ANIOS.filter((a) => x.includes(a)) : []);
 function mapa<T>(x: unknown, f: (v: unknown) => T | null): Record<string, T> {
   const r: Record<string, T> = {};
@@ -68,8 +82,12 @@ export function leerGuardado(crudo: string | null): Guardado | null {
     anotaciones: mapa(x.anotaciones, (v) => {
       if (!objeto(v) || !Object.hasOwn(MARCAS, texto(v.marca)) || v.marca === 'nose') return null;
       const a: Anotacion = { marca: v.marca as Marca };
-      if (a.marca === 'parte' && typeof v.importe === 'number' && v.importe >= 0) a.importe = v.importe;
-      if (a.marca !== 'si' && typeof v.gasto === 'number' && v.gasto >= 0) a.gasto = v.gasto;
+      if (a.marca !== 'no' && typeof v.importe === 'number' && v.importe >= 0) a.importe = v.importe;
+      if (a.marca === 'si') return a;
+      if (typeof v.gasto === 'number' && v.gasto >= 0) a.gasto = v.gasto;
+      if (texto(v.caso)) a.caso = texto(v.caso);
+      if (hasta(v.unidades, MAX_UNIDADES)) a.unidades = v.unidades;
+      if (hasta(v.entre, MAX_ENTRE)) a.entre = v.entre;
       return a;
     }),
   };

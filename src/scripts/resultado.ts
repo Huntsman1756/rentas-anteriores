@@ -1,9 +1,9 @@
 import { ANIOS, type Anio } from '../data/madrid.ts';
-import { ahorro, explicar, formula, fraseAhorro, LIMITES } from '../lib/ahorro.ts';
+import { frases, incompatiblesDe, LIMITES, NIVEL, reglaDe, revisar } from '../lib/ahorro.ts';
 import { casilla, COMO, ETIQUETA, GUIA, fechaLarga, nombreAmbito, porDeduccion, quedan, recordatorio, resumen, utiles, VENCIDO, VER, type Deduccion, type Tramo } from '../lib/informe.ts';
 import { enumerar, type ResultadoAnio } from '../lib/motor.ts';
 import { leerImporte } from '../lib/importe.ts';
-import { MARCAS, clave, contar, marcaDe, type Anotacion, type Anotaciones, type Cuenta, type Marca } from '../lib/seguimiento.ts';
+import { MARCAS, MAX_ENTRE, MAX_UNIDADES, clave, contar, marcaDe, type Anotacion, type Anotaciones, type Cuenta, type Marca } from '../lib/seguimiento.ts';
 import { el, enlace, hoyLocal, porId } from './dom.ts';
 
 const anioDe = (a: Anio) => el('span', `anio copia-${a}`, String(a));
@@ -53,6 +53,18 @@ function consejo(d: Deduccion, anio: Anio, m: Marca): (Node | string)[] {
     : ['Mira si hay un importe en ', ...donde, '. ', enlace('Cómo ver tu declaración', VER)];
 }
 
+function elegir(opciones: [string, string][], previo: string | undefined) {
+  const c = el('select');
+  for (const [v, t] of opciones) {
+    const o = el('option', '', t);
+    o.value = v;
+    c.append(o);
+  }
+  c.value = opciones.some(([v]) => v === previo) ? previo! : opciones[0]![0];
+  return c;
+}
+const numeros = (desde: number, hasta: number, f: (n: number) => string): [string, string][] =>
+  Array.from({ length: hasta - desde + 1 }, (_, i) => [String(desde + i), f(desde + i)]);
 function campoEuros(ejemplo: string, previo: number | undefined) {
   const c = el('input');
   c.type = 'text';
@@ -73,39 +85,48 @@ function leer(c: HTMLInputElement) {
 function revision(d: Deduccion, anio: Anio) {
   const k = clave(d.regla, anio);
   const id = `rev-${k.replace(/[^\w-]/g, '_')}`;
-  const lista = el('select');
+  const lista = elegir(Object.entries(MARCAS), marcaDe(anotaciones, d.regla, anio));
   lista.id = id;
   lista.setAttribute('aria-label', `${d.nombre}: ¿la aplicaste en ${anio}?`);
   lista.setAttribute('aria-describedby', `${id}-ayuda`);
-  for (const [v, t] of Object.entries(MARCAS)) {
-    const o = el('option', '', t);
-    o.value = v;
-    lista.append(o);
-  }
-  lista.value = marcaDe(anotaciones, d.regla, anio);
-  const f = formula(d.regla, d.tramos.find((t) => t.anios.includes(anio))!.maximo);
-  const importe = campoEuros('120,50', anotaciones[k]?.importe);
+  const delAnio = ultimos.find((a) => a.anio === anio)!;
+  const x = reglaDe(delAnio.resultados.find((r) => r.regla === d.regla)!, anio);
+  const previo = anotaciones[k];
+  const choca = incompatiblesDe(d.regla, delAnio).length > 0;
+  const importe = campoEuros('120,50', previo?.importe);
   const campo = el('label', 'importe', 'Importe que declaraste, en euros', importe);
-  const gasto = campoEuros('4.800,00', anotaciones[k]?.gasto);
-  const campoGasto = el('label', 'importe', `${f?.gasto}, en euros`, gasto);
-  const cuenta = el('p', 'cuenta');
+  const caso = elegir([['', 'Elige una opción'], ...(x?.casos ?? []).map((c): [string, string] => [c.id, c.nombre])], previo?.caso);
+  const gasto = campoEuros('4.800,00', previo?.gasto);
+  const unidades = elegir([['', 'Elige una opción'], ...numeros(1, MAX_UNIDADES, String)], previo?.unidades?.toString());
+  const entre = elegir([['', 'No lo sé'], ['1', 'Solo yo, o en conjunta'], ...numeros(2, MAX_ENTRE, (n) => `Entre ${n}`)], previo?.entre?.toString());
+  /** Solo se pregunta lo que esta regla necesita. */
+  const datos = el('div', 'datos',
+    ...(x && x.casos.length > 1 ? [el('label', 'importe', 'Tu caso', caso)] : []),
+    ...(x?.regla.tipo === 'porcentaje' ? [el('label', 'importe', `${x.regla.gasto}, en euros`, gasto)] : []),
+    ...(x?.regla.unidad ? [el('label', 'importe', x.regla.unidad, unidades)] : []),
+    ...(x?.regla.reparto ? [el('label', 'importe', 'Personas con derecho a ella', entre)] : []));
+  const cuenta = el('div', 'cuenta');
+  cuentas.set(k, cuenta);
   const ayuda = el('p', 'ayuda');
   ayuda.id = `${id}-ayuda`;
   const poner = () => {
     const m = lista.value as Marca;
-    campo.hidden = m !== 'parte';
-    campoGasto.hidden = !f || (m !== 'parte' && m !== 'no');
+    campo.hidden = m !== 'parte' && !(m === 'si' && choca);
+    datos.hidden = !datos.childElementCount || (m !== 'parte' && m !== 'no');
     const declarado = leer(importe);
     const pagado = leer(gasto);
-    const mal = (!campo.hidden && Number.isNaN(declarado)) || (!campoGasto.hidden && Number.isNaN(pagado));
+    const mal = (!campo.hidden && Number.isNaN(declarado)) || (!datos.hidden && Number.isNaN(pagado));
     ayuda.replaceChildren(...(mal ? ['Escribe el importe así: 1.120,50'] : consejo(d, anio, m)));
     const a: Anotacion = { marca: m };
     if (!campo.hidden && declarado !== null && !Number.isNaN(declarado)) a.importe = declarado;
-    if (!campoGasto.hidden && pagado !== null && !Number.isNaN(pagado)) a.gasto = pagado;
+    if (!datos.hidden) {
+      if (pagado !== null && !Number.isNaN(pagado)) a.gasto = pagado;
+      if (caso.value) a.caso = caso.value;
+      if (unidades.value) a.unidades = Number(unidades.value);
+      if (entre.value) a.entre = Number(entre.value);
+    }
     if (m === 'nose') delete anotaciones[k];
     else anotaciones[k] = a;
-    cuenta.textContent = (f && explicar(f, a)) ?? (a.gasto !== undefined && m === 'parte' && !mal ? 'Para calcular lo que falta, escribe también lo que declaraste.' : '');
-    cuenta.hidden = !cuenta.textContent;
   };
   poner();
   const cambiar = () => { poner(); recuento(); alAnotar(); };
@@ -116,7 +137,8 @@ function revision(d: Deduccion, anio: Anio) {
   });
   importe.addEventListener('input', cambiar);
   gasto.addEventListener('input', cambiar);
-  return el('li', '', el('div', 'fila', anioDe(anio), lista), campo, campoGasto, cuenta, ayuda);
+  for (const c of [caso, unidades, entre]) c.addEventListener('change', cambiar);
+  return el('li', '', el('div', 'fila', anioDe(anio), lista), campo, datos, cuenta, ayuda);
 }
 
 function tarjeta(d: Deduccion) {
@@ -195,6 +217,8 @@ function hoja(a: ResultadoAnio, hoy: string) {
 }
 
 let ultimos: ResultadoAnio[] = [];
+/** La línea de cálculo de cada deducción y año: anotar una puede cambiar la de otra incompatible. */
+const cuentas = new Map<string, HTMLElement>();
 /** Tabla por años de lo detectado, lo aplicado y lo que falta. */
 function recuento() {
   const { filas, total } = contar(ultimos, anotaciones);
@@ -204,16 +228,23 @@ function recuento() {
     return el('tr', '', th, ...[c.detectadas, c.aplicadas, c.pendientes, c.sinComprobar].map((n) => el('td', '', String(n))));
   };
   porId('recuento').replaceChildren(...filas.map((f) => fila(String(f.anio), f)), ...(filas.length > 1 ? [fila('Total', total)] : []));
-  const frase = fraseAhorro(ahorro(ultimos, anotaciones));
-  porId('ahorro').hidden = !frase;
-  porId('ahorro').replaceChildren(...(frase ? [el('strong', '', frase), ` ${LIMITES}`] : []));
+  const r = revisar(ultimos, anotaciones);
+  for (const [k, p] of cuentas) {
+    const l = r.lineas[k];
+    p.hidden = !l;
+    p.className = `cuenta ${l?.nivel ?? ''}`;
+    p.replaceChildren(...(l ? [el('p', '', el('strong', '', `${NIVEL[l.nivel]}.`), ` ${l.texto}`), ...(l.avisos.length ? [el('ul', '', ...l.avisos.map((x) => el('li', '', x)))] : [])] : []));
+  }
+  const fs = frases(r);
+  porId('ahorro').hidden = !fs.length;
+  porId('ahorro').replaceChildren(...fs.map((f) => el('p', '', f)), el('p', 'ayuda', LIMITES));
 }
 /** `notas` se modifica al anotar; `avisarCambio` se llama después, para guardarlo si se ha pedido. */
 export function pintar(anios: ResultadoAnio[], notas: Anotaciones, avisarCambio: () => void) {
   ultimos = anios;
   anotaciones = notas;
   alAnotar = avisarCambio;
-  recuento();
+  cuentas.clear();
   const { mirar, descartadas } = porDeduccion(anios);
   const n = mirar.length;
   const conAlgo = ANIOS.filter((a) => utiles(anios).some((r) => r.anio === a));
@@ -226,6 +257,7 @@ export function pintar(anios: ResultadoAnio[], notas: Anotaciones, avisarCambio:
   porId('con-resultado').hidden = !n;
   porId('hojas').replaceChildren(...anios.map((a) => hoja(a, hoyLocal())));
   porId('deducciones').replaceChildren(...mirar.map(tarjeta));
+  recuento();
   porId('descartadas').hidden = !descartadas.length;
   porId('titulo-descartadas').textContent = `Descartadas (${descartadas.length})`;
   porId('lista-descartadas').replaceChildren(...descartadas.map((d) => el('li', '', el('strong', '', `${d.nombre}, ${enumerar(d.anios)}. `), d.motivo)));

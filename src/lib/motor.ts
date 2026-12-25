@@ -54,6 +54,8 @@ export interface Resultado {
   /** Se aclararía con el año de nacimiento, que no se ha dado. */
   faltaEdad: boolean;
   maximo: string | null;
+  /** Cantidad exacta, sin repartir, si sale de los años de los hijos. */
+  fijo?: number;
   comprobar: string[];
   nota: string | null;
   url: string | null;
@@ -139,7 +141,7 @@ export function comprobarIngresos(limite: Limite, i: Ingresos = {}): Filtro {
 /** Edad a 31 de diciembre: a esa fecha ya se ha cumplido la edad del año. */
 export const edadFinDeAnio = (anio: number, nacido: number) => anio - nacido;
 
-type Parcial = Pick<Resultado, 'estado' | 'motivo' | 'maximo' | 'comprobar'> & Partial<Pick<Resultado, 'porque' | 'faltaEdad'>>;
+type Parcial = Pick<Resultado, 'estado' | 'motivo' | 'maximo' | 'comprobar'> & Partial<Pick<Resultado, 'porque' | 'faltaEdad' | 'fijo'>>;
 const no = (motivo: string): Parcial => ({ estado: 'no', motivo, maximo: null, comprobar: [] });
 
 function cerrar(
@@ -194,7 +196,8 @@ function evaluarNacimiento(anio: Anio, d: DatosAnio, r: Respuestas): Parcial | n
   const cuantia = (a: number) => (a >= 2023 && g.desde2023 !== null ? g.desde2023 : g.antes2023);
   const maximo = llegadas.map((a) => `${euros(cuantia(a))} (hijo de ${a})`).join(' + ');
   const porque = 'Se aplica el año del nacimiento o la adopción y los dos siguientes.';
-  return { porque, ...cerrar(g.limite, d, null, porque, maximo, [
+  const fijo = Math.round(llegadas.reduce((t, a) => t + cuantia(a), 0) * 100) / 100;
+  return { porque, fijo, ...cerrar(g.limite, d, null, porque, maximo, [
     'Que vivieras con ese hijo.',
     'Si convivía con ambos progenitores y declarasteis por separado, a cada uno le toca la mitad.',
     'Si fue un parto o adopción múltiple, el primer año hay una cantidad adicional por hijo: mírala en la ficha.',

@@ -1,91 +1,238 @@
 import { describe, expect, test } from 'vitest';
+import { CALCULO, chocan, INCOMPATIBLES } from '../src/data/calculo.ts';
 import { COMUNIDADES, cargar, contenido } from '../src/data/comunidades.ts';
-import { ANIOS, alquiler, type Anio } from '../src/data/madrid.ts';
-import { ahorro, CALCULABLES, explicar, formula, fraseAhorro, posible } from '../src/lib/ahorro.ts';
+import { alquiler, ANIOS, type Anio } from '../src/data/madrid.ts';
+import { calcular, frases, LIMITES, revisar } from '../src/lib/ahorro.ts';
 import { resumen } from '../src/lib/informe.ts';
-import { euros, evaluar, type Resultado, type ResultadoAnio } from '../src/lib/motor.ts';
-import { clave, leerGuardado, type Anotaciones } from '../src/lib/seguimiento.ts';
+import { evaluar, type Estado, type Resultado, type ResultadoAnio } from '../src/lib/motor.ts';
+import { clave, leerGuardado, type Anotacion, type Anotaciones } from '../src/lib/seguimiento.ts';
 
 const datos = await cargar(COMUNIDADES.map(([id]) => id));
 const HOY = '2026-12-25';
-const madrid = evaluar({ nacimiento: 1995, hijos: [], anios: Object.fromEntries(ANIOS.map((a) => [a, { madrid: true, alquiler: true, hipoteca: a === 2024 }])) }, HOY);
-const f = formula('alquiler', '30 % de lo pagado, con un máximo de 1.000 €')!;
+const deduccion = (k: string) => {
+  const [c, id] = k.split('/') as [string, string];
+  return datos[c]?.deducciones.find((x) => x.id === id);
+};
+const DE_COMUNIDAD = Object.entries(CALCULO).filter(([k]) => k.includes('/'));
 
-describe('de dónde sale la fórmula', () => {
-  test('en Madrid, el porcentaje y el máximo son los de los datos de cada año', () => {
-    for (const { anio, resultados } of madrid) {
-      const r = resultados.find((x) => x.regla === 'alquiler')!;
-      expect(formula(r.regla, r.maximo)).toMatchObject({ pct: 30, maximo: alquiler[anio].maximo });
-    }
-  });
-  test('en las comunidades se calcula cada año, salvo los que tienen varios máximos', () => {
-    const sin: string[] = [];
-    for (const k of Object.keys(CALCULABLES).filter((x) => x.includes('/'))) {
-      const [c, id] = k.split('/') as [string, string];
-      const d = datos[c]?.deducciones.find((x) => x.id === id);
+const res = (regla: string, anio: Anio, estado: Estado = 'mirar'): Resultado => ({ regla, ambito: 'x', nombre: regla.split('/').at(-1)!, anio, estado, motivo: '', porque: null, faltaEdad: false, maximo: null, comprobar: [], nota: null, url: null });
+/** Un año con esas deducciones detectadas y anotadas así. `undefined` es «No lo sé». */
+function caso(anio: Anio, notas: Record<string, Anotacion | undefined>, abierto = true) {
+  const anios: ResultadoAnio[] = [{ anio, caduca: `${anio + 5}-06-30`, abierto, resultados: Object.keys(notas).map((k) => res(k, anio)) }];
+  const as: Anotaciones = Object.fromEntries(Object.entries(notas).flatMap(([k, a]) => (a ? [[clave(k, anio), a]] : [])));
+  const r = revisar(anios, as);
+  return { ...r, linea: (k: string) => r.lineas[clave(k, anio)] };
+}
+const bruto = (k: string, anio: Anio, a: Omit<Anotacion, 'marca'>) => {
+  const c = calcular(res(k, anio), anio, { marca: 'no', ...a });
+  return 'bruto' in c ? c.bruto : null;
+};
+
+const CLM = (x: string) => `castilla-la-mancha/${x}`;
+const NUM = CLM('arrendamiento-vivienda-habitual-familias-numerosas');
+const DIS = CLM('arrendamiento-vivienda-habitual-personas-discapacidad');
+const JOV = CLM('arrendamiento-vivienda-habitual-menores-36-anos');
+const FAM = CLM('familia-numerosa');
+
+describe('las reglas', () => {
+  test('cada una existe y cubre justo los años de su deducción', () => {
+    for (const [k, r] of DE_COMUNIDAD) {
+      const d = deduccion(k);
       expect(d, k).toBeDefined();
-      for (const a of ANIOS) {
-        if (!d!.anios[a]) continue;
-        const { cuantia } = contenido(d!, a);
-        const x = formula(k, cuantia);
-        if (!x) { sin.push(`${k} ${a}`); continue; }
-        // Las dos únicas cifras del texto son las que se usan.
-        const n = (t: string) => Number(t.replace(/\./g, '').replace(',', '.'));
-        expect((cuantia!.match(/\d[\d.,]*/g) ?? []).map(n), k).toEqual([x.pct, x.maximo]);
-      }
+      expect(Object.keys(r.anios), k).toEqual(ANIOS.filter((a) => d!.anios[a]).map(String));
     }
-    expect(sin.sort()).toEqual(['canarias/alquiler-vivienda-habitual 2024', 'canarias/alquiler-vivienda-habitual 2025', 'murcia/conciliacion 2024', 'murcia/conciliacion 2025']);
   });
-  test('sin un único máximo no se calcula', () => {
-    for (const t of ['30 % de lo pagado, con un máximo de 480 € al año por niño', '15 % de lo pagado, sobre un máximo de 5.000 €', '20 % de lo pagado, con un máximo de 459 €; 25 % en pueblos', '600 € por hijo', null])
-      expect(formula('alquiler', t)).toBeNull();
-    expect(formula('donativosOng', '30 % de lo pagado, con un máximo de 1.000 €')).toBeNull();
-    expect(formula('constructor', '30 % de lo pagado, con un máximo de 1.000 €')).toBeNull();
+  test('cada cifra está en la cuantía de ese mismo año', () => {
+    const n = (t: string) => Number(t.replace(/[.,]+$/, '').replace(/\./g, '').replace(',', '.'));
+    for (const [k, r] of DE_COMUNIDAD) for (const [a, casos] of Object.entries(r.anios)) {
+      const cifras = (contenido(deduccion(k)!, Number(a) as Anio).cuantia!.match(/\d[\d.,]*/g) ?? []).map(n);
+      for (const c of casos!) for (const x of [c.pct, c.max, c.base, c.importe]) if (x !== undefined) expect(cifras, `${k} ${a}`).toContain(x);
+    }
+  });
+  test('los casos se distinguen y tienen con qué calcularse', () => {
+    for (const [k, r] of Object.entries(CALCULO)) for (const casos of Object.values(r.anios)) {
+      expect(new Set(casos.map((c) => c.id)).size, k).toBe(casos.length);
+      if (casos.length > 1) for (const c of casos) expect(c.nombre, k).not.toBe('');
+      for (const c of casos) if (!c.sinCalcular) expect(r.tipo === 'fija' ? c.importe : c.pct && (c.max ?? c.base), k).toBeGreaterThan(0);
+      if (r.tipo === 'porcentaje') expect(r.gasto, k).toBeTruthy();
+    }
+  });
+  test('las incompatibles existen', () => {
+    for (const k of INCOMPATIBLES.flat().filter((x) => x.includes('/'))) expect(deduccion(k), k).toBeDefined();
+  });
+  test('si los requisitos dicen que es incompatible, está en un grupo', () => {
+    for (const [k] of DE_COMUNIDAD) for (const a of ANIOS) {
+      if (!deduccion(k)!.anios[a]) continue;
+      const dice = contenido(deduccion(k)!, a).requisitos.some((q) => /que no apliques/i.test(q));
+      if (dice) expect(INCOMPATIBLES.some((g) => g.includes(k)) || CALCULO[k]!.condiciones?.some((c) => c.includes('no se suma')), `${k} ${a}`).toBe(true);
+    }
   });
 });
 
-describe('cuánto queda', () => {
-  test('porcentaje, máximo y lo ya declarado', () => {
-    expect(posible(f, { marca: 'no', gasto: 2400 })).toBe(720);
-    expect(posible(f, { marca: 'no', gasto: 9000 })).toBe(1000);
-    expect(posible(f, { marca: 'parte', gasto: 9000, importe: 250.5 })).toBe(749.5);
-    expect(posible(f, { marca: 'parte', gasto: 1000, importe: 400 })).toBe(0);
-    expect(posible(f, { marca: 'no', gasto: 0 })).toBe(0);
-    expect(posible(f, { marca: 'no', gasto: 33.35 })).toBe(10.01);
+describe('la cuenta de cada una', () => {
+  test('porcentaje y máximo', () => {
+    expect(bruto('alquiler', 2022, { gasto: 2400 })).toBe(720);
+    expect(bruto('alquiler', 2022, { gasto: 9000 })).toBe(1000);
+    for (const a of ANIOS) expect(bruto('alquiler', a, { gasto: 90000 })).toBe(alquiler[a].maximo);
+    expect(bruto('alquiler', 2022, { gasto: 33.35 })).toBe(10.01);
+    expect(bruto('alquiler', 2022, { gasto: 0 })).toBe(0);
   });
-  test('si falta un dato o ya se aplicó, no se dice nada', () => {
-    for (const a of [undefined, { marca: 'no' }, { marca: 'parte', gasto: 100 }, { marca: 'si', gasto: 100 }, { marca: 'nose', gasto: 100 }] as const) expect(posible(f, a)).toBeNull();
+  test('alquileres con varios casos: sin elegir no se calcula', () => {
+    const k = 'castilla-y-leon/alquiler-vivienda-habitual-jovenes';
+    expect(bruto(k, 2024, { gasto: 2000 })).toBeNull();
+    expect(bruto(k, 2024, { gasto: 2000, caso: 'general' })).toBe(400);
+    expect(bruto(k, 2024, { gasto: 9000, caso: 'general' })).toBe(459);
+    expect(bruto(k, 2024, { gasto: 9000, caso: 'rural' })).toBe(612);
+    expect(bruto(k, 2024, { gasto: 9000, caso: 'constructor' })).toBeNull();
+    expect(bruto(JOV, 2024, { gasto: 9000, caso: 'general' })).toBe(450);
+    expect(bruto(JOV, 2025, { gasto: 9000, caso: 'general' })).toBe(500);
+    expect(bruto('extremadura/arrendamiento-vivienda-habitual', 2022, { gasto: 9000, caso: 'rural' })).toBe(400);
+    expect(bruto('extremadura/arrendamiento-vivienda-habitual', 2023, { gasto: 9000, caso: 'rural' })).toBe(1500);
   });
-  test('la explicación enseña la cuenta', () => {
-    expect(explicar(f, { marca: 'no', gasto: 2400 })).toBe(`Hasta ${euros(720)}: el 30 % de ${euros(2400)}.`);
-    expect(explicar(f, { marca: 'parte', gasto: 9000, importe: 1000 })).toMatch(/^No queda nada/);
+  test('si la ley limita la base, el máximo sale de ella', () => {
+    expect(bruto('aragon/arrendamiento-vivienda-habitual-vinculado-operaciones-pago', 2024, { gasto: 9000 })).toBe(480);
+  });
+  test('al compartir el alquiler se divide el máximo, no lo pagado', () => {
+    const k = 'asturias/arrendamiento-vivienda-habitual';
+    expect(bruto(k, 2024, { gasto: 9000, caso: 'general', entre: 2 })).toBe(250);
+    expect(bruto(k, 2024, { gasto: 1000, caso: 'general', entre: 2 })).toBe(100);
+    // Andalucía no lo reparte: cada persona tiene su máximo.
+    expect(bruto('andalucia/cantidades-invertidas-alquiler-vivienda-habitual', 2024, { gasto: 9000, caso: 'general', entre: 2 })).toBe(600);
+  });
+  test('Cataluña: 300 € cada uno y 600 € entre todos', () => {
+    const f = (entre: number) => bruto('cataluna/alquiler-vivienda-habitual', 2024, { gasto: 9000, caso: 'general', entre });
+    expect([1, 2, 3].map(f)).toEqual([300, 300, 200]);
+  });
+  test('cantidades fijas: por hijo, por orden y a medias', () => {
+    expect(bruto('andalucia/nacimiento-adopcion-acogimiento', 2024, { caso: 'general' })).toBeNull();
+    expect(bruto('andalucia/nacimiento-adopcion-acogimiento', 2024, { caso: 'general', unidades: 2, entre: 2 })).toBe(200);
+    expect(bruto('murcia/nacimiento-adopcion', 2024, { caso: 'h3', entre: 2 })).toBe(150);
+    expect(bruto('cantabria/nacimiento-adopcion-hijos', 2023, { unidades: 1, entre: 1 })).toBe(100);
+    expect(bruto('cantabria/nacimiento-adopcion-hijos', 2024, { unidades: 1, entre: 2 })).toBe(700);
+    expect(bruto('castilla-y-leon/nacimiento-adopcion-hijos', 2023, { caso: 'h1', entre: 2 })).toBe(505);
+    expect(bruto('castilla-y-leon/nacimiento-adopcion-hijos', 2023, { caso: 'discapacidad', entre: 2 })).toBeNull();
+    expect(bruto('castilla-y-leon/familia-numerosa', 2022, { caso: 'general' })).toBe(500);
+    expect(bruto('castilla-y-leon/familia-numerosa', 2023, { caso: 'general' })).toBe(600);
+  });
+  test('el nacimiento de Madrid sale de los años de los hijos', () => {
+    const anios = evaluar({ nacimiento: 1990, hijos: [{ nacimiento: 2022, adopcion: null }, { nacimiento: 2023, adopcion: null }], anios: { 2023: { madrid: true }, 2024: { madrid: true } } }, HOY);
+    const as: Anotaciones = { [clave('nacimiento', 2024)]: { marca: 'no', entre: 2 } };
+    expect(revisar(anios, as).lineas[clave('nacimiento', 2024)]).toMatchObject({ importe: 660.85, nivel: 'calculada' });
+  });
+});
+
+describe('incompatibilidades con lo ya aplicado', () => {
+  test('300 € aplicados y 450 € sin aplicar: la mejora es 150 €, y condicionada', () => {
+    const r = caso(2024, { [NUM]: { marca: 'si', importe: 300 }, [DIS]: { marca: 'no', gasto: 9000, entre: 1 } });
+    expect(r.linea(DIS)).toMatchObject({ nivel: 'condicionada', importe: 150 });
+    expect(r.linea(DIS)!.avisos.join()).toContain('si no, no ganas nada');
+    expect(r.total).toEqual({ calculada: 0, condicionada: 150 });
+  });
+  test('si no se sabe lo que se declaró, no se calcula', () => {
+    for (const marca of ['si', 'parte'] as const) {
+      const r = caso(2024, { [NUM]: { marca }, [DIS]: { marca: 'no', gasto: 9000, entre: 1 } });
+      expect(r.linea(DIS)).toMatchObject({ nivel: 'sin', importe: null });
+      expect(r.total).toEqual({ calculada: 0, condicionada: 0 });
+      expect(frases(r)).toEqual([]);
+    }
+  });
+  test('si la aplicada es mejor, no se gana nada', () => {
+    const r = caso(2024, { [NUM]: { marca: 'si', importe: 450 }, [DIS]: { marca: 'no', gasto: 2000, entre: 1 } });
+    expect(r.linea(DIS)!.importe).toBe(0);
+    expect(r.total).toEqual({ calculada: 0, condicionada: 0 });
+  });
+  test('una aplicada en parte: se completa la misma si no conviene cambiar', () => {
+    const r = caso(2024, { [NUM]: { marca: 'parte', importe: 100, gasto: 2400, entre: 1 }, [DIS]: { marca: 'no', gasto: 2400, entre: 1 } });
+    expect(r.total).toEqual({ calculada: 0, condicionada: 260 }); // El máximo depende de los días de alquiler.
+    expect(r.linea(NUM)!.importe).toBe(260);
+    expect(r.linea(DIS)!.importe).toBe(0);
+  });
+  test('una aplicada en parte y otra mejor: se descuenta lo declarado', () => {
+    const r = caso(2024, { [NUM]: { marca: 'parte', importe: 100, gasto: 1000, entre: 1 }, [DIS]: { marca: 'no', gasto: 3000, entre: 1 } });
+    expect(r.total).toEqual({ calculada: 0, condicionada: 350 });
+  });
+  test('sin aplicar ninguna, solo cuenta la mayor', () => {
+    const r = caso(2024, { [NUM]: { marca: 'no', gasto: 2000, entre: 1 }, [DIS]: { marca: 'no', gasto: 2400, entre: 1 }, [JOV]: { marca: 'no', gasto: 9000, caso: 'rural' } });
+    expect(r.total).toEqual({ calculada: 612, condicionada: 0 });
+    expect(r.calculadas).toBe(3);
+  });
+  test('A choca con B y B con C, pero A y C se suman', () => {
+    // El alquiler por discapacidad no choca con la de familia numerosa; el de familia numerosa choca con las dos.
+    expect([chocan(NUM, DIS, 2024), chocan(NUM, FAM, 2024), chocan(DIS, FAM, 2024)]).toEqual([true, true, false]);
+    const notas = { [NUM]: { marca: 'no', gasto: 9000, entre: 1 }, [DIS]: { marca: 'no', gasto: 2000, entre: 1 }, [FAM]: { marca: 'no', caso: 'general', entre: 1 } } as const;
+    expect(caso(2024, notas).total).toEqual({ calculada: 0, condicionada: 500 });
+    expect(caso(2024, { ...notas, [NUM]: { marca: 'si', importe: 450 } }).total).toEqual({ calculada: 0, condicionada: 50 });
+  });
+  test('si la otra está en «No lo sé», queda condicionada', () => {
+    expect(caso(2024, { [NUM]: undefined, [JOV]: { marca: 'no', gasto: 2000, caso: 'general' } }).linea(JOV)).toMatchObject({ nivel: 'condicionada', importe: 300 });
+  });
+  test('las incompatibilidades son las de cada año', () => {
+    const [a, b] = ['cantabria/nacimiento-adopcion-hijos', 'cantabria/cuidado-familiares'] as const;
+    expect(ANIOS.map((x) => chocan(a, b, x))).toEqual([false, false, true, true]);
+  });
+  test('no aplicar una no afecta a las que no chocan', () => {
+    const r = caso(2024, { alquiler: { marca: 'si', importe: 500 }, [FAM]: { marca: 'no', caso: 'especial', entre: 1 } });
+    expect(r.total).toEqual({ calculada: 400, condicionada: 0 });
+  });
+});
+
+describe('los tres niveles', () => {
+  test('sin decir si se reparte, condicionada', () => {
+    const f = (entre?: number) => caso(2024, { [FAM]: { marca: 'no', caso: 'general', ...(entre ? { entre } : {}) } }).linea(FAM);
+    expect(f()).toMatchObject({ nivel: 'condicionada', importe: 200 });
+    expect(f(2)).toMatchObject({ nivel: 'calculada', importe: 100 });
+  });
+  test('lo que depende de la renta es siempre condicionado', () => {
+    const k = 'comunitat-valenciana/familia-numerosa-monoparental';
+    expect(caso(2024, { [k]: { marca: 'no', caso: 'general', entre: 1 } }).linea(k)!.nivel).toBe('condicionada');
+  });
+  test('sin datos, o si no sabemos calcularla, se dice y no suma', () => {
+    const r = caso(2024, Object.fromEntries(['donativosOng', 'constructor', 'alquiler'].map((k) => [k, { marca: 'no' } as const])));
+    expect(Object.values(r.lineas).map((l) => l.nivel)).toEqual(['sin', 'sin', 'sin']);
+    expect(r).toMatchObject({ calculadas: 0, pendientes: 3 });
+  });
+  test('una parcial necesita también lo declarado, y nunca sale negativa', () => {
+    expect(caso(2022, { alquiler: { marca: 'parte', gasto: 1000 } }).linea('alquiler')!.nivel).toBe('sin');
+    expect(caso(2022, { alquiler: { marca: 'parte', gasto: 9000, importe: 250.5 } }).linea('alquiler')!.importe).toBe(749.5);
+    expect(caso(2022, { alquiler: { marca: 'parte', gasto: 1000, importe: 400 } }).linea('alquiler')).toMatchObject({ importe: 0, texto: expect.stringMatching(/^No queda nada/) });
+  });
+  test('lo aplicado y lo que no se sabe no llevan cuenta', () => {
+    expect(caso(2022, { alquiler: { marca: 'si', importe: 3 } }).lineas).toEqual({});
+    expect(caso(2022, { alquiler: undefined }).lineas).toEqual({});
   });
 });
 
 describe('el total', () => {
-  const as: Anotaciones = { [clave('alquiler', 2022)]: { marca: 'no', gasto: 2400 }, [clave('alquiler', 2023)]: { marca: 'si', gasto: 9000 }, [clave('alquiler', 2024)]: { marca: 'parte', gasto: 1000, importe: 100 }, [clave('intereses', 2024)]: { marca: 'no' } };
-  test('suma lo pendiente calculado y dice cuánto falta por calcular', () => {
-    expect(ahorro(madrid, as)).toEqual({ filas: [{ anio: 2022, importe: 720 }, { anio: 2024, importe: 200 }], importe: 920, calculadas: 2, pendientes: 3 });
-    expect(fraseAhorro(ahorro(madrid, as))).toContain('Calculado en 2 de 3 pendientes');
-    expect(fraseAhorro(ahorro(madrid, {}))).toBeNull();
+  const madrid = evaluar({ nacimiento: 1995, hijos: [], anios: Object.fromEntries(ANIOS.map((a) => [a, { madrid: true, alquiler: true, hipoteca: a === 2024 }])) }, HOY);
+  const as: Anotaciones = { [clave('alquiler', 2022)]: { marca: 'no', gasto: 2400 }, [clave('alquiler', 2023)]: { marca: 'si' }, [clave('alquiler', 2024)]: { marca: 'parte', gasto: 1000, importe: 100 }, [clave('intereses', 2024)]: { marca: 'no' } };
+  const suma = (r: ReturnType<typeof revisar>) => r.total.calculada + r.total.condicionada;
+  test('suma por años y cuenta lo que queda sin calcular', () => {
+    const r = revisar(madrid, as);
+    expect(suma(r)).toBe(920);
+    expect(r).toMatchObject({ calculadas: 2, pendientes: 3 });
+    expect(frases(r).join(' ')).toContain('Sin calcular: 1 pendiente.');
+    expect(frases(revisar(madrid, {}))).toEqual([]);
   });
   test('un año con el plazo terminado no suma', () => {
-    expect(ahorro(madrid.map((a) => ({ ...a, abierto: a.anio !== 2022 })), as).importe).toBe(200);
+    expect(suma(revisar(madrid.map((a) => ({ ...a, abierto: a.anio !== 2022 })), as))).toBe(200);
   });
-  test('de las incompatibles solo cuenta la mayor', () => {
-    const r = (id: string): Resultado => ({ ...madrid[0]!.resultados[0]!, regla: `castilla-la-mancha/${id}`, ambito: 'castilla-la-mancha', maximo: '15 % de lo pagado por el alquiler, con un máximo de 450 € al año' });
-    const [x, y] = ['arrendamiento-vivienda-habitual-familias-numerosas', 'arrendamiento-vivienda-habitual-personas-discapacidad'] as const;
-    const anio: ResultadoAnio = { ...madrid[0]!, resultados: [r(x), r(y)] };
-    const k = (id: string) => clave(`castilla-la-mancha/${id}`, 2022 as Anio);
-    expect(ahorro([anio], { [k(x)]: { marca: 'no', gasto: 2000 }, [k(y)]: { marca: 'no', gasto: 2400 } })).toMatchObject({ importe: 360, calculadas: 2 });
-  });
-  test('sale en el resumen y se recupera de lo guardado', () => {
+  test('sale en el resumen, con sus límites', () => {
     const t = resumen(madrid, as);
-    expect(t).toContain('Posible ahorro: hasta');
-    expect(t).toContain('Ahorro posible: hasta');
-    expect(resumen(madrid, {})).not.toContain('Ahorro posible');
-    const g = (gasto: unknown) => leerGuardado(JSON.stringify({ version: 1, fecha: HOY, anotaciones: { a: { marca: 'no', gasto } } }))!.anotaciones;
-    expect(g(2400)).toEqual({ a: { marca: 'no', gasto: 2400 } });
-    for (const mal of [-1, 'x', null]) expect(g(mal)).toEqual({ a: { marca: 'no' } });
+    expect(t).toContain('AHORRO POSIBLE');
+    expect(t).toContain(LIMITES);
+    expect(t).not.toMatch(/te devolverán|vas a recuperar/i);
+    expect(resumen(madrid, {})).not.toContain('AHORRO POSIBLE');
+  });
+});
+
+describe('lo guardado', () => {
+  const leer = (a: object) => leerGuardado(JSON.stringify({ version: 1, fecha: HOY, anotaciones: { a } }))!.anotaciones.a;
+  test('se conservan los datos de la cuenta', () => {
+    for (const a of [{ marca: 'no', gasto: 2400, caso: 'rural', unidades: 2, entre: 3 }, { marca: 'si', importe: 300 }, { marca: 'parte', importe: 1, gasto: 2 }] as const) expect(leer(a)).toEqual(a);
+  });
+  test('lo que no vale se descarta', () => {
+    for (const x of [-1, 0, 1.5, 99, 'x', null]) expect(leer({ marca: 'no', unidades: x, entre: x })).toEqual({ marca: 'no' });
+    for (const x of [-1, 'x', null]) expect(leer({ marca: 'no', gasto: x, caso: 3 })).toEqual({ marca: 'no' });
+    expect(leer({ marca: 'si', gasto: 5, caso: 'a' })).toEqual({ marca: 'si' });
   });
 });
