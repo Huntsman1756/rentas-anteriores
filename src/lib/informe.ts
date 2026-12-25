@@ -10,6 +10,8 @@ export const COMO: Record<Anio, { nombre: string; url: string }> = {
   2024: { nombre: 'autoliquidación rectificativa', url: `${AYUDA}renta-2024/modificacion-declaracion-presentada-renta-2024.html` },
   2025: { nombre: 'autoliquidación rectificativa', url: `${AYUDA}supuestos-habituales-modificacion-renta-web.html` },
 };
+/** Guías propias, por ejercicio. */
+export const GUIA: Partial<Record<Anio, string>> = { 2022: '/rectificar-renta/2022/' };
 export const nombreAmbito = (id: string) => (id === 'estatal' ? 'Estatal' : nombreComunidad(id));
 export const ETIQUETA: Record<Estado, string> = {
   podria: 'Podría corresponderte',

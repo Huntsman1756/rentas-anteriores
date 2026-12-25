@@ -1,5 +1,5 @@
 import { ANIOS, type Anio } from '../data/madrid.ts';
-import { COMO, ETIQUETA, fechaLarga, nombreAmbito, porDeduccion, quedan, recordatorio, resumen, utiles, VENCIDO, type Deduccion, type Tramo } from '../lib/informe.ts';
+import { COMO, ETIQUETA, GUIA, fechaLarga, nombreAmbito, porDeduccion, quedan, recordatorio, resumen, utiles, VENCIDO, type Deduccion, type Tramo } from '../lib/informe.ts';
 import { enumerar, type ResultadoAnio } from '../lib/motor.ts';
 import { el, enlace, hoyLocal, porId } from './dom.ts';
 
@@ -94,6 +94,8 @@ function hoja(a: ResultadoAnio, hoy: string) {
     el('p', 'cuantas', n ? `${n} ${n === 1 ? 'deducción' : 'deducciones'}` : 'Nada que mirar'));
   if (!n) { if (a.aviso) s.append(el('p', '', a.aviso)); return s; }
   const como = el('p', '', enlace(`Cómo se pide: ${COMO[a.anio].nombre}`, COMO[a.anio].url));
+  const guia = GUIA[a.anio];
+  if (guia) como.append(' · ', enlace('Guía paso a paso', guia));
   if (!a.abierto) {
     s.append(el('p', '', el('strong', '', 'El plazo general ha terminado'), `, el ${fechaLarga(a.caduca)}. ${VENCIDO}`), como);
     return s;

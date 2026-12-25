@@ -1,0 +1,59 @@
+---
+import Base from '../../layouts/Base.astro';
+import { COMO, fechaLarga } from '../../lib/informe.ts';
+import { caducidad } from '../../lib/motor.ts';
+
+// Hechos comprobados en las páginas enlazadas el 25 de diciembre de 2026.
+const SEDE = 'https://sede.agenciatributaria.gob.es/Sede/';
+const AYUDA = `${SEDE}ayuda/consultas-informaticas/`;
+const LGT = 'https://www.boe.es/buscar/act.php?id=BOE-A-2003-23186';
+const RGAT = 'https://www.boe.es/buscar/act.php?id=BOE-A-2007-15984';
+const limite = fechaLarga(caducidad(2022));
+---
+<Base
+  titulo="Cómo rectificar la Renta 2022 si olvidaste una deducción"
+  descripcion={`Puedes pedir la rectificación de la Renta 2022 hasta el ${limite}, con carácter general. Qué casilla marcar, qué datos necesitas y cuánto tarda Hacienda.`}
+>
+  <div class="ancho texto">
+    <h1>Cómo rectificar la Renta 2022 si olvidaste una deducción</h1>
+    <p class="guia">Si pagaste de más o te devolvieron de menos, puedes pedir a Hacienda que rectifique tu declaración. Si la presentaste a tiempo, el plazo general termina el <strong>{limite}</strong>.</p>
+    <p><a class="boton" href="/">Ver qué deducciones pude olvidar</a></p>
+
+    <h2>Hasta cuándo puedes pedirlo</h2>
+    <p>Son cuatro años desde el día siguiente al fin del plazo de presentación, que en la Renta 2022 <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2023-8118" target="_blank" rel="noopener noreferrer">terminó el 30 de junio de 2023</a>. Si la presentaste más tarde, cuentan desde el día siguiente a presentarla.</p>
+    <p>Pedir una rectificación o presentar un recurso interrumpe el plazo, que vuelve a empezar (<a href={`${LGT}#a68`} target="_blank" rel="noopener noreferrer">artículo 68 de la Ley General Tributaria</a>).</p>
+
+    <h2>Antes de empezar</h2>
+    <ol>
+      <li><b>Descarga la declaración que presentaste.</b> Está en la <a href={`${AYUDA}otros-servicios-ayuda-tecnica/consulta-declaraciones-presentadas.html`} target="_blank" rel="noopener noreferrer">consulta de declaraciones presentadas</a>: modelo 100, ejercicio 2022. Se entra con certificado, DNI electrónico, Cl@ve o número de referencia.</li>
+      <li><b>Mira si ya aplicaste la deducción.</b> Puede que Hacienda la incluyera en el borrador.</li>
+      <li><b>Mira si te quedaba cuota.</b> Casi todas las deducciones la bajan hasta cero y no más.</li>
+      <li><b>Reúne los justificantes.</b> El reglamento pide acompañar la solicitud de la documentación en que se basa.</li>
+    </ol>
+
+    <h2>Cómo se pide</h2>
+    <p>Para 2022 se usa la solicitud de rectificación. La autoliquidación rectificativa es para la Renta 2024 y posteriores.</p>
+    <ol>
+      <li>En los trámites de Renta, ve a «Ejercicios anteriores» y entra en «Modificación de una declaración ya presentada».</li>
+      <li>Elige «Modificar declaración» y después «Modificar declaración presentada».</li>
+      <li>Marca la <strong>casilla 127</strong> y la opción «Si desea iniciar un procedimiento de rectificación...».</li>
+      <li>Revisa el resultado de tu declaración anterior, a ingresar (casilla 670) o a devolver (casilla 695), y su número de justificante.</li>
+      <li>Indica el IBAN en el que quieres la devolución.</li>
+      <li>Añade la deducción que faltaba, valida y presenta.</li>
+    </ol>
+    <p><a href={COMO[2022].url} target="_blank" rel="noopener noreferrer">Instrucciones oficiales para la Renta 2022</a></p>
+
+    <h2>Cuándo no sirve esta vía</h2>
+    <ul>
+      <li>Si Hacienda ya te hizo una liquidación por ese mismo motivo.</li>
+      <li>Si te están comprobando esa declaración. En ese caso se alega dentro de la comprobación.</li>
+      <li>Si el cambio va en tu contra. Entonces toca una declaración complementaria.</li>
+    </ul>
+
+    <h2>Cuánto tarda Hacienda</h2>
+    <p>Tiene seis meses para resolver. Si no contesta en ese tiempo, puedes entender que te lo ha denegado y recurrir (<a href={`${RGAT}#a128`} target="_blank" rel="noopener noreferrer">artículo 128 del reglamento de gestión tributaria</a>).</p>
+    <p>Si no va a darte exactamente lo que pides, antes te envía una propuesta y tienes 15 días para alegar.</p>
+
+    <p class="ayuda">Comprobado en las páginas oficiales enlazadas el 25 de diciembre de 2026. Ningún asesor fiscal ha revisado esta guía. Si algo no coincide, vale la fuente oficial.</p>
+  </div>
+</Base>
