@@ -250,7 +250,7 @@ kbd { padding: 0 0.35em; border: 1px solid var(--linea); border-radius: var(--pa
 /* Páginas de texto y pie */
 .texto h1 { font-size: clamp(2rem, 7vw, 3rem); margin-bottom: 1rem; }
 .texto h2 { font-size: 1.5rem; margin: 2.25rem 0 0.75rem; }
-.texto h3 { font-size: 1.15rem; margin-top: 1.1rem; }
+.texto h3 { font-size: 1.15rem; margin: 1.3rem 0 0.35rem; }
 .texto ul { padding-left: 1.2rem; }
 .texto li { margin-bottom: 0.4rem; }
 .texto .tarjeta { margin-bottom: 0.6rem; }

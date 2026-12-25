@@ -44,7 +44,7 @@ const csp = [
     <footer class="pie">
       <div>
         <p>Orientación automática y gratuita. No es asesoramiento fiscal ni una web de la Agencia Tributaria. Incluir o no una deducción lo decides tú, por tu cuenta o con tu asesor.</p>
-        <p>Cómo rectificar la Renta de {Object.entries(GUIA).map(([a, url], i) => <>{i > 0 && ', '}<a href={url} aria-label={`Cómo rectificar la Renta ${a}`}>{a}</a></>)}</p>
+        <p>Cómo rectificar la Renta de {Object.entries(GUIA).map(([a, url], i) => <>{i > 0 && ', '}<a href={url} aria-label={`Cómo rectificar la Renta ${a}`}>{a}</a></>)}. <a href="/otros-olvidos/">Otros olvidos frecuentes</a></p>
         <p>Elaborado a partir de los manuales prácticos de Renta publicados por la Agencia Tributaria. La fecha de cada ficha está en <a href="/reglas/">Reglas</a>.</p>
         <p>¿Ves un error en una regla? <a href={AVISAR} target="_blank" rel="noopener noreferrer">Avísanos en GitHub</a>, sin datos de tu declaración. Hace falta una cuenta. El <a href={CODIGO} target="_blank" rel="noopener noreferrer">código es abierto</a>.</p>
       </div>

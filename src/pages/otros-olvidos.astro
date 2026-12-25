@@ -1,0 +1,51 @@
+---
+import Base from '../layouts/Base.astro';
+import { ANIOS } from '../data/madrid.ts';
+import { GUIA } from '../lib/informe.ts';
+
+// Hechos comprobados en las páginas enlazadas el 25 de diciembre de 2026. Las casillas, en el modelo 100 de cada año.
+const SEDE = 'https://sede.agenciatributaria.gob.es/Sede';
+const LIRPF = 'https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764';
+const MUTUALISTAS = `${SEDE}/irpf/mutualistas-solicitudes-devolucion.html`;
+---
+<Base
+  titulo="Sindicato, colegio profesional y otros olvidos de la Renta"
+  descripcion="Lo que se olvida en la Renta y no es una deducción: cuotas del sindicato y del colegio, abogado laboral, familiares a cargo y mutualistas."
+>
+  <div class="ancho texto">
+    <h1>Otros olvidos frecuentes en la Renta</h1>
+    <p class="guia">No son deducciones, así que el cuestionario no los busca. Pero también bajan lo que pagas y se pueden corregir.</p>
+
+    <h2>Gastos de tu trabajo</h2>
+    <p>Se restan de tu sueldo. Las cuotas del sindicato y del colegio <a href={`${SEDE}/ayuda/consultas-informaticas/renta-ayuda-tecnica/supuestos-habituales-modificacion-renta-web.html`} target="_blank" rel="noopener noreferrer">tienes que añadirlas tú</a>. Mira si estas casillas están vacías en tu declaración:</p>
+    <ul>
+      <li><b>Casilla 0014:</b> cuotas del sindicato.</li>
+      <li><b>Casilla 0015:</b> cuotas del colegio profesional, si para tu trabajo es obligatorio estar colegiado. Hasta 500 € al año.</li>
+      <li><b>Casilla 0016:</b> abogado en un conflicto con tu empresa. Hasta 300 € al año.</li>
+    </ul>
+    <p>No te devuelven todo lo que pagaste, solo el impuesto que corresponde a ese gasto (<a href={`${LIRPF}#a19`} target="_blank" rel="noopener noreferrer">artículo 19 de la Ley del IRPF</a>).</p>
+
+    <h2>Familiares a tu cargo y discapacidad</h2>
+    <p>Hay una parte de tu renta por la que no pagas, y crece según tu familia. Comprueba que en tu declaración estén:</p>
+    <ul>
+      <li><b>Tus hijos</b> menores de 25 años, o de cualquier edad con discapacidad, que vivían contigo.</li>
+      <li><b>Tus padres o abuelos</b> mayores de 65 años, o de cualquier edad con discapacidad, que vivían contigo.</li>
+      <li><b>La discapacidad</b> del 33 % o más, tuya o de esos familiares.</li>
+    </ul>
+    <p>Esos familiares no pueden haber ganado más de 8.000 € ese año, sin contar lo exento, ni haber presentado una declaración con más de 1.800 €. Hay más condiciones en los <a href={`${LIRPF}#a58`} target="_blank" rel="noopener noreferrer">artículos 58 a 61 de la Ley del IRPF</a>.</p>
+
+    <h2>Mutualistas jubilados</h2>
+    <p>Si cobras una pensión de jubilación o de invalidez y antes de 1999 aportaste a una mutualidad, puede que no tengas que pagar por una parte de ella. Pasa, por ejemplo, con las mutualidades laborales de antes de 1979. No vale para la pensión de viudedad.</p>
+    <ul>
+      <li><b>Renta 2022:</b> no se rectifica como las demás. Se pide con un <a href={MUTUALISTAS} target="_blank" rel="noopener noreferrer">formulario propio de Hacienda</a>. Si nunca lo habías pedido, tienes <a href={`${SEDE}/irpf/mutualistas-solicitudes-devolucion/preguntas-frecuentes/devoluciones-irpf-2019-2022-anteriores-prescritos.html`} target="_blank" rel="noopener noreferrer">hasta el 2 de febrero de 2028</a>.</li>
+      <li><b>Renta 2021:</b> con el mismo formulario. Si nunca lo habías pedido, hasta el 2 de febrero de 2027.</li>
+      <li><b>Renta 2023 y siguientes:</b> va en la propia declaración. Busca «Ajuste por Mutualidades» en tus datos fiscales de ese año. Si no está y crees que te toca, pregunta a Hacienda.</li>
+    </ul>
+
+    <h2>Cómo se corrige</h2>
+    <p>Salvo el formulario de mutualistas, igual que una deducción olvidada: {ANIOS.map((a, i) => <>{i > 0 && ', '}<a href={GUIA[a]}>Renta {a}</a></>)}.</p>
+    <p><a class="boton" href="/">Ver qué deducciones pude olvidar</a></p>
+
+    <p class="ayuda">Comprobado en las páginas oficiales enlazadas el 25 de diciembre de 2026. Ningún asesor fiscal ha revisado esta página. Si algo no coincide, vale la fuente oficial.</p>
+  </div>
+</Base>

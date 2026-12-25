@@ -12,6 +12,7 @@ const boe = (id: string) => `https://www.boe.es/buscar/act.php?id=${id}`;
 const LGT = boe('BOE-A-2003-23186');
 const RGAT = boe('BOE-A-2007-15984');
 const RIRPF = boe('BOE-A-2007-6820');
+const LIRPF = boe('BOE-A-2006-20764');
 /** Último día de la campaña y orden que lo fijó. La misma orden aprueba el modelo de ese año. */
 const CAMPANA: Record<Anio, { fin: string; orden: string }> = {
   2022: { fin: '2023-06-30', orden: boe('BOE-A-2023-8118') },
@@ -102,6 +103,20 @@ const limite = fechaLarga(caducidad(anio));
       <p>Tiene seis meses para devolverte el dinero, desde que presentas la rectificativa. Si se retrasa por su causa, te paga intereses sin que los pidas.</p>
       <p>Que te lo devuelva no impide que lo compruebe más tarde.</p>
     </>}
+
+    <h2>Dudas frecuentes</h2>
+    <h3>¿Me pueden multar por corregirla a mi favor?</h3>
+    <p>Por corregirla, no. Sí hay sanción si pides una devolución que no te toca ocultando datos importantes o poniendo datos falsos: el 15 % de lo que pediste (<a href={`${LGT}#a194`} target="_blank" rel="noopener noreferrer">artículo 194 de la Ley General Tributaria</a>), y puede ser más si llegas a cobrarla. Ten en cuenta que Hacienda puede revisar toda la declaración, no solo lo que añades.</p>
+    <h3>¿Puedo cambiar de individual a conjunta, o al revés?</h3>
+    <p>En general, no. Esa elección solo se puede cambiar dentro del plazo para presentar la declaración, y el de la Renta {anio} ya terminó (<a href={`${LIRPF}#a83`} target="_blank" rel="noopener noreferrer">artículo 83 de la Ley del IRPF</a>). Corrígela en la misma modalidad que elegiste.</p>
+    <h3>¿Y si ese año no presenté la declaración?</h3>
+    <p>Entonces no hay nada que rectificar: se presenta la declaración de {anio} por primera vez. Si te retuvieron de más, tienes hasta el {limite} para pedirlo, con carácter general.</p>
+    <p>Si no estabas obligado a declarar, puedes presentarla solo para recuperar ese dinero. Si estabas obligado y te sale a devolver, presentarla tarde sin que Hacienda te la haya pedido puede costarte una multa de 100 € (<a href={`${LGT}#a198`} target="_blank" rel="noopener noreferrer">artículo 198 de la Ley General Tributaria</a>). Mira antes si te compensa.</p>
+    <h3>Mi cuota era cero, ¿no recupero nada?</h3>
+    <p>Con la mayoría de las deducciones, no. Pero hay cuatro estatales que <strong>pueden salir a devolver aunque tu cuota sea cero</strong>: maternidad, guardería, familia numerosa o monoparental con dos hijos, y familiar con discapacidad a tu cargo. Si ya las cobraste por adelantado, no se suman otra vez.</p>
+
+    <h2>Otras cosas que se olvidan</h2>
+    <p>Las cuotas del sindicato o del colegio profesional y el ajuste de los mutualistas jubilados no son deducciones, pero también pueden darte dinero. Están en <a href="/otros-olvidos/">Otros olvidos frecuentes</a>.</p>
 
     <h2>Otros años</h2>
     <ul>{ANIOS.filter((a) => a !== anio).map((a) => <li><a href={GUIA[a]}>Cómo rectificar la Renta {a}</a></li>)}</ul>
