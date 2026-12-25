@@ -3,6 +3,11 @@ import { resumen } from '../src/lib/informe.ts';
 import { evaluar } from '../src/lib/motor.ts';
 import { clave, contar, leerGuardado, type Anotaciones } from '../src/lib/seguimiento.ts';
 
+test('un número guardado que no es finito se descarta', () => {
+  const crudo = '{"version":1,"fecha":"2026-12-25","anotaciones":{"a":{"marca":"parte","importe":1e999,"gasto":1e999},"b":{"marca":"parte","importe":10,"gasto":20}}}';
+  expect(leerGuardado(crudo)!.anotaciones).toEqual({ a: { marca: 'parte' }, b: { marca: 'parte', importe: 10, gasto: 20 } });
+});
+
 const anios = evaluar({ nacimiento: 1995, hijos: [], anios: {
   2022: { madrid: true, alquiler: true, sucesos: ['donativosOng'] },
   2023: { madrid: true, alquiler: true },

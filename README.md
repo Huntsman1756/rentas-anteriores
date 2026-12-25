@@ -24,6 +24,7 @@ npm run fuentes  # compara las reglas con la web de la AEAT
 npm run fuentes -- comunidades  # lo mismo con las otras comunidades
 npm run segunda-lectura  # dos modelos contrastan reglas y fichas (necesita NAN_API_KEY)
 npm run build    # web estática en dist/
+npm run recorrido  # recorre la web compilada en Chrome, a 360 px y en las 15 comunidades
 node scripts/cobertura.mjs  # rehace docs/cobertura.md tras cambiar una regla
 python scripts/manuales.py  # inventario y páginas de los manuales (necesita pymupdf y los PDF en manuales/)
 node scripts/servir.mjs  # abre la web compilada en http://127.0.0.1:4377

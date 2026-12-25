@@ -16,3 +16,4 @@ jobs:
       - run: node scripts/cobertura.mjs --mirar
       - run: npm run tipos
       - run: npm run build
+      - run: npm run recorrido

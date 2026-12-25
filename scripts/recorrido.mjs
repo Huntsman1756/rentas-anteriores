@@ -1,0 +1,111 @@
+// Recorre la web compilada en un Chrome sin ventana, a 360 px, comunidad por comunidad. Sin dependencias.
+//   npm run build && npm run recorrido            → todas
+//   npm run recorrido -- madrid galicia           → solo esas
+// Marca todas las situaciones, rellena todos los campos, limita la cuota, guarda, recarga y recupera.
+import { spawn } from 'node:child_process';
+import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+
+const PUERTO = 20000 + (process.pid % 20000); // distinto en cada proceso: se pueden lanzar varios a la vez
+const WEB = `http://127.0.0.1:${PUERTO}/`;
+const TODAS = ['madrid', ...readdirSync(new URL('../src/data/comunidades/', import.meta.url)).map((f) => f.replace('.json', ''))];
+const pedidas = process.argv.slice(2);
+const malas = pedidas.filter((c) => !TODAS.includes(c));
+if (malas.length) { console.error(`No existe: ${malas.join(', ')}`); process.exit(1); }
+const CHROME = [process.env.CHROME, '/usr/bin/google-chrome', 'C:/Program Files/Google/Chrome/Application/chrome.exe', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'].find((x) => x && existsSync(x));
+if (!CHROME) { console.error('No encuentro Chrome: indica su ruta en la variable CHROME.'); process.exit(1); }
+
+const espera = (ms) => new Promise((r) => setTimeout(r, ms));
+async function hasta(que, f) {
+  for (let i = 0; i < 150; i++) { try { const x = await f(); if (x) return x; } catch { /* aún no */ } await espera(100); }
+  throw new Error(`Se agotó la espera: ${que}`);
+}
+
+const perfil = mkdtempSync(join(tmpdir(), 'recorrido-'));
+const web = spawn(process.execPath, ['scripts/servir.mjs'], { cwd: new URL('..', import.meta.url), env: { ...process.env, PUERTO }, stdio: ['ignore', 'ignore', 'inherit'] });
+const chrome = spawn(CHROME, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${perfil}`, '--no-first-run', 'about:blank'], { stdio: 'ignore' });
+const fallos = [];
+try {
+  await hasta('la web', async () => web.exitCode === null && (await fetch(WEB)).ok);
+  const puerto = await hasta('Chrome', () => readFileSync(join(perfil, 'DevToolsActivePort'), 'utf8').split('\n')[0]);
+  const pagina = await hasta('una pestaña', async () => (await (await fetch(`http://127.0.0.1:${puerto}/json`)).json()).find((x) => x.type === 'page'));
+  const ws = new WebSocket(pagina.webSocketDebuggerUrl);
+  await new Promise((r, no) => { ws.onopen = r; ws.onerror = no; });
+
+  let n = 0, comunidad = '';
+  const pendientes = new Map();
+  const mal = (texto) => { fallos.push(`${comunidad}: ${texto}`); };
+  ws.onmessage = ({ data }) => {
+    const m = JSON.parse(data);
+    if (m.id) { pendientes.get(m.id)?.(m); pendientes.delete(m.id); return; }
+    if (m.method === 'Runtime.exceptionThrown') mal(`excepción: ${m.params.exceptionDetails.exception?.description ?? m.params.exceptionDetails.text}`);
+    // Aquí salen también los bloqueos de la política de seguridad.
+    if (m.method === 'Log.entryAdded' && m.params.entry.level === 'error') mal(`consola: ${m.params.entry.text}`);
+    if (m.method === 'Network.requestWillBeSent' && !m.params.request.url.startsWith(WEB) && !m.params.request.url.startsWith('data:')) mal(`petición fuera de la web: ${m.params.request.url}`);
+  };
+  const cdp = (method, params = {}) => new Promise((r) => { pendientes.set(++n, r); ws.send(JSON.stringify({ id: n, method, params })); });
+  const js = async (codigo) => {
+    const { result, error } = await cdp('Runtime.evaluate', { awaitPromise: true, returnByValue: true, expression: `(async () => {
+      const $ = (s) => document.querySelector(s), todos = (s) => [...document.querySelectorAll(s)];
+      const pon = (e, v, t) => { e.value = v; e.dispatchEvent(new Event(t, { bubbles: true })); };
+      const hasta = async (que, f) => { for (let i = 0; i < 150; i++) { if (f()) return; await new Promise((r) => setTimeout(r, 50)); } throw new Error('Se agotó la espera: ' + que); };
+      ${codigo} })()` });
+    if (error || result.exceptionDetails) throw new Error(error?.message ?? result.exceptionDetails.exception?.description);
+    return result.result.value;
+  };
+  const cargar = async () => {
+    await js('window.vieja = true');
+    await cdp('Page.navigate', { url: WEB });
+    await hasta('la portada', () => js(`return !window.vieja && document.readyState === 'complete'`));
+  };
+  for (const d of ['Page', 'Runtime', 'Log', 'Network']) await cdp(`${d}.enable`);
+  await cdp('Emulation.setDeviceMetricsOverride', { width: 360, height: 1500, deviceScaleFactor: 1, mobile: true });
+
+  for (comunidad of pedidas.length ? pedidas : TODAS) {
+    const antes = fallos.length;
+    try {
+      await cargar();
+      const r = await js(`
+        pon($('#comunidad'), '${comunidad}', 'change'); $('#nacimiento').value = '1995';
+        for (let i = 0; i < 40 && document.body.dataset.pantalla !== 'fin'; i++) {
+          for (const e of todos('input[name=situacion], input[name^="anio-"], input[name=dependiente]')) if (e.offsetParent && !e.checked) e.click();
+          for (const e of todos('[data-campo=nacido]')) if (e.offsetParent && !e.value) pon(e, '2022', 'input');
+          $('#asistente').requestSubmit(); await new Promise((r) => setTimeout(r, 150));
+        }
+        await hasta('el resultado', () => document.body.dataset.pantalla === 'fin' && $('.revision > li'));
+        const filas = todos('.revision > li');
+        for (const l of filas) {
+          pon(l.querySelector('select'), 'no', 'change');
+          for (let v = 0; v < 4; v++) for (const e of l.querySelectorAll('.datos select, .datos input')) {
+            if (e.closest('[hidden]') || e.value) continue;
+            if (e.tagName === 'SELECT') pon(e, e.options[1].value, 'change'); else pon(e, '1.000', 'input');
+          }
+        }
+        $('#limites').open = true;
+        for (const a of [2022, 2023, 2024, 2025]) for (const [c, v] of [['0500', '20.000'], ['0546', '3.000'], ['0570', '100'], ['0571', '750']]) pon($('#c' + c + '-' + a), v, 'input');
+        const nombre = (l) => l.closest('.deduccion').querySelector('h2').textContent + ' ' + l.querySelector('.anio').textContent;
+        const con = filas.filter((l) => !l.querySelector('.cuenta').classList.contains('sin'));
+        const falta = filas.filter((l) => !con.includes(l) && /Para calcularla/.test(l.innerText)).map(nombre);
+        const raras = filas.filter((l) => /NaN|undefined|Infinity|null/.test(l.innerText)).map(nombre);
+        $('#guardar').click();
+        return { filas: filas.length, con: con.length, falta, raras, ancho: document.documentElement.scrollWidth, tabla: $('#ahorro-anios').innerText, avisos: $('#ahorro-avisos').innerText };`);
+      if (!r.con) mal('no se calcula ninguna deducción');
+      if (r.falta.length) mal(`rellenadas y aún piden datos: ${r.falta.join(', ')}`);
+      if (r.raras.length) mal(`texto raro en: ${r.raras.join(', ')}`);
+      if (r.ancho > 360) mal(`se sale de la pantalla: ${r.ancho} px`);
+      if (!r.avisos.includes('lo que queda de tu cuota')) mal('no avisa de lo que no cabe en la cuota');
+      await cargar();
+      const otra = await js(`$('#recuperar').click(); await hasta('lo guardado', () => document.body.dataset.pantalla === 'fin' && $('#ahorro-anios').innerText.includes('Total')); return $('#ahorro-anios').innerText;`);
+      if (otra !== r.tabla) mal(`al recuperar lo guardado cambia la tabla:\n${r.tabla}\n---\n${otra}`);
+      console.log(`${fallos.length === antes ? 'bien' : 'MAL '} ${comunidad}: ${r.con} de ${r.filas} con cuenta`);
+    } catch (e) { mal(e.message); console.log(`MAL  ${comunidad}`); }
+    await js('localStorage.clear()');
+  }
+  await Promise.race([cdp('Browser.close'), espera(2000)]);
+} catch (e) { fallos.push(e.message); } finally {
+  web.kill(); chrome.kill();
+  await espera(500);
+  try { rmSync(perfil, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }); } catch { /* Chrome aún lo tiene abierto: es temporal */ }
+}
+if (fallos.length) { console.error(`\n${fallos.join('\n')}`); process.exit(1); }

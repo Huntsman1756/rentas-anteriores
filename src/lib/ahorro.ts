@@ -76,7 +76,9 @@ function porEscala(regla: ReglaCalculo, caso: Caso, a: Anotacion, d: Declaracion
   if (!conceptos.length) return caso.conceptos!.some((c) => a.gastos?.[c.id] === 0) ? { bruto: 0, texto: 'el importe es 0 €' } : { falta: 'Para calcularla, escribe los importes.' };
   const limite = regla.topeBase && d.base !== undefined ? d.base * regla.topeBase / 100 : Infinity;
   const suma = conceptos.reduce((t, c) => t + a.gastos![c.id]!, 0);
-  if (suma > limite && caso.conceptos!.length > 1) return { falta: `Lo donado pasa del ${pct(regla.topeBase!)} de tu base liquidable (${euros(centimos(limite))}), y habría que decidir qué donativos cuentan. Ese caso no lo calculamos.` };
+  // Con un solo tipo no hay nada que elegir. En las actividades prioritarias el límite puede ser mayor.
+  const porque = conceptos.length > 1 ? 'habría que decidir qué donativos cuentan' : /prioritario/i.test(conceptos[0]!.id) ? 'en las actividades prioritarias el límite puede ser mayor' : null;
+  if (suma > limite && porque) return { falta: `Lo donado pasa del ${pct(regla.topeBase!)} de tu base liquidable (${euros(centimos(limite))}), y ${porque}. Ese caso no lo calculamos.` };
   let tramo = caso.tramo?.hasta ?? 0;
   let bruto = 0;
   const trozos: string[] = [];
@@ -176,7 +178,7 @@ export interface Fila extends Total {
 export interface Revision { lineas: Record<string, Linea>; filas: Fila[]; total: Total; calculadas: number; pendientes: number }
 
 type Imputa = NonNullable<ReglaCalculo['imputa']> | 'autonomica';
-interface Ganancia { gana: number; condicionada: boolean; imputa: Imputa; arrastre?: string }
+interface Ganancia { gana: number; condicionada: boolean; imputa: Imputa; arrastres: string[] }
 /** Reparte lo ganado entre lo que queda de cada cuota. Las que pueden salir a devolver no tienen tope. Primero entra lo que no depende de nada más. */
 function caben(gs: Ganancia[], d: Declaracion) {
   const queda = { autonomica: d.autonomica ?? Infinity, estatal: d.estatal ?? Infinity };
@@ -197,7 +199,7 @@ function caben(gs: Ganancia[], d: Declaracion) {
   const falta = (i: Imputa) => (i !== 'ninguna' && i !== 'estatal' && d.autonomica === undefined) || ((i === 'estatal' || i === 'mitad') && d.estatal === undefined);
   return {
     ...t, teorico: centimos(gs.reduce((s, g) => s + g.gana, 0)), sinCuota: gs.some((g) => g.gana > 0 && falta(g.imputa)),
-    arrastre: centimos(recorte.autonomica) > 0 ? [...new Set(gs.flatMap((g) => (g.gana > 0 && g.arrastre ? [g.arrastre] : [])))] : [],
+    arrastre: centimos(recorte.autonomica) > 0 ? [...new Set(gs.flatMap((g) => (g.gana > 0 ? g.arrastres : [])))] : [],
   };
 }
 
@@ -292,9 +294,13 @@ export function revisar(anios: ResultadoAnio[], as: Anotaciones, ds: Declaracion
       if (!abierto) continue;
       calculadas += listas.length;
       sin -= listas.length;
-      const mejor = elegidas.find((n) => n.cuenta) ?? g[0]!;
-      const { imputa = 'autonomica', arrastre } = CALCULO[mejor.r.regla] ?? {};
-      ganancias.push({ gana, condicionada, imputa, ...(arrastre?.[anio] ? { arrastre: `De «${mejor.r.nombre}»: ${arrastre[anio].charAt(0).toLowerCase()}${arrastre[anio].slice(1)}` } : {}) });
+      // Las incompatibles entre sí van todas a la misma cuota: lo exige una prueba.
+      const { imputa = 'autonomica' } = CALCULO[g[0]!.r.regla] ?? {};
+      const arrastres = elegidas.flatMap((n) => {
+        const t = n.cuenta && n.cuenta.bruto > n.declarado! ? CALCULO[n.r.regla]?.arrastre?.[anio] : undefined;
+        return t ? [`De «${n.r.nombre}»: ${t.charAt(0).toLowerCase()}${t.slice(1)}`] : [];
+      });
+      ganancias.push({ gana, condicionada, imputa, arrastres });
     }
     if (ganancias.length || sin) filas.push({ anio, sin, ...caben(ganancias, ds[anio] ?? {}) });
   }

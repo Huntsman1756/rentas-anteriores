@@ -1,0 +1,6 @@
+# La imagen de Caddy está fijada por su huella: sin esto no recibiría actualizaciones.
+version: 2
+updates:
+  - package-ecosystem: docker
+    directory: /deploy
+    schedule: { interval: monthly }

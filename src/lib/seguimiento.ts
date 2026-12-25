@@ -94,9 +94,9 @@ export function leerGuardado(crudo: string | null): Guardado | null {
     anotaciones: mapa(x.anotaciones, (v) => {
       if (!objeto(v) || !Object.hasOwn(MARCAS, texto(v.marca)) || v.marca === 'nose') return null;
       const a: Anotacion = { marca: v.marca as Marca };
-      if (a.marca !== 'no' && typeof v.importe === 'number' && v.importe >= 0) a.importe = v.importe;
+      if (a.marca !== 'no' && importe(v.importe)) a.importe = v.importe;
       if (a.marca === 'si') return a;
-      if (typeof v.gasto === 'number' && v.gasto >= 0) a.gasto = v.gasto;
+      if (importe(v.gasto)) a.gasto = v.gasto;
       if (texto(v.caso)) a.caso = texto(v.caso);
       if (hasta(v.unidades, MAX_CUENTA)) a.unidades = v.unidades;
       if (hasta(v.entre, MAX_ENTRE)) a.entre = v.entre;

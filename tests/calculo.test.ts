@@ -1,5 +1,6 @@
 // Las cuentas con varios hijos, varios porcentajes, meses y topes de la declaración.
 import { describe, expect, test } from 'vitest';
+import { CALCULO, INCOMPATIBLES } from '../src/data/calculo.ts';
 import type { Anio } from '../src/data/madrid.ts';
 import { avisosCuota, calcular, frases, revisar, type Declaracion } from '../src/lib/ahorro.ts';
 import type { Resultado } from '../src/lib/motor.ts';
@@ -12,6 +13,9 @@ function caso(anio: Anio, notas: Record<string, Anotacion>, d: Declaracion = {})
   const r = revisar([{ anio, caduca: `${anio + 5}-06-30`, abierto: true, resultados: Object.keys(notas).map((k) => res(k, anio)) }], Object.fromEntries(Object.entries(notas).map(([k, a]) => [clave(k, anio), a])), { [anio]: d });
   return { ...r, fila: r.filas[0]!, linea: (k: string) => r.lineas[clave(k, anio)]! };
 }
+test('las incompatibles entre sí se descuentan de la misma cuota', () => {
+  for (const g of INCOMPATIBLES) expect(new Set(g.map((k) => CALCULO[k]?.imputa ?? 'autonomica')).size, g.join()).toBe(1);
+});
 const TODOS: Anio[] = [2022, 2023, 2024, 2025];
 const h = (etapa: string, gastos: Record<string, number>, mas = {}) => ({ etapa, gastos, ...mas });
 
@@ -92,7 +96,11 @@ describe('donativos', () => {
   });
   test('el 10 % de la base liquidable', () => {
     expect(ong(2024, { general: 1000 }, { base: 10000 })).toBe(500);
-    expect(ong(2024, { general: 1001 }, { base: 10000 })).toBeNull();
+    // Con un solo tipo cuenta hasta el límite; con varios, o en actividades prioritarias, no se calcula.
+    expect(ong(2024, { general: 1001 }, { base: 10000 })).toBe(500);
+    expect(ong(2024, { general: 900, reiterado: 101 }, { base: 10000 })).toBeNull();
+    expect(ong(2024, { prioritario: 1001 }, { base: 10000 })).toBeNull();
+    expect(ong(2024, { prioritario: 1000 }, { base: 10000 })).toBe(550);
     expect(bruto('donativos', 2024, { gasto: 3000 }, { base: 20000 })).toBe(300);
     expect(bruto('donativos', 2024, { gasto: 3000 })).toBe(450);
   });
