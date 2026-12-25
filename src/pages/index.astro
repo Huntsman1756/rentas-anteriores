@@ -26,6 +26,11 @@ import { caducidad } from '../lib/motor.ts';
       </section>
       <div class="ancho">
         <p id="sin-js">Para usar el cuestionario hace falta un navegador actualizado y con JavaScript. También puedes leer todas las <a href="/reglas/">reglas</a>.</p>
+        <section class="tarjeta" id="guardado" hidden>
+          <h2>Tienes una revisión guardada</h2>
+          <p id="fecha-guardado"></p>
+          <div class="acciones"><button type="button" class="boton" id="recuperar">Seguir con ella</button><button type="button" class="boton suave" id="borrar-guardado">Borrarla</button></div>
+        </section>
         <fieldset class="tarjeta" id="zona-residencia">
           <legend>¿En qué comunidad vivías?</legend>
           <div id="una-comunidad">
@@ -91,6 +96,16 @@ import { caducidad } from '../lib/motor.ts';
         <p class="guia" id="entrada-resultado"></p>
         <div id="con-resultado">
           <ul id="hojas" class="hojas" aria-label="Plazo de cada declaración"></ul>
+          <section class="tarjeta" id="revision">
+            <h2>Tu revisión</h2>
+            <table>
+              <thead><tr><th scope="col">Renta</th><th scope="col">Detectadas</th><th scope="col">Aplicadas</th><th scope="col">Pendientes</th><th scope="col">Sin mirar</th></tr></thead>
+              <tbody id="recuento"></tbody>
+            </table>
+            <p class="ayuda">Con tu declaración delante, di en cada deducción si ya la aplicaste. Que esté pendiente no quiere decir que te toque: depende de los requisitos.</p>
+            <label class="casilla"><input type="checkbox" id="guardar" aria-describedby="ayuda-guardar" /><span>Guardar en este dispositivo para seguir otro día</span></label>
+            <p class="ayuda" id="ayuda-guardar">Tus respuestas se guardan en este navegador y no salen de él. No lo marques si el dispositivo es compartido. Para borrarlas, desmárcalo.</p>
+          </section>
           <div class="acciones">
             <button type="button" class="boton suave" id="imprimir">Imprimir o guardar en PDF</button>
             <button type="button" class="boton suave" id="copiar">Copiar resumen</button>

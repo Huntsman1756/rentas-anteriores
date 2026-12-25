@@ -2,17 +2,20 @@
 import casillas2022 from '../data/casillas-2022.json';
 import { nombreComunidad } from '../data/comunidades.ts';
 import type { Anio } from '../data/madrid.ts';
-import { enumerar, type Estado, type Resultado, type ResultadoAnio } from './motor.ts';
+import { enumerar, euros, type Estado, type Resultado, type ResultadoAnio } from './motor.ts';
+import { MARCAS, clave, marcaDe, type Anotaciones } from './seguimiento.ts';
 
 const AYUDA = 'https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/renta-ayuda-tecnica/';
+/** Ver una declaración ya presentada. */
+export const VER = 'https://sede.agenciatributaria.gob.es/Sede/ayuda/consultas-informaticas/otros-servicios-ayuda-tecnica/consulta-declaraciones-presentadas.html';
 export const COMO: Record<Anio, { nombre: string; url: string }> = {
   2022: { nombre: 'solicitud de rectificación', url: `${AYUDA}renta-2022/modificacion-declaracion-presentada-renta-2022.html` },
   2023: { nombre: 'solicitud de rectificación', url: `${AYUDA}renta-2023/modificacion-declaracion-presentada-renta-2023.html` },
   2024: { nombre: 'autoliquidación rectificativa', url: `${AYUDA}renta-2024/modificacion-declaracion-presentada-renta-2024.html` },
-  2025: { nombre: 'autoliquidación rectificativa', url: `${AYUDA}supuestos-habituales-modificacion-renta-web.html` },
+  2025: { nombre: 'autoliquidación rectificativa', url: `${AYUDA}modificar-declaracion-presentada.html` },
 };
 /** Guías propias, por ejercicio. */
-export const GUIA: Partial<Record<Anio, string>> = { 2022: '/rectificar-renta/2022/' };
+export const GUIA: Record<Anio, string> = { 2022: '/rectificar-renta/2022/', 2023: '/rectificar-renta/2023/', 2024: '/rectificar-renta/2024/', 2025: '/rectificar-renta/2025/' };
 /** Dónde se declara cada deducción. Los números cambian cada año: por ahora, solo 2022 (anexo de la Orden HFP/310/2023, BOE-A-2023-8118). */
 const CASILLAS: Partial<Record<Anio, Record<string, string[]>>> = { 2022: casillas2022 };
 export function casilla(regla: string, anio: Anio): string | null {
@@ -83,15 +86,19 @@ export function mismosRequisitos(r: Resultado, anios: ResultadoAnio[]): Anio | n
   return igual && igual.anio < r.anio && r.comprobar.length ? igual.anio : null;
 }
 
-export function resumen(anios: ResultadoAnio[]): string {
+export function resumen(anios: ResultadoAnio[], anotaciones: Anotaciones = {}): string {
   const lineas = ['Deducciones de la Renta para revisar', 'Orientación automática: hay que comprobar cada una antes de pedirla.', ''];
   for (const a of anios) {
-    const rs = a.resultados.filter((r) => r.estado !== 'no');
-    if (!rs.length) continue;
+    const todas = a.resultados.filter((r) => r.estado !== 'no');
+    if (!todas.length) continue;
+    const ya = todas.filter((r) => marcaDe(anotaciones, r.regla, r.anio) === 'si');
+    const rs = todas.filter((r) => !ya.includes(r));
     lineas.push(`RENTA ${a.anio} (${a.abierto ? 'hasta el' : 'el plazo general terminó el'} ${fechaLarga(a.caduca)}, con una ${COMO[a.anio].nombre})`);
     if (!a.abierto) lineas.push(VENCIDO);
     for (const r of rs) {
       lineas.push(`- ${r.nombre} (${nombreAmbito(r.ambito)}). ${ETIQUETA[r.estado]}.`);
+      const nota = anotaciones[clave(r.regla, r.anio)];
+      if (nota) lineas.push(`  En mi declaración: ${MARCAS[nota.marca].toLowerCase()}${nota.importe === undefined ? '' : `, declaré ${euros(nota.importe)}`}.`);
       if (r.estado !== 'podria' && r.motivo) lineas.push(`  ${r.motivo}`);
       if (r.porque) lineas.push(`  ${r.porque}`);
       if (r.maximo) lineas.push(`  Cuantía: ${r.maximo}.`);
@@ -100,9 +107,10 @@ export function resumen(anios: ResultadoAnio[]): string {
       if (mismos) lineas.push(`  [ ] Los mismos requisitos que en la Renta ${mismos}.`);
       else for (const c of r.comprobar) lineas.push(`  [ ] ${c}`);
       const c = casilla(r.regla, r.anio);
-      if (c) lineas.push(`  Para saber si ya la aplicaste en ${r.anio}: ${c} de aquella declaración.`);
+      if (c && !nota) lineas.push(`  Para saber si ya la aplicaste en ${r.anio}: ${c} de aquella declaración.`);
       if (r.url) lineas.push(`  Ficha oficial: ${r.url}`);
     }
+    if (ya.length) lineas.push(`Ya aplicadas: ${ya.map((r) => r.nombre).join('; ')}.`);
     lineas.push('');
   }
   return lineas.join('\n').trim();

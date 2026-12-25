@@ -204,6 +204,20 @@ button { font: inherit; cursor: pointer; touch-action: manipulation; }
 .siguiente ol { padding-left: 1.4rem; }
 .siguiente li { margin-bottom: 0.6rem; }
 
+#revision h2, #guardado h2 { font-size: 1.3rem; margin-bottom: 0.75rem; }
+#guardado .acciones { margin: 0; }
+#revision table { width: 100%; border-collapse: collapse; margin-bottom: 0.9rem; font-variant-numeric: tabular-nums; }
+#revision th, #revision td { padding: 0.45rem 0.2rem; border-bottom: 1px solid var(--linea); text-align: right; }
+#revision th:first-child { text-align: left; }
+#revision thead th { font-size: 0.85rem; font-weight: 600; color: var(--suave); vertical-align: bottom; }
+@media (max-width: 27rem) { #revision { padding-inline: 0.75rem; } #revision thead th { font-size: 0.75rem; } #revision th, #revision td { padding-inline: 0.12rem; } }
+#revision p:last-child { margin-bottom: 0; }
+.deduccion h3 { margin: 1rem 0 0.5rem; font-size: 1.05rem; }
+.revision { list-style: none; margin: 0 0 0.75rem; padding: 0; display: grid; gap: 0.75rem; }
+.revision .fila { display: grid; grid-template-columns: auto minmax(0, 18rem); align-items: center; gap: 0.6rem; }
+.revision .importe { display: block; max-width: 18rem; margin-top: 0.5rem; }
+.revision [aria-invalid='true'] { border-color: var(--error); }
+
 /* Páginas de texto y pie */
 .texto h1 { font-size: clamp(2rem, 7vw, 3rem); margin-bottom: 1rem; }
 .texto h2 { font-size: 1.5rem; margin: 2.25rem 0 0.75rem; }

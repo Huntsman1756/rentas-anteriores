@@ -3,9 +3,10 @@ import { ANIOS, type Anio } from '../data/madrid.ts';
 import { SITUACIONES, aniosUtiles, propias, usaHijos, type Situacion } from '../data/situaciones.ts';
 import { conAutonomicas } from '../lib/autonomicas.ts';
 import { leerImporte } from '../lib/importe.ts';
-import { utiles } from '../lib/informe.ts';
+import { fechaLarga, utiles } from '../lib/informe.ts';
 import { evaluar, type Hijo, type Ingresos } from '../lib/motor.ts';
 import { aRespuestas, type Estado } from '../lib/respuestas.ts';
+import { leerGuardado, type Anotaciones, type Guardado } from '../lib/seguimiento.ts';
 import { el, hoyLocal, porId } from './dom.ts';
 import { pintar } from './resultado.ts';
 
@@ -278,7 +279,9 @@ function calcular() {
   porId('ayuda-edad').textContent = sinEdad
     ? `Así sabremos si cumples la edad en ${sinEdad === 1 ? 'una deducción' : `${sinEdad} deducciones`}.`
     : 'El resultado ya tiene en cuenta tu edad.';
-  return pintar(resultado);
+  const n = pintar(resultado, anotaciones, guardar);
+  guardar();
+  return n;
 }
 /** Ha escrito el año de nacimiento en el propio resultado: el campo sigue ahí para poder corregirlo. */
 let edadAqui = false;
@@ -304,6 +307,91 @@ porId('afinar').addEventListener('input', () => {
   }, 400);
 });
 
+// ------------------------------------------------------------------ Guardado
+// Solo si se pide, y solo en este navegador. La política de seguridad de la página impide enviarlo.
+const LLAVE = 'rentas-anteriores';
+const anotaciones: Anotaciones = {};
+const quiere = porId<HTMLInputElement>('guardar');
+const camposIngresos = () => [...form.querySelectorAll<HTMLInputElement | HTMLSelectElement>('.ingresos input, .ingresos select')];
+const campoHijo = (fila: Element, c: 'nacido' | 'adoptado') => fila.querySelector<HTMLInputElement>(`[data-campo="${c}"]`)!;
+function foto(): Guardado {
+  return {
+    version: 1, fecha: hoyLocal(), comunidad: comunidad.value, mudado: mudado.checked,
+    porAnio: Object.fromEntries(porAnio.map(([a, s]) => [a, s.value])),
+    nacimiento: porId<HTMLInputElement>('nacimiento').value,
+    situaciones: Object.fromEntries(elegidas().map((s) => [s.id, anios(`anio-${s.id}`)])),
+    dependiente: anios('dependiente'),
+    hijos: porId('hijos').hidden ? [] : [...porId('lista-hijos').children].map((f) => ({ nacido: campoHijo(f, 'nacido').value, adoptado: campoHijo(f, 'adoptado').value })),
+    ingresos: Object.fromEntries(camposIngresos().map((c) => [c.id, c.value])),
+    anotaciones,
+  };
+}
+function guardar() {
+  if (!quiere.checked) return;
+  try {
+    localStorage.setItem(LLAVE, JSON.stringify(foto()));
+  } catch {
+    quiere.checked = false;
+    porId('ayuda-guardar').textContent = 'Este navegador no deja guardar. Puedes copiar o imprimir el resumen.';
+  }
+}
+function guardado(): Guardado | null {
+  try { return leerGuardado(localStorage.getItem(LLAVE)); } catch { return null; }
+}
+function borrar() {
+  try { localStorage.removeItem(LLAVE); } catch { /* sin permiso tampoco hay nada guardado */ }
+}
+quiere.addEventListener('change', () => {
+  if (quiere.checked) guardar(); else borrar();
+  porId('aviso-accion').textContent = quiere.checked ? 'Guardado en este dispositivo.' : 'No queda nada guardado en este dispositivo.';
+});
+function ofrecer() {
+  const g = guardado();
+  porId('guardado').hidden = !g;
+  if (g) porId('fecha-guardado').textContent = `Está en este navegador, del ${fechaLarga(g.fecha)}.`;
+}
+porId('borrar-guardado').addEventListener('click', () => { quiere.checked = false; borrar(); ofrecer(); comunidad.focus(); });
+porId('recuperar').addEventListener('click', async () => {
+  const g = guardado();
+  if (!g || ocupado) return;
+  comunidad.value = g.comunidad;
+  if (mudado.checked !== g.mudado) mudado.click();
+  for (const [a, s] of porAnio) s.value = g.porAnio[a] ?? '';
+  porId<HTMLInputElement>('nacimiento').value = g.nacimiento;
+  if (!valido() || !(await descargar())) return;
+  preparar();
+  const marcar = (nombre: string, as: Anio[]) => {
+    for (const c of form.querySelectorAll<HTMLInputElement>(`input[name="${nombre}"]`)) c.checked = !c.closest('label')!.hidden && as.includes(Number(c.value) as Anio);
+  };
+  for (const s of situaciones) {
+    const f = ficha(s.id);
+    const as = g.situaciones[s.id];
+    caja(f).checked = !!as && !f.hidden;
+    marcar(`anio-${s.id}`, caja(f).checked ? as! : []);
+    abrir(f);
+  }
+  marcar('dependiente', g.dependiente);
+  porId('lista-hijos').replaceChildren();
+  for (const h of g.hijos) {
+    anadirHijo(false);
+    const f = porId('lista-hijos').lastElementChild!;
+    campoHijo(f, 'nacido').value = h.nacido;
+    campoHijo(f, 'adoptado').value = h.adoptado;
+  }
+  for (const c of camposIngresos()) c.value = g.ingresos[c.id] ?? '';
+  for (const k of Object.keys(anotaciones)) delete anotaciones[k];
+  Object.assign(anotaciones, g.anotaciones);
+  quiere.checked = true;
+  // Se dejan las pantallas intermedias en el historial para que «atrás» funcione igual que siempre.
+  const ps = pantallas();
+  ps.forEach((p, n) => {
+    if (!n) return;
+    if (p !== fin) prepararHijos(p);
+    history.pushState({ pantalla: n }, '');
+  });
+  mostrar(ps.length - 1);
+});
+
 // --------------------------------------------------------------- Navegación
 function mostrar(n: number, foco = true) {
   if (n > 0) preparar();
@@ -323,20 +411,23 @@ function mostrar(n: number, foco = true) {
   actual.querySelector<HTMLElement>('h1')?.focus({ preventScroll: true });
 }
 let ocupado = false;
+/** Trae las deducciones de las comunidades elegidas. Si no se puede, lo dice. */
+async function descargar(): Promise<boolean> {
+  ocupado = true;
+  try {
+    datos = await cargar(Object.values(donde()).filter((c) => c && c !== 'madrid'));
+    return true;
+  } catch {
+    fallo(porId('zona-residencia'), 'No se han podido cargar las deducciones de tu comunidad. Revisa tu conexión y recarga la página.');
+    return false;
+  } finally {
+    ocupado = false;
+  }
+}
 form.addEventListener('submit', async (e) => {
   e.preventDefault();
   if (ocupado || pantallas()[pantalla] === fin || !valido()) return;
-  if (pantalla === 0) {
-    ocupado = true;
-    try {
-      datos = await cargar(Object.values(donde()).filter((c) => c && c !== 'madrid'));
-    } catch {
-      fallo(porId('zona-residencia'), 'No se han podido cargar las deducciones de tu comunidad. Revisa tu conexión y recarga la página.');
-      return;
-    } finally {
-      ocupado = false;
-    }
-  }
+  if (pantalla === 0 && !(await descargar())) return;
   history.pushState({ pantalla: pantalla + 1 }, '');
   mostrar(pantalla + 1);
 });
@@ -354,5 +445,6 @@ history.replaceState({ pantalla: 0 }, '');
 // Desde la página de una comunidad se llega con ella ya elegida.
 const pedida = location.hash.slice(1);
 if (pedida && nombreComunidad(pedida) !== pedida) comunidad.value = pedida;
+ofrecer();
 document.body.classList.add('listo');
 mostrar(0, false);

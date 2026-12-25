@@ -1,0 +1,111 @@
+---
+import Base from '../../layouts/Base.astro';
+import { ANIOS, type Anio } from '../../data/madrid.ts';
+import { COMO, GUIA, VER, fechaLarga } from '../../lib/informe.ts';
+import { caducidad } from '../../lib/motor.ts';
+
+export const getStaticPaths = () => ANIOS.map((anio) => ({ params: { anio: String(anio) }, props: { anio } }));
+const { anio } = Astro.props as { anio: Anio };
+
+// Hechos comprobados en las páginas enlazadas el 25 de diciembre de 2026.
+const boe = (id: string) => `https://www.boe.es/buscar/act.php?id=${id}`;
+const LGT = boe('BOE-A-2003-23186');
+const RGAT = boe('BOE-A-2007-15984');
+const RIRPF = boe('BOE-A-2007-6820');
+/** Último día de la campaña y orden que lo fijó. La misma orden aprueba el modelo de ese año. */
+const CAMPANA: Record<Anio, { fin: string; orden: string }> = {
+  2022: { fin: '2023-06-30', orden: boe('BOE-A-2023-8118') },
+  2023: { fin: '2024-07-01', orden: boe('BOE-A-2024-5721') },
+  2024: { fin: '2025-06-30', orden: boe('BOE-A-2025-5049') },
+  2025: { fin: '2026-06-30', orden: boe('BOE-A-2026-7041') },
+};
+const { fin, orden } = CAMPANA[anio];
+// Hasta 2023 se pide a Hacienda que rectifique; desde 2024 se presenta otra declaración. Cambian la casilla, los plazos y qué significa el silencio.
+const solicitud = anio <= 2023;
+const limite = fechaLarga(caducidad(anio));
+---
+<Base
+  titulo={`Cómo rectificar la Renta ${anio} si olvidaste una deducción`}
+  descripcion={`Puedes corregir la Renta ${anio} hasta el ${limite}, con carácter general. Qué casilla marcar, qué datos necesitas y cuánto tarda Hacienda.`}
+>
+  <div class="ancho texto">
+    <h1>Cómo rectificar la Renta {anio} si olvidaste una deducción</h1>
+    <p class="guia">
+      {solicitud
+        ? 'Si pagaste de más o te devolvieron de menos, puedes pedir a Hacienda que rectifique tu declaración.'
+        : 'Si pagaste de más o te devolvieron de menos, puedes corregirlo presentando una autoliquidación rectificativa.'}
+      {' '}Si la presentaste a tiempo, hazlo, como tarde, el <strong>{limite}</strong>.
+    </p>
+    <p><a class="boton" href="/">Ver qué deducciones pude olvidar</a></p>
+
+    <h2>Hasta cuándo puedes hacerlo</h2>
+    <p>Son cuatro años desde el día siguiente al fin del plazo de presentación, que en la Renta {anio} <a href={orden} target="_blank" rel="noopener noreferrer">terminó el {fechaLarga(fin)}</a>.{anio === 2023 && ' Eso daría un día más, pero es mejor no apurar.'} {solicitud ? 'Si la presentaste más tarde, cuentan desde el día siguiente a presentarla.' : 'Si la presentaste más tarde, la fecha puede ser otra: consúltala con Hacienda.'}</p>
+    <p>Corregir la declaración o presentar un recurso interrumpe el plazo, que vuelve a empezar (<a href={`${LGT}#a68`} target="_blank" rel="noopener noreferrer">artículo 68 de la Ley General Tributaria</a>).</p>
+
+    <h2>Antes de empezar</h2>
+    <ol>
+      <li><b>Descarga la declaración que presentaste.</b> Está en la <a href={VER} target="_blank" rel="noopener noreferrer">consulta de declaraciones presentadas</a>: modelo 100, ejercicio {anio}. Se entra con certificado, DNI electrónico, Cl@ve o número de referencia.</li>
+      <li><b>Mira si ya aplicaste la deducción.</b> Puede que Hacienda la incluyera en el borrador. El <a href="/">cuestionario</a> y las páginas de cada <a href="/comunidades/">comunidad</a> te dicen en qué casilla mirar, según el <a href={orden} target="_blank" rel="noopener noreferrer">modelo oficial de {anio}</a>. Una casilla vacía no quiere decir que tengas derecho, y una rellena no asegura que la aplicaras entera.</li>
+      <li><b>Mira si te quedaba cuota.</b> Casi todas las deducciones la bajan hasta cero y no más.</li>
+      <li><b>Reúne los justificantes.</b> {solicitud ? 'El reglamento pide acompañar la solicitud de la documentación en que se basa.' : 'Al presentar la rectificativa no se pueden adjuntar documentos, pero Hacienda puede pedírtelos después.'}</li>
+    </ol>
+
+    <h2>Cómo se hace</h2>
+    <p>{solicitud
+      ? `Para ${anio} se usa la solicitud de rectificación. La autoliquidación rectificativa es para la Renta 2024 y posteriores.`
+      : `Desde la Renta 2024 se usa la autoliquidación rectificativa: vuelves a presentar la declaración, ya corregida, y tiene efecto desde ese momento. La solicitud de rectificación queda para 2023 y los años anteriores.`}</p>
+    <ol>
+      {anio === 2022 && <>
+        <li>En los trámites de Renta, ve a «Ejercicios anteriores» y entra en «Modificación de una declaración ya presentada».</li>
+        <li>Elige «Modificar declaración» y después «Modificar declaración presentada».</li>
+        <li>Marca la <strong>casilla 127</strong> y la opción «Si desea iniciar un procedimiento de rectificación...».</li>
+        <li>Revisa el resultado de tu declaración anterior, a ingresar (casilla 670) o a devolver (casilla 695), y su número de justificante.</li>
+        <li>Indica el IBAN en el que quieres la devolución.</li>
+        <li>Añade la deducción que faltaba, valida y presenta.</li>
+      </>}
+      {anio === 2023 && <>
+        <li>Entra en «Modificación de una declaración ya presentada», en los trámites de la Renta 2023.</li>
+        <li>Elige «Modificar declaración» y después «Modificar declaración presentada».</li>
+        <li>Añade la deducción que faltaba.</li>
+        <li>En «Apartados declaración», ve a «Modificar declaración Renta 2023 ya presentada» y marca la casilla que hay junto al lápiz. Quedará marcada la <strong>casilla 127</strong>.</li>
+        <li>Indica el IBAN en el que quieres la devolución.</li>
+        <li>Valida y presenta.</li>
+      </>}
+      {!solicitud && <>
+        <li>Entra en «Modificación de una declaración ya presentada», en los trámites de la Renta {anio}.</li>
+        <li>Elige «Modificar declaración» y después «Modificar declaración presentada».</li>
+        <li>Añade la deducción que faltaba y comprueba el nuevo resultado.</li>
+        <li>En «Apartados declaración», ve a «Modificar declaración Renta {anio} ya presentada», marca la <strong>casilla 103</strong> y pulsa el lápiz.</li>
+        <li>Revisa el número de justificante y el resultado de la declaración anterior, que salen solos.</li>
+        <li>Indica el IBAN en el que quieres la devolución, valida y presenta.</li>
+      </>}
+    </ol>
+    <p><a href={COMO[anio].url} target="_blank" rel="noopener noreferrer">Instrucciones oficiales para la Renta {anio}</a></p>
+
+    <h2>Cuándo no sirve esta vía</h2>
+    <ul>
+      {solicitud ? <>
+        <li>Si Hacienda ya te hizo una liquidación por ese mismo motivo.</li>
+        <li>Si te están comprobando esa declaración. En ese caso se alega dentro de la comprobación.</li>
+        <li>Si el cambio va en tu contra. Entonces toca una declaración complementaria.</li>
+      </> : <>
+        <li>Si Hacienda ya te hizo una liquidación: la rectificativa no cambia lo que esa liquidación ya corrigió (<a href={`${RIRPF}#a6-2`} target="_blank" rel="noopener noreferrer">artículo 67 bis del reglamento del IRPF</a>).</li>
+        <li>Si te están comprobando esa declaración, pregunta antes a la oficina que la lleva.</li>
+      </>}
+    </ul>
+
+    <h2>Cuánto tarda Hacienda</h2>
+    {solicitud ? <>
+      <p>Tiene seis meses para resolver. Si no contesta en ese tiempo, puedes entender que te lo ha denegado y recurrir (<a href={`${RGAT}#a128`} target="_blank" rel="noopener noreferrer">artículo 128 del reglamento de gestión tributaria</a>).</p>
+      <p>Si no va a darte exactamente lo que pides, antes te envía una propuesta y tienes 15 días para alegar.</p>
+    </> : <>
+      <p>Tiene seis meses para devolverte el dinero, desde que presentas la rectificativa. Si se retrasa por su causa, te paga intereses sin que los pidas.</p>
+      <p>Que te lo devuelva no impide que lo compruebe más tarde.</p>
+    </>}
+
+    <h2>Otros años</h2>
+    <ul>{ANIOS.filter((a) => a !== anio).map((a) => <li><a href={GUIA[a]}>Cómo rectificar la Renta {a}</a></li>)}</ul>
+
+    <p class="ayuda">Comprobado en las páginas oficiales enlazadas el 25 de diciembre de 2026. Ningún asesor fiscal ha revisado esta guía. Si algo no coincide, vale la fuente oficial.</p>
+  </div>
+</Base>

@@ -1,6 +1,8 @@
 import { ANIOS, type Anio } from '../data/madrid.ts';
-import { casilla, COMO, ETIQUETA, GUIA, fechaLarga, nombreAmbito, porDeduccion, quedan, recordatorio, resumen, utiles, VENCIDO, type Deduccion, type Tramo } from '../lib/informe.ts';
+import { casilla, COMO, ETIQUETA, GUIA, fechaLarga, nombreAmbito, porDeduccion, quedan, recordatorio, resumen, utiles, VENCIDO, VER, type Deduccion, type Tramo } from '../lib/informe.ts';
 import { enumerar, type ResultadoAnio } from '../lib/motor.ts';
+import { leerImporte } from '../lib/importe.ts';
+import { MARCAS, clave, contar, marcaDe, type Anotaciones, type Cuenta, type Marca } from '../lib/seguimiento.ts';
 import { el, enlace, hoyLocal, porId } from './dom.ts';
 
 const anioDe = (a: Anio) => el('span', `anio copia-${a}`, String(a));
@@ -34,16 +36,73 @@ const juntar = (ts: Tramo[]) => {
   return [...m.values()];
 };
 
+let anotaciones: Anotaciones = {};
+let alAnotar = () => {};
+
+/** Qué hacer según lo respondido. Ni una casilla vacía da derecho, ni una rellena prueba que se aplicara entera. */
+function consejo(d: Deduccion, anio: Anio, m: Marca): (Node | string)[] {
+  if (m === 'si') return ['No cuenta como pendiente. Si el importe te parece bajo para lo que pagaste, elige «La apliqué en parte».'];
+  if (m === 'no') return ['Queda pendiente. Antes de pedirla, comprueba que cumples los requisitos.'];
+  const c = casilla(d.regla, anio);
+  const donde = c
+    ? [`${c.startsWith('casillas') ? 'las' : 'la'} `, el('strong', '', c), ` de tu declaración de ${anio}`]
+    : [`el apartado de deducciones de tu declaración de ${anio}`];
+  return m === 'parte'
+    ? ['Queda pendiente la diferencia. El importe está en ', ...donde, '.']
+    : ['Mira si hay un importe en ', ...donde, '. ', enlace('Cómo ver tu declaración', VER)];
+}
+
+/** Una fila por año: si se aplicó y, si fue en parte, cuánto se declaró. */
+function revision(d: Deduccion, anio: Anio) {
+  const k = clave(d.regla, anio);
+  const id = `rev-${k.replace(/[^\w-]/g, '_')}`;
+  const lista = el('select');
+  lista.id = id;
+  lista.setAttribute('aria-label', `${d.nombre}: ¿la aplicaste en ${anio}?`);
+  lista.setAttribute('aria-describedby', `${id}-ayuda`);
+  for (const [v, t] of Object.entries(MARCAS)) {
+    const o = el('option', '', t);
+    o.value = v;
+    lista.append(o);
+  }
+  lista.value = marcaDe(anotaciones, d.regla, anio);
+  const importe = el('input');
+  importe.type = 'text';
+  importe.inputMode = 'decimal';
+  importe.placeholder = '120,50';
+  const previo = anotaciones[k]?.importe;
+  if (previo !== undefined) importe.value = String(previo).replace('.', ',');
+  const campo = el('label', 'importe', 'Importe que declaraste, en euros', importe);
+  const ayuda = el('p', 'ayuda');
+  ayuda.id = `${id}-ayuda`;
+  const poner = () => {
+    const m = lista.value as Marca;
+    campo.hidden = m !== 'parte';
+    const v = leerImporte(importe.value);
+    const mal = Number.isNaN(v) || (v ?? 0) < 0;
+    importe.setAttribute('aria-invalid', String(mal));
+    ayuda.replaceChildren(...(m === 'parte' && mal ? ['Escribe el importe así: 1.120,50'] : consejo(d, anio, m)));
+    if (m === 'nose') delete anotaciones[k];
+    else anotaciones[k] = m === 'parte' && !mal && v !== null ? { marca: m, importe: v } : { marca: m };
+  };
+  poner();
+  const cambiar = () => { poner(); recuento(); alAnotar(); };
+  lista.addEventListener('change', () => {
+    cambiar();
+    const { total } = contar(ultimos, anotaciones);
+    porId('aviso-accion').textContent = `Pendientes: ${total.pendientes}. Sin mirar: ${total.sinComprobar}.`;
+  });
+  importe.addEventListener('input', cambiar);
+  return el('li', '', el('div', 'fila', anioDe(anio), lista), campo, ayuda);
+}
+
 function tarjeta(d: Deduccion) {
   const bloques = juntar(d.tramos);
   const li = el('li', 'deduccion',
     el('p', 'ambito', nombreAmbito(d.ambito)), el('h2', '', d.nombre),
     el('p', 'anios-de', ...d.tramos.flatMap((t) => t.anios).sort().map(anioDe)),
     ...bloques.map((b) => bloque(b, bloques.length === 1)));
-  for (const anio of d.tramos.flatMap((t) => t.anios).sort()) {
-    const c = casilla(d.regla, anio);
-    if (c) li.append(el('p', '', `¿Ya la aplicaste en ${anio}? Mira si hay un importe en `, el('strong', '', `${c.startsWith('casillas') ? 'las' : 'la'} ${c}`), ' de aquella declaración.'));
-  }
+  li.append(el('h3', '', '¿La aplicaste en tu declaración?'), el('ul', 'revision', ...d.tramos.flatMap((t) => t.anios).sort().map((a) => revision(d, a))));
   if (d.fichas.length) {
     const p = el('p', 'fichas', d.fichas.length === 1 ? 'Ficha oficial: ' : 'Fichas oficiales: ');
     d.fichas.forEach(([anio, url], i) => {
@@ -98,8 +157,7 @@ function hoja(a: ResultadoAnio, hoy: string) {
     el('p', 'cuantas', n ? `${n} ${n === 1 ? 'deducción' : 'deducciones'}` : 'Nada que mirar'));
   if (!n) { if (a.aviso) s.append(el('p', '', a.aviso)); return s; }
   const como = el('p', '', enlace(`Cómo se pide: ${COMO[a.anio].nombre}`, COMO[a.anio].url));
-  const guia = GUIA[a.anio];
-  if (guia) como.append(' · ', enlace('Guía paso a paso', guia));
+  como.append(' · ', enlace('Guía paso a paso', GUIA[a.anio]));
   if (!a.abierto) {
     s.append(el('p', '', el('strong', '', 'El plazo general ha terminado'), `, el ${fechaLarga(a.caduca)}. ${VENCIDO}`), como);
     return s;
@@ -113,8 +171,23 @@ function hoja(a: ResultadoAnio, hoy: string) {
   return s;
 }
 
-let ultimo = '';
-export function pintar(anios: ResultadoAnio[]) {
+let ultimos: ResultadoAnio[] = [];
+/** Tabla por años de lo detectado, lo aplicado y lo que falta. */
+function recuento() {
+  const { filas, total } = contar(ultimos, anotaciones);
+  const fila = (nombre: string, c: Cuenta) => {
+    const th = el('th', '', nombre);
+    th.scope = 'row';
+    return el('tr', '', th, ...[c.detectadas, c.aplicadas, c.pendientes, c.sinComprobar].map((n) => el('td', '', String(n))));
+  };
+  porId('recuento').replaceChildren(...filas.map((f) => fila(String(f.anio), f)), ...(filas.length > 1 ? [fila('Total', total)] : []));
+}
+/** `notas` se modifica al anotar; `avisarCambio` se llama después, para guardarlo si se ha pedido. */
+export function pintar(anios: ResultadoAnio[], notas: Anotaciones, avisarCambio: () => void) {
+  ultimos = anios;
+  anotaciones = notas;
+  alAnotar = avisarCambio;
+  recuento();
   const { mirar, descartadas } = porDeduccion(anios);
   const n = mirar.length;
   const conAlgo = ANIOS.filter((a) => utiles(anios).some((r) => r.anio === a));
@@ -131,12 +204,11 @@ export function pintar(anios: ResultadoAnio[]) {
   porId('titulo-descartadas').textContent = `Descartadas (${descartadas.length})`;
   porId('lista-descartadas').replaceChildren(...descartadas.map((d) => el('li', '', el('strong', '', `${d.nombre}, ${enumerar(d.anios)}. `), d.motivo)));
   porId('texto-copia').hidden = true;
-  ultimo = resumen(anios);
   return n;
 }
 
 porId('imprimir').addEventListener('click', () => window.print());
-porId('copiar').addEventListener('click', (e) => void copiar(ultimo, e.currentTarget as HTMLButtonElement));
+porId('copiar').addEventListener('click', (e) => void copiar(resumen(ultimos, anotaciones), e.currentTarget as HTMLButtonElement));
 // En papel no se puede desplegar nada: se abre todo y luego se deja como estaba.
 let cerrados: HTMLDetailsElement[] = [];
 addEventListener('beforeprint', () => {
