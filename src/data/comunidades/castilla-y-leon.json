@@ -28,6 +28,29 @@
       "Que no te hayan concedido ayudas similares de la Junta de Castilla y León.",
       "Para los 3.625 €: que sea una adopción internacional, hecha según la ley y los convenios firmados por España."
      ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/gastos-adopcion.html",
+     "cuantia": "784 € por cada adopción realizada en el año, o 3.625 € si es una adopción internacional",
+     "requisitos": [
+      "Que la adopción se inscriba en el registro civil en ese año.",
+      "Que el hijo adoptado te dé derecho al mínimo por descendientes.",
+      "Que no te hayan concedido ayudas similares de la Junta de Castilla y León, como el bono nacimiento.",
+      "Para los 3.625 €: que sea una adopción internacional, hecha según la ley y los convenios firmados por España.",
+      "Que, si más de una persona tiene derecho por el mismo hijo, el importe se reparta a partes iguales.",
+      "Que, si de los dos cónyuges solo tú tienes derecho, apliques la mitad del importe."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/gastos-adopcion.html",
+     "cuantia": "784 € por cada adopción realizada en el año, o 3.625 € si es una adopción internacional",
+     "requisitos": [
+      "Que la adopción se inscriba en el registro civil en ese año.",
+      "Que el hijo adoptado te dé derecho al mínimo por descendientes.",
+      "Que no te hayan concedido ayudas similares de la Junta de Castilla y León, como el bono nacimiento.",
+      "Para los 3.625 €: que sea una adopción internacional, hecha según la ley y los convenios firmados por España.",
+      "Que, si más de una persona tiene derecho por el mismo hijo, el importe se reparta a partes iguales."
+     ]
     }
    }
   },
@@ -60,6 +83,24 @@
       "Que lo que deduzcas no supere lo que pagaste de renta de alquiler menos las ayudas que hayas recibido de cualquier administración o ente público por ese alquiler."
      ],
      "menorDe": 36
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/arrendamiento-vivienda-habitual-jovenes.html",
+     "cuantia": "20 % de lo pagado por el alquiler, con un máximo de 459 € al año. Si la vivienda está en un municipio o entidad local menor de no más de 10.000 habitantes (3.000 si está a menos de 30 km de la capital de la provincia), el 25 %, con un máximo de 612 €",
+     "requisitos": [
+      "Que la vivienda sea tu vivienda habitual y esté en Castilla y León.",
+      "Que tengas menos de 36 años el 31 de diciembre.",
+      "Que tu base imponible general más la del ahorro, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta.",
+      "Que seas titular del contrato de alquiler: lo que pague tu cónyuge sin figurar en el contrato no le da derecho.",
+      "Que lo que deduzcas no supere lo que pagaste de renta de alquiler menos las ayudas públicas que hayas recibido por el alquiler de ese año.",
+      "Que, si deduces por más de una vivienda, el total no pase de 612 €."
+     ],
+     "menorDe": 36
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/arrendamiento-vivienda-habitual-jovenes.html",
+     "como": 2024,
+     "menorDe": 36
     }
    }
   },
@@ -85,6 +126,24 @@
       "Que estés en el año en que pagaste la primera cantidad por ella o en los cuatro siguientes.",
       "Que, si ya dedujiste por otra vivienda habitual, lo invertido en esta supere lo invertido en aquella."
      ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/adquisicion-vivienda-nueva-construccion-residencia-habitual.html",
+     "cuantia": "7,5 % de lo pagado en el año por la vivienda, con una base máxima de 9.040 € al año",
+     "requisitos": [
+      "Que sea tu primera vivienda: que no tengas ni hayas tenido el 50 % o más de la plena propiedad de otra.",
+      "Que sea de nueva construcción, con el visado del proyecto de ejecución obtenido entre el 1 de septiembre de 2011 y el 31 de diciembre de 2012.",
+      "Que sea una compra (también mientras está en construcción): no valen las ampliaciones ni las rehabilitaciones.",
+      "Que la vivienda esté en Castilla y León y vaya a ser tu residencia habitual.",
+      "Que tengas tu residencia habitual en Castilla y León.",
+      "Que estés en el año en que pagaste la primera cantidad por ella o en los cuatro siguientes.",
+      "Que, si ya dedujiste por otra vivienda habitual, lo invertido en esta supere lo invertido en aquella.",
+      "Que, si vendiste tu vivienda anterior con una ganancia exenta por reinversión, restes esa ganancia de la base y lo invertido supere el precio de la anterior (en lo que dedujiste) más la ganancia."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/adquisicion-vivienda-nueva-construccion-residencia-habitual.html",
+     "como": 2024
     }
    }
   },
@@ -122,6 +181,29 @@
       "Que la compra o rehabilitación sea desde el 1 de enero de 2023; si ya tenías esta deducción de antes, puedes seguir con las condiciones de entonces.",
       "Que tu patrimonio haya crecido en el año al menos lo que has invertido, sin contar intereses ni gastos de financiación."
      ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/adquisicion-rehabilitacion-vivienda-habitual-jovenes-rural.html",
+     "cuantia": "15 % de lo pagado por comprar, construir o rehabilitar la vivienda, con una base máxima de 10.000 € al año",
+     "requisitos": [
+      "Que tengas menos de 36 años el 31 de diciembre.",
+      "Que tu base imponible general más la del ahorro, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta.",
+      "Que tengas tu residencia habitual en Castilla y León y la vivienda vaya a ser tu residencia habitual allí.",
+      "Que sea tu primera vivienda habitual: que no tengas ni hayas tenido el 50 % o más de la plena propiedad de otra.",
+      "Que esté en un municipio o entidad local menor de Castilla y León de no más de 10.000 habitantes (3.000 si está a menos de 30 km de la capital de la provincia) al comprarla o rehabilitarla. Si la construyes, se mira en el primer pago.",
+      "Que la vivienda valga, a efectos del impuesto de la compra, menos de 150.000 €.",
+      "Que sea de nueva construcción o una rehabilitación.",
+      "Para nueva construcción comprada: que sea la primera transmisión y no hayan pasado tres años desde la declaración de obra nueva.",
+      "Para una vivienda que construyes tú: que las obras terminen en un máximo de cuatro años desde que empezaste a invertir.",
+      "Para rehabilitación: que más del 50 % del coste del proyecto sean obras de estructura, fachada, cubierta o análogas.",
+      "Para rehabilitación: que las obras cuesten más del 25 % del precio de compra (si fue en los dos años anteriores) o del valor de mercado, sin contar el suelo.",
+      "Que la compra o rehabilitación sea desde el 1 de enero de 2023. Si ya tenías esta deducción de antes, puedes seguir con los requisitos de entonces, con la base máxima de 10.000 €.",
+      "Que tu patrimonio haya crecido en el año al menos lo que has invertido, sin contar intereses ni gastos de financiación."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/adquisicion-rehabilitacion-vivienda-habitual-jovenes-rural.html",
+     "como": 2024
     }
    }
   },
@@ -155,6 +237,27 @@
       "Para guardería: que sea de Castilla y León y esté inscrita en el registro de centros para la conciliación.",
       "Que no te hayan concedido ayudas de la Junta similares por cuidado de hijos (el bono concilia sí es compatible)."
      ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/cuidado-hijos-menores.html",
+     "cuantia": "Eliges: 30 % de lo pagado a una empleada de hogar (máximo 322 €) o 100 % de la guardería (máximo 1.320 €, menos lo que te corresponda del incremento estatal por maternidad). Los máximos son los mismos en individual y en conjunta",
+     "requisitos": [
+      "Que el 31 de diciembre tus hijos con derecho al mínimo tuvieran menos de 4 años.",
+      "Que dejes a tu hijo al cuidado de otros por trabajo.",
+      "Que ambos padres trabajéis por cuenta propia o ajena y estéis dados de alta en la Seguridad Social o mutualidad.",
+      "Que tu base imponible general más la del ahorro, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta.",
+      "Para empleada de hogar: que esté dada de alta en el sistema especial para empleados del hogar.",
+      "Para empleada de hogar: que la deducción más las subvenciones públicas que recibas por ese gasto no superen lo que pagaste.",
+      "Para guardería: que sea de Castilla y León y esté inscrita en el registro de centros para la conciliación.",
+      "Para guardería: que restes las subvenciones recibidas. La comida solo cuenta por meses completos.",
+      "Para guardería: que las deducciones de ambos progenitores, el incremento por maternidad y las ayudas no superen el gasto.",
+      "Que, si más de una persona tiene derecho por los mismos hijos, lo pagado se reparta a partes iguales, sin pasar del máximo.",
+      "Que no te hayan concedido ayudas similares de la Junta por cuidado de hijos (el bono concilia y las ayudas por reducción de jornada y excedencia sí son compatibles)."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/cuidado-hijos-menores.html",
+     "como": 2024
     }
    }
   },
@@ -183,6 +286,22 @@
       "Que tu base imponible total, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta.",
       "Que no te hayan concedido ayudas de la Junta similares por cuidado de hijos (el bono concilia sí es compatible)."
      ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/cuotas-seguridad-social-empleados-hogar.html",
+     "cuantia": "15 % de las cuotas a la seguridad social que pagaste por un trabajador del hogar, con un máximo de 300 €, tanto en individual como en conjunta",
+     "requisitos": [
+      "Que al final del año tengas un hijo menor de 4 años con derecho al mínimo por descendientes.",
+      "Que pagues cuotas a la Seguridad Social de un empleado de hogar del sistema especial.",
+      "Que tu base imponible total, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta.",
+      "Que seas quien figura como empleador. En matrimonios en gananciales, las cuotas se atribuyen a los dos a partes iguales.",
+      "Que, si más de una persona tiene derecho por los mismos hijos, lo pagado se reparta a partes iguales, sin pasar del máximo.",
+      "Que no te hayan concedido ayudas similares de la Junta por cuidado de hijos (el bono concilia sí es compatible)."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/cuotas-seguridad-social-empleados-hogar.html",
+     "como": 2024
     }
    }
   },
@@ -207,6 +326,21 @@
       "Que acredites el grado con certificado oficial; una pensión de incapacidad permanente total, absoluta o gran invalidez (o retiro por incapacidad) acredita el 33 %.",
       "Que, si tienes incapacidad declarada judicialmente o curatela representativa, se te da por acreditado el 65 %."
      ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/contribuyentes-discapacidad.html",
+     "cuantia": "300 € si tienes 65 años o más con un 33 % de discapacidad o más; 656 € si tienes 65 años o más con un 65 % o más; 300 € si tienes menos de 65 años con un 65 % o más",
+     "requisitos": [
+      "Que tengas un grado de discapacidad del 65 % o más, o del 33 % o más si tienes 65 años o más.",
+      "Que tu base imponible general más la del ahorro, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta.",
+      "Que no seas usuario de residencias públicas o concertadas de Castilla y León.",
+      "Que acredites el grado con certificado oficial. Una pensión de incapacidad permanente total, absoluta o gran invalidez (o de retiro por incapacidad) acredita el 33 %.",
+      "Una incapacidad declarada judicialmente o una curatela representativa acredita el 65 %."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/contribuyentes-discapacidad.html",
+     "como": 2024
     }
    }
   },
@@ -234,6 +368,23 @@
       "Para fundaciones: que estén inscritas en el registro de fundaciones de Castilla y León.",
       "Que tengas el justificante de la donación."
      ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/cantidades-donadas-fundaciones-cyl-recuperacion-patrimonio.html",
+     "cuantia": "15 % de las cantidades donadas. No tiene un máximo propio, pero la suma de las bases de tres deducciones (inversión en patrimonio, donativos para patrimonio y fundaciones, y donativos para I+D+i) no puede pasar del 10 % de tu base liquidable general más la del ahorro",
+     "requisitos": [
+      "Que tu base imponible total, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta.",
+      "Que dones para una de estas tres cosas: conservar patrimonio histórico o cultural; conservar espacios de la red Natura 2000; o apoyar a fundaciones culturales, asistenciales o ecológicas.",
+      "Para patrimonio: que sean bienes situados en Castilla y León e inscritos o inventariados como patrimonio histórico o cultural.",
+      "Para patrimonio: que dones a una administración pública o entidad dependiente, a la Iglesia católica u otra confesión con acuerdo con el Estado, o a una fundación o asociación de la ley de mecenazgo dedicada a restaurar patrimonio.",
+      "Para Natura 2000: que los espacios estén en Castilla y León y dones a una administración pública o entidad dependiente.",
+      "Para fundaciones: que estén inscritas en el registro de fundaciones de Castilla y León y clasificadas como culturales, asistenciales o ecológicas.",
+      "Que tengas el justificante de la donación."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/cantidades-donadas-fundaciones-cyl-recuperacion-patrimonio.html",
+     "como": 2024
     }
    }
   },
@@ -255,6 +406,18 @@
       "Que dones a una de estas: una universidad pública de Castilla y León; o una fundación u otra institución cuya actividad principal sea la investigación, el desarrollo y la innovación empresarial.",
       "Para fundaciones e instituciones: que el dinero financie proyectos desarrollados en Castilla y León."
      ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/cantidades-donadas-fomento-investigacion-desarrollo-innov_.html",
+     "cuantia": "15 % de las cantidades donadas. No tiene un máximo propio, pero la suma de las bases de tres deducciones (inversión en patrimonio, donativos para patrimonio y fundaciones, y donativos para I+D+i) no puede pasar del 10 % de tu base liquidable general más la del ahorro",
+     "requisitos": [
+      "Que dones a una de estas: una universidad pública de Castilla y León; o una fundación u otra institución cuya actividad principal sea la investigación, el desarrollo y la innovación empresarial.",
+      "Para fundaciones e instituciones: que el dinero financie proyectos desarrollados en Castilla y León."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/cantidades-donadas-fomento-investigacion-desarrollo-innov_.html",
+     "como": 2024
     }
    }
   },
@@ -285,6 +448,31 @@
       "Que tengas el documento de familia numerosa expedido por Castilla y León.",
       "Para el incremento de 600 €: que un cónyuge o descendiente tenga una discapacidad del 65 % o más (o incapacidad declarada judicialmente)."
      ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/familia-numerosa.html",
+     "cuantia": "600 € con carácter general; 1.500 € con cuatro descendientes que den derecho al mínimo; 2.500 € con cinco, y 1.000 € más por cada descendiente a partir del sexto. Además, se suman 600 € si hay un cónyuge o descendiente con discapacidad del 65 % o más",
+     "requisitos": [
+      "Que seas miembro de una familia numerosa el 31 de diciembre.",
+      "Que los demás miembros de la familia numerosa convivan contigo.",
+      "Que tengas el documento de familia numerosa expedido por Castilla y León.",
+      "Para los 600 € por discapacidad: que la tengas tú, tu cónyuge o un descendiente con derecho al mínimo, del 65 % o más (o incapacidad declarada judicialmente o curatela representativa).",
+      "Que, si los demás conviven con más de una persona con derecho, en individual el importe se reparta a partes iguales. También se reparte con custodia compartida si ambos progenitores son titulares de familia numerosa.",
+      "Que, si de los dos cónyuges solo tú tienes derecho, apliques la mitad del importe.",
+      "Que, si tu cónyuge no ha residido en Castilla y León, apliques solo la mitad."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/familia-numerosa.html",
+     "cuantia": "600 € con carácter general; 1.500 € con cuatro descendientes que den derecho al mínimo; 2.500 € con cinco, y 1.000 € más por cada descendiente a partir del sexto. Además, se suman 600 € si hay un cónyuge o descendiente con discapacidad del 65 % o más",
+     "requisitos": [
+      "Que seas miembro de una familia numerosa el 31 de diciembre.",
+      "Que los demás miembros de la familia numerosa convivan contigo.",
+      "Que tengas el documento de familia numerosa expedido por Castilla y León, vigente el 31 de diciembre.",
+      "Para los 600 € por discapacidad: que la tengas tú, tu cónyuge o un descendiente con derecho al mínimo, del 65 % o más (o incapacidad declarada judicialmente o curatela representativa).",
+      "Que, si los demás conviven con más de una persona con derecho, en individual el importe se reparta a partes iguales. También se reparte con custodia compartida si ambos progenitores son titulares de familia numerosa.",
+      "Que, si tu cónyuge no ha residido en Castilla y León, apliques solo la mitad."
+     ]
     }
    }
   },
@@ -310,6 +498,24 @@
       "Que la sociedad aumente plantilla, autónomos dependientes o familiares colaboradores ese año o el siguiente y lo mantenga tres años.",
       "Que la entidad te dé un certificado de que se cumplen los requisitos."
      ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/fomento-emprendimiento.html",
+     "cuantia": "20 % de lo invertido, con un máximo de 10.000 €, tanto en individual como en conjunta. La inversión computable del proyecto es de 100.000 € por cada persona/año más de plantilla y 50.000 € por cada autónomo dependiente o familiar colaborador nuevo",
+     "requisitos": [
+      "Que las acciones o participaciones salgan de la constitución o una ampliación de capital (no comprarlas a otro socio).",
+      "Que la sociedad sea anónima, limitada o laboral, con domicilio social y fiscal en Castilla y León, e invierta allí lo recibido.",
+      "O que sea una sociedad cuyo único objeto sea aportar capital a sociedades así y lo haga en seis meses.",
+      "Que adquieras entre el 0,5 % y el 45 % del capital.",
+      "Que las mantengas al menos tres años.",
+      "Que la sociedad aumente plantilla, autónomos dependientes o familiares colaboradores ese año o el siguiente y lo mantenga tres años.",
+      "Que, si inviertes a través de la sociedad que aporta capital, la sociedad final no reduzca su plantilla en Castilla y León.",
+      "Que la entidad te dé un certificado de que se cumplen los requisitos."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/fomento-emprendimiento.html",
+     "como": 2024
     }
    }
   },
@@ -335,6 +541,34 @@
       "Que lo apliques en el año en que se matricula.",
       "Que lo mantengas al menos cuatro años.",
       "Que la factura esté a tu nombre."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/fomento-movilidad-sostenible.html",
+     "cuantia": "15 % de lo destinado a comprar el vehículo nuevo, con un máximo de 4.000 € por cada vehículo",
+     "requisitos": [
+      "Que el vehículo sea un turismo nuevo.",
+      "Que sea eléctrico puro, eléctrico de autonomía extendida o híbrido enchufable con más de 40 kilómetros en modo eléctrico (medidos con el procedimiento WLTP o el que lo sustituya).",
+      "Que no cueste más de 40.000 €, impuestos incluidos.",
+      "Que no esté afecto a una actividad empresarial o profesional, sea de quien sea.",
+      "Que lo apliques en el año en que se matricula.",
+      "Que lo mantengas al menos cuatro años.",
+      "Que la factura esté a tu nombre.",
+      "Que, si tienes derecho a la deducción estatal por ese mismo vehículo, restes su importe de los 4.000 € (no se resta si se matriculó antes del 15 de mayo de 2024, ni a personas fallecidas)."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/fomento-movilidad-sostenible.html",
+     "cuantia": "15 % de lo destinado a comprar el vehículo nuevo, con un máximo de 4.000 € por cada vehículo",
+     "requisitos": [
+      "Que el vehículo sea un turismo nuevo.",
+      "Que sea eléctrico puro, eléctrico de autonomía extendida o híbrido enchufable con más de 40 kilómetros en modo eléctrico (medidos con el procedimiento WLTP o el que lo sustituya).",
+      "Que no cueste más de 40.000 €, impuestos incluidos.",
+      "Que no esté afecto a una actividad empresarial o profesional, sea de quien sea.",
+      "Que lo apliques en el año en que se matricula.",
+      "Que lo mantengas al menos cuatro años.",
+      "Que la factura esté a tu nombre.",
+      "Que, si tienes derecho a la deducción estatal por ese mismo vehículo, aunque la apliques otro año, restes su importe de los 4.000 €."
      ]
     }
    }
@@ -365,6 +599,31 @@
       "Que el hijo te dé derecho al mínimo por descendientes.",
       "Que no te hayan concedido ayudas similares de la Junta por el nacimiento o la adopción, como el bono nacimiento."
      ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/nacimiento-adopcion-hijos.html",
+     "cuantia": "1.010 € por el primer hijo, 1.475 € por el segundo y 2.351 € por el tercero o sucesivos. En municipios de no más de 5.000 habitantes, 1.420 €, 2.070 € y 3.300 € respectivamente. Se duplica si el hijo tiene una discapacidad del 33 % o más",
+     "requisitos": [
+      "Que el hijo haya nacido o sido adoptado en 2024. Si la discapacidad se reconoce después y antes de que cumpla cinco años, el incremento se rige por las reglas del año del nacimiento y se deduce el año del reconocimiento.",
+      "Que el hijo te dé derecho al mínimo por descendientes.",
+      "Para las cantidades del medio rural: que residas en un municipio o entidad local menor de no más de 5.000 habitantes.",
+      "Que, si ambos progenitores tienen derecho y declaran en individual, el importe se reparta a partes iguales.",
+      "Que, si de los dos cónyuges solo tú tienes derecho, apliques la mitad del importe.",
+      "Que, si tu cónyuge no ha residido en Castilla y León en el año, apliques solo la mitad.",
+      "Que no te hayan concedido por ese hijo ayudas similares de la Junta, como el bono nacimiento. Excepción: si el hijo nació en 2023, se le reconoce la discapacidad en 2024 y no se paga la ayuda complementaria del bono, puedes aplicar el incremento."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/nacimiento-adopcion-hijos.html",
+     "cuantia": "1.010 € por el primer hijo, 1.475 € por el segundo y 2.351 € por el tercero o sucesivos. En municipios de no más de 5.000 habitantes, 1.420 €, 2.070 € y 3.300 € respectivamente. Se duplica si el hijo tiene una discapacidad del 33 % o más",
+     "requisitos": [
+      "Que el hijo haya nacido o sido adoptado en 2025. Si la discapacidad se reconoce después y antes de que cumpla cinco años, el incremento se rige por las reglas del año del nacimiento y se deduce el año del reconocimiento.",
+      "Que el hijo te dé derecho al mínimo por descendientes.",
+      "Para las cantidades del medio rural: que residas en un municipio o entidad local menor de no más de 5.000 habitantes.",
+      "Que, si ambos progenitores tienen derecho y declaran en individual, el importe se reparta a partes iguales.",
+      "Que, si tu cónyuge no ha residido en Castilla y León en el año, apliques solo la mitad.",
+      "Que no te hayan concedido por ese hijo ayudas similares de la Junta, como el bono nacimiento. Excepción: si el hijo nació en 2024, se le reconoce la discapacidad en 2025 y no se paga la ayuda complementaria del bono, puedes aplicar el incremento."
+     ]
     }
    }
   },
@@ -388,6 +647,33 @@
       "Que las obras sean una de estas: paneles solares para agua caliente, instalaciones térmicas más eficientes o renovables, ahorro y reutilización de agua, o adaptación por discapacidad.",
       "Que la actuación esté previamente reconocida como protegida en rehabilitación de viviendas.",
       "Que cumplas las condiciones de la antigua deducción estatal por rehabilitación de vivienda habitual (la vigente a 31 de diciembre de 2012).",
+      "Para paneles solares: que cubran al menos el 50 % de la contribución mínima exigida por la normativa de edificación.",
+      "Para accesibilidad: que la persona con discapacidad viva allí y seas tú, tu cónyuge o un pariente hasta el tercer grado."
+     ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/actuaciones-rehabilitacion-subvencionadas.html",
+     "cuantia": "15 % de lo invertido, sobre una base máxima de 20.000 €",
+     "requisitos": [
+      "Que las obras estén subvencionadas por un programa de un plan de vivienda estatal o autonómico, gestionado por la Junta de Castilla y León.",
+      "Que la vivienda esté en Castilla y León y sea o vaya a ser tu vivienda habitual.",
+      "Que las obras sean una de estas: paneles solares para agua caliente, mejoras de instalaciones térmicas (más eficiencia o renovables), ahorro y reutilización de agua, o adaptación por discapacidad.",
+      "Que apliques la deducción en el año en que cobras la subvención.",
+      "Que acredites la subvención con el justificante de la transferencia del órgano que la gestiona.",
+      "Para paneles solares: que cubran al menos el 50 % de la contribución mínima exigida por la normativa de edificación.",
+      "Para accesibilidad: que la persona con discapacidad viva allí y seas tú, tu cónyuge o un pariente hasta el tercer grado."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/actuaciones-rehabilitacion-subvencionadas.html",
+     "cuantia": "15 % de lo invertido, sobre una base máxima de 20.000 €",
+     "requisitos": [
+      "Que las obras estén subvencionadas por un programa de un plan de vivienda estatal o autonómico, gestionado por la Junta de Castilla y León.",
+      "Que la vivienda esté en Castilla y León y sea o vaya a ser tu vivienda habitual.",
+      "Que las obras sean una de estas: paneles solares para agua caliente, mejoras de instalaciones térmicas (más eficiencia o renovables), ahorro y reutilización de agua, o adaptación por discapacidad.",
+      "Que apliques la deducción en el año en que cobras la subvención.",
+      "Que la subvención sea de una de las convocatorias con pagos en 2025: la de 2021 (rehabilitación para conservación, seguridad y accesibilidad) o las de accesibilidad de 2022, 2023 o 2024.",
+      "Que acredites la subvención con el justificante de la transferencia del órgano que la gestiona.",
       "Para paneles solares: que cubran al menos el 50 % de la contribución mínima exigida por la normativa de edificación.",
       "Para accesibilidad: que la persona con discapacidad viva allí y seas tú, tu cónyuge o un pariente hasta el tercer grado."
      ]
@@ -424,6 +710,39 @@
       "Que no te hayan concedido ayudas similares de la Junta, como el bono nacimiento."
      ],
      "sigue": 2
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/partos-adopciones-multiples.html",
+     "cuantia": "50 % de la deducción por nacimiento o adopción si el parto múltiple o la adopción es de dos hijos, y 100 % si es de tres o más. Además, 901 € de deducción adicional durante los dos años siguientes al del último nacimiento o adopción",
+     "requisitos": [
+      "Que hayas tenido o adoptado dos o más hijos a la vez, o que los nacimientos o adopciones separados se produjeran en un plazo de doce meses.",
+      "Que esos hijos te den derecho al mínimo por descendientes.",
+      "Para uno nacido en 2023 y otro en 2024: que hayas convivido con ellos en 2023 y en 2024.",
+      "Para los 901 €: que el parto múltiple o la adopción simultánea sea de 2022 o 2023.",
+      "Que, si ambos progenitores tienen derecho y declaran en individual, el importe se reparta a partes iguales.",
+      "Que, si de los dos cónyuges solo tú tienes derecho, apliques la mitad del importe.",
+      "Que, si tu cónyuge no ha residido en Castilla y León en el año, apliques solo la mitad.",
+      "Que no te hayan concedido ayudas similares de la Junta, como el bono nacimiento.",
+      "En un parto de dos hijos en 2024: que no hayas percibido el bono nacimiento por ninguno.",
+      "En dos partos en doce meses: el bono por el primero no impide deducir por el segundo si por este no lo percibes. El bono percibido en 2023 tampoco impide la deducción de 2024."
+     ],
+     "sigue": 2
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/partos-adopciones-multiples.html",
+     "cuantia": "50 % de la deducción por nacimiento o adopción si el parto múltiple o la adopción es de dos hijos, y 100 % si es de tres o más. Además, 901 € de deducción adicional durante los dos años siguientes al del último nacimiento o adopción",
+     "requisitos": [
+      "Que hayas tenido o adoptado dos o más hijos a la vez, o que los nacimientos o adopciones separados se produjeran en un plazo de doce meses.",
+      "Que esos hijos te den derecho al mínimo por descendientes.",
+      "Para uno nacido en 2024 y otro en 2025: que hayas convivido con ellos en 2024 y en 2025.",
+      "Para los 901 €: que el parto múltiple o la adopción simultánea sea de 2023 o 2024.",
+      "Que, si ambos progenitores tienen derecho y declaran en individual, el importe se reparta a partes iguales.",
+      "Que, si tu cónyuge no ha residido en Castilla y León en el año, apliques solo la mitad.",
+      "Que no te hayan concedido ayudas similares de la Junta, como el bono nacimiento.",
+      "En un parto de dos hijos en 2025: que no hayas percibido el bono nacimiento por ninguno.",
+      "En dos partos en doce meses: el bono por el primero no impide deducir por el segundo si por este no lo percibes. El bono percibido en 2024 tampoco impide la deducción de 2025."
+     ],
+     "sigue": 2
     }
    }
   },
@@ -448,6 +767,21 @@
       "Para un inmueble: que las obras de restauración, rehabilitación o reparación estén autorizadas por el órgano competente o el ayuntamiento.",
       "Para un bien natural: que esté en la red Natura 2000 y la actuación esté autorizada e informada favorablemente por la comunidad."
      ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/cantidades-invertidas-recuperacion-patrimonio-historico-natural.html",
+     "cuantia": "15 % de las cantidades invertidas. No tiene un máximo propio, pero la suma de las bases de tres deducciones (inversión en patrimonio, donativos para patrimonio y fundaciones, y donativos para I+D+i) no puede pasar del 10 % de tu base liquidable general más la del ahorro",
+     "requisitos": [
+      "Que tu base imponible total, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta.",
+      "Que seas titular del inmueble o del bien natural en el que inviertes, situado en Castilla y León.",
+      "Para un inmueble: que sea bien de interés cultural (o esté afectado por esa declaración) o esté inventariado según la ley de patrimonio cultural de Castilla y León y cumpla las condiciones legales.",
+      "Para un inmueble: que las obras de restauración, rehabilitación o reparación estén autorizadas por el órgano competente o el ayuntamiento.",
+      "Para un bien natural: que esté en la red Natura 2000 y la actuación esté autorizada e informada favorablemente por la comunidad."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/cantidades-invertidas-recuperacion-patrimonio-historico-natural.html",
+     "como": 2024
     }
    }
   },
@@ -485,6 +819,24 @@
       "Que las obras cuesten más del 25 % del precio de compra (si fue en los dos años anteriores) o del valor de mercado, sin el suelo.",
       "Que la fianza del alquiler esté depositada."
      ]
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/rehabilitacion-viviendas-medio-rural-destinadas-alquiler.html",
+     "cuantia": "15 % de lo invertido en las obras, sobre una base máxima de 20.000 €, tanto en individual como en conjunta",
+     "requisitos": [
+      "Que la vivienda esté en un municipio o entidad local menor de Castilla y León de no más de 10.000 habitantes (3.000 si está a menos de 30 km de la capital de la provincia) al adquirirla o rehabilitarla.",
+      "Que la vivienda valga, a efectos del impuesto de adquisición, menos de 150.000 €.",
+      "Que más del 50 % del coste del proyecto sean obras de estructura, fachada, cubierta o análogas.",
+      "Que las obras cuesten más del 25 % del precio de compra (si fue en los dos años anteriores) o del valor de mercado, sin el suelo.",
+      "Que la alquiles durante los cinco años siguientes a las obras, y no a tu cónyuge, ascendientes, descendientes ni parientes hasta el tercer grado.",
+      "Que, si en esos años queda sin inquilino, esté anunciada en alquiler y sin ocupar.",
+      "Que el alquiler no pase de 300 € al mes, contando los gastos que pactes que pague el inquilino.",
+      "Que la fianza del alquiler esté depositada."
+     ]
+    },
+    "2025": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/rehabilitacion-viviendas-medio-rural-destinadas-alquiler.html",
+     "como": 2024
     }
    }
   }

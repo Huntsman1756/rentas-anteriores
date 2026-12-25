@@ -1,5 +1,5 @@
 // Textos del resultado que no dependen de la pantalla: resumen para copiar y recordatorio de calendario.
-import casillas2022 from '../data/casillas-2022.json';
+import casillas from '../data/casillas.json';
 import { nombreComunidad } from '../data/comunidades.ts';
 import type { Anio } from '../data/madrid.ts';
 import { enumerar, euros, type Estado, type Resultado, type ResultadoAnio } from './motor.ts';
@@ -16,10 +16,10 @@ export const COMO: Record<Anio, { nombre: string; url: string }> = {
 };
 /** Guías propias, por ejercicio. */
 export const GUIA: Record<Anio, string> = { 2022: '/rectificar-renta/2022/', 2023: '/rectificar-renta/2023/', 2024: '/rectificar-renta/2024/', 2025: '/rectificar-renta/2025/' };
-/** Dónde se declara cada deducción. Los números cambian cada año: por ahora, solo 2022 (anexo de la Orden HFP/310/2023, BOE-A-2023-8118). */
-const CASILLAS: Partial<Record<Anio, Record<string, string[]>>> = { 2022: casillas2022 };
+/** Dónde se declara cada deducción, según el modelo 100 de cada año. El mismo número puede ser otra cosa al año siguiente. */
+const CASILLAS: Record<Anio, Record<string, string[]>> = casillas;
 export function casilla(regla: string, anio: Anio): string | null {
-  const c = CASILLAS[anio]?.[regla];
+  const c = CASILLAS[anio][regla];
   return c ? `${c.length > 1 ? 'casillas' : 'casilla'} ${enumerar(c)}` : null;
 }
 export const nombreAmbito = (id: string) => (id === 'estatal' ? 'Estatal' : nombreComunidad(id));
