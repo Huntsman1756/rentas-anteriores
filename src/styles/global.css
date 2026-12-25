@@ -218,6 +218,8 @@ button { font: inherit; cursor: pointer; touch-action: manipulation; }
 .siguiente ol { padding-left: 1.4rem; }
 .siguiente li { margin-bottom: 0.6rem; }
 
+#titulo-lista { margin: 1.75rem 0 0.5rem; font-size: 1.6rem; }
+#revision { margin-top: 1.75rem; scroll-margin-top: 1rem; }
 #revision h2, #guardado h2 { font-size: 1.3rem; margin-bottom: 0.75rem; }
 #guardado .acciones { margin: 0; }
 #revision table { width: 100%; border-collapse: collapse; margin-bottom: 0.9rem; font-variant-numeric: tabular-nums; }

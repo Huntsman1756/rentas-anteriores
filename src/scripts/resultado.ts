@@ -321,9 +321,8 @@ async function copiar(texto: string, boton: HTMLButtonElement) {
 /** Una hoja por declaración: cuánto queda, cuántas hay que mirar y cómo se corrige. La del plazo más próximo se destaca. */
 function hoja(a: ResultadoAnio, hoy: string, proxima: boolean) {
   const n = a.resultados.filter((r) => r.estado !== 'no').length;
-  const s = el('div', 'cuerpo', el('p', 'cuantas', n ? `${n} ${n === 1 ? 'deducción' : 'deducciones'}` : 'Nada que mirar'));
+  const s = el('div', 'cuerpo', el('p', 'cuantas', `${n} ${n === 1 ? 'deducción' : 'deducciones'}`));
   const li = el('li', `hoja copia-${a.anio}${proxima ? ' proxima' : ''}`, el('p', 'renta', `Renta ${a.anio}`), s);
-  if (!n) { if (a.aviso) s.append(el('p', '', a.aviso)); return li; }
   const como = el('p', '', enlace(`Cómo se pide: ${COMO[a.anio].nombre}`, COMO[a.anio].url));
   como.append(' · ', enlace('Guía paso a paso', GUIA[a.anio]));
   if (!a.abierto) {
@@ -391,11 +390,21 @@ export function pintar(anios: ResultadoAnio[], notas: Anotaciones, ds: Declaraci
     ? `Tienes ${n} ${n === 1 ? 'deducción' : 'deducciones'} que mirar`
     : 'No hemos encontrado nada que mirar';
   porId('entrada-resultado').textContent = n
-    ? `En ${conAlgo.length === 1 ? 'la Renta' : 'las Rentas'} de ${enumerar(conAlgo)}. ${n === 1 ? 'Tiene' : 'Tienen'} que ver con lo que has contado, pero puede que ya ${n === 1 ? 'la' : 'las'} aplicaras o que falte algún requisito.`
+    ? `En ${conAlgo.length === 1 ? 'la Renta de' : `${conAlgo.length} Rentas:`} ${enumerar(conAlgo)}. ${n === 1 ? 'Tiene' : 'Tienen'} que ver con lo que has contado, pero puede que ya ${n === 1 ? 'la' : 'las'} aplicaras o que falte algún requisito.`
     : 'Con lo que has marcado no encaja ninguna. En Comunidades y en Reglas puedes ver todas las que miramos.';
-  porId('con-resultado').hidden = !n;
+  porId('con-resultado').hidden = porId('con-revision').hidden = !n;
+  // Si los ingresos lo descartan todo, el campo sigue ahí para poder corregirlos.
+  porId('afinar').hidden = !n && !descartadas.length;
+  porId('titulo-lista').hidden = n < 2;
+  porId('nota-recuento').hidden = conAlgo.length < 2;
+  // Los años sin nada no gastan una hoja: basta una línea.
+  const vacios = anios.filter((a) => !conAlgo.includes(a.anio));
+  const mudos = vacios.filter((a) => !a.aviso).map((a) => a.anio);
+  const nada = [...(mudos.length ? [`En ${enumerar(mudos)} no ha salido nada que mirar.`] : []), ...vacios.flatMap((a) => (a.aviso ? [`Renta ${a.anio}: ${a.aviso}`] : []))];
+  porId('nada-que-mirar').textContent = nada.join(' ');
+  porId('nada-que-mirar').hidden = !nada.length;
   const proxima = conAlgo.find((a) => anios.some((x) => x.anio === a && x.abierto));
-  porId('hojas').replaceChildren(...anios.map((a) => hoja(a, hoyLocal(), a.anio === proxima)));
+  porId('hojas').replaceChildren(...anios.filter((a) => conAlgo.includes(a.anio)).map((a) => hoja(a, hoyLocal(), a.anio === proxima)));
   porId('deducciones').replaceChildren(...mirar.map(tarjeta));
   recuento();
   porId('descartadas').hidden = !descartadas.length;

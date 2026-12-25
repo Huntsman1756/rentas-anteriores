@@ -97,12 +97,39 @@ import { caducidad } from '../lib/motor.ts';
         <p class="guia" id="entrada-resultado"></p>
         <div id="con-resultado">
           <ul id="hojas" class="hojas" aria-label="Plazo de cada declaración"></ul>
+          <p id="nada-que-mirar"></p>
+          <h2 id="titulo-lista">Mira una a una</h2>
+          <p>Con tu declaración delante, di si ya aplicaste cada deducción. En el PDF, busca el número de su casilla con Ctrl + F.</p>
+          <p>Si eliges <b>«No la apliqué»</b> o <b>«La apliqué en parte»</b>, en la mayoría te pediremos algún dato, como lo que pagaste, para calcular el ahorro. El total sale en <a href="#revision">Tu revisión</a>, al final de la lista.</p>
+        </div>
+        <details class="tarjeta" id="afinar">
+          <summary>Descartar las que no encajen por tus ingresos</summary>
+          <p class="ayuda">Lo comprobamos en las de Madrid y en alguna estatal. En las de otras comunidades, el límite está entre los requisitos. Con tu declaración delante, suma las casillas 0435 y 0460. Rellena solo lo que sepas: el resultado cambia al momento.</p>
+          {ANIOS.map((a) => (
+            <fieldset class="ingresos" data-anio={a}>
+              <legend>Renta {a}</legend>
+              <label>Declaración<select name="modalidad" id={`modalidad-${a}`}><option value="">No lo sé</option><option value="individual">Individual</option><option value="conjunta">Conjunta</option></select></label>
+              <label>Tu suma, en euros<input name="base" id={`base-${a}`} type="text" inputmode="decimal" placeholder="21.500,00" /><em>Escríbelo así: 21.500,75</em></label>
+              <label>Suma de toda la unidad familiar<input name="baseFamilia" id={`familia-${a}`} type="text" inputmode="decimal" placeholder="43.000,00" /><em>Escríbelo así: 43.000,75</em></label>
+              <label>Miembros de la unidad familiar<select name="miembros" id={`miembros-${a}`}><option value="">No lo sé</option>{[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => <option>{n}</option>)}</select></label>
+            </fieldset>
+          ))}
+        </details>
+        <div class="tarjeta" id="falta-edad" hidden>
+          <label for="edad-resultado">¿En qué año naciste?</label>
+          <p class="ayuda" id="ayuda-edad"></p>
+          <input id="edad-resultado" type="text" inputmode="numeric" maxlength="4" placeholder="1992" autocomplete="off" aria-describedby="ayuda-edad" />
+        </div>
+        <ul id="deducciones" class="lista"></ul>
+        <details class="descartadas" id="descartadas" hidden><summary id="titulo-descartadas"></summary><ul id="lista-descartadas"></ul></details>
+        <div id="con-revision">
           <section class="tarjeta" id="revision">
             <h2>Tu revisión</h2>
             <table>
               <thead><tr><th scope="col">Renta</th><th scope="col">Detectadas</th><th scope="col">Aplicadas</th><th scope="col">Pendientes</th><th scope="col">Sin mirar</th></tr></thead>
               <tbody id="recuento"></tbody>
             </table>
+            <p class="ayuda" id="nota-recuento">Una deducción que sirve para varias Rentas cuenta una vez en cada una.</p>
             <div id="ahorro" hidden>
               <h3>Ahorro posible</h3>
               <table>
@@ -129,7 +156,6 @@ import { caducidad } from '../lib/motor.ts';
                 ))}
               </details>
             </div>
-            <p class="ayuda">Con tu declaración delante, di en cada deducción si ya la aplicaste. En el PDF, busca el número de su casilla con Ctrl + F. En la mayoría de las pendientes, como el alquiler, la guardería o los donativos, puedes dar algún dato más para calcular el ahorro posible. Que esté pendiente no quiere decir que te toque: depende de los requisitos.</p>
             <label class="casilla"><input type="checkbox" id="guardar" aria-describedby="ayuda-guardar" /><span>Guardar en este dispositivo para seguir otro día</span></label>
             <p class="ayuda" id="ayuda-guardar">Tus respuestas se guardan en este navegador y no salen de él. No lo marques si el dispositivo es compartido. Para borrarlas, desmárcalo.</p>
           </section>
@@ -138,27 +164,7 @@ import { caducidad } from '../lib/motor.ts';
             <button type="button" class="boton suave" id="copiar">Copiar resumen</button>
           </div>
           <textarea id="texto-copia" readonly rows="8" aria-label="Resumen para copiar" hidden></textarea>
-          <details class="tarjeta" id="afinar">
-            <summary>Descartar las que no encajen por tus ingresos</summary>
-            <p class="ayuda">Lo comprobamos en las de Madrid y en alguna estatal. En las de otras comunidades, el límite está entre los requisitos. Con tu declaración delante, suma las casillas 0435 y 0460. Rellena solo lo que sepas: el resultado cambia al momento.</p>
-            {ANIOS.map((a) => (
-              <fieldset class="ingresos" data-anio={a}>
-                <legend>Renta {a}</legend>
-                <label>Declaración<select name="modalidad" id={`modalidad-${a}`}><option value="">No lo sé</option><option value="individual">Individual</option><option value="conjunta">Conjunta</option></select></label>
-                <label>Tu suma, en euros<input name="base" id={`base-${a}`} type="text" inputmode="decimal" placeholder="21.500,00" /><em>Escríbelo así: 21.500,75</em></label>
-                <label>Suma de toda la unidad familiar<input name="baseFamilia" id={`familia-${a}`} type="text" inputmode="decimal" placeholder="43.000,00" /><em>Escríbelo así: 43.000,75</em></label>
-                <label>Miembros de la unidad familiar<select name="miembros" id={`miembros-${a}`}><option value="">No lo sé</option>{[1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map((n) => <option>{n}</option>)}</select></label>
-              </fieldset>
-            ))}
-          </details>
         </div>
-        <div class="tarjeta" id="falta-edad" hidden>
-          <label for="edad-resultado">¿En qué año naciste?</label>
-          <p class="ayuda" id="ayuda-edad"></p>
-          <input id="edad-resultado" type="text" inputmode="numeric" maxlength="4" placeholder="1992" autocomplete="off" aria-describedby="ayuda-edad" />
-        </div>
-        <ul id="deducciones" class="lista"></ul>
-        <details class="descartadas" id="descartadas" hidden><summary id="titulo-descartadas"></summary><ul id="lista-descartadas"></ul></details>
         <section class="siguiente">
           <h2>Antes de corregir nada</h2>
           <ol>
