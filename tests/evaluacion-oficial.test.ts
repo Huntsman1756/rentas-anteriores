@@ -169,3 +169,22 @@ describe('autonómicas', () => {
     expect([da('sin'), da('h2'), da('con')]).toEqual([330, 528, null]);
   });
 });
+
+// La regla es la de la consulta o la resolución; las cantidades son nuestras.
+describe('doctrina de la DGT y del TEAC', () => {
+  test('V1565-26: los primeros 250 € de los donativos son para el conjunto, no para cada entidad', () => {
+    expect(sale({ marca: ['ong'], anio: 2024 }, 'donativosOng', { gastos: { general: 400 } })).toBe(250 * 0.8 + 150 * 0.4);
+  });
+  test('V1621-26: donativos repetidos sin bajar, el 45 % desde los 250 €', () => {
+    expect(sale({ marca: ['ong'], anio: 2024 }, 'donativosOng', { gastos: { reiterado: 1000 } })).toBe(250 * 0.8 + 750 * 0.45);
+  });
+  test('V0949-24: un punto de recarga pagado en 2022 no da derecho', () => {
+    const { anios } = responder({ marca: ['recarga'], anio: 2022 }, {});
+    expect(anios[0]!.resultados.filter((r) => r.regla === 'puntoRecarga' && r.estado !== 'no')).toEqual([]);
+  });
+  test.each(ANIOS)('TEAC 00/05409/2025: el convenio especial de cuidadores vale para las ayudas por personas a cargo · %i', (anio) => {
+    const { anios } = responder({ marca: ['discapacidad', 'titulo'], anio }, {});
+    for (const regla of ['discapacidadACargo', 'familiaNumerosa'])
+      expect(JSON.stringify(anios[0]!.resultados.find((r) => r.regla === regla)), regla).toContain('00/05409/2025');
+  });
+});

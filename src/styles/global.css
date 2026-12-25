@@ -237,6 +237,8 @@ button { font: inherit; cursor: pointer; touch-action: manipulation; }
 #revision { margin-top: 1.75rem; scroll-margin-top: 1rem; }
 #revision h2, #guardado h2 { font-size: 1.3rem; margin-bottom: 0.75rem; }
 #guardado .acciones { margin: 0; }
+/* Solo para lectores de pantalla: el título ya se ve encima de la tabla. */
+.solo-lector { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 #revision table { width: 100%; border-collapse: collapse; margin-bottom: 0.9rem; font-variant-numeric: tabular-nums; }
 #revision th, #revision td { padding: 0.45rem 0.2rem; border-bottom: 1px solid var(--linea); text-align: right; }
 #revision th:first-child { text-align: left; }

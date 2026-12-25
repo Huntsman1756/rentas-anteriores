@@ -128,6 +128,7 @@ import { caducidad } from '../lib/motor.ts';
           <section class="tarjeta" id="revision">
             <h2>Tu revisión</h2>
             <table>
+              <caption class="solo-lector">Deducciones detectadas, aplicadas y pendientes en cada Renta</caption>
               <thead><tr><th scope="col">Renta</th><th scope="col">Detectadas</th><th scope="col">Aplicadas</th><th scope="col">Pendientes</th><th scope="col">Sin mirar</th></tr></thead>
               <tbody id="recuento"></tbody>
             </table>
@@ -135,6 +136,7 @@ import { caducidad } from '../lib/motor.ts';
             <div id="ahorro" hidden>
               <h3>Ahorro posible</h3>
               <table>
+                <caption class="solo-lector">Ahorro posible en cada Renta</caption>
                 <thead><tr><th scope="col">Renta</th><th scope="col">Calculado</th><th scope="col">Condicionado</th><th scope="col">Sin calcular</th></tr></thead>
                 <tbody id="ahorro-anios"></tbody>
               </table>

@@ -42,6 +42,8 @@ const porCargo = (propias: { cuantia: string; citas: string[]; condiciones: stri
     ],
     condiciones: [
       'Que ese año trabajaras de alta, cobraras paro o un subsidio de desempleo, o tuvieras una pensión pública. No valen las ayudas a la dependencia ni un plan de pensiones. Cuentan solo los meses en que se cumple.',
+      // TEAC 00/05409/2025, de 24-09-2026 (unificación de criterio). La ficha no lo dice y la DGT decía lo contrario.
+      'También vale si cuidabas a un familiar dependiente con el convenio especial de la Seguridad Social para cuidadores no profesionales. Hacienda lo negaba, pero el Tribunal Económico-Administrativo Central lo aceptó en septiembre de 2026 (resolución 00/05409/2025): cítala si la pides.',
       ...propias.condiciones,
       NO_COBRADA,
     ],
@@ -166,6 +168,7 @@ const DATOS = {
     condiciones: [
       'Que siguieras en la misma vivienda. Un contrato nuevo sobre esa misma casa cuenta como continuación.',
       'Que pagaras ese alquiler antes de 2015 y ya entonces cumplieras los requisitos, aunque no la pidieras.',
+      'Si el contrato está a nombre de varios, cuenta solo tu parte.',
     ],
   }))),
   obrasVivienda: una('Obras de eficiencia energética en tu vivienda', reglas(ANIOS, () => [
@@ -180,6 +183,7 @@ const DATOS = {
       'Para el 20 %: que la demanda de calefacción y refrigeración bajara al menos un 7 %.',
       'Para el 40 %: que el consumo de energía primaria no renovable bajara al menos un 30 %, o la vivienda pasara a letra A o B.',
       `Que la casa sea tuya y sea tu vivienda habitual, o la tuvieras alquilada como vivienda. Si aún la querías alquilar, tenía que estar alquilada antes del 31 de diciembre de ${FIN_ALQUILAR[a]}. No valen las segundas residencias.`,
+      'Si la casa es de varios, cada uno cuenta lo que pagó, sin pasar de su parte de la casa.',
       'Que no fuera la construcción de una casa nueva, ni obras en garajes, trasteros, jardines o piscinas, ni en una parte que uses para tu negocio.',
       'Que no apliques por esas mismas obras la deducción por rehabilitar el edificio entero.',
       `Que las obras se pagaran desde el 6 de octubre de 2021 y el certificado final sea, como tarde, del 31 de diciembre de ${FIN_OBRAS[a]}.`,

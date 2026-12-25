@@ -81,4 +81,19 @@ Qué hemos decidido donde la ficha oficial no lo deja claro o donde la cuenta es
 - Algunas incompatibilidades son solo por el mismo hijo, vivienda o donativo. Se tratan como totales para no prometer de más.
 - Dos deducciones de 2024 (Extremadura, viviendas vacías; Illes Balears, ascendientes mayores de 65 años) solo eran para personas fallecidas antes de cierta fecha. No se calculan.
 - Topes que varias deducciones comparten, como el 30 % de la cuota en el mecenazgo de La Rioja, se avisan pero no se suman entre ellas.
-- No está confirmado que en una rectificación se pueda cambiar una deducción ya aplicada por otra incompatible. Esa mejora sale siempre condicionada y con aviso.
+- Cambiar en una rectificación una deducción ya aplicada por otra incompatible: sigue sin confirmar. Sale siempre condicionada y con aviso (ver «Doctrina»).
+
+## Doctrina
+
+Consultas de la Dirección General de Tributos (DGT) y criterios del Tribunal Económico-Administrativo Central (TEAC), buscados en [doctrina.h1756.es](https://doctrina.h1756.es/) el 25-12-2026. Los criterios del TEAC en unificación obligan a Hacienda. La DGT no resuelve dudas sobre deducciones autonómicas: le tocan a cada comunidad (artículo 55.2.a de la Ley 22/2009; lo recuerda la V1349-26). Por eso las dudas autonómicas de este documento siguen abiertas.
+
+| Duda | Qué dice | En la web |
+|---|---|---|
+| ¿Se puede pedir después una deducción olvidada? | Sí, rectificando la Renta del año que tocaba, no en otra posterior (V5302-26, sobre obras del edificio) | Es lo que se propone |
+| ¿Se puede cambiar una deducción aplicada por otra incompatible? | Sin respuesta directa. Es una opción que no se puede cambiar fuera de plazo (artículo 119.3 de la Ley General Tributaria) cuando la norma da a elegir entre «regímenes jurídicos tributarios diferentes y excluyentes»; si no, es un derecho y se puede rectificar (TEAC 00/06769/2024 y 00/06913/2025). Ninguna de las dos trata de deducciones incompatibles entre sí | Condicionado y con aviso |
+| ¿Tiene derecho a las ayudas por familia numerosa o discapacidad quien solo cuida a un familiar dependiente, con convenio especial? | Sí (TEAC 00/05409/2025, de 24-09-2026, sobre una Renta de 2022). La DGT decía que no | Añadido a los requisitos |
+| ¿Hace falta el título de familia numerosa? | No: vale cualquier prueba de que se cumplía (TEAC 00/00816/2021) | Ya estaba, en la estatal |
+| Vivienda anterior a 2013 que nunca se dedujo | Vale si no había obligación de declarar o no había cuota. No vale si hubo cuota y no se aplicó (TEAC 00/00765/2023) | Ya estaba |
+| Alquiler anterior a 2015 con contrato nuevo | Sigue valiendo en la misma casa (V1140-20), también si cambia el dueño por herencia (V1191-22). Con varios inquilinos, solo la parte de cada uno (V2782-20). No vale para el hijo que se subroga y no pagaba antes de 2015 (V1476-22) | Añadida la parte de cada uno |
+| Obras de eficiencia en una casa de varios | Cada dueño cuenta lo que pagó, en proporción a su parte, aunque la factura esté a nombre de uno (V5570-26). En individual, el máximo es para cada declaración (V5395-26). Las dos tratan de la del 60 % | Añadida la parte de cada uno |
+| Los primeros 250 € de los donativos | Son para el conjunto, no para cada entidad (V1565-26) | Ya se calculaba así, con prueba |
