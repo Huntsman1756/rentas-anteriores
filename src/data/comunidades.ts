@@ -53,10 +53,10 @@ export const nombreComunidad = (id: string) => COMUNIDADES.find(([c]) => c === i
 export const tributa = (id: string) => !['navarra', 'pais-vasco', 'fuera'].includes(id);
 
 const archivos = import.meta.glob<Territorio>('./comunidades/*.json', { import: 'default' });
-/** Descarga solo las comunidades elegidas. Las que no tienen archivo no necesitan ninguno. */
+/** Descarga siempre todas y devuelve las elegidas: pedir solo una diría al servidor en qué comunidad se vive. */
 export async function cargar(ids: string[]): Promise<Territorios> {
-  const pares = await Promise.all([...new Set(ids)].map(async (id) => [id, await archivos[`./comunidades/${id}.json`]?.()] as const));
-  return Object.fromEntries(pares.filter((p): p is [string, Territorio] => !!p[1]));
+  const todas = await Promise.all(Object.values(archivos).map((traer) => traer()));
+  return Object.fromEntries(todas.filter((t) => ids.includes(t.id)).map((t) => [t.id, t]));
 }
 
 export const idOtra = (texto: string) => `otra:${texto}`;

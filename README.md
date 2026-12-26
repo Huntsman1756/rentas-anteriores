@@ -60,6 +60,7 @@ Cómo cambiar una regla, en [`CONTRIBUTING.md`](CONTRIBUTING.md).
 | `npm run vigilar` | Leyes que cambian en el BOE, plazos y Rentas nuevas |
 | `npm run segunda-lectura` | Dos modelos contrastan reglas y fichas (necesita `NAN_API_KEY`) |
 | `node scripts/cobertura.mjs` | Rehace `docs/cobertura.md` tras cambiar una regla |
+| `node scripts/ejercicios.mjs` | Dice qué años toca un cambio y rehace `docs/ejercicios.json` |
 | `node scripts/normas.mjs` | Rehace la norma de cada deducción, para el informe del asesor |
 | `node scripts/normativa.mjs <legalize-es> [copia-anterior]` | Residencia fiscal y gastos vitales de Asturias |
 | `python scripts/manuales.py` | Inventario y páginas de los manuales (necesita pymupdf y los PDF en `manuales/`) |
@@ -72,9 +73,12 @@ Cómo cambiar una regla, en [`CONTRIBUTING.md`](CONTRIBUTING.md).
 
 ## Cómo se mantiene fiable
 
+**Última revisión de las reglas: 26 de diciembre de 2026**, con las fichas oficiales y casos de Renta WEB Open. Ningún asesor fiscal las ha revisado. Qué se ha contrastado, en [`docs/cobertura.md`](docs/cobertura.md); dónde no coinciden ley, manuales y simulador, en [`docs/interpretaciones.md`](docs/interpretaciones.md#discrepancias).
+
 | Riesgo | Control |
 |---|---|
 | Aplicar a un año la regla de otro | Una regla por deducción y año, con la ficha de ese año. Lo que solo aclara una ficha posterior se dice |
+| Un cambio que afecte sin querer a otro año | Una huella por deducción y año (`docs/ejercicios.json`): si cambia una y no se ha apuntado, fallan las pruebas |
 | Una cifra mal copiada | Una prueba exige que cada cifra aparezca en una cita literal |
 | Una cuenta mal hecha | Los ejemplos resueltos de los manuales de Hacienda son pruebas, de principio a fin |
 | Que la cuenta no dé lo mismo que la oficial | Casos inventados comparados con el simulador de Hacienda, Renta WEB Open: `docs/casos-renta-web-open.md` |
@@ -82,6 +86,7 @@ Cómo cambiar una regla, en [`CONTRIBUTING.md`](CONTRIBUTING.md).
 | La AEAT cambia una ficha | Se compara la huella de su texto cada semana. Avisa, pero no cambia nada |
 | Fallos en los límites | Pruebas a ambos lados: 34/35, 39/40 años, un céntimo por encima |
 | Un error ya corregido que afecte a quien usó la web antes | Lista pública de correcciones (`src/data/correcciones.ts`) |
+| Que una respuesta salga del navegador | `npm run recorrido` rellena todo con datos inventados en las 15 comunidades y falla si alguna petición lleva datos o delata la comunidad. También intenta sacarlos y comprueba que el navegador lo impide |
 | Cambia una ley, vence un plazo o sale otra Renta | `npm run vigilar`, cada semana. Qué hacer: `docs/mantenimiento.md` |
 | Una regla mal entendida o incompleta | `npm run segunda-lectura`: dos modelos contrastan por separado cada texto con su ficha |
 

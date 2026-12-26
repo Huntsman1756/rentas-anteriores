@@ -1,6 +1,7 @@
 // Examen con los ejemplos resueltos de los manuales de Renta de la Agencia Tributaria (docs/manuales.json).
 // De principio a fin: lo que marcaría esa persona → deducciones que salen → lo que se calcula con lo que anota.
 // El resultado esperado es el del manual, nunca el nuestro. Si uno falla, se corrige la regla, no el ejemplo.
+import { readFileSync, writeFileSync } from 'node:fs';
 import { describe, expect, test } from 'vitest';
 import { COMUNIDADES, cargar } from '../src/data/comunidades.ts';
 import { ANIOS, type Anio } from '../src/data/madrid.ts';
@@ -213,7 +214,10 @@ describe('doctrina de la DGT y del TEAC', () => {
 
 // Resultados anotados a mano en Renta WEB Open, el simulador de Hacienda, el 25-12-2026: lo que bajan la 0570 y la 0571.
 describe('Renta WEB Open', () => {
-  const suma = (p: Persona, notas: Record<string, Nota>) => { const f = responder(p, notas).fila!; return f.calculada + f.condicionada; };
+  // Qué deducciones y años se han comparado de verdad: al final se contrasta con tests/contrastadas.json.
+  const vistas: Record<string, Anio[]> = {};
+  const apunta = (regla: string, anio: Anio) => { if (!vistas[regla]?.includes(anio)) (vistas[regla] ??= []).push(anio); };
+  const suma = (p: Persona, notas: Record<string, Nota>) => { for (const k of Object.keys(notas)) apunta(k, p.anio); const f = responder(p, notas).fila!; return f.calculada + f.condicionada; };
   const justa: Declaracion = { estatal: 842.44, autonomica: 698.55 };
   const madrid: Persona = { marca: ['alquiler', 'ong'], anio: 2024, vive: 'madrid', nacimiento: 1995, casillas: justa };
 
@@ -253,6 +257,7 @@ describe('Renta WEB Open', () => {
     ['12 · Canarias, madre con discapacidad y 3.000 € de cuotas', 'canarias/familiares-dependientes-discapacidad', 2025, { unidades: 1, suma: 3000 }, {}, 1100],
     ['13 · Castilla-La Mancha, 10.000 € en una empresa nueva', 'castilla-la-mancha/inversion-adquisicion-acciones-participaciones', 2025, { gasto: 10000 }, {}, 2000],
   ])('%s', (_, regla, anio, nota, d, importe) => {
+    apunta(regla, anio);
     expect(calcular({ regla, estado: 'mirar' }, anio, { marca: 'no', entre: 1, ...nota }, d)).toMatchObject({ bruto: importe });
   });
   test.each<[string, string, Nota, Declaracion, number]>([
@@ -268,6 +273,7 @@ describe('Renta WEB Open', () => {
     ['23 · Extremadura, ELA propia y de la madre', 'extremadura/destinada-enfermos-esclerosis-lateral-amiotrofica-familiares', { caso: 'ambos' }, {}, 4000],
     ['23 · Extremadura, solo la de la madre', 'extremadura/destinada-enfermos-esclerosis-lateral-amiotrofica-familiares', { caso: 'familiar' }, {}, 2000],
   ])('%s', (_, regla, nota, d, importe) => {
+    apunta(regla, 2025);
     expect(calcular({ regla, estado: 'mirar' }, 2025, { marca: 'no', entre: 1, ...nota }, d)).toMatchObject({ bruto: importe });
   });
   test.each<[string, string, Anio, Nota, Declaracion, number]>([
@@ -279,9 +285,10 @@ describe('Renta WEB Open', () => {
     ['31 · Extremadura, pueblo pequeño: 15 % de la cuota íntegra', 'extremadura/residir-habitualmente-municipios-menos-3000-habitantes', 2025, {}, { integra: 2107 }, 316.05],
     ['31 · Extremadura, mudanza: 50 % de la misma cuota íntegra', 'extremadura/contribuyentes-que-trasladen-residencia-habitual-extremadura', 2025, { caso: 'general' }, { integra: 2107 }, 1053.5],
   ])('%s', (_, regla, anio, nota, d, importe) => {
+    apunta(regla, anio);
     expect(calcular({ regla, estado: 'mirar' }, anio, { marca: 'no', entre: 1, ...nota }, d)).toMatchObject({ bruto: importe });
   });
-  // De 2022 a 2024. El 35 no está: el simulador deja escribir cuántos hijos cuentan, así que no aclara nada.
+  // De 2022 a 2024. El 35 va aparte, más abajo.
   const de = (vive: string, anio: Anio, marca: string[], nacimiento: number, base: number, hijos: number[] = [], modalidad: 'individual' | 'conjunta' = 'individual'): Persona => ({ marca, anio, vive, nacimiento, hijos: hijos.map((n) => ({ nacimiento: n })), ingresos: { modalidad, base } });
   const gastos = (...xs: Record<string, number>[]) => xs.map((g) => ({ gastos: g }));
   const catalana = 'cataluna/alquiler-vivienda-habitual', gallega = 'galicia/familia-numerosa';
@@ -304,6 +311,7 @@ describe('Renta WEB Open', () => {
     ['47 · Castilla-La Mancha 2024, guardería al cumplir 3 entre dos', de('castilla-la-mancha', 2024, ['guarderia'], 1990, 20000, [2021]), 'castilla-la-mancha/gastos-guarderia', { entre: 2, hijos: [{ etapa: 'cumple', gastos: { guarderia: 600 } }] }, 125],
     ['48 · Madrid 2024, cambio de ciclo de infantil', de('madrid', 2024, ['colegio'], 1988, 30000, [2021]), 'educacion', { hijos: [{ etapa: 'cambio', gastos: { escolaridad: 7000 } }] }, 1031],
   ])('%s', (_, p, regla, nota, importe) => {
+    apunta(regla, p.anio);
     expect(sale(p, regla, { entre: 1, ...nota })).toBe(importe);
   });
   // Muestra al azar de 2022, comparada a ciegas: los importes de la web se guardaron antes de ver los del simulador.
@@ -334,6 +342,7 @@ describe('Renta WEB Open', () => {
     ['72 · canarias', de('canarias', 2022, ['titulo'], 1980, 35000, [2010, 2013, 2016]), 'canarias/familia-numerosa', { caso: 'general' }, 540],
     ['73 · madrid', de('madrid', 2022, ['colegio'], 1985, 30000, [2012]), 'educacion', { hijos: [{ etapa: 'colegio', gastos: { escolaridad: 3000, uniforme: 200 } }] }, 460],
   ])('muestra de 2022: %s', (_, p, regla, nota, importe) => {
+    apunta(regla, p.anio);
     expect(sale(p, regla, { entre: 1, ...nota })).toBe(importe);
   });
   test('los cortes comprobados: vivienda en Canarias desde 33.000 € y alquiler en Castilla y León con 36 años', () => {
@@ -344,6 +353,7 @@ describe('Renta WEB Open', () => {
     expect([1988, 1989].map(joven)).toEqual(['no', 'mirar']);
   });
   test('35 · Illes Balears 2023, idiomas: solo sube el máximo por los hijos con gasto', () => {
+    apunta('illes-balears/gastos-aprendizaje-extraescolar-idiomas-extranjeros', 2023);
     const da = (...idiomas: number[]) => sale(de('illes-balears', 2023, ['idiomas'], 1985, 30000, [2012, 2014]), 'illes-balears/gastos-aprendizaje-extraescolar-idiomas-extranjeros', { entre: 1, hijos: gastos(...idiomas.map((n) => ({ idiomas: n }))) });
     expect(da(1000, 0)).toBe(110);
     expect(da(1000, 100)).toBe(165);
@@ -365,12 +375,19 @@ describe('Renta WEB Open', () => {
     ['30 · Cataluña, alquiler con 35.000 € de base imponible', en2025('cataluna', 'alquiler', 1995, 35000), 'cataluna/alquiler-vivienda-habitual', { caso: 'general', gasto: 8000 }, 500],
     ['32 · La Rioja, luz con 18.030 € exactos de base liquidable', { ...en2025('la-rioja', 'suministros', 1995, 18030), casillas: { base: 18030 } }, 'la-rioja/suministro-luz-gas-uso-domestico-emancipados', { caso: 'general', gasto: 800 }, 120],
   ])('%s', (_, p, regla, nota, importe) => {
+    apunta(regla, p.anio);
     expect(sale(p, regla, { entre: 1, ...nota })).toBe(importe);
   });
   test('11 · Murcia, idiomas con una base de 25.000 € exactos: no hay derecho', () => {
+    apunta('murcia/gastos-ensenanza-idiomas', 2025);
     const idiomas = (base: number) => responder({ marca: ['idiomas'], anio: 2025, vive: 'murcia', hijos: [{ nacimiento: 2015 }], ingresos: { modalidad: 'individual', base } }, {})
       .anios[0]!.resultados.find((r) => r.regla === 'murcia/gastos-ensenanza-idiomas')?.estado;
     expect(idiomas(25000)).toBe('no');
     expect(idiomas(24999.99)).toBe('mirar');
+  });
+  test('la lista de contrastadas está al día', () => {
+    const orden = Object.fromEntries(Object.keys(vistas).sort().map((k) => [k, vistas[k]!.sort()]));
+    if (process.env.ESCRIBIR) writeFileSync(new URL('contrastadas.json', import.meta.url), `{\n${Object.entries(orden).map(([k, v]) => `  ${JSON.stringify(k)}: ${JSON.stringify(v)}`).join(',\n')}\n}\n`);
+    expect(JSON.parse(readFileSync(new URL('contrastadas.json', import.meta.url), 'utf8'))).toEqual(orden);
   });
 });

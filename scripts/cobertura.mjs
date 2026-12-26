@@ -9,6 +9,7 @@ import { OTRAS } from '../src/data/otras.ts';
 import { MOTIVO, PENDIENTES } from '../src/data/pendientes.ts';
 
 const DESTINO = new URL('../docs/cobertura.md', import.meta.url);
+const CONTRASTADAS = JSON.parse(readFileSync(new URL('../tests/contrastadas.json', import.meta.url), 'utf8'));
 const CARPETA = new URL('../src/data/comunidades/', import.meta.url);
 const propias = (xs) => Object.entries(xs).map(([clave, r]) => ({ clave, nombre: r.nombre, anios: ANIOS.filter((a) => r.anios[a] && !r.anios[a].noAplicable) }));
 const ambitos = [
@@ -41,13 +42,16 @@ const parciales = ambitos.flatMap((a) => a.filas.flatMap((f) => {
   return casos.length ? [[a.nombre, f.nombre, casos.join('; ')]] : [];
 }));
 
+const contrastadas = ambitos.flatMap((a) => a.filas.filter((f) => CONTRASTADAS[f.clave]).map((f) => [a.nombre, f.nombre, CONTRASTADAS[f.clave].join(', ')]));
+const nContrastadas = (filas) => filas.reduce((n, f) => n + (CONTRASTADAS[f.clave]?.length ?? 0), 0);
+
 const texto = `# Cobertura del cálculo
 
 Lo genera \`node scripts/cobertura.mjs\`. No se edita a mano.
 
-Cada casilla cuenta deducciones de ese ejercicio: las que se calculan (enteras o en algunos casos) entre todas las que se muestran. Que se calcule no quiere decir que el importe sea definitivo: puede quedar condicionado.
+Cada casilla cuenta deducciones de ese ejercicio: las que se calculan (enteras o en algunos casos) entre todas las que se muestran. Que se calcule no quiere decir que el importe sea definitivo: puede quedar condicionado. «Contrastadas» son las que tienen al menos un caso comparado con Renta WEB Open ese año.
 
-${tabla(['Ámbito', ...ANIOS, 'Total'], [...ambitos.map((a) => [a.nombre, ...ANIOS.map((x) => cuenta(a.filas, x)), cuenta(a.filas)]), ['**Todas**', ...ANIOS.map((x) => cuenta(todas, x)), `**${cuenta(todas)}**`]])}
+${tabla(['Ámbito', ...ANIOS, 'Total', 'Contrastadas'], [...ambitos.map((a) => [a.nombre, ...ANIOS.map((x) => cuenta(a.filas, x)), cuenta(a.filas), nContrastadas(a.filas)]), ['**Todas**', ...ANIOS.map((x) => cuenta(todas, x)), `**${cuenta(todas)}**`, `**${nContrastadas(todas)}**`]])}
 
 ## Sin calcular, y por qué
 
@@ -56,6 +60,12 @@ ${tabla(['Ámbito', 'Deducción', 'Rentas', 'Motivo'], pendientes)}
 ## Calculadas salvo en algunos casos
 
 ${tabla(['Ámbito', 'Deducción', 'Casos que no se calculan'], parciales)}
+
+## Contrastadas con Renta WEB Open
+
+El importe coincide en al menos un caso inventado. No quiere decir que se hayan probado todos sus supuestos, ni que el simulador compruebe todos los requisitos. Los casos, en \`casos-renta-web-open.md\`.
+
+${tabla(['Ámbito', 'Deducción', 'Rentas'], contrastadas)}
 `;
 if (process.argv.includes('--mirar')) {
   const igual = existsSync(DESTINO) && readFileSync(DESTINO, 'utf8').replace(/\r/g, '') === texto;

@@ -1,0 +1,12 @@
+name: Algo no funciona o no se entiende
+description: Un botón que no responde, un texto confuso, un problema en el móvil…
+body:
+  - type: markdown
+    attributes: { value: '**No incluyas datos de tu declaración** (capturas con importes, NIF). No hace falta ninguna fuente oficial.' }
+  - type: textarea
+    id: paso
+    attributes: { label: Qué ha pasado, description: "Qué intentabas hacer, qué esperabas y qué pasó" }
+    validations: { required: true }
+  - type: input
+    id: donde
+    attributes: { label: Móvil u ordenador, y navegador, placeholder: "Móvil Android, Chrome" }

@@ -14,6 +14,7 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: node scripts/cobertura.mjs --mirar
+      - run: node scripts/ejercicios.mjs --mirar
       - run: npm run tipos
       - run: npm run build
       - run: npm run recorrido

@@ -11,5 +11,5 @@
 
 - [ ] `npm test`, `npm run tipos`, `npm run build` y `npm run recorrido`
 - [ ] Pruebas a ambos lados de cada límite que cambia
-- [ ] `node scripts/cobertura.mjs`, si cambian las reglas
+- [ ] `node scripts/cobertura.mjs` y `node scripts/ejercicios.mjs`, si cambian las reglas. Solo cambian los años que tocaba
 - [ ] Una línea en `src/data/correcciones.ts`, si se corrige un error
