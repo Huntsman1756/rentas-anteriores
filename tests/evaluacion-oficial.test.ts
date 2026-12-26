@@ -147,9 +147,13 @@ describe('autonómicas', () => {
     const p: Persona = { marca: ['guarderia'], anio, vive: 'extremadura' };
     const k = 'extremadura/cuidado-hijos-menores-hasta-14-inclusive';
     expect(sale(p, k, { gasto: 1600 + 3600, entre: 1 })).toBe(400);
-    // El manual reparte los 400 € según lo pagado (261,54 y 138,46). No sabemos lo que pagó el otro: se da la mitad como máximo y se avisa.
+    expect(sale(p, k, { gasto: 3400, gastoOtro: 1800, entre: 2 })).toBe(261.54);
+    expect(sale(p, k, { gasto: 1800, gastoOtro: 3400, entre: 2 })).toBe(138.46);
+    expect(sale(p, k, { gasto: 500, gastoOtro: 200, entre: 2 })).toBe(50);
+    expect(sale(p, k, { gasto: 0, gastoOtro: 0, entre: 2 })).toBe(0);
     const suya = responder(p, { [k]: { gasto: 1600 + 1800, entre: 2 } }).linea(k)!;
-    expect([suya.importe, suya.nivel, suya.avisos.some((x) => x.includes('pagó cada uno'))]).toEqual([200, 'condicionada', true]);
+    expect([suya.importe, suya.nivel, suya.texto]).toEqual([null, 'sin', expect.stringContaining('según lo que pagó cada persona')]);
+    expect(suya.texto).toContain('asesor fiscal');
   });
 
   const cv = (marca: string, anio: Anio): Persona => ({ marca: [marca], anio, vive: 'comunitat-valenciana' });

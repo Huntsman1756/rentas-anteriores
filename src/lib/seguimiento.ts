@@ -12,6 +12,7 @@ export interface Anotacion {
   importe?: number;
   /** Lo que se pagó. */
   gasto?: number;
+  gastoOtro?: number;
   /** Caso de data/calculo.ts, si la regla tiene varios. */
   caso?: string;
   /** Cuántos hijos, en las que son por cada uno. */
@@ -99,6 +100,7 @@ export function leerGuardado(crudo: string | null): Guardado | null {
       if (a.marca !== 'no' && importe(v.importe)) a.importe = v.importe;
       if (a.marca === 'si') return a;
       if (importe(v.gasto)) a.gasto = v.gasto;
+      if (importe(v.gastoOtro)) a.gastoOtro = v.gastoOtro;
       if (texto(v.caso)) a.caso = texto(v.caso);
       if (hasta(v.unidades, MAX_CUENTA)) a.unidades = v.unidades;
       if (hasta(v.entre, MAX_ENTRE)) a.entre = v.entre;

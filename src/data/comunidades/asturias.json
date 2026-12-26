@@ -798,12 +798,14 @@
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/gastos-vitales-que-incurran-contribuyentes-anos.html",
      "cuantia": "Te deduces el importe de lo que pagaste por esos gastos, con un máximo de 2.000 € si tienes hasta 25 años, 1.500 € entre los 26 y los 30, y 1.000 € entre los 31 y los 35",
      "requisitos": [
-      "Que tengas hasta 35 años de edad (cuenta la edad que tenías el día del gasto, no la fecha de la declaración).",
+      "Cuenta la edad en la fecha del gasto. Si cumpliste 36 años, revisa solo los gastos anteriores a ese cumpleaños.",
+      "Si pasaste por dos tramos de edad ese año, la AEAT indica que se aplica el límite más alto. A los 30 años, confirma el tramo con tu asesor porque la ley menciona esa edad en dos tramos.",
       "Que la suma de tus bases imponibles general y del ahorro no supere los 28.000 € anuales.",
       "Que los gastos sean de vivienda y suministros, educación, transporte y movilidad, tecnología, deporte o cultura.",
       "Que puedas acreditar los gastos con factura o cualquier otro medio admitido en derecho."
      ],
      "menorDe": 36,
+     "edadAlGasto": true,
      "limite": [
       28000,
       null

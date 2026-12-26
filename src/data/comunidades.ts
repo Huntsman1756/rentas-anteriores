@@ -12,6 +12,8 @@ export interface AnioAutonomico {
   sigue?: number;
   /** Solo si la edad es la de quien declara y no hay alternativa. */
   menorDe?: number;
+  /** El año de nacimiento no basta para decidir en el año del cumpleaños límite. */
+  edadAlGasto?: boolean;
   /** Tope de 0435 + 0460 en individual y en conjunta, el más alto si hay varios. Solo si la ficha lo dice sin excepciones; `null` si no aclara cómo se mira en conjunta. */
   limite?: [number, number | null];
   /** La ficha existe, pero aún no se ha confirmado qué cambia ese año. */
@@ -36,10 +38,10 @@ export const COMUNIDADES = [
   ['castilla-la-mancha', 'Castilla-La Mancha'], ['castilla-y-leon', 'Castilla y León'], ['cataluna', 'Cataluña'], ['ceuta-melilla', 'Ceuta o Melilla'],
   ['madrid', 'Comunidad de Madrid'], ['comunitat-valenciana', 'Comunitat Valenciana'], ['extremadura', 'Extremadura'], ['galicia', 'Galicia'],
   ['illes-balears', 'Illes Balears'], ['la-rioja', 'La Rioja'], ['murcia', 'Región de Murcia'], ['navarra', 'Navarra'], ['pais-vasco', 'País Vasco'],
-  ['fuera', 'Fuera de España'],
+  ['fuera', 'Residencia fiscal fuera de España'],
 ] as const;
 export const nombreComunidad = (id: string) => COMUNIDADES.find(([c]) => c === id)?.[1] ?? id;
-/** País Vasco y Navarra tienen su propio IRPF; quien vive fuera no lo declara. */
+/** Ámbitos que cubre el cuestionario de IRPF de régimen común. */
 export const tributa = (id: string) => !['navarra', 'pais-vasco', 'fuera'].includes(id);
 
 const archivos = import.meta.glob<Territorio>('./comunidades/*.json', { import: 'default' });
@@ -59,5 +61,5 @@ export function claves(t: Territorio | undefined, anio: Anio): Set<string> {
 export function contenido(d: DeduccionAutonomica, anio: Anio) {
   const g = d.anios[anio]!;
   const c = g.como ? d.anios[g.como]! : g;
-  return { cuantia: c.cuantia ?? null, requisitos: c.requisitos ?? [], menorDe: c.menorDe ?? null, limite: c.limite ?? null };
+  return { cuantia: c.cuantia ?? null, requisitos: c.requisitos ?? [], menorDe: c.menorDe ?? null, edadAlGasto: c.edadAlGasto ?? false, limite: c.limite ?? null };
 }

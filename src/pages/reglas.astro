@@ -1,4 +1,5 @@
 ---
+import cobertura from '../../docs/cobertura.md?raw';
 import Base from '../layouts/Base.astro';
 import Buscador from '../components/Buscador.astro';
 import huellas from '../data/huellas.json';
@@ -15,16 +16,27 @@ const grupos = [
 ];
 const fechas = huellas as Record<string, { fecha: string }>;
 const fichas = Object.keys(huellas).length;
+// La CI comprueba que la tabla se corresponde con las reglas de cálculo.
+const totales = cobertura.split('\n').find((fila) => fila.startsWith('| **Todas** |'));
+const recuentos = [...(totales ?? '').matchAll(/(\d+)\/(\d+)/g)];
+if (recuentos.length !== ANIOS.length + 1) throw new Error('Revisa la tabla de cobertura por ejercicio');
 ---
 <Base titulo="Reglas y fuentes · Rentas anteriores" descripcion="Todas las deducciones que comprobamos, año por año, con la frase literal de la Agencia Tributaria en la que se basa cada una.">
   <div class="ancho texto">
     <h1>Reglas y fuentes</h1>
     <p class="guia">{grupos[0]!.reglas.length} deducciones estatales y {grupos[1]!.reglas.length} de Madrid: {fichas} reglas, una por deducción y año. Las reglas cambian: el límite de edad del alquiler, por ejemplo, subió en 2024.</p>
     <p>Las de las otras comunidades están en <a href="/comunidades/">Comunidades</a> y se han hecho de otra forma, que explicamos <a href="#otras">al final</a>.</p>
+    <h2>Qué importes podemos estimar</h2>
+    <p>Contamos las deducciones estatales y autonómicas incluidas en la web. Algunas solo se pueden calcular en ciertos casos.</p>
+    <ul>
+      {ANIOS.map((anio, i) => <li><strong>Renta {anio}</strong> · {recuentos[i]![1]} de {recuentos[i]![2]} deducciones con estimación.</li>)}
+    </ul>
+    <p class="ayuda">Estas cifras miden la cobertura del cálculo. No indican la probabilidad de acertar ni de obtener una devolución.</p>
     <h2>Cómo se comprueban</h2>
     <ul>
       <li>Cada cifra sale de una frase literal de la ficha de ese año.</li>
       <li>Un programa comprueba que esas frases siguen en la web de la Agencia Tributaria y avisa si una ficha cambia.</li>
+      <li>Las cuentas se contrastan con ejemplos resueltos de los manuales y, en casos compatibles, con el simulador oficial (Renta WEB Open). Esos contrastes no cubren todos los supuestos ni certifican cada resultado.</li>
       <li>Varios modelos de inteligencia artificial han comparado por separado lo que dice la web con las fichas oficiales.</li>
       <li>Ningún asesor fiscal las ha revisado. Si algo no coincide, vale la ficha oficial.</li>
     </ul>

@@ -8,8 +8,8 @@
 - En las estatales y las de Madrid comprueba parte de los requisitos. En las demás señala que la deducción existe, enumera lo que pide cada año y solo descarta por edad o por ingresos si el límite es claro.
 - De las estatales faltan las de actividades económicas, patrimonio histórico, Ceuta, Melilla y La Palma, y la de familias con miembros en otros países europeos.
 - Señala lo que **podría** encajar y enumera lo que falta por comprobar. En las que tienen reglas numéricas propias (`src/data/calculo.ts`: porcentajes, máximos, gastos por hijo, tramos, reparto e incompatibilidades por año) estima cuánto se podría recuperar como mucho (`src/lib/ahorro.ts`), en tres niveles: calculada, condicionada y sin calcular. Lo ya declarado en una deducción incompatible se descuenta. Si se copian las casillas 0570 y 0571 de la declaración, también lo que no cabe en la cuota. Lo que no se calcula lleva su motivo (`src/data/pendientes.ts`); el detalle por comunidad y año está en `docs/cobertura.md`. No calcula la declaración completa ni mira reducciones, como la de planes de pensiones.
-- Incluir una deducción lo decide cada persona, por su cuenta o con su asesor. Esto no es asesoramiento fiscal ni una web de la Agencia Tributaria.
-- El autor no se hace responsable del uso que hagas de esta información ni de las liquidaciones, recargos o sanciones que pueda emitir Hacienda.
+- Antes de aplicar o descartar una deducción, revisa con tu asesor fiscal la normativa de ese ejercicio, los justificantes y el plazo. Esto no es asesoramiento fiscal ni una web de la Agencia Tributaria.
+- Los resultados pueden contener errores u omisiones. No confirman el derecho a deducir ni garantizan una devolución. Consulta el [alcance y los límites de responsabilidad](https://rentas.h1756.es/aviso/).
 - No pide documentos ni datos identificativos. Las respuestas no salen del navegador: la política de seguridad de la página (`connect-src 'none'`) impide enviarlas.
 
 ## Uso
@@ -23,6 +23,7 @@ npm test         # motor y datos
 npm run tipos    # TypeScript
 npm run fuentes  # compara las reglas con la web de la AEAT
 npm run fuentes -- comunidades  # lo mismo con las otras comunidades
+node scripts/normativa.mjs <legalize-es> [copia-anterior]  # residencia fiscal y gastos vitales de Asturias
 npm run segunda-lectura  # dos modelos contrastan reglas y fichas (necesita NAN_API_KEY)
 npm run build    # web estática en dist/
 npm run recorrido  # recorre la web compilada en Chrome, a 360 px y en las 15 comunidades

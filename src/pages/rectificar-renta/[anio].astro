@@ -28,7 +28,7 @@ const limite = fechaLarga(caducidad(anio));
 ---
 <Base
   titulo={`Cómo rectificar la Renta ${anio} si olvidaste una deducción`}
-  descripcion={`Puedes corregir la Renta ${anio} hasta el ${limite}, con carácter general. Qué casilla marcar, qué datos necesitas y cuánto tarda Hacienda.`}
+  descripcion={`Cómo revisar el plazo para corregir la Renta ${anio}. Qué casilla marcar, qué datos necesitas y cuánto tarda Hacienda.`}
 >
   <div class="ancho texto">
     <h1>Cómo rectificar la Renta {anio} si olvidaste una deducción</h1>
@@ -36,13 +36,13 @@ const limite = fechaLarga(caducidad(anio));
       {solicitud
         ? 'Si pagaste de más o te devolvieron de menos, puedes pedir a Hacienda que rectifique tu declaración.'
         : 'Si pagaste de más o te devolvieron de menos, puedes corregirlo presentando una autoliquidación rectificativa.'}
-      {' '}Si la presentaste a tiempo, hazlo, como tarde, el <strong>{limite}</strong>.
+      {' '}Usamos el <strong>{limite}</strong> como referencia orientativa. Confirma con tu asesor fiscal el plazo y el procedimiento que corresponden a tu caso.
     </p>
     <p><a class="boton" href="/">Ver qué deducciones pude olvidar</a></p>
 
     <h2>Hasta cuándo puedes hacerlo</h2>
-    <p>Son cuatro años desde el día siguiente al fin del plazo de presentación, que en la Renta {anio} <a href={orden} target="_blank" rel="noopener noreferrer">terminó el {fechaLarga(fin)}</a>.{anio === 2023 && ' Eso daría un día más, pero es mejor no apurar.'} {solicitud ? 'Si la presentaste más tarde, cuentan desde el día siguiente a presentarla.' : 'Si la presentaste más tarde, la fecha puede ser otra: consúltala con Hacienda.'}</p>
-    <p>Corregir la declaración o presentar un recurso interrumpe el plazo, que vuelve a empezar (<a href={`${LGT}#a68`} target="_blank" rel="noopener noreferrer">artículo 68 de la Ley General Tributaria</a>).</p>
+    <p>En general, se cuentan cuatro años desde el día siguiente al fin del plazo de presentación, que en la Renta {anio} <a href={orden} target="_blank" rel="noopener noreferrer">terminó el {fechaLarga(fin)}</a>.{anio === 2023 && ' Para el recordatorio adelantamos un día la fecha de referencia.'} El cómputo puede variar según el trámite y si presentaste fuera de plazo.</p>
+    <p>Determinadas actuaciones, como una solicitud de rectificación o un recurso, pueden interrumpir el plazo y hacer que vuelva a empezar (<a href={`${LGT}#a68`} target="_blank" rel="noopener noreferrer">artículo 68 de la Ley General Tributaria</a>).</p>
 
     <h2>Antes de empezar</h2>
     <ol>
@@ -108,11 +108,11 @@ const limite = fechaLarga(caducidad(anio));
 
     <h2>Dudas frecuentes</h2>
     <h3>¿Me pueden multar por corregirla a mi favor?</h3>
-    <p>Por corregirla, no. Sí hay sanción si pides una devolución que no te toca ocultando datos importantes o poniendo datos falsos: el 15 % de lo que pediste (<a href={`${LGT}#a194`} target="_blank" rel="noopener noreferrer">artículo 194 de la Ley General Tributaria</a>), y puede ser más si llegas a cobrarla. Ten en cuenta que Hacienda puede revisar toda la declaración, no solo lo que añades.</p>
+    <p>La rectificación por sí sola no implica una sanción. Si solicitas una devolución indebida ocultando datos relevantes o aportando datos falsos, podría aplicarse una sanción del 15 % del importe indebidamente solicitado (<a href={`${LGT}#a194`} target="_blank" rel="noopener noreferrer">artículo 194 de la Ley General Tributaria</a>). Si ya cobraste la devolución, revisa también el artículo 193 con tu asesor. Ten en cuenta que Hacienda puede revisar toda la declaración, no solo lo que añades.</p>
     <h3>¿Puedo cambiar de individual a conjunta, o al revés?</h3>
     <p>En general, no. Esa elección solo se puede cambiar dentro del plazo para presentar la declaración, y el de la Renta {anio} ya terminó (<a href={`${LIRPF}#a83`} target="_blank" rel="noopener noreferrer">artículo 83 de la Ley del IRPF</a>). Corrígela en la misma modalidad que elegiste.</p>
     <h3>¿Y si ese año no presenté la declaración?</h3>
-    <p>Entonces no hay nada que rectificar: se presenta la declaración de {anio} por primera vez. Si te retuvieron de más, tienes hasta el {limite} para pedirlo, con carácter general.</p>
+    <p>En ese caso se trataría de una primera presentación. Consulta con tu asesor si procede presentarla y qué plazo se aplica para solicitar una posible devolución.</p>
     <p>Si no estabas obligado a declarar, puedes presentarla solo para recuperar ese dinero. Si estabas obligado y te sale a devolver, presentarla tarde sin que Hacienda te la haya pedido puede costarte una multa de 100 € (<a href={`${LGT}#a198`} target="_blank" rel="noopener noreferrer">artículo 198 de la Ley General Tributaria</a>). Mira antes si te compensa.</p>
     <h3>Mi cuota era cero, ¿no recupero nada?</h3>
     <p>Con la mayoría de las deducciones, no. Pero hay cuatro estatales que <strong>pueden salir a devolver aunque tu cuota sea cero</strong>: maternidad, guardería, familia numerosa o monoparental con dos hijos, y familiar con discapacidad a tu cargo. Si ya las cobraste por adelantado, no se suman otra vez.</p>

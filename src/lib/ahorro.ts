@@ -112,6 +112,16 @@ function porPorcentaje(regla: ReglaCalculo, caso: Caso, a: Anotacion, d: Declara
     gasto = Math.max(0, contado - a.resta);
     return { bruto: gasto * caso.pct! / 100, texto: `el ${pct(caso.pct!)} de ${euros(centimos(gasto))} (${euros(centimos(contado))} que cuentan, menos ${euros(a.resta)})` };
   }
+  if (regla.reparto === 'proporcional' && entre > 1) {
+    if (entre !== 2 || a.gastoOtro === undefined) return { falta: 'Se reparte según lo que pagó cada persona y falta el gasto de la otra. Confirma el reparto con un asesor fiscal.' };
+    const total = centimos(gasto + a.gastoOtro);
+    const limiteFamiliar = caso.max!;
+    const conjunto = Math.min(total * caso.pct! / 100, limiteFamiliar);
+    const bruto = total ? conjunto * gasto / total : 0;
+    return { bruto, texto: total
+      ? `tu parte de ${euros(centimos(conjunto))} según el gasto atribuido (${euros(gasto)} de ${euros(total)})`
+      : 'sin gastos atribuidos' };
+  }
   const entero = base !== undefined ? base * caso.pct! / 100 : caso.max ?? Infinity;
   const max = regla.reparto === 'limite' && entre > 1 ? Math.min(entero, (caso.maxTotal ?? entero) / entre) : entero;
   const sinTope = gasto * caso.pct! / 100;
@@ -157,6 +167,7 @@ export function calcular(r: Pick<Resultado, 'regla' | 'fijo' | 'estado'>, anio: 
   const entre = regla.reparto && !caso.sinReparto ? (a.entre ?? 1) : 1;
   const condiciones = (regla.condiciones ?? []).flatMap((c) => (typeof c === 'string' ? [c] : c.anios.includes(anio) ? [c.texto] : []));
   const avisar = (t: string) => { if (!condiciones.includes(t)) condiciones.push(t); };
+  if (regla.reparto === 'proporcional' && entre > 1) avisar('Confirma que ambos podéis aplicar la deducción y cómo se atribuyen los gastos comunes.');
   const p = regla.tipo === 'hijos' ? porHijos(regla, caso, a, entre, avisar)
     : regla.tipo === 'escala' ? porEscala(regla, caso, a, d)
     : regla.tipo === 'cuota' ? porCuota(regla, caso, a, d)
@@ -309,15 +320,15 @@ export function revisar(anios: ResultadoAnio[], as: Anotaciones, ds: Declaracion
         const resta = n.declarado ? `, menos ${euros(n.declarado)} que ya declaraste` : '';
         if (!otras.length) {
           poner(n, { nivel: condiciones.length && suya ? 'condicionada' : 'calculada', importe: suya, texto: suya
-            ? `Hasta ${euros(suya)}: ${texto}${resta}.`
-            : `No queda nada por recuperar: ${texto}${resta}.` }, ...(suya ? [...condiciones, nota] : []));
+            ? `Estimación de hasta ${euros(suya)}: ${texto}${resta}.`
+            : `Con los datos indicados, no estimamos ahorro adicional: ${texto}${resta}.` }, ...(suya ? [...condiciones, nota] : []));
         } else if (!gana || !elegidas.includes(n)) {
           poner(n, { nivel: 'calculada', importe: 0, texto: `No suma nada más: ${texto}${resta}, pero no se puede aplicar junto con ${comillas(otras)}.` });
         } else {
           const cambio = pierde.filter((x) => otras.includes(x));
           poner(n, { nivel: condiciones.length || cambio.length ? 'condicionada' : 'calculada', importe: cambio.length ? gana : suya, texto: cambio.length
-              ? `Hasta ${euros(gana)} más: serían ${euros(n.cuenta!.bruto)} (${texto}) en lugar de los ${euros(declarado)} que ya declaraste en total.`
-              : `Hasta ${euros(suya)}: ${texto}${resta}.` },
+              ? `Estimación de hasta ${euros(gana)} más: serían ${euros(n.cuenta!.bruto)} (${texto}) en lugar de los ${euros(declarado)} que ya declaraste en total.`
+              : `Estimación de hasta ${euros(suya)}: ${texto}${resta}.` },
           cambio.length
             ? `Es incompatible con ${comillas(cambio)}: habría que quitar esa para poner esta. Confirma antes con Hacienda que puedes cambiarla; si no, no ganas nada.`
             : `No se puede sumar a ${comillas(otras)}: solo contamos la mejor opción.`,

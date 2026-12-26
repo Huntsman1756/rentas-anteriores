@@ -1,6 +1,6 @@
 import { ANIOS, type Anio } from '../data/madrid.ts';
 import { avisosCuota, incompatiblesDe, LIMITES, NIVEL, reglaDe, revisar, type Declaraciones } from '../lib/ahorro.ts';
-import { casilla, COMO, documentos, ETIQUETA, GUIA, fechaLarga, nombreAmbito, porDeduccion, quedan, recordatorio, resumen, utiles, VENCIDO, VER, type Deduccion, type Tramo } from '../lib/informe.ts';
+import { AVISO_PLAZO, casilla, COMO, documentos, ETIQUETA, GUIA, fechaLarga, nombreAmbito, porDeduccion, quedan, recordatorio, resumen, utiles, VENCIDO, VER, type Deduccion, type Tramo } from '../lib/informe.ts';
 import { enumerar, euros, type ResultadoAnio } from '../lib/motor.ts';
 import type { Caso, Concepto, ReglaCalculo } from '../data/calculo.ts';
 import { leerImporte } from '../lib/importe.ts';
@@ -48,8 +48,8 @@ function consejo(d: Deduccion, anio: Anio, m: Marca): (Node | string)[] {
   if (m === 'no') {
     const { abierto, caduca } = ultimos.find((a) => a.anio === anio)!;
     return [
-      'Queda pendiente. Antes de pedirla, comprueba que cumples los requisitos. ',
-      ...(abierto ? [`Se pide con una ${COMO[anio].nombre}${c ? `, en ${c.startsWith('casillas') ? 'las' : 'la'} ${c}` : ''}, hasta el ${fechaLarga(caduca)}. `] : []),
+      'Según lo que indicaste, podría quedar pendiente. Antes de pedirla, comprueba que cumples los requisitos. ',
+      ...(abierto ? [`Puedes consultar cómo solicitarla con una ${COMO[anio].nombre}${c ? `, en ${c.startsWith('casillas') ? 'las' : 'la'} ${c}` : ''}. La fecha orientativa es el ${fechaLarga(caduca)}. `] : []),
       `Guarda ${documentos(d.regla)}. `, enlace('Cómo se pide', GUIA[anio]),
     ];
   }
@@ -57,7 +57,7 @@ function consejo(d: Deduccion, anio: Anio, m: Marca): (Node | string)[] {
     ? [`${c.startsWith('casillas') ? 'las' : 'la'} `, el('strong', '', c), ` de tu declaración de ${anio}`]
     : [`el apartado de deducciones de tu declaración de ${anio}`];
   return m === 'parte'
-    ? ['Queda pendiente la diferencia. El importe está en ', ...donde, '.']
+    ? ['Podría quedar pendiente la diferencia. El importe está en ', ...donde, '.']
     : ['Mira si hay un importe en ', ...donde, '. ', enlace('Cómo ver tu declaración', VER)];
 }
 
@@ -192,6 +192,9 @@ function revision(d: Deduccion, anio: Anio) {
   const campo = el('label', 'importe', 'Importe que declaraste, en euros', importe);
   const caso = elegir([['', 'Elige una opción'], ...(x?.casos ?? []).map((c): [string, string] => [c.id, c.nombre])], previo?.caso);
   const gasto = campoEuros('4.800,00', previo?.gasto);
+  const proporcional = x?.regla.reparto === 'proporcional';
+  const otro = campoEuros('1.800,00', previo?.gastoOtro);
+  const campoOtro = el('label', 'importe', 'Gasto atribuido al otro progenitor, en euros', otro);
   const unidades = elegir([['', 'Elige una opción'], ...numeros(1, x?.regla.maxUnidades ?? MAX_UNIDADES, String)], previo?.unidades?.toString());
   const meses = elegir(mesesDe(x?.regla.maxMeses ?? 12), previo?.meses?.toString());
   const mas = x?.regla.extra?.anios.includes(anio) ? x.regla.extra : null;
@@ -209,7 +212,7 @@ function revision(d: Deduccion, anio: Anio) {
     if (x?.regla.tipo === 'escala') conceptos.replaceChildren(...camposConceptos(casoElegido()?.conceptos ?? [], escrito, () => cambiar()));
     campoResta.hidden = !!x?.regla.resta?.caso && x.regla.resta.caso !== casoElegido()?.id;
   };
-  const entre = elegir([['', 'No lo sé'], ['1', 'Solo yo, o en conjunta'], ...numeros(2, MAX_ENTRE, (n) => `Entre ${n}`)], previo?.entre?.toString());
+  const entre = elegir([['', 'No lo sé'], ['1', 'Solo yo, o en conjunta'], ...numeros(2, proporcional ? 2 : MAX_ENTRE, (n) => `Entre ${n}`)], previo?.entre?.toString());
   /** Solo se pregunta lo que esta regla necesita. */
   const datos = el('div', 'datos',
     ...(x && x.casos.length > 1 ? [el('label', 'importe', 'Tu caso', caso)] : []),
@@ -221,7 +224,8 @@ function revision(d: Deduccion, anio: Anio) {
     ...(mas ? [el('label', 'importe', mas.texto, extra)] : []),
     ...(quita ? [campoResta] : []),
     ...(x?.regla.reparto ? [el('label', 'importe', 'Personas con derecho a ella', entre),
-      ...(x.regla.reparto !== 'limite' && x.regla.tipo !== 'fija' ? [el('p', 'ayuda', 'Si la repartís, escribe lo que pagasteis entre todos, no solo tu parte.')] : [])] : []));
+      ...(proporcional ? [campoOtro, el('p', 'ayuda', 'En conjunta, indica el gasto total. En individuales, separad los gastos que corresponden a cada uno. Si se pagaron con dinero ganancial, revisad el reparto por mitades en la ficha oficial.')] : []),
+      ...(x.regla.reparto !== 'limite' && x.regla.reparto !== 'proporcional' && x.regla.tipo !== 'fija' ? [el('p', 'ayuda', 'Si la repartís, escribe lo que pagasteis entre todos, no solo tu parte.')] : [])] : []));
   const cuenta = el('div', 'cuenta');
   cuentas.set(k, cuenta);
   const ayuda = el('p', 'ayuda');
@@ -232,15 +236,18 @@ function revision(d: Deduccion, anio: Anio) {
     datos.hidden = !datos.childElementCount || (m !== 'parte' && m !== 'no');
     const declarado = leer(importe);
     const pagado = leer(gasto);
+    campoOtro.hidden = !proporcional || entre.value !== '2';
+    const pagadoOtro = campoOtro.hidden ? null : leer(otro);
     const restado = leer(resta);
     const deHijos = hijos?.leer();
     const porConceptos = importes(Object.fromEntries((casoElegido()?.conceptos ?? []).map((c) => [c.id, escrito[c.id] ?? ''])));
-    const mal = (!campo.hidden && Number.isNaN(declarado)) || (!datos.hidden && ([pagado, restado].some(Number.isNaN) || deHijos?.mal || porConceptos.mal));
+    const mal = (!campo.hidden && Number.isNaN(declarado)) || (!datos.hidden && ([pagado, pagadoOtro, restado].some(Number.isNaN) || deHijos?.mal || porConceptos.mal));
     ayuda.replaceChildren(...(mal ? ['Escribe el importe así: 1.120,50'] : consejo(d, anio, m)));
     const a: Anotacion = { marca: m };
     if (!campo.hidden && declarado !== null && !Number.isNaN(declarado)) a.importe = declarado;
     if (!datos.hidden) {
       if (pagado !== null && !Number.isNaN(pagado)) a.gasto = pagado;
+      if (pagadoOtro !== null && !Number.isNaN(pagadoOtro)) a.gastoOtro = pagadoOtro;
       if (caso.value) a.caso = caso.value;
       if (unidades.value) a.unidades = Number(unidades.value);
       if (entre.value) a.entre = Number(entre.value);
@@ -263,6 +270,7 @@ function revision(d: Deduccion, anio: Anio) {
   });
   importe.addEventListener('input', cambiar);
   gasto.addEventListener('input', cambiar);
+  otro.addEventListener('input', cambiar);
   resta.addEventListener('input', cambiar);
   caso.addEventListener('change', () => { segunCaso(); cambiar(); });
   for (const c of [unidades, entre, meses, extra]) c.addEventListener('change', cambiar);
@@ -330,14 +338,14 @@ function hoja(a: ResultadoAnio, hoy: string, proxima: boolean) {
   const como = el('p', '', enlace(`Cómo se pide: ${COMO[a.anio].nombre}`, COMO[a.anio].url));
   como.append(' · ', enlace('Guía paso a paso', GUIA[a.anio]));
   if (!a.abierto) {
-    s.append(el('p', '', el('strong', '', 'El plazo general ha terminado'), `, el ${fechaLarga(a.caduca)}. ${VENCIDO}`), como);
+    s.append(el('p', '', el('strong', '', `La fecha orientativa (${fechaLarga(a.caduca)}) ya pasó`), `. ${VENCIDO}`), como);
     return li;
   }
   const calendario = el('button', 'enlace', 'Avisarme en mi calendario');
   calendario.type = 'button';
   calendario.setAttribute('aria-label', `Avisarme en mi calendario del plazo de la Renta ${a.anio}`);
   calendario.addEventListener('click', () => descargarRecordatorio(a.anio, a.caduca));
-  s.append(el('p', '', el('strong', '', quedan(hoy, a.caduca)), `, hasta el ${fechaLarga(a.caduca)}`),
+  s.append(el('p', '', el('strong', '', quedan(hoy, a.caduca)), `, fecha orientativa: ${fechaLarga(a.caduca)}. ${AVISO_PLAZO}`),
     como, calendario);
   return li;
 }
@@ -395,7 +403,7 @@ export function pintar(anios: ResultadoAnio[], notas: Anotaciones, ds: Declaraci
     : 'No hemos encontrado nada que mirar';
   porId('entrada-resultado').textContent = n
     ? `En ${conAlgo.length === 1 ? 'la Renta de' : `${conAlgo.length} Rentas:`} ${enumerar(conAlgo)}. ${n === 1 ? 'Tiene' : 'Tienen'} que ver con lo que has contado, pero puede que ya ${n === 1 ? 'la' : 'las'} aplicaras o que falte algún requisito.`
-    : 'Con lo que has marcado no encaja ninguna. En Comunidades y en Reglas puedes ver todas las que miramos.';
+    : 'No hemos detectado coincidencias con tus respuestas en los ejercicios revisados. Puedes consultar la cobertura en Comunidades y en Reglas.';
   porId('con-resultado').hidden = porId('con-revision').hidden = !n;
   // Si los ingresos lo descartan todo, el campo sigue ahí para poder corregirlos.
   porId('afinar').hidden = !n && !descartadas.length;
@@ -412,8 +420,9 @@ export function pintar(anios: ResultadoAnio[], notas: Anotaciones, ds: Declaraci
   porId('deducciones').replaceChildren(...mirar.map(tarjeta));
   recuento();
   porId('descartadas').hidden = !descartadas.length;
-  porId('titulo-descartadas').textContent = `Descartadas (${descartadas.length})`;
-  porId('lista-descartadas').replaceChildren(...descartadas.map((d) => el('li', '', el('strong', '', `${d.nombre}, ${enumerar(d.anios)}. `), d.motivo)));
+  porId('titulo-descartadas').textContent = `Por qué se han descartado (${descartadas.length})`;
+  porId('lista-descartadas').replaceChildren(...descartadas.map((d) => el('li', '', el('strong', '', `${d.nombre}, ${enumerar(d.anios)}. `), d.motivo,
+    ...d.fichas.flatMap(([anio, url]) => [' ', enlace(`Ficha oficial de ${anio}`, url)]))));
   porId('texto-copia').hidden = true;
   return n;
 }

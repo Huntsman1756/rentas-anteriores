@@ -37,18 +37,23 @@ function mirar(t: Territorio, d: DeduccionAutonomica, anio: Anio, m: Marcas): Re
     const soloPueblo = opciones.some((o) => o.every((x) => x.si.length || x.k === 'vivirPueblo') && o.some((x) => x.si.length && x.k !== 'vivirPueblo'));
     return soloPueblo ? no('Es para pueblos pequeños o en riesgo de despoblación, y no has marcado que vivieras en uno.') : null;
   }
-  const { cuantia, requisitos, menorDe, limite } = contenido(d, anio);
+  const { cuantia, requisitos, menorDe, edadAlGasto, limite } = contenido(d, anio);
   const hecho = Math.max(...completa.flatMap((x) => x.si));
+  let dudaEdad: string | null = null;
   if (menorDe !== null && m.nacimiento !== null) {
     const edad = edadFinDeAnio(hecho, m.nacimiento);
-    if (edad >= menorDe) return no(`Tenías ${edad} años a 31 de diciembre de ${hecho}, y había que tener menos de ${menorDe}.`);
+    if (edadAlGasto && edad === menorDe) {
+      dudaEdad = `En ${hecho} cumpliste ${menorDe} años. Comprueba qué gastos hiciste antes de tu cumpleaños.`;
+    } else if (edadAlGasto && edad > menorDe) {
+      return no(`Ya tenías al menos ${menorDe} años al empezar ${hecho}. Solo se consideran gastos anteriores a esa edad.`);
+    } else if (edad >= menorDe) return no(`Tenías ${edad} años a 31 de diciembre de ${hecho}, y había que tener menos de ${menorDe}.`);
   }
   const { descarta, duda } = porIngresos(limite, m.ingresos?.[anio]);
   if (descarta) return no(descarta);
   return {
     ...base,
     estado: 'mirar',
-    motivo: g.sinConfirmar ? 'No hemos confirmado qué pedía ese año. Míralo en la ficha oficial.' : duda ?? '',
+    motivo: g.sinConfirmar ? 'No hemos confirmado qué pedía ese año. Míralo en la ficha oficial.' : [dudaEdad, duda].filter(Boolean).join(' '),
     porque: hecho < anio ? `Se aplica también en años posteriores, por lo que marcaste en ${hecho}.` : null,
     faltaEdad: menorDe !== null && m.nacimiento === null,
     maximo: cuantia,
@@ -60,7 +65,7 @@ function mirar(t: Territorio, d: DeduccionAutonomica, anio: Anio, m: Marcas): Re
 export function conAutonomicas(anios: ResultadoAnio[], donde: Residencia, datos: Territorios, m: Marcas): ResultadoAnio[] {
   return anios.map((a) => {
     const id = donde[a.anio];
-    if (!id || !tributa(id)) return { ...a, resultados: [], aviso: id === 'fuera' ? 'Vivías fuera de España: ese año no declarabas aquí tu renta como residente.' : `${nombreComunidad(id ?? '')} tiene su propio IRPF, que esta web no cubre.` };
+    if (!id || !tributa(id)) return { ...a, resultados: [], aviso: id === 'fuera' ? 'Has indicado residencia fiscal fuera de España. No revisamos ese año. Si solo pasaste parte del año fuera, verifica tu residencia fiscal con tu asesor.' : `${nombreComunidad(id ?? '')} tiene su propio IRPF, que esta web no cubre.` };
     const t = datos[id];
     if (!t) return a;
     return { ...a, resultados: [...a.resultados, ...t.deducciones.map((d) => mirar(t, d, a.anio, m)).filter((r) => r !== null)] };

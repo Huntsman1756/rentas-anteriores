@@ -239,7 +239,7 @@ describe('los tres niveles', () => {
   test('una parcial necesita también lo declarado, y nunca sale negativa', () => {
     expect(caso(2022, { alquiler: { marca: 'parte', gasto: 1000 } }).linea('alquiler')!.nivel).toBe('sin');
     expect(caso(2022, { alquiler: { marca: 'parte', gasto: 9000, importe: 250.5 } }).linea('alquiler')!.importe).toBe(749.5);
-    expect(caso(2022, { alquiler: { marca: 'parte', gasto: 1000, importe: 400 } }).linea('alquiler')).toMatchObject({ importe: 0, texto: expect.stringMatching(/^No queda nada/) });
+    expect(caso(2022, { alquiler: { marca: 'parte', gasto: 1000, importe: 400 } }).linea('alquiler')).toMatchObject({ importe: 0, texto: expect.stringMatching(/^Con los datos indicados, no estimamos ahorro adicional/) });
   });
   test('lo aplicado y lo que no se sabe no llevan cuenta', () => {
     expect(caso(2022, { alquiler: { marca: 'si', importe: 3 } }).lineas).toEqual({});

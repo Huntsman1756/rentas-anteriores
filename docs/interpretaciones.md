@@ -16,11 +16,15 @@ Qué hemos decidido donde la ficha oficial no lo deja claro o donde la cuenta es
 3. Los ejemplos resueltos de los manuales se pasan de principio a fin en `tests/evaluacion-oficial.test.ts`, con su página. Lo que salió:
    - Corregido: el alquiler anterior a 2015 baja con la base imponible; en la Comunitat Valenciana, las ayudas para la bici se restan de la base ya con su máximo, y los máximos por hijos y por ascendientes de la empleada de hogar se suman.
    - Añadido: los 600 € por hijo de más en familia numerosa, los 150 € de maternidad por alta después del parto y los hijos en los pueblos valencianos en riesgo de despoblación.
-   - No sale igual, y se avisa: en Extremadura, el cuidado de hijos se reparte según lo que pagó cada uno (261,54 € y 138,46 € en el ejemplo). No se pregunta lo que pagó el otro: se da la mitad del máximo como mucho.
+   - En Extremadura se reproduce el reparto del cuidado de hijos según el gasto atribuido a cada progenitor (261,54 € y 138,46 € en el ejemplo). Si se comparte entre dos y falta el gasto de la otra persona, no se puede estimar la parte; se recomienda revisar el reparto con un asesor fiscal.
    - No se calcula: en los pueblos valencianos, los hijos que también cuentan en la declaración de otra persona (495 € y 396 €), y la inversión en empresas nuevas.
 4. Seis casos se han comparado con Renta WEB Open, el simulador de Hacienda, y coinciden al céntimo: tramos y límite de los donativos, tope de cada cuota, varias deducciones a la vez y una autonómica fuera de Madrid. Están en `tests/evaluacion-oficial.test.ts`.
 5. Las 1.341 casillas de `casillas.json` (2022 a 2025) se cruzaron el 25-12-2026 con el diccionario de datos que publica la AEAT para cada Renta (`diccionarioXSD_<año>.properties`): existen todas y están en la sección de su comunidad. Las que solo dicen «Importe de la deducción» se miraron por contexto.
 6. Los límites de ingresos de las otras comunidades se cotejaron con la ficha de cada año y con la ley autonómica.
+
+## Asturias. Gastos vitales de jóvenes
+
+El [artículo 14 sexdecies](https://www.boe.es/buscar/act.php?id=BOE-A-2015-945) incluye los 30 años en dos tramos. Las fichas de la AEAT de [2024](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-principado-asturias/gastos-vitales-que-incurran-contribuyentes-anos.html) y [2025](https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/gastos-vitales-que-incurran-contribuyentes-anos.html) sitúan los 30 años en el tramo de 1.500 € y eligen el límite mayor si se pasa por dos tramos. Seguimos las fichas y dejamos la estimación condicionada. Si se cumplen 36 años en el ejercicio, pueden existir gastos anteriores al cumpleaños. El año de nacimiento por sí solo no permite descartarlos.
 
 ## Cuota
 

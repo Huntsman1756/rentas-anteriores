@@ -52,22 +52,23 @@ export const fechaLarga = (iso: string) => {
 export const diasHasta = (hoy: string, fin: string) => Math.round((Date.parse(fin) - Date.parse(hoy)) / 86_400_000);
 export function quedan(hoy: string, fin: string) {
   const dias = diasHasta(hoy, fin);
-  if (dias < 0) return 'Plazo terminado';
-  if (dias === 0) return 'Último día';
+  if (dias < 0) return 'Fecha orientativa pasada';
+  if (dias === 0) return 'Hoy';
   if (dias < 60) return `Queda${dias === 1 ? '' : 'n'} ${dias} día${dias === 1 ? '' : 's'}`;
   const meses = Math.floor(dias / 30.44);
   if (meses < 24) return `Quedan ${meses} meses`;
   return `Quedan ${Math.floor(meses / 12)} años${meses % 12 >= 6 ? ' y medio' : ''}`;
 }
 
-/** Pasado el plazo general no se da el año por perdido: art. 67.1 y 68 de la Ley General Tributaria. */
-export const VENCIDO = 'Puede que aún estés a tiempo si presentaste tarde o si algún trámite con Hacienda interrumpió el plazo. Compruébalo antes de descartarlo.';
+/** La fecha calculada es prudente/orientativa, no una determinación de la prescripción. */
+export const VENCIDO = 'Esta referencia no determina por sí sola si ha prescrito tu derecho. Consulta tu caso antes de descartarlo.';
+export const AVISO_PLAZO = 'El plazo puede variar si presentaste tarde o hubo actuaciones que lo interrumpieron.';
 
 export const utiles = (anios: ResultadoAnio[]) => anios.flatMap((a) => a.resultados).filter((r) => r.estado !== 'no');
 
 export interface Tramo extends Pick<Resultado, 'estado' | 'motivo' | 'maximo' | 'porque' | 'comprobar' | 'nota'> { anios: Anio[] }
 export interface Deduccion { regla: string; nombre: string; ambito: string; tramos: Tramo[]; fichas: [Anio, string][] }
-export interface Descartada { nombre: string; anios: Anio[]; motivo: string }
+export interface Descartada { nombre: string; anios: Anio[]; motivo: string; fichas: [Anio, string][] }
 const ORDEN: Record<Estado, number> = { podria: 0, comprobar: 1, mirar: 2, no: 3 };
 
 /** Cada deducción una sola vez, juntando los años en los que dice exactamente lo mismo. */
@@ -77,7 +78,8 @@ export function porDeduccion(anios: ResultadoAnio[]): { mirar: Deduccion[]; desc
   for (const r of anios.flatMap((a) => a.resultados)) {
     if (r.estado === 'no') {
       const k = r.regla + r.motivo;
-      const d = descartadas.get(k) ?? { nombre: r.nombre, anios: [], motivo: r.motivo };
+      const d: Descartada = descartadas.get(k) ?? { nombre: r.nombre, anios: [], motivo: r.motivo, fichas: [] };
+      if (r.url) d.fichas.push([r.anio, r.url]);
       d.anios.push(r.anio);
       descartadas.set(k, d);
       continue;
@@ -103,13 +105,14 @@ export function mismosRequisitos(r: Resultado, anios: ResultadoAnio[]): Anio | n
 
 export function resumen(anios: ResultadoAnio[], anotaciones: Anotaciones = {}, declaraciones: Declaraciones = {}): string {
   const cuentas = revisar(anios, anotaciones, declaraciones);
-  const lineas = ['Deducciones de la Renta para revisar', 'Orientación automática: hay que comprobar cada una antes de pedirla.', ''];
+  const lineas = ['Deducciones de la Renta para revisar', 'Orientación automática. No confirma el derecho a deducir ni garantiza una devolución. Revisa la norma de cada año y tus justificantes con tu asesor fiscal.', AVISO_PLAZO, ''];
   for (const a of anios) {
+    if (a.aviso) lineas.push(`RENTA ${a.anio} · Sin revisar. ${a.aviso}`, '');
     const todas = a.resultados.filter((r) => r.estado !== 'no');
     if (!todas.length) continue;
     const ya = todas.filter((r) => marcaDe(anotaciones, r.regla, r.anio) === 'si');
     const rs = todas.filter((r) => !ya.includes(r));
-    lineas.push(`RENTA ${a.anio} (${a.abierto ? 'hasta el' : 'el plazo general terminó el'} ${fechaLarga(a.caduca)}, con una ${COMO[a.anio].nombre})`);
+    lineas.push(`RENTA ${a.anio} (fecha orientativa: ${fechaLarga(a.caduca)}, con una ${COMO[a.anio].nombre})`);
     if (!a.abierto) lineas.push(VENCIDO);
     for (const r of rs) {
       lineas.push(`- ${r.nombre} (${nombreAmbito(r.ambito)}). ${ETIQUETA[r.estado]}.`);
@@ -146,8 +149,8 @@ export function recordatorio(anio: Anio, caduca: string, ahora: Date): string {
     'BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//rentas-anteriores//ES', 'BEGIN:VEVENT',
     `UID:renta-${anio}-${sello}@rentas-anteriores`, `DTSTAMP:${sello}`,
     `DTSTART;VALUE=DATE:${dia}`, `DTEND;VALUE=DATE:${siguiente}`,
-    `SUMMARY:Último día para corregir la Renta ${anio}`,
-    'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:Queda un mes para corregir la Renta ${anio}`, 'TRIGGER:-P30D', 'END:VALARM',
+    `SUMMARY:Fecha orientativa para revisar la Renta ${anio}`,
+    'BEGIN:VALARM', 'ACTION:DISPLAY', `DESCRIPTION:Revisar el plazo de la Renta ${anio}`, 'TRIGGER:-P30D', 'END:VALARM',
     'END:VEVENT', 'END:VCALENDAR', '',
   ].join('\r\n');
 }

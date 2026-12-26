@@ -55,8 +55,8 @@ export interface ReglaCalculo {
   /** Las fijas que son por año y se cuentan por meses. */
   meses?: string;
   maxMeses?: number;
-  /** Qué se divide si hay más de una persona con derecho: el máximo (alquileres), la cantidad (hijos) o lo pagado. */
-  reparto?: 'limite' | 'importe' | 'gasto';
+  /** Qué se divide si hay más de una persona con derecho: el máximo, la cantidad, lo pagado o proporcionalmente al gasto de cada una. */
+  reparto?: 'limite' | 'importe' | 'gasto' | 'proporcional';
   /** Las ayudas se restan de la deducción, no de lo pagado: en cada hijo o del total. */
   ayudas?: 'hijo' | 'total';
   /** Otra cantidad que se resta de la deducción. Con `caso`, solo en ese. Con `deBase`, se resta del gasto que cuenta, ya con su máximo. */
@@ -267,7 +267,7 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'canarias/gastos-primas-seguros-credito-cubrir-impagos': pago(SEGURO, en([TODOS, uno(75, 150)])),
   'cantabria/ayuda-domestica': pago(CUOTAS, en([[2024, 2025], uno(20, 300)])),
   'castilla-y-leon/cuotas-seguridad-social-empleados-hogar': pago(CUOTAS, en([TODOS, uno(15, 300)]), { arrastre: ARRASTRE_CYL }),
-  'extremadura/cuidado-hijos-menores-hasta-14-inclusive': pago('Lo que pagaste ese año por el cuidado de tus hijos', en([TODOS, uno(10, 400)]), { reparto: 'limite', condiciones: [QUIEN_PAGA] }),
+  'extremadura/cuidado-hijos-menores-hasta-14-inclusive': pago('Lo que pagaste ese año por el cuidado de tus hijos', en([TODOS, uno(10, 400)]), { reparto: 'proporcional' }),
   'galicia/contribuyentes-discapacidad-edad-igual-superior-anos': pago('Lo que pagaste ese año a quien te ayuda', en([TODOS, uno(10, 600)])),
   'galicia/inversion-instalaciones-climatizacion-y_o-agua-sanitaria': pago('Lo que pagaste ese año por la instalación', en([TODOS, uno(5, 280)]), { nota: CADA_UNO }),
   'galicia/gastos-dirigidos-uso-nuevas-tecnologias-gallegos': pago('Lo que pagaste ese año por internet', en([TODOS, uno(30, 100)])),
@@ -549,7 +549,7 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'asturias/emancipacion-jovenes-hasta-35-anos-edad': pago('Gastos de la emancipación que cuentan', en([TODOS, uno(100, 1000)]), { nota: CADA_UNO }),
   'asturias/gastos-formacion-trabajos-id-cientificas-tecnicas': pago('Gastos de formación que pagaste ese año', en([TODOS, uno(100, 2000)])),
   'asturias/gastos-derivados-arrendamiento-viviendas': pago('Gastos del alquiler que cuentan, pagados ese año', en([DESDE24, uno(100, 500)])),
-  'asturias/gastos-vitales-que-incurran-contribuyentes-anos': pago('Gastos que cuentan, pagados ese año', en([DESDE24, [pc('a25', 'Hasta 25 años', 100, 2000), pc('a30', 'De 26 a 30 años', 100, 1500), pc('a35', 'De 31 a 35 años', 100, 1000)]])),
+  'asturias/gastos-vitales-que-incurran-contribuyentes-anos': pago('Gastos admisibles anteriores a tu 36.º cumpleaños', en([DESDE24, [pc('a25', 'Hasta 25 años', 100, 2000), pc('a30', 'De 26 a 30 años', 100, 1500), pc('a35', 'De 31 a 35 años', 100, 1000)]]), { condiciones: ['Comprueba la edad al hacer cada gasto. Si cambiaste de tramo, la AEAT indica que se aplica el límite más alto. Si tenías 30 años, confirma el tramo con tu asesor.'] }),
   'asturias/contbuytes-trasladen-domlio-fiscal-motivos-cientifico': pago('Gastos del traslado que cuentan', en([[2022], [pc('especial', '', 15, 2000)]], [[2023], [pc('general', 'Caso general', 15, 1000), pc('especial', 'Trabajo especialmente cualificado de investigación', 15, 2000)]]), { nota: CADA_UNO }),
   'asturias/contbuytes-trasladen-domlio-fiscal-motivos-laborales': pago('Gastos del traslado que cuentan', en([DESDE24, [pc('general', 'Caso general', 15, 1000), pc('especial', 'Trabajo especialmente cualificado de investigación', 15, 2000)]]), { nota: CADA_UNO }),
   'canarias/alza-precios': fija(en([HASTA23, [fx('r1', 'Renta de menos de 20.000 € (30.000 € en conjunta)', 225), fx('r2', 'De menos de 25.000 € (35.000 € en conjunta)', 175), fx('r3', 'De menos de 30.000 € (40.000 € en conjunta)', 125)]]), { condiciones: [{ anios: [2023], texto: 'En 2023 no puede pasar de lo que gastaste en la compra.' }] }),

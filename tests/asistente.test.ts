@@ -3,7 +3,7 @@ import { ANIOS } from '../src/data/madrid.ts';
 import { ESTATALES } from '../src/data/estatales.ts';
 import { OTRAS } from '../src/data/otras.ts';
 import { SITUACIONES as TODAS, aniosUtiles } from '../src/data/situaciones.ts';
-import { fechaLarga, mismosRequisitos, quedan, recordatorio, resumen } from '../src/lib/informe.ts';
+import { fechaLarga, mismosRequisitos, porDeduccion, quedan, recordatorio, resumen } from '../src/lib/informe.ts';
 import { evaluar } from '../src/lib/motor.ts';
 import { aRespuestas, type Estado } from '../src/lib/respuestas.ts';
 
@@ -50,17 +50,27 @@ describe('de lo marcado a las reglas', () => {
 
 describe('informe', () => {
   const anios = evaluar(aRespuestas({ ...base, elegidas: { alquiler: [2022], variable: [2022] } }), HOY);
+  test('los descartes conservan la ficha del ejercicio correspondiente', () => {
+    const descartes = porDeduccion(anios).descartadas;
+    const referencias = anios.flatMap((a) => a.resultados.filter((r) => r.estado === 'no' && r.url));
+    expect(referencias.length).toBeGreaterThan(0);
+    for (const r of referencias) {
+      expect(descartes.find((d) => d.nombre === r.nombre && d.motivo === r.motivo)?.fichas).toContainEqual([r.anio, r.url]);
+    }
+  });
   test('el resumen lleva plazo y enlaces, y no incluye lo descartado', () => {
     const t = resumen(anios);
-    expect(t).toContain('RENTA 2022 (hasta el 30 de junio de 2027, con una solicitud de rectificación)');
+    expect(t).toContain('RENTA 2022 (fecha orientativa: 30 de junio de 2027, con una solicitud de rectificación)');
+    expect(t).toContain('El plazo puede variar');
+    expect(t).toContain('con tu asesor fiscal');
     expect(t).toContain('https://sede.agenciatributaria.gob.es/');
     expect(t).not.toContain('Subida de los intereses');
     expect(t).not.toContain('RENTA 2023');
   });
   test('pasado el plazo general, el resumen lo dice y conserva la deducción', () => {
     const t = resumen(evaluar(aRespuestas({ ...base, elegidas: { alquiler: [2022] } }), '2027-07-01'));
-    expect(t).toContain('RENTA 2022 (el plazo general terminó el 30 de junio de 2027');
-    expect(t).toContain('Puede que aún estés a tiempo');
+    expect(t).toContain('RENTA 2022 (fecha orientativa: 30 de junio de 2027');
+    expect(t).toContain('no determina por sí sola si ha prescrito tu derecho');
     expect(t).toContain('lquiler');
   });
   test('una mudanza en 2024 explica el segundo año, aunque falte la edad, y no repite los requisitos', () => {
@@ -83,8 +93,8 @@ describe('informe', () => {
   test('tiempo restante', () => {
     expect(quedan(HOY, '2027-06-30')).toBe('Quedan 6 meses');
     expect(quedan('2027-06-29', '2027-06-30')).toBe('Queda 1 día');
-    expect(quedan('2027-06-30', '2027-06-30')).toBe('Último día');
-    expect(quedan('2027-07-01', '2027-06-30')).toBe('Plazo terminado');
+    expect(quedan('2027-06-30', '2027-06-30')).toBe('Hoy');
+    expect(quedan('2027-07-01', '2027-06-30')).toBe('Fecha orientativa pasada');
     expect(quedan(HOY, '2030-06-30')).toBe('Quedan 3 años y medio');
     expect(quedan(HOY, '2029-01-30')).toBe('Quedan 2 años');
     expect(fechaLarga('2027-06-30')).toBe('30 de junio de 2027');
@@ -92,6 +102,8 @@ describe('informe', () => {
   test('el recordatorio es un calendario válido y no lleva respuestas', () => {
     const t = recordatorio(2022, '2027-06-30', new Date('2026-12-24T10:00:00Z'));
     expect(t).toContain('DTSTART;VALUE=DATE:20270630\r\nDTEND;VALUE=DATE:20270701');
+    expect(t).toContain('SUMMARY:Fecha orientativa para revisar la Renta 2022');
+    expect(t).toContain('DESCRIPTION:Revisar el plazo de la Renta 2022');
     expect(t).toContain('DTSTAMP:20261224T100000Z');
     expect(t.split('\r\n').every((l) => new TextEncoder().encode(l).length <= 75)).toBe(true);
     expect(t).not.toMatch(/alquiler|1995/i);

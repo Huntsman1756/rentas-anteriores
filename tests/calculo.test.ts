@@ -83,6 +83,12 @@ describe('guarderías y libros en otras comunidades', () => {
 });
 
 describe('vivienda, obras y otras de un solo dato', () => {
+  test('Extremadura: sin el gasto de la otra persona no se estima el reparto proporcional', () => {
+    const r = cuenta('extremadura/cuidado-hijos-menores-hasta-14-inclusive', 2025, { gasto: 3600, entre: 2 });
+    expect(r).toMatchObject({ falta: expect.stringContaining('falta el gasto de la otra') });
+    expect('falta' in r && r.falta).toContain('asesor fiscal');
+    expect(bruto('extremadura/cuidado-hijos-menores-hasta-14-inclusive', 2025, { gasto: 3600, entre: 1 })).toBe(360);
+  });
   test('el sueldo bajo de 2025: entero, bajando y nada', () => {
     const s = (gasto: number) => bruto('sueldoBajo', 2025, { gasto });
     expect([s(12000), s(16576), s(16577), s(17426), s(18275.99), s(18276), s(30000)]).toEqual([340, 340, 339.8, 170, 0, 0, 0]);

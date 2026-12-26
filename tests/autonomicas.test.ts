@@ -3,6 +3,7 @@ import { COMUNIDADES, cargar, contenido, idOtra, tributa, type DeduccionAutonomi
 import { ANIOS, type Anio } from '../src/data/madrid.ts';
 import { SITUACIONES, aniosUtiles, propias } from '../src/data/situaciones.ts';
 import { conAutonomicas, type Marcas } from '../src/lib/autonomicas.ts';
+import { resumen } from '../src/lib/informe.ts';
 import type { ResultadoAnio } from '../src/lib/motor.ts';
 
 const OTRAS = COMUNIDADES.map(([id]) => id).filter((id) => tributa(id) && !['madrid', 'ceuta-melilla'].includes(id));
@@ -115,6 +116,12 @@ describe('qué se enseña', () => {
     expect(primero!.aviso).toContain('su propio IRPF');
     expect(segundo!.aviso).toContain('fuera de España');
   });
+  test('el informe identifica los ejercicios sin revisar aunque no haya coincidencias', () => {
+    const texto = resumen(mirar({ ...siempre('galicia'), 2022: 'fuera', 2023: 'navarra' }, {}));
+    expect(texto).toContain('RENTA 2022 · Sin revisar. Has indicado residencia fiscal fuera de España');
+    expect(texto).toContain('RENTA 2023 · Sin revisar. Navarra');
+    expect(texto).not.toContain('RENTA 2024 · Sin revisar');
+  });
   test('Galicia: el nacimiento cuenta ese año y los dos siguientes', () => {
     const r = mirar(siempre('galicia'), { hijos: [{ nacimiento: 2022 }] });
     const de = r.map((a) => a.resultados.find((x) => x.regla === 'galicia/nacimiento-adopcion-hijos'));
@@ -130,6 +137,14 @@ describe('qué se enseña', () => {
     expect(sin.some((x) => x.estado === 'no' && x.motivo.includes('pueblos pequeños'))).toBe(true);
     const con = mirar(siempre('cantabria'), { anios: { guarderia: [2025], vivirPueblo: [2025] } })[3]!.resultados;
     expect(con.filter((x) => x.estado === 'mirar').length).toBeGreaterThan(sin.filter((x) => x.estado === 'mirar').length);
+  });
+  test.each([2024, 2025] as const)('Asturias, gastos vitales en %i según edad al hacer el gasto', (anio) => {
+    const gastos = (edad: number) => mirar(siempre('asturias'), {
+      nacimiento: anio - edad, anios: { alquiler: [anio] },
+    }).find((a) => a.anio === anio)!.resultados.find((r) => r.regla === 'asturias/gastos-vitales-que-incurran-contribuyentes-anos')!;
+    expect(gastos(35).estado).toBe('mirar');
+    expect(gastos(36)).toMatchObject({ estado: 'mirar', motivo: expect.stringContaining('antes de tu cumpleaños') });
+    expect(gastos(37).estado).toBe('no');
   });
   test('la edad solo descarta si es la de quien declara', () => {
     const rioja = (nacimiento: number | null) => mirar(siempre('la-rioja'), { anios: { internet: [2025] }, nacimiento })[3]!.resultados[0]!;

@@ -74,6 +74,8 @@ try {
           $('#asistente').requestSubmit(); await new Promise((r) => setTimeout(r, 150));
         }
         await hasta('el resultado', () => document.body.dataset.pantalla === 'fin' && $('.revision > li'));
+        if ($('input[type=file]')) throw new Error('El cuestionario no debe admitir archivos');
+        if (!$('#aviso-fiscal')?.getClientRects().length) throw new Error('Falta el aviso fiscal en el resultado');
         const filas = todos('.revision > li');
         for (const l of filas) {
           pon(l.querySelector('select'), 'no', 'change');

@@ -298,7 +298,7 @@ const EVALUADORES: Record<ReglaId, (a: Anio, d: DatosAnio, r: Respuestas) => Par
   intereses: evaluarIntereses,
 };
 
-const DE_LA_MADRE = 'La pide la madre. El otro progenitor solo puede si ella falleció o si tiene la custodia en exclusiva.';
+const DE_LA_MADRE = 'Comprueba en la ficha oficial de ese año quién puede aplicar la deducción en tu situación familiar, especialmente en casos de adopción, tutela o custodia exclusiva.';
 
 /** Hasta el mes anterior a cumplir 3 años o, si hubo adopción, durante los tres años siguientes. */
 function evaluarMaternidad(anio: Anio, d: DatosAnio, r: Respuestas): Parcial | null {

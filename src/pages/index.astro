@@ -17,12 +17,12 @@ import { caducidad } from '../lib/motor.ts';
       <section class="portada">
         <div class="portada-texto">
           <h1 tabindex="-1">¿Te dejaste dinero en la Renta?</h1>
-          <p>Aún puedes corregir las cuatro últimas. Cuéntanos qué te pasó esos años y te decimos qué deducciones mirar, las estatales y las de tu comunidad.</p>
-          <p class="sin">Sin registro ni documentos. Lo que marques no sale de tu dispositivo.</p>
+          <p>Revisa qué deducciones estatales y autonómicas pudiste olvidar entre 2022 y 2025. Las fechas son orientativas. Comprueba el plazo de cada año con tu asesor fiscal.</p>
+          <p class="sin">Sin registro ni subida de documentos. Tus respuestas se quedan en tu dispositivo.</p>
         </div>
-        <ul class="papeles" aria-label="Plazo para corregir cada declaración">
+        <ul class="papeles" aria-label="Fechas orientativas de revisión">
           {[...ANIOS].reverse().map((a) => (
-            <li class={`copia-${a}`}><strong>Renta {a}</strong><span>hasta junio de {caducidad(a).slice(0, 4)}</span><i aria-hidden="true"></i></li>
+            <li class={`copia-${a}`}><strong>Renta {a}</strong><span>junio de {caducidad(a).slice(0, 4)}</span><i aria-hidden="true"></i></li>
           ))}
         </ul>
       </section>
@@ -34,17 +34,18 @@ import { caducidad } from '../lib/motor.ts';
           <div class="acciones"><button type="button" class="boton" id="recuperar">Seguir con ella</button><button type="button" class="boton suave" id="borrar-guardado">Borrarla</button></div>
         </section>
         <fieldset class="tarjeta" id="zona-residencia">
-          <legend>¿En qué comunidad vivías?</legend>
+          <legend>¿Dónde tenías tu residencia fiscal?</legend>
+          <p class="ayuda">Consulta la comunidad que figura en tu declaración de cada año. Si viviste en varios lugares, confirma con tu asesor qué <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a9" target="_blank" rel="noopener noreferrer">país</a> y qué <a href="https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764#a72" target="_blank" rel="noopener noreferrer">comunidad</a> te correspondían.</p>
           <div id="una-comunidad">
-            <select id="comunidad" aria-label="Comunidad en la que vivías"><option value="">Elige tu comunidad</option>{COMUNIDADES.map(([id, n]) => <option value={id}>{n}</option>)}</select>
+            <select id="comunidad" aria-label="Residencia fiscal"><option value="">Elige tu comunidad</option>{COMUNIDADES.map(([id, n]) => <option value={id}>{n}</option>)}</select>
           </div>
           <div id="por-anio" hidden>
             {ANIOS.map((a) => (
               <label class="linea"><span>{a}</span><select id={`comunidad-${a}`}><option value="">Elige</option>{COMUNIDADES.map(([id, n]) => <option value={id}>{n}</option>)}</select></label>
             ))}
-            <p class="ayuda">El año que te mudaste, elige donde pasaste más días.</p>
+            <p class="ayuda">Pasar parte del año en el extranjero no implica por sí solo perder la residencia fiscal en España.</p>
           </div>
-          <label class="casilla"><input type="checkbox" id="mudado" /><span>Me mudé de comunidad entre 2022 y 2025</span></label>
+          <label class="casilla"><input type="checkbox" id="mudado" /><span>Mi residencia fiscal cambió entre 2022 y 2025</span></label>
         </fieldset>
         <div class="tarjeta" id="zona-nacimiento">
           <label class="titulo" for="nacimiento">¿En qué año naciste?</label>
@@ -97,9 +98,10 @@ import { caducidad } from '../lib/motor.ts';
       <div class="ancho">
         <h1 id="titulo-resultado" tabindex="-1"></h1>
         <p class="guia" id="entrada-resultado"></p>
+        <p id="aviso-fiscal"><strong>Este resultado es orientativo.</strong> Puede haber errores u omisiones. Antes de aplicar o descartar una deducción, revisa con tu asesor fiscal la norma de ese año, el plazo y tus justificantes. <a href="/aviso/#alcance" target="_blank" rel="noopener noreferrer">Alcance de la revisión</a></p>
+        <p id="nada-que-mirar"></p>
         <div id="con-resultado">
           <ul id="hojas" class="hojas" aria-label="Plazo de cada declaración"></ul>
-          <p id="nada-que-mirar"></p>
           <h2 id="titulo-lista">Mira una a una</h2>
           <p>Con tu declaración delante, di si ya aplicaste cada deducción. En el PDF, busca el número de su casilla con Ctrl + F.</p>
           <p>Si eliges <b>«No la apliqué»</b> o <b>«La apliqué en parte»</b>, en la mayoría te pediremos algún dato, como lo que pagaste, para calcular el ahorro. El total sale en <a href="#revision">Tu revisión</a>, al final de la lista.</p>
@@ -134,7 +136,8 @@ import { caducidad } from '../lib/motor.ts';
             </table>
             <p class="ayuda" id="nota-recuento">Una deducción que sirve para varias Rentas cuenta una vez en cada una.</p>
             <div id="ahorro" hidden>
-              <h3>Ahorro posible</h3>
+              <h3>Estimación del ahorro</h3>
+              <p class="ayuda">«Calculado» significa que hemos podido hacer la cuenta con tus datos. No confirma el derecho a la deducción ni garantiza una devolución.</p>
               <table>
                 <caption class="solo-lector">Ahorro posible en cada Renta</caption>
                 <thead><tr><th scope="col">Renta</th><th scope="col">Calculado</th><th scope="col">Condicionado</th><th scope="col">Sin calcular</th></tr></thead>
@@ -176,7 +179,7 @@ import { caducidad } from '../lib/motor.ts';
             <li><b>Mira si ya la aplicaste.</b> Abre tu declaración y búscala: puede que Hacienda ya la incluyera en el borrador.</li>
             <li><b>Mira si puedes recuperar algo.</b> Casi todas bajan tu cuota hasta cero y no más: si ya era cero, no hay nada que recuperar. La excepción son las que dicen que pueden salir a devolver.</li>
             <li><b>Comprueba los requisitos y guarda los justificantes.</b> Hacienda puede pedírtelos.</li>
-            <li><b>Decide tú</b>, por tu cuenta o con tu asesor. Si pides una deducción que no te toca, tendrás que devolverla y puede haber recargos o sanción.</li>
+            <li><b>Consulta las dudas con tu asesor fiscal.</b> Una deducción improcedente puede dar lugar a una regularización, intereses, recargos o sanciones.</li>
           </ol>
           <p>¿Pagabas sindicato o colegio profesional? ¿Aportaste a una mutualidad? No son deducciones, pero también se olvidan. Míralo en <a href="/otros-olvidos/">Otros olvidos frecuentes</a>.</p>
           <p class="ayuda">El plazo puede ser otro si presentaste tarde. Si Hacienda ya te hizo una liquidación por ese mismo motivo, el camino es distinto.</p>

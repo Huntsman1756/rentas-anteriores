@@ -213,8 +213,8 @@ function residenciaValida(): boolean {
   const vacio = mudado.checked ? porAnio.find(([, s]) => !s.value)?.[1] : comunidad;
   if (ids.some((c) => !c)) { fallo(zona, mudado.checked ? 'Elige una opción para cada año.' : 'Elige tu comunidad.', vacio); return false; }
   if (ids.some((c) => tributa(c))) return true;
-  fallo(zona, ids.every((c) => c === 'fuera')
-    ? 'Esta web solo sirve para quien vivía en España.'
+  fallo(zona, ids.includes('fuera')
+    ? 'Esta revisión requiere algún año de IRPF de régimen común. Vivir fuera de España no determina por sí solo tu residencia fiscal. Si tienes dudas, consúltalo con tu asesor.'
     : 'País Vasco y Navarra tienen su propio IRPF, con otras deducciones y otros plazos. Esta web no las cubre.', vacio);
   return false;
 }
