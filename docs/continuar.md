@@ -27,7 +27,7 @@ La Comunitat Valenciana ya está releída línea a línea. Extremadura, La Rioja
 - Antes de cada commit: `npm test`, `npm run tipos`, `npm run build` y `npm run recorrido`. Si cambian reglas, también `node scripts/cobertura.mjs`.
 - Después del push, esperar a la ejecución llamada «Pruebas»: `gh run list --workflow Pruebas`. Las de Dependabot no cuentan.
 - Publicar con `bash deploy/publicar.sh <alias>`. Al acabar dice cómo volver a otra versión. Durante unos segundos la web puede dar 503: espera un poco antes de comprobarla.
-- Última versión publicada: `20261226112600`. La anterior: `20261226111543`.
+- Última versión publicada: `20261226120435`. La anterior: `20261226112600`.
 
 ## Material de trabajo
 
