@@ -26,7 +26,7 @@ Escrito el 26-12-2026. Bórralo o actualízalo cuando deje de ser verdad.
 - Antes de cada commit: `npm test`, `npm run tipos`, `npm run build` y `npm run recorrido`. Si cambian reglas, también `node scripts/cobertura.mjs`.
 - Después del push, esperar a la ejecución llamada «Pruebas»: `gh run list --workflow Pruebas`. Las de Dependabot no cuentan.
 - Publicar con `bash deploy/publicar.sh <alias>`. Al acabar dice cómo volver a otra versión. Durante unos segundos la web puede dar 503: espera un poco antes de comprobarla.
-- Última versión publicada: `20261226110418`. La anterior: `20261226103045`.
+- Última versión publicada: `20261226111543`. La anterior: `20261226110418`.
 
 ## Material de trabajo
 
