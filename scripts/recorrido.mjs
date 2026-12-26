@@ -90,16 +90,28 @@ try {
         const con = filas.filter((l) => !l.querySelector('.cuenta').classList.contains('sin'));
         const falta = filas.filter((l) => !con.includes(l) && /Para calcularla/.test(l.innerText)).map(nombre);
         const raras = filas.filter((l) => /NaN|undefined|Infinity|null/.test(l.innerText)).map(nombre);
+        const req = todos('.requisitos')[0], ver = () => req.querySelector('summary').textContent;
+        const antes = ver(); req.open = true; req.querySelector('input').click();
+        const marcado = ver();
+        let hoja; const crear = URL.createObjectURL, pulsar = HTMLAnchorElement.prototype.click;
+        URL.createObjectURL = (b) => { hoja = b; return crear(b); }; HTMLAnchorElement.prototype.click = () => {};
+        $('#para-asesor').click(); await hasta('el informe', () => hoja);
+        URL.createObjectURL = crear; HTMLAnchorElement.prototype.click = pulsar;
+        const informe = await hoja.text();
         $('#guardar').click();
-        return { filas: filas.length, con: con.length, falta, raras, ancho: document.documentElement.scrollWidth, tabla: $('#ahorro-anios').innerText, avisos: $('#ahorro-avisos').innerText };`);
+        return { marca: antes !== marcado && marcado, informe: { secciones: informe.split('<section').length - 1, sin: informe.split('De dónde sale:</b> <a').length - 1, raro: /undefined|NaN|[[]object/.test(informe), hecho: informe.includes('☑') }, barras: todos('.barra-anio').length, papeles: todos('#lista-papeles li').length, filas: filas.length, con: con.length, falta, raras, ancho: document.documentElement.scrollWidth, tabla: $('#ahorro-anios').innerText, avisos: $('#ahorro-avisos').innerText };`);
       if (!r.con) mal('no se calcula ninguna deducción');
       if (r.falta.length) mal(`rellenadas y aún piden datos: ${r.falta.join(', ')}`);
       if (r.raras.length) mal(`texto raro en: ${r.raras.join(', ')}`);
+      if (!r.marca) mal('al marcar un requisito no cambia lo que queda');
+      if (r.informe.secciones !== r.filas || r.informe.sin || r.informe.raro || !r.informe.hecho) mal(`el informe para el asesor no está completo: ${JSON.stringify(r.informe)}`);
+      if (!r.barras || !r.papeles) mal('faltan las barras o los papeles');
       if (r.ancho > 360) mal(`se sale de la pantalla: ${r.ancho} px`);
       if (!r.avisos.includes('lo que queda de tu cuota')) mal('no avisa de lo que no cabe en la cuota');
       await cargar();
-      const otra = await js(`$('#recuperar').click(); await hasta('lo guardado', () => document.body.dataset.pantalla === 'fin' && $('#ahorro-anios').innerText.includes('Total')); return $('#ahorro-anios').innerText;`);
-      if (otra !== r.tabla) mal(`al recuperar lo guardado cambia la tabla:\n${r.tabla}\n---\n${otra}`);
+      const otra = await js(`$('#recuperar').click(); await hasta('lo guardado', () => document.body.dataset.pantalla === 'fin' && $('#ahorro-anios').innerText.includes('Total')); return [$('#ahorro-anios').innerText, todos('.requisitos')[0].querySelector('summary').textContent];`);
+      if (otra[1] !== r.marca) mal('no recupera los requisitos marcados');
+      if (otra[0] !== r.tabla) mal(`al recuperar lo guardado cambia la tabla:\n${r.tabla}\n---\n${otra[0]}`);
       for (const ruta of [`comunidades/${comunidad}/`, ...(comunidad === 'madrid' ? ['reglas/'] : [])]) {
         await cargar(ruta);
         const b = await js(`

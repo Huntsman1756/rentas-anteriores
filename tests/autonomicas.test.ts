@@ -15,6 +15,23 @@ const cada = (f: (t: Territorio, d: DeduccionAutonomica, a: Anio) => void) => {
   for (const t of Object.values(datos)) for (const d of t.deducciones) for (const a of Object.keys(d.anios)) f(t, d, Number(a) as Anio);
 };
 
+describe('varios hechos para la misma deducción', () => {
+  const t: Territorio = { id: 'andalucia', nombre: 'X', deducciones: [{ id: 'd', nombre: 'D', situaciones: ['mudanza', 'compraPueblo'], anios: { 2024: { url: 'u', cuantia: '1 €', requisitos: [], menorDe: 36, sigue: 2 } } }] };
+  const ver = (anios: Marcas['anios'], nacimiento: number) => conAutonomicas(vacios(), siempre('andalucia'), { andalucia: t }, { anios, hijos: [], nacimiento })[2]!.resultados[0]!;
+  test('si por uno de ellos cumplía la edad, no se descarta', () => {
+    // Con 35 años en 2022 y 37 en 2024.
+    expect(ver({ mudanza: [2022, 2024] }, 1987).estado).toBe('mirar');
+    expect(ver({ mudanza: [2024], compraPueblo: [2022] }, 1987).estado).toBe('mirar');
+    expect(ver({ mudanza: [2024] }, 1987).estado).toBe('no');
+  });
+});
+
+/** La propia ficha dice que vale para años anteriores: «ejercicios 2023 y sucesivos», con la casilla en la que se pide. */
+const FICHA_DE_OTRO_ANIO: Record<string, Anio> = {
+  'galicia/ayudas-recibidas-personas-afectadas-talidomida-1985 2023': 2025,
+  'galicia/ayudas-recibidas-personas-afectadas-talidomida-1985 2024': 2025,
+};
+
 describe('datos de las comunidades', () => {
   test.each([2022, 2023] as const)('reparto familiar en Castilla y León en %i', (anio) => {
     const resumen = (id: string) => {
@@ -39,7 +56,7 @@ describe('datos de las comunidades', () => {
       const g = d.anios[a]!;
       const donde = `${t.id}/${d.id} ${a}`;
       expect(g.url, donde).toMatch(/^https:\/\/sede\.agenciatributaria\.gob\.es\//);
-      expect(g.url, donde).toContain(`irpf-${a}`);
+      expect(g.url, donde).toContain(`irpf-${FICHA_DE_OTRO_ANIO[donde] ?? a}`);
       const c = contenido(d, a);
       if (g.sinConfirmar) expect(c.requisitos, donde).toEqual([]);
       else { expect(c.cuantia, donde).toBeTruthy(); expect(c.requisitos.length, donde).toBeGreaterThan(0); }
@@ -72,10 +89,13 @@ describe('límites de ingresos', () => {
   test('justo en el límite sale; un céntimo por encima, no. En las dos modalidades', () => {
     let vistos = 0;
     cada((t, d, a) => {
-      const { limite } = contenido(d, a);
+      const { limite, limiteExcluido } = contenido(d, a);
       if (!limite) return;
       vistos++;
-      const [individual, conjunta] = limite;
+      // «Inferior a» la cifra: el último céntimo con derecho es el anterior.
+      const menos = limiteExcluido ? 0.01 : 0;
+      const individual = Math.round((limite[0] - menos) * 100) / 100;
+      const conjunta = limite[1] === null ? null : Math.round((limite[1] - menos) * 100) / 100;
       expect([con(t, d, a, 'individual', individual).estado, con(t, d, a, 'individual', individual + 0.01).estado], `${t.id}/${d.id} ${a}`).toEqual(['mirar', 'no']);
       if (conjunta === null) expect(con(t, d, a, 'conjunta', 1e6).estado).toBe('mirar');
       else expect([con(t, d, a, 'conjunta', conjunta).estado, con(t, d, a, 'conjunta', conjunta + 0.01).estado], `${t.id}/${d.id} ${a}`).toEqual(['mirar', 'no']);
@@ -97,7 +117,9 @@ describe('límites de ingresos', () => {
     const { limite, requisitos } = contenido(d, a);
     if (!limite) return;
     const suyo = requisitos.filter((r) => r.includes(numero(limite[0])));
-    for (const r of suyo) expect(r, `${t.id}/${d.id} ${a}`).not.toMatch(/liquidable|menos el mínimo|restado el mínimo|^Para |año del traslado/);
+    for (const r of suyo) expect(r, `${t.id}/${d.id} ${a}`).not.toMatch(/liquidable|menos el mínimo|restado el mínimo|^Para /);
+    // Un tope del año del hecho no vale para los siguientes.
+    if (suyo.some((r) => /año del traslado/.test(r))) expect(contenido(d, a).limiteAlHecho, `${t.id}/${d.id} ${a}`).toBe(true);
     for (const r of requisitos) expect(r, `${t.id}/${d.id} ${a}`).not.toMatch(/no hay límite/);
   }));
 });
@@ -152,5 +174,29 @@ describe('qué se enseña', () => {
     expect(rioja(null).faltaEdad).toBe(true);
     // Los tres años de la guardería son los del hijo.
     expect(mirar(siempre('cantabria'), { anios: { guarderia: [2025] }, nacimiento: 1980 })[3]!.resultados.some((x) => x.estado === 'mirar')).toBe(true);
+  });
+});
+
+describe('edades y años que no valen para todo', () => {
+  const uno = (c: Parameters<typeof siempre>[0], regla: string, anio: Anio, m: Partial<Marcas>) => conAutonomicas(vacios(), siempre(c), datos, { ...nada, ...m }).find((a) => a.anio === anio)!.resultados.find((r) => r.regla === `${c}/${regla}`);
+  const ingresos = (modalidad: 'individual' | 'conjunta', base: number) => Object.fromEntries(ANIOS.map((a) => [a, { modalidad, base }]));
+
+  test('en conjunta la edad de quien responde no descarta: puede cumplirla el cónyuge', () => {
+    const k = 'arrendamiento-vivienda-habitual-menores-36-anos';
+    const con = (modalidad: 'individual' | 'conjunta', nacimiento: number) => uno('la-rioja', k, 2025, { nacimiento, anios: { alquiler: [2025] }, ingresos: ingresos(modalidad, 10000) })!;
+    expect([con('individual', 1990).estado, con('individual', 1989).estado]).toEqual(['mirar', 'no']);
+    expect(con('conjunta', 1989).motivo).toContain('cónyuge');
+    expect(con('conjunta', 1989).estado).not.toBe('no');
+  });
+  test('Canarias, mudanza de isla: el segundo año se mira la renta del año del traslado', () => {
+    const k = 'trasladar-residencia-habitual-otra-isla-ae';
+    const con = (r2024: number, r2025: number) => uno('canarias', k, 2025, { anios: { mudanzaTrabajo: [2024] }, ingresos: { 2024: { modalidad: 'individual', base: r2024 }, 2025: { modalidad: 'individual', base: r2025 } } })?.estado;
+    expect([con(45500, 90000), con(45500.01, 10000)]).toEqual(['mirar', 'no']);
+  });
+  test('la prórroga del nacimiento no alcanza al acogimiento', () => {
+    const k = 'nacimiento-adopcion-acogimiento-familiar';
+    expect(uno('comunitat-valenciana', k, 2024, { hijos: [{ nacimiento: 2022 }] })?.estado).toBe('mirar');
+    expect(uno('comunitat-valenciana', k, 2024, { anios: { acogerMenores: [2022] } })).toBeUndefined();
+    expect(uno('comunitat-valenciana', k, 2024, { anios: { acogerMenores: [2024] } })?.estado).toBe('mirar');
   });
 });

@@ -23,6 +23,8 @@ npm test         # motor y datos
 npm run tipos    # TypeScript
 npm run fuentes  # compara las reglas con la web de la AEAT
 npm run fuentes -- comunidades  # lo mismo con las otras comunidades
+npm run vigilar  # leyes que cambian en el BOE, plazos y Rentas nuevas
+node scripts/normas.mjs  # rehace la norma de cada deducción, para el informe del asesor
 node scripts/normativa.mjs <legalize-es> [copia-anterior]  # residencia fiscal y gastos vitales de Asturias
 npm run segunda-lectura  # dos modelos contrastan reglas y fichas (necesita NAN_API_KEY)
 npm run build    # web estática en dist/
@@ -46,6 +48,8 @@ node scripts/servir.mjs  # abre la web compilada en http://127.0.0.1:4377
 | Una cita inventada o que ya no está | `npm run fuentes` la busca en la página oficial |
 | La AEAT cambia una ficha | Se compara la huella de su texto cada semana. Avisa, pero no cambia nada |
 | Fallos en los límites | Pruebas a ambos lados: 34/35, 39/40 años, un céntimo por encima |
+| Un error ya corregido que afecte a quien usó la web antes | Lista pública de correcciones (`src/data/correcciones.ts`) |
+| Cambia una ley, vence un plazo o sale otra Renta | `npm run vigilar`, cada semana. Qué hacer: `docs/mantenimiento.md` |
 | Una regla mal entendida o incompleta | `npm run segunda-lectura`: dos modelos contrastan por separado cada texto con su ficha |
 
 La segunda lectura mete en cada consulta una afirmación falsa para saber si el modelo la detecta, y descarta las citas que no están en la ficha. Los modelos también se equivocan: lo que señalan se comprueba en la ficha antes de cambiar nada. Ningún asesor fiscal ha revisado las reglas.
@@ -58,7 +62,7 @@ Las catorce comunidades siguen otro camino: un modelo resume la ficha, otro revi
 - `src/data/casillas.json`: casilla de cada deducción en cada año, según el modelo 100 del BOE (BOE-A-2023-8118, BOE-A-2024-5721, BOE-A-2025-5049 y BOE-A-2026-7041). Un mismo número puede significar otra cosa al año siguiente.
 - `src/lib/`: lógica sin pantalla. `motor.ts` decide, `autonomicas.ts` añade las de otras comunidades, `respuestas.ts` traduce lo marcado, `informe.ts` redacta el resumen y el recordatorio.
 - `src/scripts/`: el asistente y el resultado en pantalla.
-- `docs/`: inventario de los manuales oficiales, página de cada deducción, cobertura del cálculo y dudas de interpretación. Los PDF van en `manuales/`, fuera del repositorio.
+- `docs/`: inventario de los manuales oficiales, página de cada deducción, cobertura del cálculo, dudas de interpretación y mantenimiento. Los PDF van en `manuales/`, fuera del repositorio.
 - `tests/`: pruebas de `src/lib` y de los datos.
 
 ## Fuentes y licencia

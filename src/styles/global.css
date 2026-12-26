@@ -247,6 +247,24 @@ button { font: inherit; cursor: pointer; touch-action: manipulation; }
 #revision p:last-child { margin-bottom: 0; }
 #limites { margin-bottom: 1.25rem; }
 #limites summary { padding-block: 0.4rem; }
+/* Dos tramos por año: lleno, lo calculado; a rayas, lo condicionado. Se distinguen sin depender del color. */
+#barras { margin: 0.9rem 0; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+#barras figcaption { margin-bottom: 0.5rem; color: var(--suave); font-size: 0.95rem; }
+#barras .clave { display: inline-block; width: 0.9rem; height: 0.9rem; margin: 0 0.35rem 0 0; vertical-align: -0.1rem; border-radius: var(--papel-esquina); }
+#barras .clave.condicionada { margin-left: 0.9rem; }
+.barra-anio { display: grid; grid-template-columns: 2.75rem minmax(0, 1fr) 6.5rem; align-items: center; gap: 0.6rem; margin-bottom: 0.4rem; font-variant-numeric: tabular-nums; }
+.barra-anio b { text-align: right; font-weight: 650; }
+.pista { display: flex; gap: 2px; height: 1.1rem; }
+.pista i { min-width: 3px; border-radius: var(--papel-esquina); }
+#barras .calculada { background: var(--accion); }
+#barras .condicionada { background: repeating-linear-gradient(45deg, var(--accion) 0 2px, transparent 2px 6px); box-shadow: inset 0 0 0 1.5px var(--accion); }
+#mayores { margin-top: 1.25rem; }
+#mayores ol, #papeles ul { margin: 0.35rem 0 0.9rem; padding-left: 1.3rem; }
+#mayores li, #papeles li { margin-bottom: 0.4rem; }
+#papeles summary { padding-block: 0.55rem; text-decoration: underline; text-underline-offset: 0.18em; }
+.tramo .requisitos ul { list-style: none; padding: 0; }
+.requisitos label { display: flex; gap: 0.6rem; padding-block: 0.3rem; cursor: pointer; }
+.requisitos input { flex: none; width: 1.35rem; height: 1.35rem; margin: 0.1rem 0 0; accent-color: var(--accion); }
 .pasos { margin: 0.75rem 0 0; padding-left: 1.3rem; }
 .pasos li { margin-bottom: 0.5rem; }
 kbd { padding: 0 0.35em; border: 1px solid var(--linea); border-radius: var(--papel-esquina); font: inherit; }
@@ -300,7 +318,7 @@ a.boton { display: inline-flex; align-items: center; text-decoration: none; }
 }
 @media print {
   :root { color-scheme: light; --fondo: #fff; --papel: #fff; --campo: #fff; --marcado: #fff; --sombra: none; --error: #000; --texto: #000; --suave: #333; --linea: #999; --accion: #000; --sobre-accion: #fff; }
-  .cabecera, .buscador, .avance, .barra, .acciones, #afinar, #limites, #falta-edad, .hoja button, .descartadas, #texto-copia { display: none !important; }
+  .cabecera, .buscador, .avance, .barra, .acciones, #afinar, #limites, #falta-edad, .hoja button, .descartadas, #texto-copia, #ayuda-asesor { display: none !important; }
   .hoja .renta, .hoja .cuerpo, .hoja.proxima .cuerpo, .anio { background: none; color: #000; border: 1px solid #000; }
   .hoja .renta { border-bottom: 0; }
   .deduccion { padding: 1rem 0; border-top: 1px solid #999; }

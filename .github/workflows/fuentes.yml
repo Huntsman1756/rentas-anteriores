@@ -9,9 +9,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with: { node-version: 24 }
       - run: npm run fuentes
       - run: npm run fuentes -- comunidades
+        if: always()
+      # Leyes en el BOE, plazos, Renta nueva y textos temporales.
+      - run: npm run vigilar
         if: always()

@@ -372,8 +372,9 @@
    "id": "familias-enfermedad-celiaca-diagnosticada",
    "nombre": "Enfermedad celíaca en la familia",
    "situaciones": [
-    "salud"
+    "otra"
    ],
+   "otra": "Alguien de mi familia tenía la enfermedad celíaca",
    "anios": {
     "2025": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/familias-enfermedad-celiaca-diagnosticada.html",

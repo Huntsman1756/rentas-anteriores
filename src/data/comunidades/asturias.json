@@ -762,8 +762,9 @@
    "id": "gastos-derivados-enfermedad-celiaca-diagnosticada",
    "nombre": "Gastos por enfermedad celíaca",
    "situaciones": [
-    "salud"
+    "otra"
    ],
+   "otra": "Alguien de mi familia tenía la enfermedad celíaca",
    "anios": {
     "2025": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-principado-asturias/gastos-derivados-enfermedad-celiaca-diagnosticada.html",

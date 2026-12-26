@@ -426,7 +426,8 @@
      "limite": [
       30000,
       null
-     ]
+     ],
+     "limiteExcluido": true
     }
    }
   },

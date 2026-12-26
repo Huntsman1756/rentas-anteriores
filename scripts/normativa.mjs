@@ -21,7 +21,7 @@ function extractArticle(text, article) {
   const match = heading.exec(text);
   if (!match) return null;
   const rest = text.slice(match.index + match[0].length);
-  const next = rest.search(/^#{2,6}\\s+/m);
+  const next = rest.search(/^#{2,6}\s+/m);
   return `${match[0]}${next < 0 ? rest : rest.slice(0, next)}`.trim();
 }
 

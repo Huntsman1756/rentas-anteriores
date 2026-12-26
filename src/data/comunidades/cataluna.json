@@ -129,7 +129,8 @@
    "id": "donativos-entidades-que-fomentan-investigacion",
    "nombre": "Donativos a entidades de investigación científica y tecnológica",
    "situaciones": [
-    "ong"
+    "ong",
+    "cultura"
    ],
    "anios": {
     "2022": {
@@ -526,8 +527,13 @@
     },
     "2024": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cataluna/contribuyentes-que-hayan-quedado-viudos.html",
-     "como": 2025,
-     "sigue": 2
+     "sigue": 2,
+     "cuantia": "150 € en general, y 300 € si tienes a tu cargo uno o más descendientes que den derecho al mínimo por descendientes",
+     "requisitos": [
+      "Que hayas quedado viudo en los ejercicios 2022, 2023 o 2024.",
+      "Que apliques la deducción en la declaración del año en que quedaste viudo y en los dos ejercicios siguientes.",
+      "Que tus descendientes sigan cumpliendo los requisitos del mínimo por descendientes para cobrar los 300 € en los dos ejercicios siguientes."
+     ]
     },
     "2025": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cataluna/contribuyentes-que-hayan-quedado-viudos.html",

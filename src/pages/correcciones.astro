@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import { COMUNIDADES, cargar } from '../data/comunidades.ts';
+import { CORRECCIONES, EFECTO, type Correccion } from '../data/correcciones.ts';
+import { AVISAR } from '../lib/enlaces.ts';
+import { fechaLarga } from '../lib/informe.ts';
+import { enumerar } from '../lib/motor.ts';
+
+const datos = await cargar(COMUNIDADES.map(([id]) => id));
+const nombres = Object.fromEntries(COMUNIDADES);
+const fichas = CORRECCIONES.map((c) => {
+  const [comunidad, id] = c.regla.split('/') as [string, string];
+  const d = datos[comunidad]!.deducciones.find((x) => x.id === id)!;
+  return { ...c, comunidad: nombres[comunidad]!, nombre: d.nombre, fuentes: c.anios.map((a) => [a, d.anios[a]!.url] as const) };
+});
+const fechas = [...new Set(fichas.map((f) => f.fecha))].sort().reverse();
+const efectos = Object.keys(EFECTO) as Correccion['efecto'][];
+---
+<Base titulo="Correcciones · Rentas anteriores" descripcion="Errores que hemos encontrado y corregido en las reglas de esta web: a quién afectaban, en qué años y dónde está la ficha oficial.">
+  <div class="ancho texto">
+    <h1>Correcciones</h1>
+    <p class="guia">Errores que hemos encontrado y corregido en las reglas. Si usaste la web antes de esa fecha y te afecta alguno, vuelve a mirarlo.</p>
+    <p>Lo que guardaste no se pierde: al volver a abrir tu resultado ya se aplican las reglas corregidas.</p>
+    {fechas.map((fecha) => (<>
+      <h2>{fechaLarga(fecha)}</h2>
+      {efectos.map((e) => {
+        const suyas = fichas.filter((f) => f.fecha === fecha && f.efecto === e);
+        return suyas.length > 0 && (<>
+          <h3>{EFECTO[e]}</h3>
+          <ul>
+            {suyas.map((f) => <li>
+              <strong>{f.comunidad}. {f.nombre}</strong> (Renta {enumerar(f.anios)}). {f.texto} Ficha oficial: {f.fuentes.map(([a, url], i) => <>{i > 0 && ', '}<a href={url} target="_blank" rel="noopener noreferrer" aria-label={`Ficha oficial de ${a}: ${f.nombre}`}>{a}</a></>)}.
+            </li>)}
+          </ul>
+        </>);
+      })}
+    </>))}
+    <h2>¿Has visto otro?</h2>
+    <p><a href={AVISAR} target="_blank" rel="noopener noreferrer">Avísanos en GitHub</a> citando la ficha. El aviso es público: <strong>no incluyas datos de tu declaración.</strong></p>
+  </div>
+</Base>

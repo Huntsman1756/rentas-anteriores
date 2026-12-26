@@ -17,10 +17,13 @@ Qué hemos decidido donde la ficha oficial no lo deja claro o donde la cuenta es
    - Corregido: el alquiler anterior a 2015 baja con la base imponible; en la Comunitat Valenciana, las ayudas para la bici se restan de la base ya con su máximo, y los máximos por hijos y por ascendientes de la empleada de hogar se suman.
    - Añadido: los 600 € por hijo de más en familia numerosa, los 150 € de maternidad por alta después del parto y los hijos en los pueblos valencianos en riesgo de despoblación.
    - En Extremadura se reproduce el reparto del cuidado de hijos según el gasto atribuido a cada progenitor (261,54 € y 138,46 € en el ejemplo). Si se comparte entre dos y falta el gasto de la otra persona, no se puede estimar la parte; se recomienda revisar el reparto con un asesor fiscal.
-   - No se calcula: en los pueblos valencianos, los hijos que también cuentan en la declaración de otra persona (495 € y 396 €), y la inversión en empresas nuevas.
+   - No se calcula: en los pueblos valencianos, los hijos que también cuentan en la declaración de otra persona (495 € y 396 €), y la estatal por inversión en empresas nuevas.
 4. Seis casos se han comparado con Renta WEB Open, el simulador de Hacienda, y coinciden al céntimo: tramos y límite de los donativos, tope de cada cuota, varias deducciones a la vez y una autonómica fuera de Madrid. Están en `tests/evaluacion-oficial.test.ts`.
 5. Las 1.341 casillas de `casillas.json` (2022 a 2025) se cruzaron el 25-12-2026 con el diccionario de datos que publica la AEAT para cada Renta (`diccionarioXSD_<año>.properties`): existen todas y están en la sección de su comunidad. Las que solo dicen «Importe de la deducción» se miraron por contexto.
 6. Los límites de ingresos de las otras comunidades se cotejaron con la ficha de cada año y con la ley autonómica.
+
+7. El 26-12-2026 se auditaron todas las combinaciones de deducción y año. Varios modelos de IA, uno por comunidad o pareja de comunidades, compararon ficha, regla y ley autonómica. Una revisión central comprobó cada propuesta en la ficha antes de aceptarla. Lo corregido está en `src/data/correcciones.ts` y lo rechazado, en «Propuestas rechazadas». En la Comunitat Valenciana la renta se comparó en todas las fichas y el resto de condiciones no se leyó línea a línea en todas.
+8. `tests/perfiles-fichas.json` guarda más de cien perfiles inventados sacados de las fichas. **No están comparados con Renta WEB Open.** Los comparados siguen siendo los seis del punto 4.
 
 ## Asturias. Gastos vitales de jóvenes
 
@@ -41,6 +44,11 @@ El [artículo 14 sexdecies](https://www.boe.es/buscar/act.php?id=BOE-A-2015-945)
 - Extremadura: ninguna. En los pueblos pequeños no hay tope para familias numerosas, y el artículo 12 bis de su ley alcanza también, al menos desde 2026, a las de residencia e intereses, aunque las fichas no lo digan.
 - Si hay varios topes, como el de familia numerosa, se usa el más alto. Puede salir alguna de más; no se quita ninguna que toque.
 - Si la ficha da una sola cifra y no aclara cómo se mira en conjunta, solo se descarta en individual.
+- «Inferior a» y «no superior a» se distinguen: con la cifra exacta solo hay derecho en el segundo caso.
+- En conjunta, la edad de quien responde no descarta. Algunas fichas dicen que basta con un cónyuge (La Rioja, Galicia, Cantabria, Aragón). Las de Madrid no lo aclaran: se deja «por aclarar».
+- Comunitat Valenciana: el límite es sobre la base liquidable (casillas 0500 y 0510), así que la imponible no descarta. En la cuenta, si se copian esas casillas, se aplica la fórmula de la ficha: 1 − (base − inicio) / tramo. Se rebaja el máximo o el importe según lo que diga cada ficha. Donde dice «importe o límite» (obras y vehículos) se rebaja el importe, que es lo más prudente.
+- Canarias, traslado a otra isla: el límite de renta es el del año del traslado, también en la deducción del año siguiente.
+- Extremadura 2023: a las personas fallecidas antes del 15 de septiembre se les aplican las cuantías de 2022. No se contemplan.
 - Illes Balears, 2022 y 2025: las personas fallecidas antes de cierta fecha tienen otros topes. No se contemplan.
 
 ## Donativos
@@ -61,7 +69,7 @@ El [artículo 14 sexdecies](https://www.boe.es/buscar/act.php?id=BOE-A-2015-945)
 - Cuando el máximo se reparte según la parte de cada dueño, se divide a partes iguales y se avisa.
 - Comunitat Valenciana, 2022: las personas fallecidas antes del 28 de octubre tienen límites más bajos. No se contemplan.
 - Extremadura, obras para alquilar: en 2024 solo vale para personas fallecidas unas semanas concretas. Ese año no se calcula.
-- Galicia, eficiencia energética: no se suman los 150 € del certificado.
+- Galicia, eficiencia energética: los 150 € del certificado son para todos los dueños juntos. Se pide solo tu parte.
 - Hace falta que el patrimonio haya crecido al menos en lo invertido en muchas de vivienda. Sale en los requisitos, no se comprueba.
 
 ## Sueldos de menos de 18.276 € (2025)
@@ -81,6 +89,33 @@ El [artículo 14 sexdecies](https://www.boe.es/buscar/act.php?id=BOE-A-2015-945)
 - Castilla y León, cuidado de hijos: se reparte la deducción con el máximo ya aplicado, que es lo más prudente. Con ayudas para la empleada de hogar puede corresponder algo más.
 - Donde la ficha prorratea por días (Comunitat Valenciana, Región de Murcia) se cuenta por meses.
 - Si la misma factura entra en dos deducciones compatibles, no se comprueba que la suma no supere lo pagado, salvo en Castilla y León.
+
+## Inversiones
+
+- Se calculan las que tienen un porcentaje y un máximo claros. Salen siempre condicionadas: hay que mantener la inversión varios años y la sociedad tiene que cumplir lo suyo.
+- Siguen sin calcular las que se reparten entre varios años, comparten límite con otras o dependen de la cuota.
+- Varias por el mismo dinero son incompatibles. Se tratan como incompatibles siempre, para no prometer de más.
+
+## Propuestas rechazadas
+
+La auditoría propuso también esto y no se ha aplicado:
+
+| Propuesta | Por qué no |
+|---|---|
+| Asturias, emancipación de 2022: descartar a los 35 años | La ficha se contradice: el título dice «hasta 35 años» y el requisito, «menos de 35». Se deja y se avisa |
+| Asturias, fincas de 2022: limitar el gasto al 10 % | La ficha limita la deducción, no el gasto. Sigue sin calcular |
+| Cantabria 2022, menor de 3 años con discapacidad: 200 € | La misma ficha da 150 € por familiar y, para este caso, 100 + 100. No cuadra: ese caso no se calcula en 2022 |
+| Castilla-La Mancha: importe entero para cada progenitor si los dos cumplen la renta | La ficha remite a las normas del mínimo por descendientes, que ya reparten a medias |
+| Comunitat Valenciana: descartar con la base imponible por encima de 30.000 € | El límite es de base liquidable, que es menor. Quitaría derechos |
+| Murcia, guardería y renovables: no dividir entre dos | La web ya pide el gasto de todos antes de dividir |
+| Murcia, vivienda: dejar sumar jóvenes y familia numerosa | La excepción es para el régimen transitorio, no para la de jóvenes |
+| Galicia, alquiler con discapacidad: duplicar también el porcentaje | La ficha dice que se duplican «las cuantías», sin aclarar cuáles. Se duplica el máximo y se avisa |
+
+## Discrepancias entre la ley y la ficha
+
+- Comunitat Valenciana, hijos con discapacidad psíquica (2022 a 2024): una viñeta de la ficha dice «superior al 33 %»; la ley y el resto de la ficha, «igual o superior». Se sigue la ley.
+- Galicia, talidomida: las fichas de 2023 y 2024 no la recogen. La de 2025 dice que vale desde 2023 y da la casilla 1038 para rectificar esos años. Se sigue la de 2025.
+- Castilla y León, nacimiento, partos múltiples y familia numerosa: hasta 2024 la ficha reparte por mitades entre cónyuges aunque solo uno tenga derecho. La de 2025 solo lo mantiene si el otro no residió allí. Se sigue la de cada año.
 
 ## Otras
 

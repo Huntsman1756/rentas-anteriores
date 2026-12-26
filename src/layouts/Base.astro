@@ -54,7 +54,7 @@ const csp = [
       <div>
         <p>Esta web independiente ofrece información orientativa. No pertenece a la Agencia Tributaria ni presta asesoramiento fiscal. Revisa con tu asesor la normativa de cada ejercicio antes de decidir. <a href="/aviso/#alcance">Alcance y responsabilidad</a></p>
         <p>Cómo rectificar la Renta de {Object.entries(GUIA).map(([a, url], i) => <>{i > 0 && ', '}<a href={url} aria-label={`Cómo rectificar la Renta ${a}`}>{a}</a></>)}. <a href="/otros-olvidos/">Otros olvidos frecuentes</a></p>
-        <p>Elaborado a partir de los manuales prácticos de Renta publicados por la Agencia Tributaria. La fecha de cada ficha está en <a href="/reglas/">Reglas</a>.</p>
+        <p>Elaborado a partir de los manuales prácticos de Renta publicados por la Agencia Tributaria. La fecha de cada ficha está en <a href="/reglas/">Reglas</a>. Los errores ya corregidos, en <a href="/correcciones/">Correcciones</a>.</p>
         <p>¿Ves un error en una regla? <a href={AVISAR} target="_blank" rel="noopener noreferrer">Avísanos en GitHub</a>, sin datos de tu declaración. Hace falta una cuenta. El <a href={CODIGO} target="_blank" rel="noopener noreferrer">código es abierto</a>.</p>
       </div>
     </footer>

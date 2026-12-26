@@ -46,6 +46,10 @@ const DERIVADAS: Record<string, number[]> = {
   'castilla-y-leon/partos-adopciones-multiples': [901 / 2],
   // El 20 % más de los municipios pequeños.
   'galicia/nacimiento-adopcion-hijos': [360 * 1.2, 1200 * 1.2, 2400 * 1.2] /* 432 también en el parto múltiple */,
+  // El doble, con discapacidad.
+  'galicia/alquiler-vivienda-habitual': [600, 1200],
+  // El 15 % de los 300 € de material escolar que cuentan.
+  'galicia/adquisicion-libros-texto-material-escolar': [45],
   // El 15 % de 45.000 €.
   'murcia/gastos-adquisicion-vehiculos-electricos': [6750],
   'canarias/gastos-enfermedad-residentes-isla-palma': [500 + 100],

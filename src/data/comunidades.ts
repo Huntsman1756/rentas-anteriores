@@ -10,12 +10,20 @@ export interface AnioAutonomico {
   como?: Anio;
   /** Años siguientes al hecho en los que también se aplica. */
   sigue?: number;
+  /** Situaciones a las que alcanza `sigue`. Si falta, a todas. */
+  siguen?: string[];
   /** Solo si la edad es la de quien declara y no hay alternativa. */
   menorDe?: number;
   /** El año de nacimiento no basta para decidir en el año del cumpleaños límite. */
   edadAlGasto?: boolean;
   /** Tope de 0435 + 0460 en individual y en conjunta, el más alto si hay varios. Solo si la ficha lo dice sin excepciones; `null` si no aclara cómo se mira en conjunta. */
   limite?: [number, number | null];
+  /** La ficha dice «inferior a»: con la cifra exacta ya no hay derecho. */
+  limiteExcluido?: true;
+  /** Hay que tener al menos esta edad. */
+  desdeEdad?: number;
+  /** El tope es el del año del hecho, no el de los siguientes. */
+  limiteAlHecho?: true;
   /** La ficha existe, pero aún no se ha confirmado qué cambia ese año. */
   sinConfirmar?: boolean;
 }
@@ -61,5 +69,5 @@ export function claves(t: Territorio | undefined, anio: Anio): Set<string> {
 export function contenido(d: DeduccionAutonomica, anio: Anio) {
   const g = d.anios[anio]!;
   const c = g.como ? d.anios[g.como]! : g;
-  return { cuantia: c.cuantia ?? null, requisitos: c.requisitos ?? [], menorDe: c.menorDe ?? null, edadAlGasto: c.edadAlGasto ?? false, limite: c.limite ?? null };
+  return { cuantia: c.cuantia ?? null, requisitos: c.requisitos ?? [], menorDe: c.menorDe ?? null, edadAlGasto: c.edadAlGasto ?? false, limite: c.limite ?? null, limiteExcluido: c.limiteExcluido ?? false, desdeEdad: c.desdeEdad ?? null, limiteAlHecho: c.limiteAlHecho ?? false };
 }

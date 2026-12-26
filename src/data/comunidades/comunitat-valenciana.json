@@ -968,6 +968,10 @@
      "requisitos": [
       "Que tengas dos o más descendientes que te den derecho al mínimo por descendientes del IRPF.",
       "Que no superen 30.000 € las bases imponibles general y del ahorro sumadas de: quienes aplican el mínimo por esos descendientes, los propios descendientes y el resto de tu unidad familiar que declare contigo."
+     ],
+     "limite": [
+      30000,
+      30000
      ]
     }
    }
@@ -1448,7 +1452,7 @@
      "cuantia": "246 € si es el único hijo con discapacidad, y 303 € si además tiene un hermano con discapacidad. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
      "requisitos": [
       "Que tu hijo haya nacido o sido adoptado durante el año.",
-      "Que tenga una discapacidad física o sensorial del 65 % o más, o psíquica superior al 33 % (vale también incapacidad declarada judicialmente o curatela con representación plena).",
+      "Que tenga una discapacidad física o sensorial del 65 % o más, o psíquica igual o superior al 33 % (vale también incapacidad declarada judicialmente o curatela con representación plena).",
       "Que te dé derecho al mínimo por descendientes del IRPF.",
       "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta."
      ]
@@ -1458,7 +1462,7 @@
      "cuantia": "246 € si es el único hijo con discapacidad, y 303 € si además tiene un hermano con discapacidad. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
      "requisitos": [
       "Que tu hijo haya nacido o sido adoptado durante el año.",
-      "Que tenga una discapacidad física o sensorial del 65 % o más, o psíquica superior al 33 % (vale también incapacidad declarada judicialmente o curatela con representación plena).",
+      "Que tenga una discapacidad física o sensorial del 65 % o más, o psíquica igual o superior al 33 % (vale también incapacidad declarada judicialmente o curatela con representación plena).",
       "Que te dé derecho al mínimo por descendientes del IRPF.",
       "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta."
      ]
@@ -1468,7 +1472,7 @@
      "cuantia": "246 € si es el único hijo con discapacidad, y 303 € si además tiene un hermano con discapacidad. Se reduce si tu base liquidable supera 27.000 € (individual) o 44.000 € (conjunta)",
      "requisitos": [
       "Que tu hijo haya nacido o sido adoptado durante el año.",
-      "Que tenga una discapacidad física o sensorial del 65 % o más, o psíquica superior al 33 % (vale también incapacidad declarada judicialmente o curatela con representación plena).",
+      "Que tenga una discapacidad física o sensorial del 65 % o más, o psíquica igual o superior al 33 % (vale también incapacidad declarada judicialmente o curatela con representación plena).",
       "Que te dé derecho al mínimo por descendientes del IRPF.",
       "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta."
      ]
@@ -1517,12 +1521,18 @@
     "2022": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunitat-valenciana/nacimiento-adopcion-acogimiento-familiar.html",
      "como": 2024,
-     "sigue": 2
+     "sigue": 2,
+     "siguen": [
+      "nacimiento"
+     ]
     },
     "2023": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/nacimiento-adopcion-acogimiento-familiar.html",
      "como": 2024,
-     "sigue": 2
+     "sigue": 2,
+     "siguen": [
+      "nacimiento"
+     ]
     },
     "2024": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/nacimiento-adopcion-acogimiento-familiar.html",
@@ -1532,7 +1542,10 @@
       "Que te dé derecho al mínimo por descendientes del IRPF.",
       "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta."
      ],
-     "sigue": 2
+     "sigue": 2,
+     "siguen": [
+      "nacimiento"
+     ]
     }
    }
   },
@@ -1554,7 +1567,10 @@
       "Para acogimiento o guarda: que la persona haya estado contigo más de ciento ochenta y tres días del año.",
       "Que no apliques por el mismo hijo o menor el importe adicional por vivir en un municipio en riesgo de despoblamiento."
      ],
-     "sigue": 2
+     "sigue": 2,
+     "siguen": [
+      "nacimiento"
+     ]
     }
    }
   },
@@ -1722,7 +1738,8 @@
       "Que hayas satisfecho cantidades por tratamientos de fertilidad realizados en clínicas o centros autorizados en el periodo impositivo.",
       "Que la suma de tu base liquidable general y de la base liquidable del ahorro no sea superior a 30.000 € en declaración individual o a 47.000 € en declaración conjunta."
      ],
-     "menorDe": 46
+     "menorDe": 46,
+     "desdeEdad": 40
     }
    }
   }

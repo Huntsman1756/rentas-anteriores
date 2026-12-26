@@ -140,6 +140,9 @@ export function comprobarIngresos(limite: Limite, i: Ingresos = {}): Filtro {
 
 /** Edad a 31 de diciembre: a esa fecha ya se ha cumplido la edad del año. */
 export const edadFinDeAnio = (anio: number, nacido: number) => anio - nacido;
+/** En conjunta solo conocemos la edad de quien responde: no basta para descartar. */
+export const porConyuge = (edad: number, menorDe: number) =>
+  `Tenías ${edad} años y hay que tener menos de ${menorDe}. Como declaraste en conjunta, mira en la ficha si vale que los tenga tu cónyuge.`;
 
 type Parcial = Pick<Resultado, 'estado' | 'motivo' | 'maximo' | 'comprobar'> & Partial<Pick<Resultado, 'porque' | 'faltaEdad' | 'fijo'>>;
 const no = (motivo: string): Parcial => ({ estado: 'no', motivo, maximo: null, comprobar: [] });
@@ -168,9 +171,9 @@ function evaluarAlquiler(anio: Anio, d: DatosAnio, r: Respuestas): Parcial | nul
     const edad = edadFinDeAnio(anio, r.nacimiento);
     if (edad >= g.menorDe) {
       const tope = g.menorDeConCondiciones ?? g.menorDe;
-      if (edad >= tope)
+      if (edad >= tope && d.ingresos?.modalidad !== 'conjunta')
         return no(`Tenías ${edad} años a 31 de diciembre de ${anio}, y había que tener menos de ${tope}.`);
-      duda = `Con ${edad} años solo encaja si estuviste inscrito como demandante de empleo al menos 183 días y tenías al menos dos familiares a cargo.`;
+      duda = edad >= tope ? porConyuge(edad, tope) : `Con ${edad} años solo encaja si estuviste inscrito como demandante de empleo al menos 183 días y tenías al menos dos familiares a cargo.`;
     }
   }
   const comprobar = [
@@ -276,7 +279,10 @@ function evaluarIntereses(anio: Anio, d: DatosAnio, r: Respuestas): Parcial | nu
     duda = `Falta tu año de nacimiento: hay que tener menos de ${g.menorDe} años.`;
   } else {
     const edad = edadFinDeAnio(anio, r.nacimiento);
-    if (edad > g.menorDe) return no(`Ya habías cumplido ${g.menorDe} años antes de ${anio}.`);
+    if (edad > g.menorDe) {
+      if (d.ingresos?.modalidad !== 'conjunta') return no(`Ya habías cumplido ${g.menorDe} años antes de ${anio}.`);
+      duda = porConyuge(edad, g.menorDe);
+    }
     if (edad === g.menorDe)
       duda = `Ese año cumpliste ${g.menorDe}: solo cuentan los intereses hasta el mes anterior a tu cumpleaños.`;
   }
@@ -345,7 +351,10 @@ function evaluarOtra(otra: Otra, id: OtraId | EstatalId, anio: Anio, d: DatosAni
     else {
       // La edad se mira el año del hecho, aunque la deducción siga en años posteriores.
       const edad = Math.min(...validos.map((e) => edadFinDeAnio(e, r.nacimiento!)));
-      if (edad >= otra.menorDe) return no(`Tenías ${edad} años a 31 de diciembre de ese año, y había que tener menos de ${otra.menorDe}.`);
+      if (edad >= otra.menorDe) {
+        if (d.ingresos?.modalidad !== 'conjunta') return no(`Tenías ${edad} años a 31 de diciembre de ese año, y había que tener menos de ${otra.menorDe}.`);
+        duda = porConyuge(edad, otra.menorDe);
+      }
     }
   }
   return {

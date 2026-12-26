@@ -1,0 +1,2725 @@
+[
+ {
+  "vive": "andalucia",
+  "anio": 2022,
+  "nacimiento": 1990,
+  "hijos": [],
+  "marca": [
+   "alquiler"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 25001
+  },
+  "salen": [],
+  "no": [
+   "andalucia/cantidades-invertidas-alquiler-vivienda-habitual"
+  ],
+  "quien": "Alquiler en 2022, individual, base 25.001 € (un euro por encima del tope)",
+  "ficha": "25.000 euros en tributación individual"
+ },
+ {
+  "vive": "andalucia",
+  "anio": 2025,
+  "nacimiento": 1985,
+  "hijos": [],
+  "marca": [
+   "deporte"
+  ],
+  "ingresos": {
+   "modalidad": "conjunta",
+   "base": 40000
+  },
+  "salen": [
+   "andalucia/fomentar-ejercicio-fisico-practica-deportiva"
+  ],
+  "no": [],
+  "quien": "Pareja en conjunta 2025; ambos cónyuges pagan 1.000 € de gimnasio cada uno",
+  "ficha": "Se establece un límite máximo de 100 euros anuales por contribuyente. Correcto 200 €; hoy sale 100 €"
+ },
+ {
+  "vive": "andalucia",
+  "anio": 2025,
+  "nacimiento": 1990,
+  "hijos": [
+   {
+    "nacimiento": 2025
+   },
+   {
+    "nacimiento": 2025
+   }
+  ],
+  "marca": [
+   "nacimiento"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 90000
+  },
+  "salen": [
+   "andalucia/nacimiento-adopcion-acogimiento"
+  ],
+  "no": [],
+  "quien": "Gemelos nacidos en 2025, individual, base 90.000 €",
+  "ficha": "la cuantía correspondiente de la deducción se incrementará en 200 euros por cada hijo o, en su caso, por cada menor. Correcto 800 €; hoy sale 400 €"
+ },
+ {
+  "vive": "andalucia",
+  "anio": 2025,
+  "nacimiento": 1970,
+  "hijos": [],
+  "marca": [
+   "discapacidadPropia"
+  ],
+  "ingresos": {
+   "modalidad": "conjunta",
+   "base": 30000
+  },
+  "salen": [
+   "andalucia/contribuyentes-discapacidad"
+  ],
+  "no": [],
+  "quien": "Dos cónyuges con discapacidad de 33 % o más en conjunta 2025, base exactamente 30.000 €",
+  "ficha": "30.000 euros en tributación conjunta (con la igualdad no se descarta, porque la ficha dice no supere)"
+ },
+ {
+  "vive": "andalucia",
+  "anio": 2024,
+  "nacimiento": 1949,
+  "hijos": [],
+  "marca": [
+   "empleada"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 15000
+  },
+  "salen": [
+   "andalucia/ayuda-domestica"
+  ],
+  "no": [],
+  "quien": "Titular del hogar que cumple 75 años el 31-12-2024, empleada con cuota SS de 1.200 €, base 15.000 € individual",
+  "ficha": "sea de edad igual o superior a 75 años"
+ },
+ {
+  "vive": "aragon",
+  "anio": 2025,
+  "nacimiento": 1955,
+  "hijos": [],
+  "marca": [
+   "mayor"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 23000
+  },
+  "salen": [
+   "aragon/mayores-70-anos"
+  ],
+  "no": [],
+  "quien": "Mayor de 70 años con rendimientos del trabajo de 5.000 €, individual, base exactamente 23.000 €",
+  "ficha": "23.000 euros en declaración individual (la igualdad no descarta, porque la ficha dice no sea superior)"
+ },
+ {
+  "vive": "aragon",
+  "anio": 2025,
+  "nacimiento": 1982,
+  "hijos": [
+   {
+    "nacimiento": 2010
+   },
+   {
+    "nacimiento": 2015
+   },
+   {
+    "nacimiento": 2025
+   }
+  ],
+  "marca": [
+   "nacimiento"
+  ],
+  "ingresos": {
+   "modalidad": "conjunta",
+   "base": 35000
+  },
+  "salen": [
+   "aragon/nacimiento-adopcion-tercer-hijo-sucesivos"
+  ],
+  "no": [],
+  "quien": "Tercer hijo nacido en 2025, conjunta, ingresos de 35.000 € (límite de ingresos bajos)",
+  "ficha": "35.000 euros en declaración conjunta (600 € por ingresos bajos, no superior a esa cifra)"
+ },
+ {
+  "vive": "aragon",
+  "anio": 2025,
+  "nacimiento": 1990,
+  "hijos": [
+   {
+    "nacimiento": 2025
+   }
+  ],
+  "marca": [
+   "nacimiento",
+   "vivirPueblo"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 23001
+  },
+  "salen": [
+   "aragon/nacimiento-adopcion-primer-segundo-hijo-10_000"
+  ],
+  "no": [],
+  "quien": "Primer hijo nacido en 2025 en un pueblo de menos de 10.000 habitantes, individual, base de 23.001 €",
+  "ficha": "23.000 euros en declaración individual (por encima solo sale la cuantía de 100 €, no la de 200 €)"
+ },
+ {
+  "vive": "aragon",
+  "anio": 2023,
+  "nacimiento": 1985,
+  "hijos": [],
+  "marca": [
+   "dacion"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 15001
+  },
+  "salen": [],
+  "no": [
+   "aragon/arrendamiento-vivienda-habitual-vinculado-operaciones-pago"
+  ],
+  "quien": "Dación en pago, alquiler con opción de compra, individual, base de 15.001 €",
+  "ficha": "15.000 euros en tributación individual"
+ },
+ {
+  "vive": "aragon",
+  "anio": 2025,
+  "nacimiento": 1975,
+  "hijos": [],
+  "marca": [
+   "ong"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [
+   "aragon/donaciones-finalidad-ecologica-investi-desarrollo-tecnico"
+  ],
+  "no": [],
+  "quien": "Donativo de 20.000 € a una entidad de medio ambiente en 2025, cuota íntegra autonómica de 15.000 €",
+  "ficha": "El importe de esta deducción no podrá exceder el 10 por 100 de la cuota íntegra autonómica (resultado 1.500 €, no 4.000 €)"
+ },
+ {
+  "vive": "aragon",
+  "anio": 2025,
+  "nacimiento": 1980,
+  "hijos": [
+   {
+    "nacimiento": 2010
+   },
+   {
+    "nacimiento": 2013
+   }
+  ],
+  "marca": [
+   "libros"
+  ],
+  "ingresos": {
+   "modalidad": "conjunta",
+   "base": 25000
+  },
+  "salen": [
+   "aragon/adquisicion-libros-texto-material-escolar"
+  ],
+  "no": [],
+  "quien": "Conjunta 2025, base de exactamente 25.000 €, dos hijos en EP o ESO con 300 € de libros cada uno, sin familia numerosa",
+  "ficha": "25.000 euros en tributación conjunta (la igualdad no descarta); tope de 37,50 € por hijo, 75 € en total"
+ },
+ {
+  "vive": "asturias",
+  "anio": 2025,
+  "nacimiento": 1970,
+  "hijos": [],
+  "marca": [
+   "acogerMayores"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 27000
+  },
+  "salen": [],
+  "no": [
+   "asturias/acogimiento-no-remunerado-mayores-65-anos"
+  ],
+  "quien": "Acoge en casa a una persona de 70 años sin parentesco, declaración individual con base 27.000 €",
+  "ficha": "\"26.000 euros en tributación individual.\" (ficha 2025)"
+ },
+ {
+  "vive": "asturias",
+  "anio": 2024,
+  "nacimiento": 1988,
+  "hijos": [],
+  "marca": [
+   "autonomo",
+   "vivirPueblo"
+  ],
+  "ingresos": {
+   "modalidad": "conjunta",
+   "base": 40000
+  },
+  "salen": [
+   "asturias/contribuyentes-que-se-establezcan-autonomos-riesgo"
+  ],
+  "no": [],
+  "quien": "Pareja en declaración conjunta, base 40.000 €, los dos se dan de alta como autónomos en un concejo en riesgo de despoblación en 2024",
+  "ficha": "\"multiplicar la deducción de 1.000 euros por el número de contribuyentes\" (ficha 2024): 2.000 €"
+ },
+ {
+  "vive": "asturias",
+  "anio": 2025,
+  "nacimiento": 1980,
+  "hijos": [
+   {
+    "nacimiento": 2013
+   },
+   {
+    "nacimiento": 2011
+   }
+  ],
+  "marca": [
+   "libros"
+  ],
+  "ingresos": {
+   "modalidad": "conjunta",
+   "base": 36000
+  },
+  "salen": [
+   "asturias/adquisicion-libros-texto-material-escolar"
+  ],
+  "no": [],
+  "quien": "Declaración conjunta 2025, base 36.000 €, dos hijos de 12 y 14 años con libros pagados",
+  "ficha": "\"Entre 20.000,01 y 37.000,00 euros → 50,00 euros\" por descendiente, en conjunta (ficha 2025)"
+ },
+ {
+  "vive": "asturias",
+  "anio": 2025,
+  "nacimiento": 1978,
+  "hijos": [
+   {
+    "nacimiento": 2015
+   }
+  ],
+  "marca": [
+   "monoparental"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 46000
+  },
+  "salen": [],
+  "no": [
+   "asturias/familias-monoparentales"
+  ],
+  "quien": "Familia monoparental con un hijo a cargo en 2025, base 46.000 €",
+  "ficha": "\"no debe resultar superior a 45.000 euros\" (ficha 2025)"
+ },
+ {
+  "vive": "asturias",
+  "anio": 2025,
+  "nacimiento": 1985,
+  "hijos": [],
+  "marca": [
+   "casero"
+  ],
+  "ingresos": {
+   "modalidad": "conjunta",
+   "base": 40000
+  },
+  "salen": [
+   "asturias/gastos-derivados-arrendamiento-viviendas"
+  ],
+  "no": [],
+  "quien": "Pareja en conjunta 2025, alquila una vivienda; cada uno paga 400 € de gastos de reparación y seguro con sus ingresos",
+  "ficha": "\"siendo el límite para cada uno de ellos de 500 euros anuales\" (ficha 2025): 800 €, hoy da 500 €"
+ },
+ {
+  "vive": "canarias",
+  "anio": 2025,
+  "nacimiento": 1990,
+  "hijos": [],
+  "marca": [
+   "compraCasa"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 46455
+  },
+  "salen": [],
+  "no": [
+   "canarias/inversion-vivienda-habitual"
+  ],
+  "quien": "Compra de vivienda habitual, individual, con base de 46.455 € exactos en 2025: la ficha excluye ese tramo",
+  "ficha": "Igual o superior a 26.035 euros e inferior a 46.455 euros"
+ },
+ {
+  "vive": "canarias",
+  "anio": 2025,
+  "nacimiento": 1988,
+  "hijos": [],
+  "marca": [
+   "mudanzaTrabajo"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 50000
+  },
+  "salen": [],
+  "no": [
+   "canarias/trasladar-residencia-habitual-otra-isla-ae"
+  ],
+  "quien": "Traslado de isla por trabajo, individual, base de 50.000 € en 2025: supera el umbral del año del traslado",
+  "ficha": "Año de traslado 2025 : 46.455 euros en tributación individual y 61.770 euros en tributación conjunta."
+ },
+ {
+  "vive": "canarias",
+  "anio": 2025,
+  "nacimiento": 1980,
+  "hijos": [
+   {
+    "nacimiento": 2010
+   },
+   {
+    "nacimiento": 2013
+   },
+   {
+    "nacimiento": 2016
+   }
+  ],
+  "marca": [
+   "titulo",
+   "discapacidad"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [
+   "canarias/familia-numerosa"
+  ],
+  "no": [],
+  "quien": "Familia numerosa de categoría general, con pareja de hecho con 65 % de discapacidad no incluida en el título, 2025: sale por 597 €, no por 1.326 €",
+  "ficha": "Si la pareja de hecho con discapacidad igual o superior al 65 por cien NO está incluida en el título de familia numerosa, general o especial, la deducción a practicar por el contribuyente será, respectivamente, de 597 o 796 euros."
+ },
+ {
+  "vive": "canarias",
+  "anio": 2022,
+  "nacimiento": 1965,
+  "hijos": [],
+  "marca": [
+   "discapacidad"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 42901
+  },
+  "salen": [],
+  "no": [
+   "canarias/familiares-dependientes-discapacidad"
+  ],
+  "quien": "Descendiente con 65 % de discapacidad a cargo, individual, base de 42.901 € en 2022: supera el umbral por un euro",
+  "ficha": "42.900 euros en tributación individual."
+ },
+ {
+  "vive": "canarias",
+  "anio": 2023,
+  "nacimiento": 1975,
+  "hijos": [],
+  "marca": [
+   "suministros"
+  ],
+  "ingresos": {
+   "modalidad": "conjunta",
+   "base": 40000
+  },
+  "salen": [],
+  "no": [
+   "canarias/alza-precios"
+  ],
+  "quien": "Alza de precios, conjunta, base de 40.000 € exactos en 2023: la ficha ya no da cuantía en ese tramo",
+  "ficha": "125 euros cuando el importe de la suma de la base imponible general y del ahorro sea igual o superior a 35.000 euros e inferior a 40.000 euros."
+ },
+ {
+  "vive": "castilla-la-mancha",
+  "anio": 2022,
+  "nacimiento": 1980,
+  "hijos": [],
+  "marca": [
+   "suministros"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [],
+  "no": [
+   "castilla-la-mancha/compensar-efectos-inflacion"
+  ],
+  "quien": "Soltera sin hijos, base exacta de 30.000 euros en individual, gasto en cesta en 2022",
+  "ficha": "Ficha 2022: \"por contribuyentes cuya suma de base imponible general y del ahorro sea inferior a 30.000 euros.\""
+ },
+ {
+  "vive": "castilla-la-mancha",
+  "anio": 2022,
+  "nacimiento": 1985,
+  "hijos": [
+   {
+    "nacimiento": 2018
+   },
+   {
+    "nacimiento": 2020
+   }
+  ],
+  "marca": [
+   "suministros"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 11000
+  },
+  "salen": [
+   "castilla-la-mancha/compensar-efectos-inflacion"
+  ],
+  "no": [],
+  "quien": "Pareja con dos hijos con derecho al minimo, base individual 11.000, gasto en cesta en 2022",
+  "ficha": "Ficha 2022: 200 euros si la base es inferior a 12.500 euros, mas el incremento por hijo (la web no lo suma)."
+ },
+ {
+  "vive": "castilla-la-mancha",
+  "anio": 2025,
+  "nacimiento": 1988,
+  "hijos": [
+   {
+    "nacimiento": 2025
+   }
+  ],
+  "marca": [
+   "nacimiento"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 27000
+  },
+  "salen": [
+   "castilla-la-mancha/nacimiento-adopcion-hijos"
+  ],
+  "no": [],
+  "quien": "Madre con hijo nacido en 2025, base individual exacta de 27.000 euros",
+  "ficha": "Ficha 2024 (mismo requisito en 2025): \"27.000 euros en tributación individual.\""
+ },
+ {
+  "vive": "castilla-la-mancha",
+  "anio": 2024,
+  "nacimiento": 1948,
+  "hijos": [],
+  "marca": [
+   "mayor"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 26000
+  },
+  "salen": [
+   "castilla-la-mancha/contribuyentes-mayores-75-anos"
+  ],
+  "no": [],
+  "quien": "Persona de 76 anos, base individual 26.000 euros, 2024",
+  "ficha": "Requisito comun de las deducciones de mayores de 75: \"27.000 euros en tributación individual.\" (ficha 2024)."
+ },
+ {
+  "vive": "castilla-la-mancha",
+  "anio": 2023,
+  "nacimiento": 1980,
+  "hijos": [
+   {
+    "nacimiento": 2023
+   }
+  ],
+  "marca": [
+   "nacimiento"
+  ],
+  "ingresos": {
+   "modalidad": "conjunta",
+   "base": 36000
+  },
+  "salen": [
+   "castilla-la-mancha/nacimiento-adopcion-hijos"
+  ],
+  "no": [],
+  "quien": "Matrimonio con hijo nacido en 2023, declaracion conjunta, base exacta de 36.000 euros, 2023",
+  "ficha": "Ficha 2024: \"36.000 euros en tributación conjunta.\" como limite del requisito de ingresos (mismo texto en 2023)."
+ },
+ {
+  "vive": "castilla-y-leon",
+  "anio": 2024,
+  "nacimiento": 1988,
+  "hijos": [],
+  "marca": [
+   "alquiler"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 20000
+  },
+  "salen": [],
+  "no": [
+   "castilla-y-leon/alquiler-vivienda-habitual-jovenes"
+  ],
+  "quien": "Mujer que cumplió 36 años en marzo de 2024 y alquila su vivienda habitual en una capital de Castilla y León; individual, base 20.000 €",
+  "ficha": "Que tengas menos de 36 años el 31 de diciembre."
+ },
+ {
+  "vive": "castilla-y-leon",
+  "anio": 2025,
+  "nacimiento": 1992,
+  "hijos": [
+   {
+    "nacimiento": 2024
+   },
+   {
+    "nacimiento": 2024
+   }
+  ],
+  "marca": [
+   "nacimiento"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [
+   "castilla-y-leon/partos-adopciones-multiples"
+  ],
+  "no": [],
+  "quien": "Matrimonio en individual; gemelos nacidos en 2024; el cónyuge no tiene derecho a la deducción y sí residió en Castilla y León en 2025; base 30.000 €",
+  "ficha": "Corresponderá la mitad del importe total de la deducción al contribuyente cuyo cónyuge no haya residido en la Comunidad de Castilla y León en el ejercicio. (Con el cónyuge residente y sin derecho, no hay mitad en 2025.)"
+ },
+ {
+  "vive": "castilla-y-leon",
+  "anio": 2025,
+  "nacimiento": 1982,
+  "hijos": [
+   {
+    "nacimiento": 2011
+   },
+   {
+    "nacimiento": 2013
+   },
+   {
+    "nacimiento": 2015
+   },
+   {
+    "nacimiento": 2018
+   },
+   {
+    "nacimiento": 2021
+   }
+  ],
+  "marca": [
+   "titulo"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [
+   "castilla-y-leon/familia-numerosa"
+  ],
+  "no": [],
+  "quien": "Familia numerosa con cinco hijos con mínimo; matrimonio en individual; el cónyuge no residió en Castilla y León en 2025; base 30.000 €",
+  "ficha": "Corresponderá la mitad del importe total de la deducción al contribuyente cuyo cónyuge no haya residido en la Comunidad de Castilla y León en el ejercicio. (Base de la cuantía: 2.500 € con cinco descendientes, de la ficha de 2025.)"
+ },
+ {
+  "vive": "castilla-y-leon",
+  "anio": 2024,
+  "nacimiento": 1980,
+  "hijos": [],
+  "marca": [
+   "coche"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [
+   "castilla-y-leon/fomento-movilidad-sostenible"
+  ],
+  "no": [],
+  "quien": "Vehículo eléctrico de 40.000 € matriculado el 1 de abril de 2024, con deducción estatal por ese mismo vehículo; individual, base 30.000 €",
+  "ficha": "la minoración anterior no resultará aplicable a los contribuyentes fallecidos ni a los vehículos matriculados antes del 15 de mayo de 2024."
+ },
+ {
+  "vive": "cataluna",
+  "anio": 2025,
+  "nacimiento": 1985,
+  "hijos": [],
+  "marca": [
+   "cultura"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [
+   "cataluna/donativos-entidades-que-fomentan-investigacion"
+  ],
+  "no": [],
+  "quien": "Donó 1.000 € a un instituto universitario catalán y solo marca «cultura»",
+  "ficha": "\"El 30 por 100 de las cantidades donadas en favor de:\" (ficha 2025)"
+ },
+ {
+  "vive": "cataluna",
+  "anio": 2024,
+  "nacimiento": 1975,
+  "hijos": [
+   {
+    "nacimiento": 2010
+   }
+  ],
+  "marca": [
+   "viudedad"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 25000
+  },
+  "salen": [
+   "cataluna/contribuyentes-que-hayan-quedado-viudos"
+  ],
+  "no": [],
+  "quien": "Quedó viuda en 2022, con un hijo a cargo, declara 2024 de forma individual",
+  "ficha": "\"Los contribuyentes que se hayan quedado viudos durante los ejercicios 2022 y 2023 pueden aplicar esta deducción\" (ficha 2024, con «sigue»: 2)"
+ },
+ {
+  "vive": "cataluna",
+  "anio": 2024,
+  "nacimiento": 1990,
+  "hijos": [
+   {
+    "nacimiento": 2024
+   }
+  ],
+  "marca": [
+   "nacimiento"
+  ],
+  "ingresos": {
+   "modalidad": "conjunta",
+   "base": 40000
+  },
+  "salen": [
+   "cataluna/nacimiento-adopcion-hijo-hija"
+  ],
+  "no": [],
+  "quien": "Tuvo un hijo en 2024 y declaró en conjunto con su pareja",
+  "ficha": "\"300 euros en caso de declaración conjunta de ambos progenitores.\" (ficha 2024)"
+ },
+ {
+  "vive": "cataluna",
+  "anio": 2025,
+  "nacimiento": 1980,
+  "hijos": [],
+  "marca": [
+   "acogerMenores"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 22000
+  },
+  "salen": [
+   "cataluna/nacimiento-adopcion-hijo-hija-acogimiento-familiar"
+  ],
+  "no": [],
+  "quien": "Acogió a un menor en 2025 (acogimiento familiar, sin hijo biológico)",
+  "ficha": "\"Por el nacimiento o adopción de un hijo o de una hija o por el acogimiento familiar de personas menores de edad durante el período impositivo\" (ficha 2025)"
+ },
+ {
+  "vive": "cataluna",
+  "anio": 2023,
+  "nacimiento": 1979,
+  "hijos": [],
+  "marca": [
+   "ong"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 28000
+  },
+  "salen": [
+   "cataluna/donativos-entidades-que-fomentan-investigacion",
+   "cataluna/donaciones-determinadas-entidades-beneficio"
+  ],
+  "no": [],
+  "quien": "Donó en 2023 a un instituto universitario y a una entidad ambiental, marca «ong»",
+  "ficha": "\"El 30 por 100 de las cantidades donadas\" (ficha 2023) y \"El 15 por 100 de las cantidades donadas a favor de fundaciones o asociaciones\" (ficha 2023)"
+ },
+ {
+  "vive": "comunitat-valenciana",
+  "anio": 2025,
+  "nacimiento": 1992,
+  "hijos": [],
+  "marca": [
+   "salud"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 20000
+  },
+  "salen": [],
+  "no": [
+   "comunitat-valenciana/cantidades-satisfechas-tratamientos-fertilidad"
+  ],
+  "quien": "Mujer de 33 años con tratamiento de fertilidad",
+  "ficha": "Ficha 2025: «edad comprendida entre 40 y 45 años , ambos inclusive»"
+ },
+ {
+  "vive": "comunitat-valenciana",
+  "anio": 2025,
+  "nacimiento": 1983,
+  "hijos": [],
+  "marca": [
+   "salud"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 26000
+  },
+  "salen": [
+   "comunitat-valenciana/cantidades-satisfechas-tratamientos-fertilidad"
+  ],
+  "no": [],
+  "quien": "Mujer de 42 años con tratamiento de fertilidad, base 26.000 €",
+  "ficha": "Ficha 2025: «edad comprendida entre 40 y 45 años , ambos inclusive»"
+ },
+ {
+  "vive": "comunitat-valenciana",
+  "anio": 2025,
+  "nacimiento": 1980,
+  "hijos": [],
+  "marca": [
+   "salud"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 20000
+  },
+  "salen": [
+   "comunitat-valenciana/cantidades-satisfechas-tratamientos-fertilidad"
+  ],
+  "no": [],
+  "quien": "Mujer de 45 años a 31-12 con tratamiento de fertilidad (justo dentro del límite de edad)",
+  "ficha": "Ficha 2025: «entre 40 y 45 años, ambos inclusive»"
+ },
+ {
+  "vive": "comunitat-valenciana",
+  "anio": 2025,
+  "nacimiento": 1979,
+  "hijos": [],
+  "marca": [
+   "salud"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 20000
+  },
+  "salen": [],
+  "no": [
+   "comunitat-valenciana/cantidades-satisfechas-tratamientos-fertilidad"
+  ],
+  "quien": "Mujer de 46 años a 31-12 con tratamiento de fertilidad (justo fuera del límite de edad)",
+  "ficha": "Ficha 2025: «entre 40 y 45 años , ambos inclusive»; 46 años queda fuera"
+ },
+ {
+  "vive": "comunitat-valenciana",
+  "anio": 2025,
+  "nacimiento": 1990,
+  "hijos": [],
+  "marca": [
+   "compraCasa"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 25000
+  },
+  "salen": [
+   "comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos"
+  ],
+  "no": [],
+  "quien": "Comprador de primera vivienda con 35 años a 31-12 de 2025",
+  "ficha": "Ficha 2025: «35 años o menos a la fecha de devengo»"
+ },
+ {
+  "vive": "comunitat-valenciana",
+  "anio": 2025,
+  "nacimiento": 1989,
+  "hijos": [],
+  "marca": [
+   "compraCasa"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 25000
+  },
+  "salen": [],
+  "no": [
+   "comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos"
+  ],
+  "quien": "Comprador de primera vivienda con 36 años a 31-12 de 2025",
+  "ficha": "Regla 2025 con menorDe 36: descarta a los 36 o más"
+ },
+ {
+  "vive": "comunitat-valenciana",
+  "anio": 2025,
+  "nacimiento": 1970,
+  "hijos": [],
+  "marca": [
+   "compraCasa",
+   "discapacidadPropia"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 29999
+  },
+  "salen": [
+   "comunitat-valenciana/adquisicion-vivienda-habitual-personas-discapacidad"
+  ],
+  "no": [],
+  "quien": "Contribuyente individual con base de 29.999 € que compra vivienda habitual con discapacidad",
+  "ficha": "Ficha 2025: tope de 30.000 € y reducción entre 27.000 y 30.000 € (tramo con fórmula)"
+ },
+ {
+  "vive": "comunitat-valenciana",
+  "anio": 2025,
+  "nacimiento": 1975,
+  "hijos": [],
+  "marca": [
+   "salud"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 59999
+  },
+  "salen": [
+   "comunitat-valenciana/cantidades-satisfechas-determinados-gastos-salud"
+  ],
+  "no": [],
+  "quien": "Familia con cuidado de salud dental, base de 59.999 € individual en 2025",
+  "ficha": "Ficha 2025: tope de 60.000 € individual (límite íntegro hasta 54.000 €; reducción entre 54.000 y 60.000 €)"
+ },
+ {
+  "vive": "madrid",
+  "anio": 2023,
+  "nacimiento": 1990,
+  "hijos": [
+   {
+    "nacimiento": 2023
+   }
+  ],
+  "marca": [
+   "nacimiento",
+   "guarderia"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 18000
+  },
+  "salen": [
+   "maternidad",
+   "guarderia"
+  ],
+  "no": [],
+  "quien": "Madre asalariada, hijo nacido en mayo de 2023, guardería de 300 € al mes desde septiembre",
+  "ficha": "Ficha 2023 de maternidad: «Las mujeres con hijos menores de tres años» y cuantía por meses; guardería: «que el centro estuviera autorizado»."
+ },
+ {
+  "vive": "madrid",
+  "anio": 2024,
+  "nacimiento": 1980,
+  "hijos": [],
+  "marca": [
+   "ong"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 40000
+  },
+  "salen": [
+   "donativosOng"
+  ],
+  "no": [],
+  "quien": "Donante a una ONG acogida a la Ley 49/2002, 2024, base 40.000 €, donativo 600 €",
+  "ficha": "Ficha 2024: «En general, solo cuenta lo donado hasta el 10 % de tu base liquidable» (tope 4.000 €, no se alcanza). Escala 2024: 80 % de 250 € y 40 % del resto."
+ },
+ {
+  "vive": "madrid",
+  "anio": 2023,
+  "nacimiento": 1975,
+  "hijos": [],
+  "marca": [
+   "ong"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [
+   "donativosOng"
+  ],
+  "no": [],
+  "quien": "Donante reiterado en 2023: donó 300 € a la misma ONG en 2021, 2022 y 2023. Base 30.000 €",
+  "ficha": "Ficha 2023: «Si en los dos períodos impositivos inmediatos anteriores se hubieran realizado donativos… en favor de una misma entidad… el porcentaje… será el 40 por 100». Con dos años anteriores el 40 % del resto (180 €) se pierde por la condición de tres años (ver hallazgo 1)."
+ },
+ {
+  "vive": "madrid",
+  "anio": 2024,
+  "nacimiento": 1970,
+  "hijos": [],
+  "marca": [
+   "alquilerAntiguo"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 20000
+  },
+  "salen": [
+   "alquilerAntes2015"
+  ],
+  "no": [],
+  "quien": "Alquiler antiguo: contrato firmado en 2012, base imponible 20.000 €, vivienda habitual en 2024",
+  "ficha": "Ficha y disposición transitoria 15: «siempre que su base imponible sea inferior a 24.107,20 euros anuales»; con base de más de 17.707,20 € la cuantía baja (cuenta menos)."
+ },
+ {
+  "vive": "madrid",
+  "anio": 2025,
+  "nacimiento": 1995,
+  "hijos": [],
+  "marca": [
+   "sueldo"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 15000
+  },
+  "salen": [
+   "sueldoBajo"
+  ],
+  "no": [],
+  "quien": "Trabajador con sueldo de 15.000 € en 2025, sin otras rentas de más de 6.500 €",
+  "ficha": "Ficha 2025: «Hasta 340 €»; «inferiores a 18.276 euros»; «no podrá exceder de la parte de la suma de las cuotas íntegras»."
+ },
+ {
+  "vive": "illes-balears",
+  "anio": 2025,
+  "nacimiento": 1988,
+  "hijos": [],
+  "marca": [
+   "alquiler",
+   "mudanzaTrabajo"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [
+   "illes-balears/arrendamiento-illes-balears-derivado-traslado-laboral"
+  ],
+  "no": [],
+  "quien": "Casado en gananciales, solo él se traslada de isla por trabajo; paga alquiler de 4.000 € en 2025 (base 30.000 € individual)",
+  "ficha": "Cuando se trate de matrimonios en régimen de gananciales y solo uno de los cónyuges hubiera trasladado su residencia a otra isla en el ámbito de una relación laboral, la deducción solo podrá aplicarla dicho cónyuge, aunque por la mitad de las cantidades satisfechas."
+ },
+ {
+  "vive": "illes-balears",
+  "anio": 2025,
+  "nacimiento": 1970,
+  "hijos": [],
+  "marca": [
+   "casero"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 60000
+  },
+  "salen": [],
+  "no": [
+   "illes-balears/arrendamiento-bienes-inmuebles-primas-seguros"
+  ],
+  "quien": "Casero de una vivienda para alquilar, base de 60.000 € individual, paga 500 € de seguro de impago en 2025",
+  "ficha": "Que la suma de tu base imponible general y la del ahorro no supere 84.480 € en tributación conjunta y 52.800 € en tributación individual."
+ },
+ {
+  "vive": "illes-balears",
+  "anio": 2023,
+  "nacimiento": 1990,
+  "hijos": [
+   {
+    "nacimiento": 2023
+   }
+  ],
+  "marca": [
+   "nacimiento",
+   "hijosACargo"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 20000
+  },
+  "salen": [
+   "illes-balears/nacimiento"
+  ],
+  "no": [],
+  "quien": "Madre que da a luz en 2023 (hijo nacido en 2023), residente en Baleares en 2022, base de 20.000 € individual, sin ayudas autonómicas por nacimiento",
+  "ficha": "Que el hijo o hija nacido en el periodo impositivo genere el derecho a la aplicación del mínimo por descendientes ."
+ },
+ {
+  "vive": "illes-balears",
+  "anio": 2024,
+  "nacimiento": 1985,
+  "hijos": [
+   {
+    "nacimiento": 2020
+   }
+  ],
+  "marca": [
+   "guarderia",
+   "hijosACargo"
+  ],
+  "ingresos": {
+   "modalidad": "conjunta",
+   "base": 80000
+  },
+  "salen": [],
+  "no": [
+   "illes-balears/gastos-descendientes-acogidos-menores-seis-conciliacion"
+  ],
+  "quien": "Pareja casada en conjunta de 2024 con un hijo de 4 años, base conjunta de 80.000 €, paga 3.000 € de guardería",
+  "ficha": "- 52.800 euros en tributación conjunta."
+ },
+ {
+  "vive": "illes-balears",
+  "anio": 2025,
+  "nacimiento": 1989,
+  "hijos": [
+   {
+    "nacimiento": 2018
+   },
+   {
+    "nacimiento": 2021
+   }
+  ],
+  "marca": [
+   "guarderia",
+   "autonomo",
+   "hijosACargo",
+   "empleada"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [
+   "illes-balears/gastos-descendientes-acogidos-menores-seis-conciliacion"
+  ],
+  "no": [],
+  "quien": "Autónoma en alta todo 2025 (más de 183 días), madre sola con dos hijos (2018 y 2021), base de 30.000 € individual, paga 4.000 € de guardería y comedor",
+  "ficha": "Sea un trabajador autónomo que esté de alta en el régimen especial de trabajadores autónomos o por cuenta propia de la Seguridad Social que corresponda un mínimo de 183 días a lo largo del periodo impositivo correspondiente."
+ },
+ {
+  "vive": "madrid",
+  "anio": 2024,
+  "nacimiento": 1991,
+  "hijos": [],
+  "marca": [
+   "alquiler"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 22000
+  },
+  "salen": [
+   "alquiler"
+  ],
+  "no": [],
+  "quien": "Inquilina de 33 años en 2024, vivienda habitual alquilada, base imponible individual de 22.000 €",
+  "ficha": "Ficha 2024: «El contribuyente debe tener menos de 40 años de edad a la fecha de devengo del impuesto»; ingresos dentro del límite individual."
+ },
+ {
+  "vive": "madrid",
+  "anio": 2025,
+  "nacimiento": 1996,
+  "hijos": [],
+  "marca": [
+   "hipoteca"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [
+   "intereses"
+  ],
+  "no": [
+   "hipotecaVariable"
+  ],
+  "quien": "Propietaria de 29 años en 2025 con hipoteca variable de vivienda habitual, base de 30.000 € individual",
+  "ficha": "Ficha 2025 (intereses): «Que los contribuyentes tengan una edad inferior a 30 años»; hipotecaVariable: el límite de 30.930 € por miembro, pero es incompatible con intereses para menores de 30 (ficha 2025). Solo debería salir una de las dos."
+ },
+ {
+  "vive": "madrid",
+  "anio": 2023,
+  "nacimiento": 1970,
+  "hijos": [],
+  "marca": [
+   "ascendientes"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 25000
+  },
+  "salen": [
+   "cuidadoAscendientes"
+  ],
+  "no": [],
+  "quien": "Padre de 53 años con su madre de 78 años a cargo, base de 25.000 € individual en 2023",
+  "ficha": "Ficha 2023: «515,50 euros por cada ascendiente mayor de 65 años o con discapacidad igual o superior al 33 por 100 por el que puedan aplicarse el mínimo por ascendientes»."
+ },
+ {
+  "vive": "murcia",
+  "anio": 2025,
+  "nacimiento": 1985,
+  "hijos": [
+   {
+    "nacimiento": 2014
+   }
+  ],
+  "marca": [
+   "idiomas"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 25000
+  },
+  "salen": [],
+  "no": [
+   "murcia/gastos-ensenanza-idiomas"
+  ],
+  "quien": "Padre con hijo de 11 anos en clases de idiomas, base individual exacta de 25.000 euros, 2025",
+  "ficha": "Ficha 2025: \"inferior a las siguientes cuantías\" y \"25.000 euros en tributación individual.\" (con la base exacta no se cumple)."
+ },
+ {
+  "vive": "murcia",
+  "anio": 2025,
+  "nacimiento": 1980,
+  "hijos": [],
+  "marca": [
+   "coche"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 60000
+  },
+  "salen": [],
+  "no": [
+   "murcia/gastos-adquisicion-vehiculos-electricos"
+  ],
+  "quien": "Persona que compra un turismo electrico con base individual de 60.000 euros, 2025",
+  "ficha": "Ficha 2025, tabla de declaracion individual: \"A partir de 60.000 euros\" -> \"Sin derecho\"."
+ },
+ {
+  "vive": "murcia",
+  "anio": 2025,
+  "nacimiento": 1975,
+  "hijos": [],
+  "marca": [
+   "internet",
+   "vivirPueblo"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 20000
+  },
+  "salen": [
+   "murcia/gastos-acceso-internet"
+  ],
+  "no": [],
+  "quien": "Contribuyente en municipio de menos de 15.000 habitantes que contrata fibra, base individual 20.000 euros, 2025",
+  "ficha": "Ficha 2025: \"El límite para la aplicación de esta deducción será de 300 euros.\" con el 30 % de lo pagado (sin otra persona con derecho)."
+ },
+ {
+  "vive": "murcia",
+  "anio": 2025,
+  "nacimiento": 1990,
+  "hijos": [],
+  "marca": [
+   "deporte"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 25000
+  },
+  "salen": [
+   "murcia/gastos-asociados-practica-deporte-actividades-saludables"
+  ],
+  "no": [],
+  "quien": "Persona con gastos de gimnasio, base individual exacta de 25.000 euros, 2025",
+  "ficha": "Ficha 2025: \"no supere la cantidad de 25.000 euros en declaraciones individuales\" (no supera -> sigue dentro)."
+ },
+ {
+  "vive": "murcia",
+  "anio": 2024,
+  "nacimiento": 1988,
+  "hijos": [
+   {
+    "nacimiento": 2022
+   }
+  ],
+  "marca": [
+   "guarderia"
+  ],
+  "ingresos": {
+   "modalidad": "conjunta",
+   "base": 50000
+  },
+  "salen": [
+   "murcia/gastos-guarderia"
+  ],
+  "no": [],
+  "quien": "Matrimonio con hijo de 2 anos en guarderia, declaracion conjunta, base de 50.000 euros, 2024",
+  "ficha": "Ficha 2025: \"no supere :\" y \"50.000 euros en declaración conjunta.\" (2024: mismo requisito)."
+ },
+ {
+  "vive": "murcia",
+  "anio": 2025,
+  "nacimiento": 1970,
+  "hijos": [],
+  "marca": [
+   "obras"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 59999
+  },
+  "salen": [
+   "murcia/inversion-instalaciones-recursos-energeticos-renovables"
+  ],
+  "no": [],
+  "quien": "Persona que instala placas fotovoltaicas en su vivienda habitual, base individual 59.999 euros, 2025",
+  "ficha": "Ficha 2025: \"Entre 45.000 y 59.999,99 euros\" -> 25 por 100 (el limite del tramo queda dentro)."
+ },
+ {
+  "vive": "cantabria",
+  "anio": 2023,
+  "nacimiento": 1990,
+  "hijos": [
+   {
+    "nacimiento": 2023
+   }
+  ],
+  "marca": [
+   "nacimiento"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 20000
+  },
+  "salen": [
+   "cantabria/cuidado-familiares"
+  ],
+  "no": [],
+  "quien": "Padre con un hijo recién nacido",
+  "ficha": "100 euros por cada uno de los siguientes familiares: descendiente menor de 3 años",
+  "cuentas": [
+   [
+    "cantabria/cuidado-familiares",
+    {
+     "unidades": 1,
+     "entre": 1
+    },
+    100
+   ]
+  ]
+ },
+ {
+  "vive": "cantabria",
+  "anio": 2024,
+  "nacimiento": 1990,
+  "hijos": [
+   {
+    "nacimiento": 2023
+   }
+  ],
+  "marca": [
+   "nacimiento",
+   "discapacidad"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 20000
+  },
+  "salen": [
+   "cantabria/cuidado-familiares"
+  ],
+  "no": [],
+  "quien": "Hijo de un año con discapacidad del 65 %",
+  "ficha": "100 euros por descendiente y otros 100 euros por discapacidad",
+  "cuentas": [
+   [
+    "cantabria/cuidado-familiares",
+    {
+     "unidades": 1,
+     "extra": 1,
+     "entre": 1
+    },
+    200
+   ]
+  ]
+ },
+ {
+  "vive": "cantabria",
+  "anio": 2025,
+  "nacimiento": 1990,
+  "hijos": [
+   {
+    "nacimiento": 2022
+   }
+  ],
+  "marca": [
+   "nacimiento"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 20000
+  },
+  "salen": [],
+  "no": [
+   "cantabria/cuidado-familiares"
+  ],
+  "quien": "El hijo cumplió tres años durante el año",
+  "ficha": "Descendiente menor de 3 años"
+ },
+ {
+  "vive": "cantabria",
+  "anio": 2025,
+  "nacimiento": 1983,
+  "hijos": [],
+  "marca": [
+   "vivirPueblo"
+  ],
+  "ingresos": {
+   "modalidad": "conjunta",
+   "base": 40000
+  },
+  "salen": [
+   "cantabria/residencia-habitual-municipio-afectado-riesgo-despoblamiento"
+  ],
+  "no": [],
+  "quien": "Matrimonio en conjunta: quien responde tiene 42 años y su cónyuge, 35",
+  "ficha": "En caso de tributación conjunta la deducción será aplicable por cada uno de los contribuyentes que cumpla los requisitos"
+ },
+ {
+  "vive": "cantabria",
+  "anio": 2025,
+  "nacimiento": 1983,
+  "hijos": [],
+  "marca": [
+   "vivirPueblo"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 20000
+  },
+  "salen": [],
+  "no": [
+   "cantabria/residencia-habitual-municipio-afectado-riesgo-despoblamiento"
+  ],
+  "quien": "La misma persona de 42 años, en individual",
+  "ficha": "Que el contribuyente sea menor de 40 años"
+ },
+ {
+  "vive": "cantabria",
+  "anio": 2024,
+  "nacimiento": 1980,
+  "hijos": [],
+  "marca": [
+   "empresa"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [
+   "cantabria/inversion-adquisicion-acciones-particip-nuevas-reciente"
+  ],
+  "no": [],
+  "quien": "Invierte 10.000 € en una empresa nueva",
+  "ficha": "El 15 por 100, con un límite de 1.000 euros",
+  "cuentas": [
+   [
+    "cantabria/inversion-adquisicion-acciones-particip-nuevas-reciente",
+    {
+     "gasto": 10000
+    },
+    1000
+   ],
+   [
+    "cantabria/inversion-adquisicion-acciones-particip-nuevas-reciente",
+    {
+     "gasto": 4000
+    },
+    600
+   ]
+  ]
+ },
+ {
+  "vive": "la-rioja",
+  "anio": 2023,
+  "nacimiento": 1983,
+  "hijos": [],
+  "marca": [
+   "alquiler"
+  ],
+  "ingresos": {
+   "modalidad": "conjunta",
+   "base": 25000
+  },
+  "salen": [
+   "la-rioja/arrendamiento-vivienda-habitual-menores-36-anos"
+  ],
+  "no": [],
+  "quien": "Pareja en conjunta, de 40 y 30 años, de alquiler",
+  "ficha": "En tributación conjunta basta con que uno de los cónyuges sea menor de 36 años"
+ },
+ {
+  "vive": "la-rioja",
+  "anio": 2023,
+  "nacimiento": 1983,
+  "hijos": [],
+  "marca": [
+   "alquiler"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 15000
+  },
+  "salen": [],
+  "no": [
+   "la-rioja/arrendamiento-vivienda-habitual-menores-36-anos"
+  ],
+  "quien": "Persona de 40 años de alquiler, en individual",
+  "ficha": "Contribuyentes menores de 36 años"
+ },
+ {
+  "vive": "la-rioja",
+  "anio": 2025,
+  "nacimiento": 1985,
+  "hijos": [
+   {
+    "nacimiento": 2015
+   }
+  ],
+  "marca": [
+   "otra:Alguien de mi familia tenía la enfermedad celíaca"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 15000
+  },
+  "salen": [
+   "la-rioja/enfermedad-celiaca-diagnosticada"
+  ],
+  "no": [],
+  "quien": "Hijo con enfermedad celíaca, sin gastos médicos",
+  "ficha": "250 euros por cada persona con la enfermedad",
+  "cuentas": [
+   [
+    "la-rioja/enfermedad-celiaca-diagnosticada",
+    {
+     "unidades": 1,
+     "entre": 1
+    },
+    250
+   ]
+  ]
+ },
+ {
+  "vive": "andalucia",
+  "anio": 2025,
+  "nacimiento": 1985,
+  "hijos": [],
+  "marca": [
+   "otra:Alguien de mi familia tenía la enfermedad celíaca"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 15000
+  },
+  "salen": [
+   "andalucia/familias-enfermedad-celiaca-diagnosticada"
+  ],
+  "no": [],
+  "quien": "Familia con una persona celíaca",
+  "ficha": "100 euros por cada persona",
+  "cuentas": [
+   [
+    "andalucia/familias-enfermedad-celiaca-diagnosticada",
+    {
+     "unidades": 1,
+     "entre": 1
+    },
+    100
+   ]
+  ]
+ },
+ {
+  "vive": "andalucia",
+  "anio": 2025,
+  "nacimiento": 1990,
+  "hijos": [
+   {
+    "nacimiento": 2025
+   },
+   {
+    "nacimiento": 2025
+   }
+  ],
+  "marca": [
+   "nacimiento"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 20000
+  },
+  "salen": [
+   "andalucia/nacimiento-adopcion-acogimiento"
+  ],
+  "no": [],
+  "quien": "Mellizos",
+  "ficha": "En partos múltiples la cuantía se incrementará en 200 euros por cada hijo",
+  "cuentas": [
+   [
+    "andalucia/nacimiento-adopcion-acogimiento",
+    {
+     "caso": "general",
+     "unidades": 2,
+     "extra": 2,
+     "entre": 1
+    },
+    800
+   ]
+  ]
+ },
+ {
+  "vive": "andalucia",
+  "anio": 2023,
+  "nacimiento": 1970,
+  "hijos": [],
+  "marca": [
+   "discapacidad"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 20000
+  },
+  "salen": [
+   "andalucia/asistencia-personas-discapacidad"
+  ],
+  "no": [],
+  "quien": "Cuida a su padre con discapacidad y cotiza 1.200 € por una empleada",
+  "ficha": "20 por 100 de las cuotas, con un límite de 500 euros",
+  "cuentas": [
+   [
+    "andalucia/asistencia-personas-discapacidad",
+    {
+     "unidades": 1,
+     "entre": 1,
+     "suma": 1200
+    },
+    340
+   ]
+  ]
+ },
+ {
+  "vive": "andalucia",
+  "anio": 2024,
+  "nacimiento": 1980,
+  "hijos": [],
+  "marca": [
+   "empresa"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 40000
+  },
+  "salen": [
+   "andalucia/inversion-adquisicion-acciones-participaciones-sociales"
+  ],
+  "no": [],
+  "quien": "Invierte 25.000 € en una sociedad nueva",
+  "ficha": "El 20 por 100, con un límite de 4.000 euros",
+  "cuentas": [
+   [
+    "andalucia/inversion-adquisicion-acciones-participaciones-sociales",
+    {
+     "caso": "general",
+     "gasto": 25000
+    },
+    4000
+   ],
+   [
+    "andalucia/inversion-adquisicion-acciones-participaciones-sociales",
+    {
+     "caso": "universidad",
+     "gasto": 20000
+    },
+    10000
+   ]
+  ]
+ },
+ {
+  "vive": "galicia",
+  "anio": 2025,
+  "nacimiento": 1995,
+  "hijos": [],
+  "marca": [
+   "alquiler"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 22000
+  },
+  "salen": [
+   "galicia/alquiler-vivienda-habitual"
+  ],
+  "no": [],
+  "quien": "Inquilina con la base exacta del límite",
+  "ficha": "No supere el importe de 22.000 euros",
+  "cuentas": [
+   [
+    "galicia/alquiler-vivienda-habitual",
+    {
+     "caso": "general",
+     "gasto": 4000,
+     "entre": 1
+    },
+    300
+   ]
+  ]
+ },
+ {
+  "vive": "galicia",
+  "anio": 2025,
+  "nacimiento": 1995,
+  "hijos": [],
+  "marca": [
+   "alquiler"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 22001
+  },
+  "salen": [],
+  "no": [
+   "galicia/alquiler-vivienda-habitual"
+  ],
+  "quien": "Inquilino que pasa del límite por un euro",
+  "ficha": "No supere el importe de 22.000 euros"
+ },
+ {
+  "vive": "galicia",
+  "anio": 2023,
+  "nacimiento": 1960,
+  "hijos": [],
+  "marca": [
+   "ayuda"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [
+   "galicia/ayudas-recibidas-personas-afectadas-talidomida-1985"
+  ],
+  "no": [],
+  "quien": "Cobró en 2023 la ayuda por la talidomida",
+  "ficha": "Ayudas integradas en las bases de los ejercicios 2023 y sucesivos"
+ },
+ {
+  "vive": "galicia",
+  "anio": 2022,
+  "nacimiento": 1960,
+  "hijos": [],
+  "marca": [
+   "ayuda"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [],
+  "no": [
+   "galicia/ayudas-recibidas-personas-afectadas-talidomida-1985"
+  ],
+  "quien": "La misma ayuda, un año antes",
+  "ficha": "Ayudas integradas en las bases de los ejercicios 2023 y sucesivos"
+ },
+ {
+  "vive": "galicia",
+  "anio": 2024,
+  "nacimiento": 1985,
+  "hijos": [
+   {
+    "nacimiento": 2022
+   }
+  ],
+  "marca": [
+   "nacimiento"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 21000
+  },
+  "salen": [
+   "galicia/nacimiento-adopcion-hijos"
+  ],
+  "no": [],
+  "quien": "Hijo nacido en 2022, dos años después",
+  "ficha": "Se aplica también en los dos períodos impositivos siguientes"
+ },
+ {
+  "vive": "galicia",
+  "anio": 2025,
+  "nacimiento": 1975,
+  "hijos": [
+   {
+    "nacimiento": 2014
+   }
+  ],
+  "marca": [
+   "libros"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 25000
+  },
+  "salen": [
+   "galicia/adquisicion-libros-texto-material-escolar"
+  ],
+  "no": [],
+  "quien": "Material escolar de 800 € y ningún libro",
+  "ficha": "El límite máximo del gasto en material escolar será de 300 euros",
+  "cuentas": [
+   [
+    "galicia/adquisicion-libros-texto-material-escolar",
+    {
+     "hijos": [
+      {
+       "gastos": {
+        "material": 800
+       }
+      }
+     ],
+     "entre": 1
+    },
+    45
+   ]
+  ]
+ },
+ {
+  "vive": "galicia",
+  "anio": 2025,
+  "nacimiento": 1980,
+  "hijos": [],
+  "marca": [
+   "internet"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 40000
+  },
+  "salen": [
+   "galicia/gastos-dirigidos-uso-nuevas-tecnologias-gallegos"
+  ],
+  "no": [],
+  "quien": "En gananciales, una sola línea de 400 €",
+  "ficha": "El importe máximo que puede deducir cada uno de los cónyuges es de 50 euros",
+  "cuentas": [
+   [
+    "galicia/gastos-dirigidos-uso-nuevas-tecnologias-gallegos",
+    {
+     "gasto": 400,
+     "entre": 2
+    },
+    50
+   ]
+  ]
+ },
+ {
+  "vive": "galicia",
+  "anio": 2025,
+  "nacimiento": 1980,
+  "hijos": [],
+  "marca": [
+   "obras"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 40000
+  },
+  "salen": [
+   "galicia/obras-mejora-eficiencia-energetica-edificios-viviendas"
+  ],
+  "no": [],
+  "quien": "Obras de 10.000 € y certificado de 200 €",
+  "ficha": "El 100 por 100 del coste de los honorarios, con un límite único de 150 euros",
+  "cuentas": [
+   [
+    "galicia/obras-mejora-eficiencia-energetica-edificios-viviendas",
+    {
+     "gasto": 10000,
+     "suma": 200
+    },
+    1500
+   ]
+  ]
+ },
+ {
+  "vive": "castilla-la-mancha",
+  "anio": 2024,
+  "nacimiento": 1990,
+  "hijos": [],
+  "marca": [
+   "hipotecaCasa"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 12500
+  },
+  "salen": [
+   "castilla-la-mancha/gastos-intereses-financiacion-ajena"
+  ],
+  "no": [],
+  "quien": "Hipoteca variable de su primera casa",
+  "ficha": "Hasta 12.500 euros: 150,00 euros",
+  "cuentas": [
+   [
+    "castilla-la-mancha/gastos-intereses-financiacion-ajena",
+    {
+     "caso": "baja",
+     "gasto": 400
+    },
+    150
+   ]
+  ]
+ },
+ {
+  "vive": "castilla-la-mancha",
+  "anio": 2025,
+  "nacimiento": 1980,
+  "hijos": [],
+  "marca": [
+   "empresa"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [
+   "castilla-la-mancha/inversion-adquisicion-acciones-participaciones",
+   "castilla-la-mancha/inversion-entidades-economia-social"
+  ],
+  "no": [],
+  "quien": "Invierte 10.000 € en una cooperativa nueva",
+  "ficha": "El 20 por 100 de las cantidades invertidas, con el límite de 4.000 euros",
+  "cuentas": [
+   [
+    "castilla-la-mancha/inversion-adquisicion-acciones-participaciones",
+    {
+     "gasto": 10000
+    },
+    2000
+   ],
+   [
+    "castilla-la-mancha/inversion-entidades-economia-social",
+    {
+     "gasto": 30000
+    },
+    4000
+   ]
+  ]
+ },
+ {
+  "vive": "castilla-y-leon",
+  "anio": 2025,
+  "nacimiento": 1970,
+  "hijos": [],
+  "marca": [
+   "cultura"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 25000
+  },
+  "salen": [
+   "castilla-y-leon/cantidades-invertidas-recuperacion-patrimonio-historico-natural"
+  ],
+  "no": [],
+  "quien": "Restaura un inmueble protegido por 5.000 €, con 20.000 € de base liquidable",
+  "ficha": "El 15 por 100, y la base no puede pasar del 10 por 100 de la base liquidable",
+  "cuentas": [
+   [
+    "castilla-y-leon/cantidades-invertidas-recuperacion-patrimonio-historico-natural",
+    {
+     "gasto": 5000
+    },
+    300
+   ]
+  ],
+  "declaracion": {
+   "base": 20000
+  }
+ },
+ {
+  "vive": "cataluna",
+  "anio": 2025,
+  "nacimiento": 1975,
+  "hijos": [],
+  "marca": [
+   "viudedad"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 25000
+  },
+  "salen": [],
+  "no": [
+   "cataluna/contribuyentes-que-hayan-quedado-viudos"
+  ],
+  "quien": "Enviudó en 2022: el tercer año siguiente ya no cuenta",
+  "ficha": "El ejercicio en el que haya quedado viudo y los dos siguientes",
+  "desde": 2022
+ },
+ {
+  "vive": "cataluna",
+  "anio": 2024,
+  "nacimiento": 1975,
+  "hijos": [],
+  "marca": [
+   "viudedad"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 25000
+  },
+  "salen": [
+   "cataluna/contribuyentes-que-hayan-quedado-viudos"
+  ],
+  "no": [],
+  "quien": "Enviudó en 2022: el segundo año siguiente todavía cuenta",
+  "ficha": "El ejercicio en el que haya quedado viudo y los dos siguientes",
+  "desde": 2022
+ },
+ {
+  "vive": "cataluna",
+  "anio": 2025,
+  "nacimiento": 1975,
+  "hijos": [],
+  "marca": [
+   "empresa"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 40000
+  },
+  "salen": [
+   "cataluna/inversion-sociedades-cooperativas"
+  ],
+  "no": [],
+  "quien": "Aporta 20.000 € a una cooperativa agraria",
+  "ficha": "El 20 por 100, con un límite máximo de 3.000 euros anuales",
+  "cuentas": [
+   [
+    "cataluna/inversion-sociedades-cooperativas",
+    {
+     "gasto": 20000
+    },
+    3000
+   ]
+  ]
+ },
+ {
+  "vive": "comunitat-valenciana",
+  "anio": 2023,
+  "nacimiento": 1980,
+  "hijos": [],
+  "marca": [
+   "acogerMenores"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 20000
+  },
+  "salen": [],
+  "no": [
+   "comunitat-valenciana/nacimiento-adopcion-acogimiento-familiar"
+  ],
+  "quien": "Acogimiento que terminó en 2022",
+  "ficha": "Los dos años siguientes son solo para el nacimiento o la adopción",
+  "desde": 2022
+ },
+ {
+  "vive": "comunitat-valenciana",
+  "anio": 2024,
+  "nacimiento": 1986,
+  "hijos": [
+   {
+    "nacimiento": 2022
+   }
+  ],
+  "marca": [
+   "nacimiento"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 20000
+  },
+  "salen": [
+   "comunitat-valenciana/nacimiento-adopcion-acogimiento-familiar"
+  ],
+  "no": [],
+  "quien": "Hijo nacido en 2022, dos años después",
+  "ficha": "Se aplica también en los dos períodos impositivos siguientes"
+ },
+ {
+  "vive": "comunitat-valenciana",
+  "anio": 2024,
+  "nacimiento": 1970,
+  "hijos": [],
+  "marca": [
+   "alquiler"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 32000
+  },
+  "salen": [
+   "comunitat-valenciana/arrendamiento-pago-cesion-uso-vivienda-habitual"
+  ],
+  "no": [],
+  "quien": "Inquilino con 28.500 € de base liquidable",
+  "ficha": "El límite máximo se multiplica por 100 × (1 – la diferencia con 27.000 entre 3.000)",
+  "cuentas": [
+   [
+    "comunitat-valenciana/arrendamiento-pago-cesion-uso-vivienda-habitual",
+    {
+     "caso": "c0",
+     "gasto": 9000,
+     "entre": 1
+    },
+    400
+   ]
+  ],
+  "declaracion": {
+   "base": 28500,
+   "modalidad": "individual"
+  }
+ },
+ {
+  "vive": "comunitat-valenciana",
+  "anio": 2024,
+  "nacimiento": 1970,
+  "hijos": [],
+  "marca": [
+   "alquiler"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 32000
+  },
+  "salen": [
+   "comunitat-valenciana/arrendamiento-pago-cesion-uso-vivienda-habitual"
+  ],
+  "no": [],
+  "quien": "Inquilino con 30.000 € de base liquidable",
+  "ficha": "Entre 27.000 y 30.000 euros la fórmula acaba en cero",
+  "cuentas": [
+   [
+    "comunitat-valenciana/arrendamiento-pago-cesion-uso-vivienda-habitual",
+    {
+     "caso": "c0",
+     "gasto": 9000,
+     "entre": 1
+    },
+    0
+   ]
+  ],
+  "declaracion": {
+   "base": 30000,
+   "modalidad": "individual"
+  }
+ },
+ {
+  "vive": "comunitat-valenciana",
+  "anio": 2025,
+  "nacimiento": 1978,
+  "hijos": [],
+  "marca": [
+   "titulo"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 40000
+  },
+  "salen": [
+   "comunitat-valenciana/familia-numerosa-monoparental"
+  ],
+  "no": [],
+  "quien": "Familia numerosa especial con 33.000 € de base liquidable",
+  "ficha": "Entre 31.000 y 35.000 euros: 1 – la diferencia con 31.000 entre 4.000",
+  "cuentas": [
+   [
+    "comunitat-valenciana/familia-numerosa-monoparental",
+    {
+     "caso": "especial",
+     "entre": 1
+    },
+    330
+   ]
+  ],
+  "declaracion": {
+   "base": 33000,
+   "modalidad": "individual"
+  }
+ },
+ {
+  "vive": "comunitat-valenciana",
+  "anio": 2025,
+  "nacimiento": 1978,
+  "hijos": [
+   {
+    "nacimiento": 2010
+   },
+   {
+    "nacimiento": 2013
+   }
+  ],
+  "marca": [
+   "hijosACargo"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [
+   "comunitat-valenciana/contribuyentes-dos-descendientes"
+  ],
+  "no": [],
+  "quien": "Dos hijos y la base exacta del límite",
+  "ficha": "Que la suma de las bases imponibles no sea superior a 30.000 euros"
+ },
+ {
+  "vive": "comunitat-valenciana",
+  "anio": 2025,
+  "nacimiento": 1978,
+  "hijos": [
+   {
+    "nacimiento": 2010
+   },
+   {
+    "nacimiento": 2013
+   }
+  ],
+  "marca": [
+   "hijosACargo"
+  ],
+  "ingresos": {
+   "modalidad": "conjunta",
+   "base": 30000.01
+  },
+  "salen": [],
+  "no": [
+   "comunitat-valenciana/contribuyentes-dos-descendientes"
+  ],
+  "quien": "Dos hijos y un céntimo más, en conjunta",
+  "ficha": "Que la suma de las bases imponibles no sea superior a 30.000 euros"
+ },
+ {
+  "vive": "madrid",
+  "anio": 2023,
+  "nacimiento": 1980,
+  "hijos": [],
+  "marca": [
+   "empresa"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 60000
+  },
+  "salen": [
+   "empresaNueva"
+  ],
+  "no": [],
+  "quien": "Invierte 30.000 € en una sociedad nueva",
+  "ficha": "40 por 100, con un límite de 9.279 euros",
+  "cuentas": [
+   [
+    "empresaNueva",
+    {
+     "caso": "general",
+     "gasto": 30000
+    },
+    9279
+   ],
+   [
+    "empresaNueva",
+    {
+     "caso": "general",
+     "gasto": 10000
+    },
+    4000
+   ]
+  ]
+ },
+ {
+  "vive": "madrid",
+  "anio": 2022,
+  "nacimiento": 1980,
+  "hijos": [],
+  "marca": [
+   "expansion"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 60000
+  },
+  "salen": [
+   "empresaExpansion"
+  ],
+  "no": [],
+  "quien": "Compra acciones en una salida a bolsa",
+  "ficha": "20 por 100, con un máximo de 10.000 euros",
+  "cuentas": [
+   [
+    "empresaExpansion",
+    {
+     "gasto": 60000
+    },
+    10000
+   ]
+  ]
+ },
+ {
+  "vive": "madrid",
+  "anio": 2024,
+  "nacimiento": 1980,
+  "hijos": [],
+  "marca": [
+   "alquiler"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 22000
+  },
+  "salen": [],
+  "no": [
+   "alquiler"
+  ],
+  "quien": "Inquilina de 44 años, en individual",
+  "ficha": "Menos de 40 años a la fecha de devengo"
+ },
+ {
+  "vive": "madrid",
+  "anio": 2024,
+  "nacimiento": 1980,
+  "hijos": [
+   {
+    "nacimiento": 2010
+   },
+   {
+    "nacimiento": 2014
+   }
+  ],
+  "marca": [
+   "sola"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 22000
+  },
+  "salen": [
+   "dosHijosSinPension"
+  ],
+  "no": [],
+  "quien": "Cría a dos hijos sin el otro progenitor ni pensión",
+  "ficha": "Hasta 1.200 euros anuales por ser un ascendiente separado legalmente con dos hijos"
+ },
+ {
+  "vive": "canarias",
+  "anio": 2025,
+  "nacimiento": 1980,
+  "hijos": [],
+  "marca": [
+   "empresa"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 40000
+  },
+  "salen": [
+   "canarias/inversion-adquisicion-acciones-participaciones-sociales"
+  ],
+  "no": [],
+  "quien": "Invierte 15.000 € en una sociedad limitada",
+  "ficha": "20 por 100, con un límite de 4.000 euros",
+  "cuentas": [
+   [
+    "canarias/inversion-adquisicion-acciones-participaciones-sociales",
+    {
+     "caso": "general",
+     "gasto": 15000
+    },
+    3000
+   ],
+   [
+    "canarias/inversion-adquisicion-acciones-participaciones-sociales",
+    {
+     "caso": "social",
+     "gasto": 30000
+    },
+    6000
+   ]
+  ]
+ },
+ {
+  "vive": "canarias",
+  "anio": 2024,
+  "nacimiento": 1985,
+  "hijos": [],
+  "marca": [
+   "mudanzaTrabajo"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 45500
+  },
+  "salen": [
+   "canarias/trasladar-residencia-habitual-otra-isla-ae"
+  ],
+  "no": [],
+  "quien": "Se mudó de isla con la base exacta del límite",
+  "ficha": "45.500 euros en tributación individual"
+ },
+ {
+  "vive": "canarias",
+  "anio": 2024,
+  "nacimiento": 1985,
+  "hijos": [],
+  "marca": [
+   "mudanzaTrabajo"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 45500.01
+  },
+  "salen": [],
+  "no": [
+   "canarias/trasladar-residencia-habitual-otra-isla-ae"
+  ],
+  "quien": "Se mudó de isla y pasa del límite por un céntimo",
+  "ficha": "45.500 euros en tributación individual"
+ },
+ {
+  "vive": "canarias",
+  "anio": 2024,
+  "nacimiento": 1970,
+  "hijos": [],
+  "marca": [
+   "discapacidad"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [
+   "canarias/familiares-dependientes-discapacidad"
+  ],
+  "no": [],
+  "quien": "Cuida a su madre y cotiza 3.000 € por una empleada",
+  "ficha": "600 euros, y el 20 por 100 de las cuotas con un máximo de 500 euros",
+  "cuentas": [
+   [
+    "canarias/familiares-dependientes-discapacidad",
+    {
+     "unidades": 1,
+     "entre": 1,
+     "suma": 3000
+    },
+    1100
+   ]
+  ]
+ },
+ {
+  "vive": "murcia",
+  "anio": 2025,
+  "nacimiento": 1970,
+  "hijos": [],
+  "marca": [
+   "obras"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 60000
+  },
+  "salen": [],
+  "no": [
+   "murcia/inversion-instalaciones-recursos-energeticos-renovables"
+  ],
+  "quien": "Placas solares con 60.000 € exactos",
+  "ficha": "A partir de 60.000 euros: sin derecho"
+ },
+ {
+  "vive": "murcia",
+  "anio": 2024,
+  "nacimiento": 1970,
+  "hijos": [],
+  "marca": [
+   "obras"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 60000
+  },
+  "salen": [
+   "murcia/inversion-instalaciones-recursos-energeticos-renovables"
+  ],
+  "no": [],
+  "quien": "Lo mismo, un año antes",
+  "ficha": "Entre 45.000,01 y 60.000,00 euros: 25 por 100",
+  "cuentas": [
+   [
+    "murcia/inversion-instalaciones-recursos-energeticos-renovables",
+    {
+     "caso": "r3",
+     "gasto": 10000,
+     "entre": 1
+    },
+    2500
+   ]
+  ]
+ },
+ {
+  "vive": "murcia",
+  "anio": 2025,
+  "nacimiento": 1975,
+  "hijos": [],
+  "marca": [
+   "internet",
+   "vivirPueblo"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 20000
+  },
+  "salen": [
+   "murcia/gastos-acceso-internet"
+  ],
+  "no": [],
+  "quien": "Dos personas con derecho en la misma casa",
+  "ficha": "El límite se prorrateará a partes iguales",
+  "cuentas": [
+   [
+    "murcia/gastos-acceso-internet",
+    {
+     "gasto": 1500,
+     "entre": 2
+    },
+    150
+   ]
+  ]
+ },
+ {
+  "vive": "murcia",
+  "anio": 2023,
+  "nacimiento": 1975,
+  "hijos": [],
+  "marca": [
+   "expansion"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 40000
+  },
+  "salen": [
+   "murcia/inversion-acciones-entidades-que-cotizan-segmento___"
+  ],
+  "no": [],
+  "quien": "Compra 60.000 € en acciones de una empresa en expansión",
+  "ficha": "20 por 100, con un límite de 10.000 euros",
+  "cuentas": [
+   [
+    "murcia/inversion-acciones-entidades-que-cotizan-segmento___",
+    {
+     "gasto": 60000
+    },
+    10000
+   ]
+  ]
+ },
+ {
+  "vive": "aragon",
+  "anio": 2023,
+  "nacimiento": 1975,
+  "hijos": [],
+  "marca": [
+   "expansion"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 40000
+  },
+  "salen": [
+   "aragon/inversion-acciones-entidades-cotizan-mercado-bursatil"
+  ],
+  "no": [],
+  "quien": "Compra 20.000 € en acciones de una empresa en expansión",
+  "ficha": "20 por 100, con un límite de 10.000 euros",
+  "cuentas": [
+   [
+    "aragon/inversion-acciones-entidades-cotizan-mercado-bursatil",
+    {
+     "gasto": 20000
+    },
+    4000
+   ]
+  ]
+ },
+ {
+  "vive": "asturias",
+  "anio": 2024,
+  "nacimiento": 1975,
+  "hijos": [],
+  "marca": [
+   "empresa"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 40000
+  },
+  "salen": [
+   "asturias/inversion-adquisicion-acciones-participaciones-sociales-creacion"
+  ],
+  "no": [],
+  "quien": "Invierte 25.000 € en una empresa nueva",
+  "ficha": "30 por 100, con un límite de 6.000 euros",
+  "cuentas": [
+   [
+    "asturias/inversion-adquisicion-acciones-participaciones-sociales-creacion",
+    {
+     "gasto": 25000
+    },
+    6000
+   ]
+  ]
+ },
+ {
+  "vive": "extremadura",
+  "anio": 2025,
+  "nacimiento": 1975,
+  "hijos": [],
+  "marca": [
+   "empresa"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 40000
+  },
+  "salen": [
+   "extremadura/inversion-adquisicion-acciones-participaciones-sociales"
+  ],
+  "no": [],
+  "quien": "Invierte 12.000 € en una empresa nueva",
+  "ficha": "20 por 100, con un límite de 4.000 euros",
+  "cuentas": [
+   [
+    "extremadura/inversion-adquisicion-acciones-participaciones-sociales",
+    {
+     "gasto": 12000
+    },
+    2400
+   ]
+  ]
+ },
+ {
+  "vive": "extremadura",
+  "anio": 2025,
+  "nacimiento": 1990,
+  "hijos": [],
+  "marca": [
+   "otra:Me mudé a vivir a Extremadura"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 30000
+  },
+  "salen": [
+   "extremadura/contribuyentes-que-trasladen-residencia-habitual-extremadura"
+  ],
+  "no": [],
+  "quien": "Se muda a Extremadura con 35 años",
+  "ficha": "Menos de 36 años: 75 por 100 de la cuota autonómica"
+ },
+ {
+  "vive": "illes-balears",
+  "anio": 2025,
+  "nacimiento": 1980,
+  "hijos": [
+   {
+    "nacimiento": 2014
+   }
+  ],
+  "marca": [
+   "libros"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 42900
+  },
+  "salen": [
+   "illes-balears/gastos-adquisicion-libros-texto"
+  ],
+  "no": [],
+  "quien": "Familia numerosa especial con la base exacta del límite",
+  "ficha": "42.900 euros en tributación individual"
+ },
+ {
+  "vive": "illes-balears",
+  "anio": 2025,
+  "nacimiento": 1980,
+  "hijos": [
+   {
+    "nacimiento": 2014
+   }
+  ],
+  "marca": [
+   "libros"
+  ],
+  "ingresos": {
+   "modalidad": "individual",
+   "base": 42900.01
+  },
+  "salen": [],
+  "no": [
+   "illes-balears/gastos-adquisicion-libros-texto"
+  ],
+  "quien": "Un céntimo por encima del límite más alto",
+  "ficha": "42.900 euros en tributación individual"
+ }
+]

@@ -36,10 +36,12 @@ if (recuentos.length !== ANIOS.length + 1) throw new Error('Revisa la tabla de c
     <ul>
       <li>Cada cifra sale de una frase literal de la ficha de ese año.</li>
       <li>Un programa comprueba que esas frases siguen en la web de la Agencia Tributaria y avisa si una ficha cambia.</li>
+      <li>Más de cien perfiles inventados, sacados de leer las fichas, comprueban qué sale, qué no y cuánto. Son pruebas nuestras, no resultados de Hacienda.</li>
       <li>Las cuentas se contrastan con ejemplos resueltos de los manuales y, en casos compatibles, con el simulador oficial (Renta WEB Open). Esos contrastes no cubren todos los supuestos ni certifican cada resultado.</li>
       <li>Varios modelos de inteligencia artificial han comparado por separado lo que dice la web con las fichas oficiales.</li>
       <li>Ningún asesor fiscal las ha revisado. Si algo no coincide, vale la ficha oficial.</li>
     </ul>
+    <p>Lo que hemos corregido hasta ahora está en <a href="/correcciones/">Correcciones</a>.</p>
     <p>¿Ves un error? <a href={AVISAR} target="_blank" rel="noopener noreferrer">Avísanos en GitHub</a> citando la ficha. El aviso es público: <strong>no incluyas datos de tu declaración.</strong></p>
     <Buscador />
     {grupos.map((grupo) => (<><h2>{grupo.titulo}</h2>

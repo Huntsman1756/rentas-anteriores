@@ -5,11 +5,13 @@ import { ESTATALES } from '../src/data/estatales.ts';
 import { OTRAS } from '../src/data/otras.ts';
 
 const ENTIDADES = { nbsp: ' ', euro: '€', amp: '&', quot: '"', aacute: 'á', eacute: 'é', iacute: 'í', oacute: 'ó', uacute: 'ú', ntilde: 'ñ', Aacute: 'Á', Eacute: 'É', Iacute: 'Í', Oacute: 'Ó', Uacute: 'Ú', Ntilde: 'Ñ', uuml: 'ü', shy: '', ordm: 'º', ordf: 'ª', ldquo: '“', rdquo: '”', laquo: '«', raquo: '»' };
-export const normalizar = (t) =>
+export const decodificar = (t) =>
   t.replace(/&#(\d+);/g, (_, n) => String.fromCodePoint(Number(n)))
     .replace(/&(\w+);/g, (todo, n) => ENTIDADES[n] ?? todo)
     .replace(/\u00ad/g, '')
-    .replace(/\s+/g, ' ')
+    .replace(/\s+/g, ' ');
+export const normalizar = (t) =>
+  decodificar(t)
     .replace(/ ([,.;:)])/g, '$1')
     .trim()
     .toLowerCase();

@@ -26,6 +26,8 @@ export interface Anotacion {
   hijos?: GastosHijo[];
   /** Lo que hay que restar de la deducción: ayudas, u otra deducción por lo mismo. */
   resta?: number;
+  /** El gasto que se suma aparte, con su propio porcentaje y máximo. */
+  suma?: number;
   /** Cuántos dan derecho a la cantidad que se suma aparte, en las que la tienen. */
   extra?: number;
 }
@@ -35,6 +37,9 @@ const MAX_CUENTA = 48;
 export const MAX_ENTRE = 4;
 /** Por deducción y año. Lo que no está es «No lo sé». */
 export type Anotaciones = Record<string, Anotacion>;
+
+/** Requisitos que la persona dice cumplir, por deducción y año. Se guarda el texto: si la regla cambia, hay que volver a mirarlo. */
+export type Cumplidos = Record<string, string[]>;
 
 export const clave = (regla: string, anio: Anio) => `${regla}|${anio}`;
 export const marcaDe = (as: Anotaciones, regla: string, anio: Anio): Marca => as[clave(regla, anio)]?.marca ?? 'nose';
@@ -65,6 +70,7 @@ export interface Guardado {
   /** Los campos de ingresos, tal como se escribieron. */
   ingresos: Record<string, string>;
   anotaciones: Anotaciones;
+  cumplidos: Cumplidos;
 }
 
 const objeto = (x: unknown): x is Record<string, unknown> => typeof x === 'object' && x !== null && !Array.isArray(x);
@@ -94,6 +100,7 @@ export function leerGuardado(crudo: string | null): Guardado | null {
     dependiente: deAnios(x.dependiente),
     hijos: (Array.isArray(x.hijos) ? x.hijos : []).filter(objeto).map((h) => ({ nacido: texto(h.nacido), adoptado: texto(h.adoptado) })),
     ingresos: mapa(x.ingresos, (v) => texto(v) || null),
+    cumplidos: mapa(x.cumplidos, (v) => (Array.isArray(v) ? v.filter((t): t is string => typeof t === 'string') : null)),
     anotaciones: mapa(x.anotaciones, (v) => {
       if (!objeto(v) || !Object.hasOwn(MARCAS, texto(v.marca)) || v.marca === 'nose') return null;
       const a: Anotacion = { marca: v.marca as Marca };
@@ -107,6 +114,7 @@ export function leerGuardado(crudo: string | null): Guardado | null {
       if (hasta(v.meses, MAX_CUENTA)) a.meses = v.meses;
       if (hasta(v.extra, MAX_UNIDADES)) a.extra = v.extra;
       if (importe(v.resta)) a.resta = v.resta;
+      if (importe(v.suma)) a.suma = v.suma;
       if (objeto(v.gastos)) a.gastos = mapa(v.gastos, (g) => (importe(g) ? g : null));
       if (Array.isArray(v.hijos)) a.hijos = v.hijos.filter(objeto).slice(0, MAX_UNIDADES).map((h) => ({
         gastos: mapa(h.gastos, (g) => (importe(g) ? g : null)),

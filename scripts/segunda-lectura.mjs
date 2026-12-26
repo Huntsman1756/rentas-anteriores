@@ -13,6 +13,9 @@ const POR_MODELO = 2; // la cuenta admite 7 a la vez y la comparten otros proyec
 const BASE = process.env.NAN_BASE_URL ?? 'https://api.nan.builders/v1';
 const CLAVE = process.env.NAN_API_KEY ?? process.env.NAN_BUILDERS_API_KEY;
 const SALIDA = new URL('../src/data/segunda-lectura.json', import.meta.url);
+// Consulta de verdad a los modelos: ante una opción que no existe, no se hace nada.
+const raras = process.argv.slice(2).filter((x) => x !== '--todo');
+if (raras.length) throw new Error(`No conozco ${raras.join(', ')}. Solo existe --todo.`);
 if (!CLAVE) throw new Error('Falta NAN_API_KEY.');
 
 const previo = existsSync(SALIDA) && !process.argv.includes('--todo') ? JSON.parse(readFileSync(SALIDA, 'utf8')).lecturas : {};

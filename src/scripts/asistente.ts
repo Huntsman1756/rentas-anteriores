@@ -6,7 +6,7 @@ import { leerImporte } from '../lib/importe.ts';
 import { fechaLarga, utiles } from '../lib/informe.ts';
 import { evaluar, type Hijo, type Ingresos } from '../lib/motor.ts';
 import { aMarcas, aRespuestas, type Estado } from '../lib/respuestas.ts';
-import { leerGuardado, type Anotaciones, type Guardado } from '../lib/seguimiento.ts';
+import { leerGuardado, type Anotaciones, type Cumplidos, type Guardado } from '../lib/seguimiento.ts';
 import { el, hoyLocal, porId } from './dom.ts';
 import { pintar, ponerDeclaraciones } from './resultado.ts';
 import type { Declaraciones } from '../lib/ahorro.ts';
@@ -280,7 +280,10 @@ function leerDeclaraciones(): Declaraciones {
       ...(integra != null ? { integra } : {}), ...(estatal != null ? { estatal } : {}), ...(autonomica != null ? { autonomica } : {}),
     };
   }
-  for (const [a, i] of Object.entries(ingresos)) if (i.base != null) { const anio = Number(a) as Anio; todas[anio] = { ...todas[anio], imponible: i.base }; }
+  for (const [a, i] of Object.entries(ingresos)) {
+    const anio = Number(a) as Anio;
+    todas[anio] = { ...todas[anio], ...(i.base != null ? { imponible: i.base } : {}), ...(i.modalidad ? { modalidad: i.modalidad } : {}) };
+  }
   return todas;
 }
 function calcular() {
@@ -298,7 +301,11 @@ function calcular() {
   porId('ayuda-edad').textContent = sinEdad
     ? `Así sabremos si cumples la edad en ${sinEdad === 1 ? 'una deducción' : `${sinEdad} deducciones`}.`
     : 'El resultado ya tiene en cuenta tu edad.';
-  const n = pintar(resultado, anotaciones, leerDeclaraciones(), guardar);
+  const contexto = () => ({
+    fecha: hoyLocal(), donde: donde(), nacimiento: estado.nacimiento, hijos: estado.hijos, ingresos: estado.ingresos,
+    situaciones: elegidas().map((s) => ({ texto: s.texto, anios: estado.elegidas[s.id]! })),
+  });
+  const n = pintar(resultado, anotaciones, cumplidos, leerDeclaraciones(), contexto, guardar);
   guardar();
   return n;
 }
@@ -332,6 +339,7 @@ porId('limites').addEventListener('input', () => { ponerDeclaraciones(leerDeclar
 // Solo si se pide, y solo en este navegador. La política de seguridad de la página impide enviarlo.
 const LLAVE = 'rentas-anteriores';
 const anotaciones: Anotaciones = {};
+const cumplidos: Cumplidos = {};
 const quiere = porId<HTMLInputElement>('guardar');
 const camposIngresos = () => [...form.querySelectorAll<HTMLInputElement | HTMLSelectElement>('.ingresos input, .ingresos select, .declaracion input')];
 const campoHijo = (fila: Element, c: 'nacido' | 'adoptado') => fila.querySelector<HTMLInputElement>(`[data-campo="${c}"]`)!;
@@ -344,7 +352,7 @@ function foto(): Guardado {
     dependiente: anios('dependiente'),
     hijos: porId('hijos').hidden ? [] : [...porId('lista-hijos').children].map((f) => ({ nacido: campoHijo(f, 'nacido').value, adoptado: campoHijo(f, 'adoptado').value })),
     ingresos: Object.fromEntries(camposIngresos().map((c) => [c.id, c.value])),
-    anotaciones,
+    anotaciones, cumplidos,
   };
 }
 function guardar() {
@@ -402,6 +410,8 @@ porId('recuperar').addEventListener('click', async () => {
   for (const c of camposIngresos()) c.value = g.ingresos[c.id] ?? '';
   for (const k of Object.keys(anotaciones)) delete anotaciones[k];
   Object.assign(anotaciones, g.anotaciones);
+  for (const k of Object.keys(cumplidos)) delete cumplidos[k];
+  Object.assign(cumplidos, g.cumplidos);
   quiere.checked = true;
   // Se dejan las pantallas intermedias en el historial para que «atrás» funcione igual que siempre.
   const ps = pantallas();

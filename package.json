@@ -16,6 +16,7 @@
     "recorrido": "node scripts/recorrido.mjs",
     "tipos": "astro sync && tsc --noEmit",
     "fuentes": "node scripts/comprobar-fuentes.mjs",
+    "vigilar": "node scripts/vigilar.mjs",
     "fuentes:aceptar": "node scripts/comprobar-fuentes.mjs --aceptar",
     "segunda-lectura": "node scripts/segunda-lectura.mjs"
   },

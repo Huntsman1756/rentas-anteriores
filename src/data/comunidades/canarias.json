@@ -243,7 +243,8 @@
      "limite": [
       30000,
       40000
-     ]
+     ],
+     "limiteExcluido": true
     },
     "2023": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/alza-precios.html",
@@ -255,7 +256,8 @@
      "limite": [
       30000,
       40000
-     ]
+     ],
+     "limiteExcluido": true
     }
    }
   },
@@ -301,7 +303,8 @@
      "limite": [
       33000,
       null
-     ]
+     ],
+     "limiteExcluido": true
     },
     "2023": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/inversion-vivienda-habitual.html",
@@ -316,7 +319,8 @@
      "limite": [
       33000,
       null
-     ]
+     ],
+     "limiteExcluido": true
     },
     "2024": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/inversion-vivienda-habitual.html",
@@ -330,7 +334,8 @@
      "limite": [
       45500,
       null
-     ]
+     ],
+     "limiteExcluido": true
     },
     "2025": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/inversion-vivienda-habitual.html",
@@ -344,7 +349,8 @@
      "limite": [
       46455,
       null
-     ]
+     ],
+     "limiteExcluido": true
     }
    }
   },
@@ -726,7 +732,8 @@
      "cuantia": "597 € (categoría general) o 796 € (especial). Si tú, tu cónyuge o pareja de hecho, o un descendiente tenéis discapacidad del 65 % o más: 1.326 € o 1.459 €",
      "requisitos": [
       "Que a 31 de diciembre tengas el título de familia numerosa, expedido por Canarias u otra comunidad.",
-      "Que los demás miembros de la familia numerosa convivan contigo (si conviven con varios contribuyentes, se reparte)."
+      "Que los demás miembros de la familia numerosa convivan contigo (si conviven con varios contribuyentes, se reparte).",
+      "Para los importes mayores por tu pareja de hecho: que esté incluida en el título. Si no, son 597 € o 796 €."
      ]
     }
    }
@@ -743,9 +750,13 @@
      "cuantia": "600 € por cada ascendiente o descendiente con discapacidad igual o superior al 65 %, que genere el derecho al mínimo por discapacidad",
      "requisitos": [
       "Que tengas un ascendiente o descendiente con discapacidad del 65 % o más.",
-      "Para los 600 €: que te dé derecho al mínimo por discapacidad.",
-      "Para los 600 €: que la suma de tu base imponible general y del ahorro no pase de 42.900 € en individual o 57.200 € en conjunta.",
+      "Que te dé derecho al mínimo por discapacidad.",
+      "Que la suma de tu base imponible general y del ahorro no pase de 42.900 € en individual o 57.200 € en conjunta.",
       "Si varios contribuyentes tienen derecho, se aplican las reglas de prorrateo, convivencia y demás límites del IRPF estatal."
+     ],
+     "limite": [
+      42900,
+      57200
      ]
     },
     "2023": {
@@ -753,8 +764,12 @@
      "cuantia": "600 € por cada ascendiente o descendiente con un grado de discapacidad igual o superior al 65 %",
      "requisitos": [
       "Que tengas un ascendiente o descendiente con discapacidad del 65 % o más.",
-      "Para los 600 €: que te dé derecho al mínimo por discapacidad.",
-      "Para los 600 €: que la suma de tu base imponible general y del ahorro no pase de 42.900 € en individual o 57.200 € en conjunta."
+      "Que te dé derecho al mínimo por discapacidad.",
+      "Que la suma de tu base imponible general y del ahorro no pase de 42.900 € en individual o 57.200 € en conjunta."
+     ],
+     "limite": [
+      42900,
+      57200
      ]
     },
     "2024": {
@@ -1230,9 +1245,14 @@
      "requisitos": [
       "Que te mudaras a otra isla de Canarias para trabajar por cuenta ajena o ejercer una actividad económica.",
       "Que te quedes en la isla de destino el año del traslado y los tres siguientes.",
-      "Que en el año del traslado tu base general más la del ahorro no superase 39.000 € en individual o 52.000 en conjunta."
+      "Que en el año del traslado tu base general más la del ahorro no superase 39.000 € en individual o 52.000 € en conjunta."
      ],
-     "sigue": 1
+     "sigue": 1,
+     "limite": [
+      39000,
+      52000
+     ],
+     "limiteAlHecho": true
     },
     "2023": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-canarias/trasladar-residencia-habitual-otra-isla-ae.html",
@@ -1240,9 +1260,14 @@
      "requisitos": [
       "Que te mudaras a otra isla de Canarias para trabajar por cuenta ajena o ejercer una actividad económica.",
       "Que te quedes en la isla de destino el año del traslado y los tres siguientes.",
-      "Que en el año del traslado tu base general más la del ahorro no superase 39.000 € en individual o 52.000 en conjunta."
+      "Que en el año del traslado tu base general más la del ahorro no superase 39.000 € en individual o 52.000 € en conjunta."
      ],
-     "sigue": 1
+     "sigue": 1,
+     "limite": [
+      39000,
+      52000
+     ],
+     "limiteAlHecho": true
     },
     "2024": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-canarias/trasladar-residencia-habitual-otra-isla-ae.html",
@@ -1250,9 +1275,14 @@
      "requisitos": [
       "Que te mudaras a otra isla de Canarias para trabajar por cuenta ajena o ejercer una actividad económica.",
       "Que te quedes en la isla de destino el año del traslado y los tres siguientes.",
-      "Que en el año del traslado tu base general más la del ahorro no superase 45.500 € en individual o 60.500 en conjunta (si te mudaste en 2023: 39.000 y 52.000)."
+      "Que en el año del traslado tu base general más la del ahorro no superase 45.500 € en individual o 60.500 € en conjunta (si te mudaste en 2023: 39.000 y 52.000)."
      ],
-     "sigue": 1
+     "sigue": 1,
+     "limite": [
+      45500,
+      60500
+     ],
+     "limiteAlHecho": true
     },
     "2025": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-canarias/trasladar-residencia-habitual-otra-isla-ae.html",
@@ -1260,9 +1290,14 @@
      "requisitos": [
       "Que te mudaras a otra isla de Canarias para trabajar por cuenta ajena o ejercer una actividad económica.",
       "Que te quedes en la isla de destino el año del traslado y los tres siguientes.",
-      "Que en el año del traslado tu base general más la del ahorro no superase 46.455 € en individual o 61.770 en conjunta (si te mudaste en 2024: 45.500 y 60.500)."
+      "Que en el año del traslado tu base general más la del ahorro no superase 46.455 € en individual o 61.770 € en conjunta (si te mudaste en 2024: 45.500 y 60.500)."
      ],
-     "sigue": 1
+     "sigue": 1,
+     "limite": [
+      46455,
+      61770
+     ],
+     "limiteAlHecho": true
     }
    }
   },

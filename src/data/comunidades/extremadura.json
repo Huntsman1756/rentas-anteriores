@@ -249,7 +249,8 @@
       "Que conviva contigo sin interrupción al menos medio año, acreditado por los servicios sociales u otro organismo público.",
       "Que sus rentas, incluidas las exentas, no superen 16.212,56 € y no esté obligado a declarar Patrimonio.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
-      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa."
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa.",
+      "Si convivís varios con esa persona, le toca al pariente más cercano. Si solo uno cumple el límite de renta, la aplica entera."
      ]
     },
     "2023": {
@@ -260,7 +261,8 @@
       "Que conviva contigo sin interrupción al menos medio año, acreditado por los servicios sociales u otro organismo público.",
       "Que sus rentas, incluidas las exentas, no superen 16.800 € y no esté obligado a declarar Patrimonio.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
-      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa."
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa.",
+      "Si convivís varios con esa persona, le toca al pariente más cercano. Si solo uno cumple el límite de renta, la aplica entera."
      ]
     },
     "2024": {
@@ -275,7 +277,8 @@
       "Que conviva contigo sin interrupción al menos medio año, acreditado por los servicios sociales u otro organismo público.",
       "Que sus rentas, incluidas las exentas, no superen 16.800 € y no esté obligado a declarar Patrimonio.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 19.000 € (individual) o 24.000 € (conjunta); en pueblos de menos de 3.000 habitantes, 28.000 € o 45.000 €.",
-      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa o padre o madre separado o sin vínculo matrimonial con dos hijos, sin anualidades y con todo su mínimo."
+      "Que, viviendo en un pueblo de menos de 3.000 habitantes, no hay límite si eres familia numerosa o padre o madre separado o sin vínculo matrimonial con dos hijos, sin anualidades y con todo su mínimo.",
+      "Si convivís varios con esa persona, le toca al pariente más cercano. Si solo uno cumple el límite de renta, la aplica entera."
      ]
     }
    }
@@ -402,7 +405,8 @@
       "Que la suma de tus bases imponibles general y del ahorro no supere 28.000 € en tributación individual, ni 45.000 € en tributación conjunta.",
       "Que te comprueben la situación patrimonial según la normativa estatal vigente a 31 de diciembre de 2012.",
       "Que no apliques la deducción autonómica por adquisición o rehabilitación de la vivienda habitual en zonas rurales."
-     ]
+     ],
+     "menorDe": 36
     }
    }
   },

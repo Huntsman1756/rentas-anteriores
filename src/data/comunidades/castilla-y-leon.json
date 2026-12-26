@@ -163,7 +163,8 @@
       "Que sea de nueva construcción (también si la construyes tú) o una rehabilitación calificada como actuación protegible.",
       "Que la compra o rehabilitación sea desde el 1 de enero de 2005.",
       "Que tu patrimonio haya crecido en el año al menos lo que has invertido, sin contar intereses ni gastos de financiación."
-     ]
+     ],
+     "menorDe": 36
     },
     "2023": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-castilla-leon/adquisicion-rehabilitacion-vivienda-jovenes-nucleos-rurales.html",
@@ -177,7 +178,8 @@
       "Que sea de nueva construcción (también si la construyes tú) o una rehabilitación calificada como actuación protegible.",
       "Que la compra o rehabilitación sea desde el 1 de enero de 2023; si ya tenías esta deducción de antes, puedes seguir con las condiciones de entonces.",
       "Que tu patrimonio haya crecido en el año al menos lo que has invertido, sin contar intereses ni gastos de financiación."
-     ]
+     ],
+     "menorDe": 36
     },
     "2024": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-castilla-leon/adquisicion-rehabilitacion-vivienda-habitual-jovenes-rural.html",
@@ -196,7 +198,8 @@
       "Para rehabilitación: que las obras cuesten más del 25 % del precio de compra (si fue en los dos años anteriores) o del valor de mercado, sin contar el suelo.",
       "Que la compra o rehabilitación sea desde el 1 de enero de 2023. Si ya tenías esta deducción de antes, puedes seguir con los requisitos de entonces, con la base máxima de 10.000 €.",
       "Que tu patrimonio haya crecido en el año al menos lo que has invertido, sin contar intereses ni gastos de financiación."
-     ]
+     ],
+     "menorDe": 36
     },
     "2025": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-castilla-leon/adquisicion-rehabilitacion-vivienda-habitual-jovenes-rural.html",
@@ -370,7 +373,7 @@
       "Que tu base imponible total, menos el mínimo personal y familiar, no supere 18.900 € en individual o 31.500 € en conjunta.",
       "Que dones para una de estas tres cosas: conservar patrimonio histórico o cultural; conservar espacios de la red Natura 2000; o apoyar a fundaciones culturales, asistenciales o ecológicas.",
       "Para patrimonio: que sean bienes situados en Castilla y León e inscritos o inventariados como patrimonio histórico o cultural.",
-      "Para patrimonio: que dones a una administración pública, a la Iglesia católica u otra confesión con acuerdo con el Estado, o a una fundación o asociación dedicada a restaurar patrimonio.",
+      "Para patrimonio: que dones a una administración pública, a la Iglesia católica u otra confesión con acuerdo con el Estado, o a una fundación o asociación de la ley de mecenazgo dedicada a restaurar patrimonio.",
       "Para Natura 2000: que los espacios estén en Castilla y León y dones a una administración pública o entidad dependiente.",
       "Para fundaciones: que estén inscritas en el registro de fundaciones de Castilla y León.",
       "Que tengas el justificante de la donación."

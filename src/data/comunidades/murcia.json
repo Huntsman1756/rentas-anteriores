@@ -146,7 +146,8 @@
      "limite": [
       20000,
       40000
-     ]
+     ],
+     "limiteExcluido": true
     },
     "2025": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/gastos-ensenanza-idiomas.html",
@@ -161,7 +162,8 @@
      "limite": [
       25000,
       40000
-     ]
+     ],
+     "limiteExcluido": true
     }
    }
   },
@@ -188,7 +190,8 @@
      "limite": [
       60000,
       95000
-     ]
+     ],
+     "limiteExcluido": true
     }
    }
   },
@@ -758,7 +761,8 @@
      "limite": [
       60000,
       95000
-     ]
+     ],
+     "limiteExcluido": true
     }
    }
   },
@@ -988,7 +992,8 @@
      "limite": [
       24107.2,
       null
-     ]
+     ],
+     "limiteExcluido": true
     },
     "2023": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-region-murcia/inversion-vivienda-habitual-jovenes-edad-anos.html",
@@ -1006,7 +1011,8 @@
      "limite": [
       24107.2,
       null
-     ]
+     ],
+     "limiteExcluido": true
     },
     "2024": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-region-murcia/inversion-vivienda-habitual-jovenes-edad-anos.html",
@@ -1028,7 +1034,8 @@
      "limite": [
       40000,
       null
-     ]
+     ],
+     "limiteExcluido": true
     }
    }
   },

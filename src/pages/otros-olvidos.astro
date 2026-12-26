@@ -3,14 +3,14 @@ import Base from '../layouts/Base.astro';
 import { ANIOS } from '../data/madrid.ts';
 import { GUIA } from '../lib/informe.ts';
 
-// Hechos comprobados en las páginas enlazadas el 25 de diciembre de 2026. Las casillas, en el modelo 100 de cada año.
+// Hechos comprobados en las páginas enlazadas el 25 y el 26 de diciembre de 2026. Las casillas, en el modelo 100 de cada año.
 const SEDE = 'https://sede.agenciatributaria.gob.es/Sede';
 const LIRPF = 'https://www.boe.es/buscar/act.php?id=BOE-A-2006-20764';
 const MUTUALISTAS = `${SEDE}/irpf/mutualistas-solicitudes-devolucion.html`;
 ---
 <Base
   titulo="Sindicato, colegio profesional y otros olvidos de la Renta"
-  descripcion="Lo que se olvida en la Renta y no es una deducción: cuotas del sindicato y del colegio, abogado laboral, familiares a cargo y mutualistas."
+  descripcion="Lo que se olvida en la Renta y no es una deducción: cuotas del sindicato y del colegio, abogado laboral, familiares a cargo, mutualistas y ayudas exentas."
 >
   <div class="ancho texto">
     <h1>Otros olvidos frecuentes en la Renta</h1>
@@ -43,10 +43,17 @@ const MUTUALISTAS = `${SEDE}/irpf/mutualistas-solicitudes-devolucion.html`;
       <li><b>Renta 2023 y siguientes:</b> va en la propia declaración. Busca «Ajuste por Mutualidades» en tus datos fiscales de ese año. Si no está y crees que te toca, pregunta a Hacienda.</li>
     </ul>
 
+    <h2>Ayudas que ya no pagan impuestos</h2>
+    <p>Dos cambios de 2026 tienen efecto hacia atrás. Si declaraste ese dinero, consulta con tu asesor si puedes rectificar.</p>
+    <ul>
+      <li><b>Ayudas por catástrofes, desde 2025:</b> las ayudas públicas por daños personales en una zona declarada gravemente afectada, y las de comunidades y ayuntamientos por otros daños si son como una del Estado que ya estaba exenta (<a href={`${LIRPF}#daquinta`} target="_blank" rel="noopener noreferrer">disposición adicional quinta de la Ley del IRPF</a>, apartados 5 y 6). El cambio es de noviembre de 2026, después de la campaña de la Renta 2025.</li>
+      <li><b>Pagos de la Iglesia católica a víctimas de abusos sexuales:</b> también en ejercicios anteriores que no hayan prescrito (<a href="https://www.boe.es/buscar/doc.php?id=BOE-A-2026-9286" target="_blank" rel="noopener noreferrer">Real Decreto-ley 10/2026, disposición final primera</a>).</li>
+    </ul>
+
     <h2>Cómo se corrige</h2>
     <p>Salvo el formulario de mutualistas, igual que una deducción olvidada: {ANIOS.map((a, i) => <>{i > 0 && ', '}<a href={GUIA[a]}>Renta {a}</a></>)}.</p>
     <p><a class="boton" href="/">Ver qué deducciones pude olvidar</a></p>
 
-    <p class="ayuda">Comprobado en las páginas oficiales enlazadas el 25 de diciembre de 2026. Ningún asesor fiscal ha revisado esta página. Si algo no coincide, vale la fuente oficial.</p>
+    <p class="ayuda">Comprobado en las páginas oficiales enlazadas el 26 de diciembre de 2026. Ningún asesor fiscal ha revisado esta página. Si algo no coincide, vale la fuente oficial.</p>
   </div>
 </Base>

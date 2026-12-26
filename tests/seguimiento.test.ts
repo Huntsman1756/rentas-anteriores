@@ -43,7 +43,12 @@ describe('lo guardado en el dispositivo', () => {
   const bueno = {
     version: 1, fecha: '2026-12-25', comunidad: 'madrid', mudado: false, porAnio: {}, nacimiento: '1995', situaciones: { alquiler: [2022, 2023] },
     dependiente: [], hijos: [{ nacido: '2020', adoptado: '' }], ingresos: { 'base-2022': '20.000' }, anotaciones: { 'alquiler|2022': { marca: 'parte', importe: 100 } },
+    cumplidos: { 'alquiler|2022': ['Que fuera tu vivienda habitual.'] },
   };
+  test('lo guardado antes de poder marcar requisitos sigue valiendo', () => {
+    const { cumplidos: _, ...antes } = bueno;
+    expect(leerGuardado(JSON.stringify(antes))).toEqual({ ...antes, cumplidos: {} });
+  });
   test('se recupera igual que se guardó', () => expect(leerGuardado(JSON.stringify(bueno))).toEqual(bueno));
   test('lo que no se entiende no rompe nada', () => {
     for (const x of [null, '', '{', '[]', 'null', '{"version":2}', '{"version":1}']) expect(leerGuardado(x)).toBeNull();

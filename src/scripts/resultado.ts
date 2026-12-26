@@ -1,16 +1,17 @@
 import { ANIOS, type Anio } from '../data/madrid.ts';
-import { avisosCuota, incompatiblesDe, LIMITES, NIVEL, reglaDe, revisar, type Declaraciones } from '../lib/ahorro.ts';
-import { AVISO_PLAZO, casilla, COMO, documentos, ETIQUETA, GUIA, fechaLarga, nombreAmbito, porDeduccion, quedan, recordatorio, resumen, utiles, VENCIDO, VER, type Deduccion, type Tramo } from '../lib/informe.ts';
+import { avisosCuota, incompatiblesDe, LIMITES, NIVEL, reglaDe, revisar, type Declaraciones, type Fila } from '../lib/ahorro.ts';
+import { informeAsesor, type Contexto, type Normas } from '../lib/asesor.ts';
+import { AVISO_PLAZO, casilla, COMO, documentos, ETIQUETA, GUIA, fechaLarga, mayores, nombreAmbito, papeles, porDeduccion, quedan, recordatorio, resumen, utiles, VENCIDO, VER, type Deduccion, type Tramo } from '../lib/informe.ts';
 import { enumerar, euros, type ResultadoAnio } from '../lib/motor.ts';
 import type { Caso, Concepto, ReglaCalculo } from '../data/calculo.ts';
 import { leerImporte } from '../lib/importe.ts';
-import { MARCAS, MAX_ENTRE, MAX_UNIDADES, clave, contar, marcaDe, type Anotacion, type Anotaciones, type Cuenta, type GastosHijo, type Marca } from '../lib/seguimiento.ts';
+import { MARCAS, MAX_ENTRE, MAX_UNIDADES, clave, contar, marcaDe, type Anotacion, type Anotaciones, type Cuenta, type Cumplidos, type GastosHijo, type Marca } from '../lib/seguimiento.ts';
 import { el, enlace, hoyLocal, porId } from './dom.ts';
 
 const anioDe = (a: Anio) => el('span', `anio copia-${a}`, String(a));
 
 /** Años con la misma respuesta. Si entre ellos cambia algún requisito, hay una lista por cada versión. */
-function bloque(ts: Tramo[], solo: boolean) {
+function bloque(regla: string, ts: Tramo[], solo: boolean) {
   const t = ts[0]!;
   const s = el('div', 'tramo');
   if (!solo) s.append(el('h3', '', enumerar(ts.flatMap((x) => x.anios))));
@@ -27,10 +28,37 @@ function bloque(ts: Tramo[], solo: boolean) {
     if (k) listas.set(k, { comprobar: x.comprobar, anios: [...(listas.get(k)?.anios ?? []), ...x.anios] });
   }
   for (const { anios, comprobar } of listas.values())
-    s.append(el('details', '',
-      el('summary', '', `Qué tienes que comprobar${listas.size > 1 ? ` en ${enumerar(anios)}` : ''} (${comprobar.length})`),
-      el('ul', '', ...comprobar.map((c) => el('li', '', c)))));
+    s.append(requisitos(regla, anios, comprobar, listas.size > 1));
   return s;
+}
+/** Los requisitos de esos años, para ir marcando los que se cumplen. No cambian la cuenta: solo dicen qué queda por mirar. */
+function requisitos(regla: string, anios: Anio[], comprobar: string[], varias: boolean) {
+  const titulo = el('summary');
+  const claves = anios.map((a) => clave(regla, a));
+  const marcado = (c: string) => claves.every((k) => cumplidos[k]?.includes(c));
+  const poner = () => {
+    const faltan = comprobar.filter((c) => !marcado(c)).length;
+    const hechos = faltan && faltan < comprobar.length ? `${comprobar.length - faltan} de ${comprobar.length} marcados, ` : '';
+    titulo.textContent = `Requisitos${varias ? ` de ${enumerar(anios)}` : ''}: ${faltan ? `${hechos}${faltan === 1 ? 'queda 1' : `quedan ${faltan}`} por comprobar` : 'los has marcado todos'}`;
+  };
+  const filas = comprobar.map((c) => {
+    const i = el('input');
+    i.type = 'checkbox';
+    i.checked = marcado(c);
+    i.addEventListener('change', () => {
+      for (const k of claves) {
+        const otros = (cumplidos[k] ?? []).filter((x) => x !== c);
+        if (i.checked) cumplidos[k] = [...otros, c];
+        else if (otros.length) cumplidos[k] = otros;
+        else delete cumplidos[k];
+      }
+      poner();
+      alAnotar();
+    });
+    return el('li', '', el('label', '', i, el('span', '', c)));
+  });
+  poner();
+  return el('details', 'requisitos', titulo, el('p', 'ayuda', 'Marca los que cumples o ya has tenido en cuenta.'), el('ul', '', ...filas));
 }
 const juntar = (ts: Tramo[]) => {
   const m = new Map<string, Tramo[]>();
@@ -39,6 +67,8 @@ const juntar = (ts: Tramo[]) => {
 };
 
 let anotaciones: Anotaciones = {};
+let cumplidos: Cumplidos = {};
+let contexto: () => Contexto;
 let alAnotar = () => {};
 
 /** Qué hacer según lo respondido. Ni una casilla vacía da derecho, ni una rellena prueba que se aplicara entera. */
@@ -199,6 +229,8 @@ function revision(d: Deduccion, anio: Anio) {
   const meses = elegir(mesesDe(x?.regla.maxMeses ?? 12), previo?.meses?.toString());
   const mas = x?.regla.extra?.anios.includes(anio) ? x.regla.extra : null;
   const extra = elegir([['', 'Ninguno'], ...numeros(1, MAX_UNIDADES, String)], previo?.extra?.toString());
+  const aparte = x?.regla.suma?.anios.includes(anio) ? x.regla.suma : null;
+  const suma = campoEuros('0', previo?.suma);
   const resta = campoEuros('0', previo?.resta);
   const quita = x?.regla.resta?.texto ?? (x?.regla.ayudas === 'total' ? 'Becas y ayudas para lo mismo' : null);
   const campoResta = el('label', 'importe', `${quita}, en euros (0 si no hubo)`, resta);
@@ -222,6 +254,7 @@ function revision(d: Deduccion, anio: Anio) {
     ...(x?.regla.unidad ? [el('label', 'importe', x.regla.unidad, unidades)] : []),
     ...(x?.regla.meses ? [el('label', 'importe', x.regla.meses, meses)] : []),
     ...(mas ? [el('label', 'importe', mas.texto, extra)] : []),
+    ...(aparte ? [el('label', 'importe', `${aparte.texto}, en euros (0 si no hubo)`, suma)] : []),
     ...(quita ? [campoResta] : []),
     ...(x?.regla.reparto ? [el('label', 'importe', 'Personas con derecho a ella', entre),
       ...(proporcional ? [campoOtro, el('p', 'ayuda', 'En conjunta, indica el gasto total. En individuales, separad los gastos que corresponden a cada uno. Si se pagaron con dinero ganancial, revisad el reparto por mitades en la ficha oficial.')] : []),
@@ -239,9 +272,10 @@ function revision(d: Deduccion, anio: Anio) {
     campoOtro.hidden = !proporcional || entre.value !== '2';
     const pagadoOtro = campoOtro.hidden ? null : leer(otro);
     const restado = leer(resta);
+    const sumado = leer(suma);
     const deHijos = hijos?.leer();
     const porConceptos = importes(Object.fromEntries((casoElegido()?.conceptos ?? []).map((c) => [c.id, escrito[c.id] ?? ''])));
-    const mal = (!campo.hidden && Number.isNaN(declarado)) || (!datos.hidden && ([pagado, pagadoOtro, restado].some(Number.isNaN) || deHijos?.mal || porConceptos.mal));
+    const mal = (!campo.hidden && Number.isNaN(declarado)) || (!datos.hidden && ([pagado, pagadoOtro, restado, sumado].some(Number.isNaN) || deHijos?.mal || porConceptos.mal));
     ayuda.replaceChildren(...(mal ? ['Escribe el importe así: 1.120,50'] : consejo(d, anio, m)));
     const a: Anotacion = { marca: m };
     if (!campo.hidden && declarado !== null && !Number.isNaN(declarado)) a.importe = declarado;
@@ -254,6 +288,7 @@ function revision(d: Deduccion, anio: Anio) {
       if (meses.value) a.meses = Number(meses.value);
       if (extra.value) a.extra = Number(extra.value);
       if (quita && !campoResta.hidden && restado !== null && !Number.isNaN(restado)) a.resta = restado;
+      if (sumado !== null && !Number.isNaN(sumado)) a.suma = sumado;
       if (deHijos?.hijos.length) a.hijos = deHijos.hijos;
       if (Object.keys(porConceptos.gastos).length) a.gastos = porConceptos.gastos;
     }
@@ -272,6 +307,7 @@ function revision(d: Deduccion, anio: Anio) {
   gasto.addEventListener('input', cambiar);
   otro.addEventListener('input', cambiar);
   resta.addEventListener('input', cambiar);
+  suma.addEventListener('input', cambiar);
   caso.addEventListener('change', () => { segunCaso(); cambiar(); });
   for (const c of [unidades, entre, meses, extra]) c.addEventListener('change', cambiar);
   return el('li', '', el('div', 'fila', anioDe(anio), lista), campo, datos, cuenta, ayuda);
@@ -282,7 +318,7 @@ function tarjeta(d: Deduccion) {
   const li = el('li', 'deduccion',
     el('p', 'ambito', nombreAmbito(d.ambito)), el('h2', '', d.nombre),
     el('p', 'anios-de', ...d.tramos.flatMap((t) => t.anios).sort().map(anioDe)),
-    ...bloques.map((b) => bloque(b, bloques.length === 1)));
+    ...bloques.map((b) => bloque(d.regla, b, bloques.length === 1)));
   li.append(el('h3', '', '¿La aplicaste en tu declaración?'), el('ul', 'revision', ...d.tramos.flatMap((t) => t.anios).sort().map((a) => revision(d, a))));
   if (d.fichas.length) {
     const p = el('p', 'fichas', d.fichas.length === 1 ? 'Ficha oficial: ' : 'Fichas oficiales: ');
@@ -304,11 +340,11 @@ function avisar(boton: HTMLButtonElement, texto: string) {
   setTimeout(() => { boton.textContent = antes; }, 2500);
 }
 
-function descargarRecordatorio(anio: Anio, caduca: string) {
-  const url = URL.createObjectURL(new Blob([recordatorio(anio, caduca, new Date())], { type: 'text/calendar;charset=utf-8' }));
+function descargar(nombre: string, tipo: string, contenido: string) {
+  const url = URL.createObjectURL(new Blob([contenido], { type: `${tipo};charset=utf-8` }));
   const a = el('a');
   a.href = url;
-  a.download = `plazo-renta-${anio}.ics`;
+  a.download = nombre;
   document.body.append(a);
   a.click();
   a.remove();
@@ -344,7 +380,7 @@ function hoja(a: ResultadoAnio, hoy: string, proxima: boolean) {
   const calendario = el('button', 'enlace', 'Avisarme en mi calendario');
   calendario.type = 'button';
   calendario.setAttribute('aria-label', `Avisarme en mi calendario del plazo de la Renta ${a.anio}`);
-  calendario.addEventListener('click', () => descargarRecordatorio(a.anio, a.caduca));
+  calendario.addEventListener('click', () => descargar(`plazo-renta-${a.anio}.ics`, 'text/calendar', recordatorio(a.anio, a.caduca, new Date())));
   s.append(el('p', '', el('strong', '', quedan(hoy, a.caduca)), `, fecha orientativa: ${fechaLarga(a.caduca)}. ${AVISO_PLAZO}`),
     como, calendario);
   return li;
@@ -359,6 +395,22 @@ export function ponerDeclaraciones(ds: Declaraciones) {
 }
 /** La línea de cálculo de cada deducción y año: anotar una puede cambiar la de otra incompatible. */
 const cuentas = new Map<string, HTMLElement>();
+/** Lo mismo que la tabla de debajo, a la vista: una barra por Renta, en la misma escala. Los lectores de pantalla usan la tabla. */
+function barras(filas: Fila[]) {
+  const tope = Math.max(0, ...filas.map((f) => f.calculada + f.condicionada));
+  porId('barras').hidden = !tope;
+  const trozo = (clase: string, v: number, texto: string) => {
+    const b = el('i', clase);
+    b.style.width = `${v / tope * 100}%`;
+    b.title = `${texto}: ${euros(v)}`;
+    return b;
+  };
+  porId('barras-anios').replaceChildren(...(tope ? filas : []).map((f) => el('div', 'barra-anio', el('span', '', String(f.anio)),
+    el('div', 'pista',
+      ...(f.calculada ? [trozo('calculada', f.calculada, `Renta ${f.anio}, calculado`)] : []),
+      ...(f.condicionada ? [trozo('condicionada', f.condicionada, `Renta ${f.anio}, condicionado`)] : [])),
+    el('b', '', euros(f.calculada + f.condicionada)))));
+}
 /** Tabla por años de lo detectado, lo aplicado y lo que falta. */
 function recuento() {
   const { filas, total } = contar(ultimos, anotaciones);
@@ -384,12 +436,21 @@ function recuento() {
   porId('ahorro-anios').replaceChildren(
     ...r.filas.map((f) => importes(String(f.anio), f.calculada, f.condicionada, f.sin)),
     ...(r.filas.length > 1 ? [importes('Total', r.total.calculada, r.total.condicionada, r.pendientes - r.calculadas)] : []));
+  barras(r.filas);
+  const altas = mayores(ultimos, r.lineas);
+  porId('mayores').hidden = altas.length < 2;
+  porId('lista-mayores').replaceChildren(...altas.map((m) => el('li', '', `${m.nombre}, Renta ${m.anio}: `, el('strong', '', `hasta ${euros(m.importe)}`), m.nivel === 'condicionada' ? ', condicionada' : '')));
+  const docs = papeles(ultimos, anotaciones);
+  porId('papeles').hidden = !docs.length;
+  porId('lista-papeles').replaceChildren(...docs.map((p) => el('li', '', el('strong', '', `${p.documento}. `), `Para ${p.para.map((x) => `«${x.nombre}» (${enumerar(x.anios)})`).join('; ')}.`)));
   porId('ahorro-avisos').replaceChildren(
     ...avisosCuota(r.filas).map((t) => el('p', '', t)),
     el('p', 'ayuda', `Son importes máximos. Lo condicionado puede quedar en menos, o en nada. ${LIMITES}`));
 }
 /** `notas` se modifica al anotar; `avisarCambio` se llama después, para guardarlo si se ha pedido. */
-export function pintar(anios: ResultadoAnio[], notas: Anotaciones, ds: Declaraciones, avisarCambio: () => void) {
+export function pintar(anios: ResultadoAnio[], notas: Anotaciones, hechos: Cumplidos, ds: Declaraciones, datos: () => Contexto, avisarCambio: () => void) {
+  cumplidos = hechos;
+  contexto = datos;
   declaraciones = ds;
   ultimos = anios;
   anotaciones = notas;
@@ -428,11 +489,19 @@ export function pintar(anios: ResultadoAnio[], notas: Anotaciones, ds: Declaraci
 }
 
 porId('imprimir').addEventListener('click', () => window.print());
+porId('para-asesor').addEventListener('click', async (e) => {
+  const boton = e.currentTarget as HTMLButtonElement;
+  try {
+    const normas = (await import('../data/normas.json')).default as Normas;
+    descargar('deducciones-por-revisar.html', 'text/html', informeAsesor(ultimos, anotaciones, declaraciones, cumplidos, contexto(), normas));
+    avisar(boton, 'Descargado');
+  } catch { avisar(boton, 'No se ha podido crear'); }
+});
 porId('copiar').addEventListener('click', (e) => void copiar(resumen(ultimos, anotaciones, declaraciones), e.currentTarget as HTMLButtonElement));
 // En papel no se puede desplegar nada: se abre todo y luego se deja como estaba.
 let cerrados: HTMLDetailsElement[] = [];
 addEventListener('beforeprint', () => {
-  cerrados = [...document.querySelectorAll<HTMLDetailsElement>('#deducciones details:not([open])')];
+  cerrados = [...document.querySelectorAll<HTMLDetailsElement>('#deducciones details:not([open]), #papeles:not([open])')];
   for (const d of cerrados) d.open = true;
 });
 addEventListener('afterprint', () => { for (const d of cerrados) d.open = false; });

@@ -97,7 +97,8 @@
       "Que seas titular del contrato y se haya presentado el impuesto de transmisiones patrimoniales por él.",
       "Que no tengas derecho ese año a ninguna deducción por inversión en vivienda habitual.",
       "Que tu base liquidable general no pase de 18.030 € (30.050 € en conjunta) y la del ahorro de 1.800 €."
-     ]
+     ],
+     "menorDe": 36
     }
    }
   },
@@ -528,8 +529,9 @@
    "id": "enfermedad-celiaca-diagnosticada",
    "nombre": "Enfermedad celíaca",
    "situaciones": [
-    "salud"
+    "otra"
    ],
+   "otra": "Alguien de mi familia tenía la enfermedad celíaca",
    "anios": {
     "2025": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-rioja/enfermedad-celiaca-diagnosticada.html",

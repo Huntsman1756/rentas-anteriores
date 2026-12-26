@@ -252,3 +252,44 @@ describe('meses y personas', () => {
     expect(f(2024)).toContain('dos años anteriores');
   });
 });
+
+describe('lo que cambió la auditoría por comunidades', () => {
+  const cuenta = (regla: string, anio: 2022 | 2023 | 2024 | 2025, nota: Omit<Anotacion, 'marca'>, d = {}) => calcular({ regla, estado: 'mirar' }, anio, { marca: 'no', ...nota }, d);
+  const CV = 'comunitat-valenciana/arrendamiento-pago-cesion-uso-vivienda-habitual';
+
+  test('la rebaja valenciana por renta se aplica sola si se conoce la base liquidable y la modalidad', () => {
+    const con = (base: number, modalidad?: 'individual' | 'conjunta') => cuenta(CV, 2024, { caso: 'c0', gasto: 9000, entre: 1 }, { base, modalidad });
+    expect([27000, 28500, 29999.99, 30000].map((b) => (con(b, 'individual') as { bruto: number }).bruto)).toEqual([800, 400, 0, 0]);
+    expect([30000, 45500, 47000].map((b) => (con(b, 'conjunta') as { bruto: number }).bruto)).toEqual([800, 400, 0]);
+    // Sin la modalidad no se adivina: el máximo, y el aviso.
+    expect(con(31000)).toMatchObject({ bruto: 800, condiciones: expect.arrayContaining([expect.stringContaining('Baja si tu base liquidable')]) });
+    // Da lo mismo de las dos formas.
+    expect(con(47000)).toMatchObject({ bruto: 0, condiciones: [] });
+    expect((con(26000) as { condiciones: string[] }).condiciones.some((c) => c.includes('base liquidable'))).toBe(false);
+  });
+  test('en las que la ficha rebaja el importe, y no el máximo, baja aunque no se llegue al máximo', () => {
+    expect(cuenta('comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos', 2024, { gasto: 4000 }, { base: 28500, modalidad: 'individual' })).toMatchObject({ bruto: 100 });
+    // En el alquiler solo baja el máximo: 20 % de 1.000 € cabe entero.
+    expect(cuenta(CV, 2024, { caso: 'c0', gasto: 1000, entre: 1 }, { base: 28500, modalidad: 'individual' })).toMatchObject({ bruto: 200 });
+  });
+  test('cada categoría de familia numerosa valenciana tiene su tramo', () => {
+    const f = (caso: string) => cuenta('comunitat-valenciana/familia-numerosa-monoparental', 2025, { caso, entre: 1 }, { base: 30000, modalidad: 'individual' });
+    expect([f('general'), f('especial')]).toEqual([expect.objectContaining({ bruto: 0 }), expect.objectContaining({ bruto: 660 })]);
+  });
+  test('el gasto que se suma aparte tiene su máximo, y si no se contesta se dice', () => {
+    const k = 'andalucia/asistencia-personas-discapacidad';
+    expect(cuenta(k, 2025, { unidades: 1, entre: 1, suma: 2500 })).toMatchObject({ bruto: 600 });
+    expect(cuenta(k, 2025, { unidades: 1, entre: 1, suma: 2500.01 })).toMatchObject({ bruto: 600 });
+    expect(cuenta(k, 2025, { unidades: 1, entre: 1, suma: 0 })).not.toHaveProperty('nota');
+    expect(cuenta(k, 2025, { unidades: 1, entre: 1 })).toMatchObject({ bruto: 100, nota: expect.stringContaining('500 €') });
+  });
+  test('Castilla y León cambia el reparto en 2025 y lo dice cada año a su manera', () => {
+    const n = (a: 2024 | 2025) => (cuenta('castilla-y-leon/nacimiento-adopcion-hijos', a, { caso: 'h1', entre: 1 }) as { nota: string }).nota;
+    expect(n(2024)).toContain('aunque solo uno tenga derecho');
+    expect(n(2025)).toContain('no residió en Castilla y León');
+  });
+  test('una misma inversión no cuenta dos veces', () => {
+    expect(chocan('empresaNueva', 'empresaExpansion', 2024)).toBe(true);
+    expect(chocan('castilla-la-mancha/inversion-adquisicion-acciones-participaciones', 'castilla-la-mancha/inversion-entidades-economia-social', 2025)).toBe(true);
+  });
+});

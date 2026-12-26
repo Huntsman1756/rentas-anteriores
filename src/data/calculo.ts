@@ -44,6 +44,15 @@ export interface Caso {
   /** Ese caso existe, pero su cuenta no se ha podido confirmar o necesita más datos. */
   sinCalcular?: true;
 }
+/** Algo que hay que comprobar. Con `baja`, la rebaja por renta de la Comunitat Valenciana: se aplica sola si se conoce la base liquidable. */
+export interface Condicion {
+  anios: Anios;
+  texto: string;
+  /** Solo en este caso de la regla. */
+  caso?: string;
+  /** [individual, conjunta]. Entre `desde` y `hasta` baja en proporción; desde `hasta`, nada. */
+  baja?: { sobre: 'limite' | 'importe'; desde: [number, number]; hasta: [number, number] };
+}
 export interface ReglaCalculo {
   /** porcentaje de un gasto · cantidad fija · gastos de cada hijo · varios porcentajes a la vez · porcentaje de la cuota · cantidad que baja según el sueldo */
   tipo: 'porcentaje' | 'fija' | 'hijos' | 'escala' | 'cuota' | 'sueldo';
@@ -62,7 +71,9 @@ export interface ReglaCalculo {
   /** Otra cantidad que se resta de la deducción. Con `caso`, solo en ese. Con `deBase`, se resta del gasto que cuenta, ya con su máximo. */
   resta?: { texto: string; caso?: string; deBase?: true };
   /** Cantidad que se suma por cada uno que se cuente. Si no se contesta, no se suma y se dice. */
-  extra?: { texto: string; importe: number; nota: string; anios: Anios };
+  extra?: { texto: string; importe: number; nota: string; anios: Anios; /** Cómo se llama lo que se cuenta. Si falta, hijos. */ unidad?: [string, string] };
+  /** Otro gasto con su porcentaje y su máximo, que se suma aparte y no se reparte. Si no se contesta, no se suma y se dice. */
+  suma?: { texto: string; pct: number; max: number; nota: string; anios: Anios };
   /** El gasto que cuenta baja `por` € por cada euro de base imponible que pase de `desde`; al llegar a `hasta` no hay nada. */
   baseSegun?: { desde: number; por: number; hasta: number; texto: string };
   /** Topes que dependen de la declaración: % de la cuota íntegra autonómica, o % de la base liquidable sobre el que se puede contar lo donado. */
@@ -75,8 +86,8 @@ export interface ReglaCalculo {
   /** Qué pasa con lo que no cabe en la cuota, si la ficha de ese año lo dice. */
   arrastre?: Partial<Record<Anio, string>>;
   /** Lo que puede bajar el resultado y no se pregunta: la estimación queda condicionada. Puede ser solo de algunos años. */
-  condiciones?: (string | { anios: Anios; texto: string })[];
-  nota?: string;
+  condiciones?: (string | Condicion)[];
+  nota?: string | { anios: Anios; texto: string }[];
   /** Falta un año si no existía o no se puede calcular. */
   anios: Partial<Record<Anio, Caso[]>>;
 }
@@ -100,6 +111,12 @@ const c = (id: string, nombre: string, pct: number): Concepto => ({ id, nombre, 
 const ALQUILER = 'Alquiler que pagaste ese año, menos las ayudas';
 const CUOTAS = 'Cuotas a la Seguridad Social que pagaste por la empleada, menos las ayudas';
 const VETERINARIO = 'Gastos veterinarios que pagaste ese año';
+const REPARTO_CLM = 'Si la otra persona también tendría derecho pero se pasa del límite de renta, cuéntala igualmente al repartir: a ti te toca solo tu parte.';
+const INVERTIDO = 'Lo que invertiste ese año';
+const INVERSION = 'Si no se cumplen los plazos y requisitos de la ficha, hay que devolverla.';
+const VARIAS_INVERSIONES = 'Cada tipo de inversión tiene su propio máximo. La cuenta es por uno solo.';
+const CASADOS_CYL = 'Si estáis casados, os toca la mitad a cada uno aunque solo uno tenga derecho.';
+const CASADOS_CYL_2025 = 'Si tu cónyuge no residió en Castilla y León, te toca la mitad.';
 const SEGURO = 'Primas del seguro que pagaste ese año';
 const DONADO = 'Lo que donaste ese año';
 const DEPORTE = 'Lo que pagaste ese año por deporte y actividades que cuentan';
@@ -108,11 +125,15 @@ const NACIDOS = 'Hijos nacidos o adoptados ese año';
 const ACOGIDOS = 'Personas acogidas';
 const UN_HIJO = 'La cuenta es por un solo hijo. Si ese año llegaron varios, será más.';
 const DIAS = 'El máximo baja si el alquiler no duró todo el año.';
-const RENTA_CV = 'Baja si tu base liquidable supera 27.000 € en individual o 44.000 € en conjunta.';
-const RENTA_CV_SALUD = [
-  { anios: [2023, 2024] as Anios, texto: 'Baja si tu base liquidable es de 29.000 € o más en individual, o de 45.000 € o más en conjunta.' },
-  { anios: [2025] as Anios, texto: 'Baja si tu base liquidable supera 54.000 € en individual o 72.000 € en conjunta.' },
-];
+const miles = (n: number) => String(n).replace(/\B(?=(\d{3})+$)/g, '.');
+const baja = (anios: Anios, sobre: 'limite' | 'importe', d: [number, number], h: [number, number]): Condicion => ({
+  anios, texto: `Baja si tu base liquidable supera ${miles(d[0])} € en individual o ${miles(d[1])} € en conjunta, y desde ${miles(h[0])} € o ${miles(h[1])} € no corresponde.`, baja: { sobre, desde: d, hasta: h },
+});
+const RENTA_CV = baja(TODOS, 'limite', [27000, 44000], [30000, 47000]);
+const RENTA_CV_IMPORTE = baja(TODOS, 'importe', [27000, 44000], [30000, 47000]);
+const RENTA_CV_SALUD = [baja([2023, 2024], 'limite', [29000, 45000], [32000, 48000]), baja([2025], 'limite', [54000, 72000], [60000, 78000])];
+const RENTA_CV_DANA = baja(DESDE24, 'limite', [40000, 55000], [45000, 60000]);
+const RENTA_CV_ABONOS: Condicion = { anios: TODOS, texto: 'No corresponde si tu base liquidable es de 50.000 € o más.', baja: { sobre: 'limite', desde: [50000, 50000], hasta: [50000, 50000] } };
 /** Las que son por cada contribuyente: en una declaración conjunta pueden ser dos. */
 const POR_PERSONA = { unidad: 'Personas de tu declaración que cumplen los requisitos', maxUnidades: 2 };
 const CADA_UNO = 'En declaración conjunta, el máximo es por persona. La cuenta es por una sola.';
@@ -122,7 +143,7 @@ const COMPARTE_30 = 'El 30 % de la cuota es para todas las deducciones por donac
 const CREDITO_MURCIA = { anios: [2025] as Anios, texto: 'No se suma al crédito fiscal de la ley de mecenazgo de la Región de Murcia por la misma donación.' };
 const CUATRO = 'Lo que no quepa en tu cuota se puede aplicar en los cuatro años siguientes.';
 const DESPOBLACION_CV = 'En 2025 no se suma, por el mismo hijo, a la cantidad adicional por hijos de la deducción por vivir en un municipio en riesgo de despoblación.';
-const RENTA_CV_FAMILIA = 'Baja si tu base liquidable supera 27.000 € en individual o 44.000 € en conjunta (31.000 € y 54.000 € en la categoría especial).';
+const RENTA_CV_FAMILIA: Condicion[] = [{ ...RENTA_CV, caso: 'general' }, { ...baja(TODOS, 'limite', [31000, 54000], [35000, 58000]), caso: 'especial' }];
 const INMUEBLE = 'Si la vivienda es de varias personas, a ti te toca según tu parte.';
 const MISMA_PERSONA = 'No se suma a otra deducción por la misma persona si la ficha dice que son incompatibles.';
 const QUIEN_PAGA = 'Si cada progenitor pagó una parte distinta, se reparte según lo que pagó cada uno.';
@@ -250,10 +271,10 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'extremadura/arrendamiento-vivienda-habitual': pago(ALQUILER, en(
     [[2022], [pc('general', 'Caso general', 5, 300), pc('rural', 'Municipio de menos de 3.000 habitantes', 10, 400)]],
     [DESDE23, [pc('general', 'Caso general', 30, 1000), pc('rural', 'Municipio de menos de 3.000 habitantes', 30, 1500)]]), { reparto: 'limite' }),
-  'galicia/alquiler-vivienda-habitual': pago(ALQUILER, en([TODOS, [pc('general', 'Caso general', 10, 300), pc('hijos', 'Dos o más hijos menores', 20, 600), no('discapacidad', 'Tienes una discapacidad del 33 % o más')]]), { reparto: 'limite' }),
+  'galicia/alquiler-vivienda-habitual': pago(ALQUILER, en([TODOS, [pc('general', 'Caso general', 10, 300), pc('hijos', 'Dos o más hijos menores', 20, 600), pc('generald', 'Caso general, y tienes una discapacidad del 33 % o más', 10, 600), pc('hijosd', 'Dos o más hijos menores, y tienes una discapacidad del 33 % o más', 20, 1200)]]), { reparto: 'limite', nota: 'Con discapacidad se duplica. Aquí se duplica solo el máximo: si también se duplica el porcentaje, será más.' }),
   'illes-balears/arrendamiento-vivienda-habitual-favor-determinados-colectivos': pago(ALQUILER, en([[2022], uno(15, 440)])),
   'illes-balears/arrendamiento-vivienda-habitual': pago(ALQUILER, en([DESDE23, [pc('general', 'Menos de 36 años, o más de 65 sin trabajar', 15, 530), pc('especial', 'Menos de 30 años, discapacidad, familia numerosa u otro caso especial', 20, 650)]])),
-  'illes-balears/arrendamiento-illes-balears-derivado-traslado-laboral': pago(ALQUILER, en([TODOS, uno(15, 440)])),
+  'illes-balears/arrendamiento-illes-balears-derivado-traslado-laboral': pago(ALQUILER, en([TODOS, uno(15, 440)]), { condiciones: ['Casados en gananciales y solo te trasladaste tú: cuenta la mitad de lo pagado.'] }),
   'la-rioja/arrendamiento-vivienda-habitual-menores-36-anos': pago(ALQUILER, en([TODOS, [pc('general', 'Caso general', 10, 300), pc('rural', 'Pequeño municipio de La Rioja', 20, 400)]]), { reparto: 'limite' }),
   'murcia/arrendamiento-vivienda-habitual-nueva': pago(ALQUILER, en([[2022], uno(10, 300)]), { reparto: 'limite' }),
   'murcia/arrendamiento-vivienda-habitual': pago(ALQUILER, en([DESDE23, uno(10, 300)]), { reparto: 'limite' }),
@@ -262,7 +283,7 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'andalucia/ayuda-domestica': pago(CUOTAS, en([TODOS, uno(20, 500)])),
   'andalucia/donativos-finalidad-ecologica-nueva': pago(DONADO, en([[2022], uno(10, 150)])),
   'andalucia/donativos-finalidad-ecologica': pago(DONADO, en([DESDE23, uno(10, 150)])),
-  'andalucia/gastos-veterinarios-derivados-adquisicion-animales-compania': pago(VETERINARIO, en([[2025], uno(30, 100)])),
+  'andalucia/gastos-veterinarios-derivados-adquisicion-animales-compania': pago('Vacunas, desparasitación y tratamientos obligatorios que pagaste ese año, y la esterilización si era obligatoria', en([[2025], uno(30, 100)]), { nota: CADA_UNO }),
   'canarias/cuotas-satisfechas-seguridad-social-contratacion-hogar': pago(CUOTAS, en([[2024, 2025], uno(20, 500)])),
   'canarias/gastos-primas-seguros-credito-cubrir-impagos': pago(SEGURO, en([TODOS, uno(75, 150)])),
   'cantabria/ayuda-domestica': pago(CUOTAS, en([[2024, 2025], uno(20, 300)])),
@@ -270,18 +291,18 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'extremadura/cuidado-hijos-menores-hasta-14-inclusive': pago('Lo que pagaste ese año por el cuidado de tus hijos', en([TODOS, uno(10, 400)]), { reparto: 'proporcional' }),
   'galicia/contribuyentes-discapacidad-edad-igual-superior-anos': pago('Lo que pagaste ese año a quien te ayuda', en([TODOS, uno(10, 600)])),
   'galicia/inversion-instalaciones-climatizacion-y_o-agua-sanitaria': pago('Lo que pagaste ese año por la instalación', en([TODOS, uno(5, 280)]), { nota: CADA_UNO }),
-  'galicia/gastos-dirigidos-uso-nuevas-tecnologias-gallegos': pago('Lo que pagaste ese año por internet', en([TODOS, uno(30, 100)])),
+  'galicia/gastos-dirigidos-uso-nuevas-tecnologias-gallegos': pago('Lo que pagaste ese año por internet', en([TODOS, uno(30, 100)]), { reparto: 'importe', nota: 'Casados en gananciales con un solo contrato: a cada uno le toca la mitad. Si cada uno tenía su línea, cada uno aplica la suya.' }),
   'illes-balears/arrendamiento-bienes-inmuebles-illes-balears-vivienda': pago(SEGURO, en([[2022, 2023], uno(75, 440)])),
   'illes-balears/arrendamiento-bienes-inmuebles-primas-seguros': pago(SEGURO, en([[2024, 2025], uno(75, 440)])),
   'la-rioja/destinada-enfermos-ela': pago('Gastos por la ELA que pagaste ese año', en([[2024, 2025], uno(50, 2000)])),
   'murcia/conciliacion': pago(CUOTAS, en([[2022, 2023], uno(20, 400)], [[2024, 2025], [pc('hijos', 'Para cuidar hijos', 20, 400), pc('mayores', 'Para cuidar mayores', 20, 400), no('ambos', 'Para las dos cosas')]])),
   'murcia/cristales-graduados-lentes-contacto-soluciones-limpieza': pago('Lo que pagaste ese año en gafas y lentillas', en([[2025], uno(30, 100)])),
-  'murcia/gastos-acceso-internet': pago('Lo que pagaste ese año por internet', en([[2024, 2025], uno(30, 300)])),
+  'murcia/gastos-acceso-internet': pago('Lo que pagaste ese año por internet', en([[2024, 2025], uno(30, 300)]), { reparto: 'limite' }),
   'murcia/gastos-asociados-enfermedades-raras': pago('Gastos por la enfermedad que pagaste ese año', en([[2025], uno(100, 300)])),
   'murcia/gastos-veterinarios': pago(VETERINARIO, en([[2025], uno(30, 100)])),
 
   // --------------------------------------------------- Nacimiento o adopción
-  'andalucia/nacimiento-adopcion-acogimiento': fija(en([TODOS, [fx('general', 'Caso general', 200), fx('rural', 'Municipio con problemas de despoblación', 400)]]), { unidad: 'Hijos nacidos o adoptados y menores acogidos ese año', reparto: 'importe', nota: 'En partos o adopciones múltiples hay una cantidad más por hijo, que aquí no se suma.' }),
+  'andalucia/nacimiento-adopcion-acogimiento': fija(en([TODOS, [fx('general', 'Caso general', 200), fx('rural', 'Municipio con problemas de despoblación', 400)]]), { unidad: 'Hijos nacidos o adoptados y menores acogidos ese año', reparto: 'importe', extra: { texto: 'De ellos, los de un parto, adopción o acogimiento múltiple', importe: 200, nota: 'En partos, adopciones o acogimientos múltiples son 200 € más por cada hijo o menor.', anios: TODOS } }),
   'aragon/nacimiento-adopcion-tercer-hijo-sucesivos': fija(en(
     [[2022], [fx('general', 'Caso general', 500), fx('baja', 'Ingresos bajos', 600)]],
     [DESDE23, [fx('general', 'Caso general', 500), fx('baja', 'Ingresos bajos', 600), fx('rural', 'Fiscalidad diferenciada', 600), fx('ruralbaja', 'Fiscalidad diferenciada e ingresos bajos', 720)]]), { unidad: 'Hijos nacidos o adoptados ese año, del tercero en adelante', reparto: 'importe' }),
@@ -292,9 +313,9 @@ export const CALCULO: Record<string, ReglaCalculo> = {
     [[2022, 2023], [fx('h1', 'Primer o segundo hijo', 240), fx('h3', 'Tercer hijo', 480), fx('h4', 'Cuarto hijo', 720), fx('h5', 'Quinto hijo o posterior', 840), no('discapacidad', 'El hijo tiene una discapacidad del 65 % o más')]],
     [[2024, 2025], [fx('h1', 'Primer o segundo hijo', 265), fx('h3', 'Tercer hijo', 530), fx('h4', 'Cuarto hijo', 796), fx('h5', 'Quinto hijo o posterior', 928), no('discapacidad', 'El hijo tiene una discapacidad del 65 % o más')]]), { reparto: 'importe', nota: UN_HIJO }),
   'cantabria/nacimiento-adopcion-hijos': fija(en([[2022], fijo(150)], [[2023], fijo(100)], [[2024, 2025], fijo(1400)]), { unidad: 'Hijos por los que te toca ese año', reparto: 'importe' }),
-  'castilla-la-mancha/nacimiento-adopcion-hijos': fija(en([TODOS, [fx('uno', 'Parto o adopción de un hijo', 100), fx('dos', 'De dos hijos a la vez', 500), fx('tres', 'De tres o más a la vez', 900)]]), { reparto: 'importe', nota: 'La cuenta es por un solo parto o adopción.' }),
+  'castilla-la-mancha/nacimiento-adopcion-hijos': fija(en([TODOS, [fx('uno', 'Parto o adopción de un hijo', 100), fx('dos', 'De dos hijos a la vez', 500), fx('tres', 'De tres o más a la vez', 900)]]), { reparto: 'importe', nota: `La cuenta es por un solo parto o adopción. ${REPARTO_CLM}` }),
   'castilla-y-leon/nacimiento-adopcion-hijos': fija(en([TODOS, [...orden(1010, 1475, 2351),
-    fx('r1', 'Primer hijo, en un municipio pequeño', 1420), fx('r2', 'Segundo hijo, en un municipio pequeño', 2070), fx('r3', 'Tercer hijo o posterior, en un municipio pequeño', 3300), no('discapacidad', 'El hijo tiene una discapacidad del 33 % o más')]]), { reparto: 'importe', arrastre: ARRASTRE_CYL, nota: `${UN_HIJO} Si estáis casados, os toca la mitad a cada uno aunque solo uno tenga derecho.` }),
+    fx('r1', 'Primer hijo, en un municipio pequeño', 1420), fx('r2', 'Segundo hijo, en un municipio pequeño', 2070), fx('r3', 'Tercer hijo o posterior, en un municipio pequeño', 3300), no('discapacidad', 'El hijo tiene una discapacidad del 33 % o más')]]), { reparto: 'importe', arrastre: ARRASTRE_CYL, nota: [{ anios: HASTA24, texto: `${UN_HIJO} ${CASADOS_CYL}` }, { anios: [2025], texto: `${UN_HIJO} ${CASADOS_CYL_2025}` }] }),
   'castilla-y-leon/gastos-adopcion': fija(en([TODOS, [fx('nacional', 'Adopción nacional', 784), fx('internacional', 'Adopción internacional', 3625)]]), { unidad: 'Adopciones de ese año', reparto: 'importe', arrastre: ARRASTRE_CYL }),
   'cataluna/nacimiento-adopcion-hijo': { ...CATALUNA_NACIMIENTO, anios: en([[2022, 2023], CATALUNA_NACIMIENTO.anios[2022]!]) },
   'cataluna/nacimiento-adopcion-hijo-hija': { ...CATALUNA_NACIMIENTO, anios: en([[2024], CATALUNA_NACIMIENTO.anios[2024]!]) },
@@ -315,15 +336,15 @@ export const CALCULO: Record<string, ReglaCalculo> = {
     [DESDE23, [fx('general', 'Categoría general, o dos hijos', 1000), fx('especial', 'Categoría especial', 2000)]]), { reparto: 'importe' }),
   'canarias/familia-numerosa': fija(en(
     [[2022, 2023], [fx('general', 'Categoría general', 540), fx('especial', 'Categoría especial', 720), fx('generald', 'General, con discapacidad del 65 % en la familia', 1200), fx('especiald', 'Especial, con discapacidad del 65 % en la familia', 1320)]],
-    [[2024, 2025], [fx('general', 'Categoría general', 597), fx('especial', 'Categoría especial', 796), fx('generald', 'General, con discapacidad del 65 % en la familia', 1326), fx('especiald', 'Especial, con discapacidad del 65 % en la familia', 1459)]]), { reparto: 'importe' }),
-  'castilla-la-mancha/familia-numerosa': fija(en([TODOS, [fx('general', 'Categoría general', 200), fx('especial', 'Categoría especial', 400), fx('generald', 'General, con discapacidad del 65 % en la familia', 300), fx('especiald', 'Especial, con discapacidad del 65 % en la familia', 900)]]), { reparto: 'importe' }),
+    [[2024, 2025], [fx('general', 'Categoría general', 597), fx('especial', 'Categoría especial', 796), fx('generald', 'General, con discapacidad del 65 % en la familia', 1326), fx('especiald', 'Especial, con discapacidad del 65 % en la familia', 1459)]]), { reparto: 'importe', nota: [{ anios: DESDE24, texto: 'La discapacidad de tu pareja de hecho solo cuenta si está incluida en el título.' }] }),
+  'castilla-la-mancha/familia-numerosa': fija(en([TODOS, [fx('general', 'Categoría general', 200), fx('especial', 'Categoría especial', 400), fx('generald', 'General, con discapacidad del 65 % en la familia', 300), fx('especiald', 'Especial, con discapacidad del 65 % en la familia', 900)]]), { reparto: 'importe', nota: REPARTO_CLM }),
   'castilla-y-leon/familia-numerosa': fija(en(
     [[2022], [fx('general', 'Hasta tres descendientes', 500), fx('discapacidad', 'Hasta tres, con discapacidad del 65 % en la familia', 1000), no('mas', 'Cuatro o más descendientes')]],
-    [DESDE23, [fx('general', 'Hasta tres descendientes', 600), fx('d4', 'Cuatro descendientes', 1500), fx('d5', 'Cinco descendientes', 2500), no('mas', 'Seis o más, o discapacidad del 65 % en la familia')]]), { reparto: 'importe', arrastre: ARRASTRE_CYL, nota: 'Si estáis casados, puede tocaros la mitad a cada uno aunque solo uno tenga derecho.' }),
-  'comunitat-valenciana/familia-numerosa-monoparental': fija(en([TODOS, [fx('general', 'Categoría general', 330), fx('especial', 'Categoría especial', 660)]]), { reparto: 'importe', condiciones: [RENTA_CV_FAMILIA] }),
+    [DESDE23, [fx('general', 'Hasta tres descendientes', 600), fx('d4', 'Cuatro descendientes', 1500), fx('d5', 'Cinco descendientes', 2500), no('mas', 'Seis o más, o discapacidad del 65 % en la familia')]]), { reparto: 'importe', arrastre: ARRASTRE_CYL, nota: [{ anios: HASTA24, texto: 'Si estáis casados, puede tocaros la mitad a cada uno aunque solo uno tenga derecho.' }, { anios: [2025], texto: CASADOS_CYL_2025 }] }),
+  'comunitat-valenciana/familia-numerosa-monoparental': fija(en([TODOS, [fx('general', 'Categoría general', 330), fx('especial', 'Categoría especial', 660)]]), { reparto: 'importe', condiciones: RENTA_CV_FAMILIA }),
   'galicia/familia-numerosa': fija(en(
     [[2022], [fx('general', 'Categoría general', 250), fx('especial', 'Categoría especial', 400), no('discapacidad', 'Discapacidad del 65 % o más en la familia')]],
-    [DESDE23, [fx('general', 'Hasta dos hijos, categoría general', 250), fx('especial', 'Hasta dos hijos, categoría especial', 400), no('mas', 'Más de dos hijos, o discapacidad del 65 % en la familia')]]), { reparto: 'importe' }),
+    [DESDE23, [fx('general', 'Hasta dos hijos, categoría general', 250), fx('especial', 'Hasta dos hijos, categoría especial', 400), fx('generald', 'Hasta dos hijos, general, y tú con discapacidad del 65 % o más', 500), fx('especiald', 'Hasta dos hijos, especial, y tú con discapacidad del 65 % o más', 800), no('mas', 'Más de dos hijos, o un hijo con discapacidad del 65 % o más')]]), { reparto: 'importe' }),
   'asturias/familias-monoparentales': fija(en([TODOS, fijo(500)])),
   'canarias/familias-monoparentales': fija(en([[2022, 2023], fijo(120)], [[2024, 2025], fijo(133)])),
   'cantabria/familias-monoparentales': fija(en([[2022], fijo(300)], [DESDE23, fijo(200)])),
@@ -405,7 +426,7 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'comunitat-valenciana/conciliacion-trabajo-vida-familiar': fija(en([TODOS, fijo(460)]), { reparto: 'importe', meses: 'Meses con derecho ese año, sumando los de cada hijo', maxMeses: 48, condiciones: [RENTA_CV, 'No puede pasar de lo que cotizaste desde que el hijo cumplió 3 años.'] }),
   'extremadura/compra-material-escolar': fija(en([TODOS, fijo(15)]), { unidad: 'Hijos en edad escolar', reparto: 'importe' }),
   'galicia/cuidado-hijos-menores': pago('Lo que pagasteis ese año por la guardería o la empleada', en([TODOS, [pc('uno', 'Un hijo de 3 años o menos', 30, 400), pc('dos', 'Dos o más de 3 años o menos', 30, 600)]]), { reparto: 'importe' }),
-  'galicia/adquisicion-libros-texto-material-escolar': porHijo(en([[2025], [etapas('unico', '', solo('libros', LIBROS, 15, 105))]]), { reparto: 'limite', condiciones: ['El material escolar solo cuenta hasta 300 € al año, y el deportivo hasta 150 €. Con becas o ayudas para lo mismo no hay deducción.'] }),
+  'galicia/adquisicion-libros-texto-material-escolar': porHijo(en([[2025], [etapas('unico', '', [{ id: 'unica', nombre: '', conceptos: [c('libros', 'Libros de texto', 15), c('material', 'Material escolar', 15)], max: 105, sub: { de: ['material'], max: 45 } }])]]), { reparto: 'limite', condiciones: ['El material escolar solo cuenta hasta 300 € al año entre todos los hijos, y el deportivo hasta 150 €. Con becas o ayudas para lo mismo no hay deducción.'] }),
   'illes-balears/gastos-descendientes-acogidos-menores-seis-conciliacion': pago('Lo que pagaste ese año, menos las ayudas', en([[2022], uno(40, 660)], [DESDE23, [pc('general', 'Caso general', 40, 660), pc('especial', 'Caso especial (mira los requisitos)', 50, 900)]]), { reparto: 'limite', condiciones: ['El máximo baja si los niños nacieron o cumplieron 6 años ese año.'] }),
   'illes-balears/gastos-adquisicion-libros-texto': porHijo(en([[2022], [etapas('general', '', solo('libros', 'Libros de texto', 100, 220))]], [DESDE23, [etapas('general', 'Caso general', solo('libros', 'Libros de texto', 100, 220)), etapas('especial', 'Caso especial (mira los requisitos)', solo('libros', 'Libros de texto', 100, 350))]]), { reparto: 'importe' }),
   'illes-balears/gastos-aprendizaje-extraescolar-idiomas-extranjeros': porHijo(en([TODOS, [etapas('unico', '', solo('idiomas', 'Idiomas extraescolares', 15), { primero: 110, resto: 110 })]]), { reparto: 'importe' }),
@@ -465,7 +486,7 @@ export const CALCULO: Record<string, ReglaCalculo> = {
 
   // ------------------------------- Mayores, discapacidad, acogida y adopción
   'andalucia/adopcion-hijos-ambito-internacional': fija(en([TODOS, fijo(600)]), { unidad: 'Hijos adoptados ese año', reparto: 'importe' }),
-  'andalucia/asistencia-personas-discapacidad': fija(en([TODOS, fijo(100)]), { unidad: 'Personas con discapacidad', reparto: 'importe', nota: 'Si pagabas a una empleada para cuidarlas, puede haber hasta 500 € más, que aquí no se suman.' }),
+  'andalucia/asistencia-personas-discapacidad': fija(en([TODOS, fijo(100)]), { unidad: 'Personas con discapacidad', reparto: 'importe', suma: { texto: 'Cuotas a la Seguridad Social por la empleada que ayuda a esas personas', pct: 20, max: 500, nota: 'Si pagabas las cuotas de una empleada para cuidarlas, puede haber hasta 500 € más.', anios: TODOS } }),
   'andalucia/contribuyentes-discapacidad': fija(en([TODOS, fijo(150)]), { condiciones: [{ anios: [2025], texto: 'En conjunta, por un hijo con discapacidad solo vale la de asistencia a personas con discapacidad.' }], ...POR_PERSONA }),
   'andalucia/contribuyentes-conyuges-parejas-hecho-discapacidad': fija(en([TODOS, fijo(100)]), { condiciones: ['No vale si tu pareja aplicó la suya para contribuyentes con discapacidad.'] }),
   'andalucia/familias-enfermedad-celiaca-diagnosticada': fija(en([[2025], fijo(100)]), { unidad: 'Personas con celiaquía', reparto: 'importe' }),
@@ -488,14 +509,14 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'canarias/acogimiento-menores': fija(en([HASTA23, fijo(300)], [DESDE24, fijo(330)]), { unidad: 'Menores acogidos', reparto: 'importe', condiciones: ['Si no viviste con el menor todo el año, cuenta por días.'] }),
   'canarias/contribuyentes-discapacidad-mayores-65-anos': fija(en([HASTA23, [fx('d', 'Discapacidad del 33 % o más', 360), fx('m', 'Mayor de 65 años', 144), fx('dm', 'Las dos cosas', 504)]], [DESDE24, [fx('d', 'Discapacidad del 33 % o más', 400), fx('m', 'Mayor de 65 años', 160), fx('dm', 'Las dos cosas', 560)]]), { ...POR_PERSONA }),
   'canarias/contribuyentes-desempleados': fija(en([TODOS, fijo(120)]), { ...POR_PERSONA }),
-  'canarias/familiares-dependientes-discapacidad': fija(en([TODOS, fijo(600)]), { unidad: 'Familiares con discapacidad del 65 % o más', reparto: 'importe', nota: 'Desde 2024 hay además hasta 500 € por las cuotas de una empleada de hogar, que aquí no se suman.' }),
+  'canarias/familiares-dependientes-discapacidad': fija(en([TODOS, fijo(600)]), { unidad: 'Familiares con discapacidad del 65 % o más', reparto: 'importe', suma: { texto: 'Cuotas a la Seguridad Social por la empleada que las cuida, menos las ayudas (la mitad si estáis casados en gananciales)', pct: 20, max: 500, nota: 'Si pagabas las cuotas de una empleada para cuidarlas, puede haber hasta 500 € más.', anios: DESDE24 } }),
   'cantabria/acogimiento-familiar-menores': fija(en([[2022], [{ id: 'unico', nombre: '', importe: 360, max: 1800 }]], [DESDE23, [{ id: 'unico', nombre: '', importe: 240, max: 1200 }]]), { unidad: 'Menores acogidos a la vez', reparto: 'importe' }),
-  'cantabria/cuidado-familiares': fija(en([[2022], [fx('general', 'Caso general', 150), no('d65', 'Menor de 3 años o ascendiente con discapacidad del 65 % o más')]], [DESDE23, fijo(100)]), { unidad: 'Familiares que cuentan', condiciones: [MISMA_PERSONA, 'Si otra persona también tiene derecho por el mismo familiar, se reparte.'] }),
+  'cantabria/cuidado-familiares': fija(en([[2022], [fx('general', 'Caso general', 150), no('d65', 'Menor de 3 años o ascendiente con discapacidad del 65 % o más')]], [DESDE23, fijo(100)]), { unidad: 'Familiares que cuentan', extra: { texto: 'De ellos, menores de 3 años o mayores de 70 con discapacidad del 65 % o más', importe: 100, nota: 'Un menor de 3 años o un mayor de 70 con discapacidad del 65 % o más cuenta dos veces.', anios: DESDE23, unidad: ['familiar con discapacidad', 'familiares con discapacidad'] }, condiciones: [MISMA_PERSONA, 'Si otra persona también tiene derecho por el mismo familiar, se reparte.'] }),
   'castilla-la-mancha/acogimiento-familiar-no-remunerado-menores': fija(en([TODOS, [fx('m1', 'Primer menor', 500), fx('m2', 'Segundo menor o posterior', 600)]]), { reparto: 'importe', nota: 'La cuenta es por un solo menor.' }),
   'castilla-la-mancha/acogimiento-no-remunerado-mayores-65-discapacidad': fija(en([TODOS, fijo(600)]), { unidad: ACOGIDOS, reparto: 'importe' }),
   'castilla-la-mancha/contribuyentes-mayores-75-anos': fija(en([TODOS, fijo(150)]), { ...POR_PERSONA }),
-  'castilla-la-mancha/cuidado-ascendientes-mayores-75-anos': fija(en([TODOS, fijo(150)]), { unidad: 'Ascendientes mayores de 75 años', reparto: 'importe' }),
-  'castilla-la-mancha/discapacidad-ascendientes-descendientes': fija(en([TODOS, fijo(300)]), { unidad: 'Familiares con discapacidad del 65 % o más', reparto: 'importe' }),
+  'castilla-la-mancha/cuidado-ascendientes-mayores-75-anos': fija(en([TODOS, fijo(150)]), { unidad: 'Ascendientes mayores de 75 años', reparto: 'importe', nota: REPARTO_CLM }),
+  'castilla-la-mancha/discapacidad-ascendientes-descendientes': fija(en([TODOS, fijo(300)]), { unidad: 'Familiares con discapacidad del 65 % o más', reparto: 'importe', nota: REPARTO_CLM }),
   'castilla-la-mancha/discapacidad-contribuyente': fija(en([TODOS, fijo(300)]), { condiciones: [MISMA_PERSONA], ...POR_PERSONA }),
   'castilla-y-leon/contribuyentes-afectados-discapacidad': fija(en([TODOS, [fx('m33', '65 años o más, discapacidad del 33 % o más', 300), fx('m65', '65 años o más, discapacidad del 65 % o más', 656), fx('j65', 'Menos de 65 años, discapacidad del 65 % o más', 300)]]), { ...POR_PERSONA }),
   'cataluna/contribuyentes-que-hayan-quedado-viudos': fija(en([TODOS, [fx('general', 'Sin descendientes a cargo', 150), fx('hijos', 'Con descendientes a cargo', 300)]])),
@@ -522,7 +543,7 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'murcia/mujeres-trabajadoras': fija(en([DESDE23, [...orden(300, 350, 400), fx('dependiente', 'Persona dependiente a tu cargo', 400)]]), { meses: 'Meses que trabajaste ese año', nota: 'La cuenta es por una sola persona. La ficha cuenta por días y aquí va por meses.' }),
 
   // ------------------------------------------------------- Salud y deporte
-  'andalucia/fomentar-ejercicio-fisico-practica-deportiva': pago(DEPORTE, en([[2025], uno(15, 100)])),
+  'andalucia/fomentar-ejercicio-fisico-practica-deportiva': pago(DEPORTE, en([[2025], uno(15, 100)]), { nota: CADA_UNO }),
   'canarias/gasto-enfermedad': pago('Gastos de salud que cuentan, menos las ayudas', en(
     [HASTA23, [pc('i', 'Declaración individual', 12, 600), pc('id', 'Individual, con discapacidad del 65 % o más', 12, 700), pc('c', 'Declaración conjunta', 12, 840)]],
     [[2024], [pc('i', 'Individual, renta de hasta 45.500 €', 12, 500), pc('id', 'Lo mismo, mayor de 65 años o discapacidad del 65 %', 12, 600), pc('c', 'Conjunta, renta de hasta 60.500 €', 12, 700), pc('alta', 'Renta más alta', 12, 150)]],
@@ -548,7 +569,7 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'asturias/adquisicion-vehiculos-electricos': pago('Lo que pagaste por el vehículo, menos las ayudas', en([TODOS, sobre(15, 50000)]), { reparto: 'limite' }),
   'asturias/emancipacion-jovenes-hasta-35-anos-edad': pago('Gastos de la emancipación que cuentan', en([TODOS, uno(100, 1000)]), { nota: CADA_UNO }),
   'asturias/gastos-formacion-trabajos-id-cientificas-tecnicas': pago('Gastos de formación que pagaste ese año', en([TODOS, uno(100, 2000)])),
-  'asturias/gastos-derivados-arrendamiento-viviendas': pago('Gastos del alquiler que cuentan, pagados ese año', en([DESDE24, uno(100, 500)])),
+  'asturias/gastos-derivados-arrendamiento-viviendas': pago('Gastos del alquiler que cuentan, pagados ese año', en([DESDE24, uno(100, 500)]), { nota: CADA_UNO }),
   'asturias/gastos-vitales-que-incurran-contribuyentes-anos': pago('Gastos admisibles anteriores a tu 36.º cumpleaños', en([DESDE24, [pc('a25', 'Hasta 25 años', 100, 2000), pc('a30', 'De 26 a 30 años', 100, 1500), pc('a35', 'De 31 a 35 años', 100, 1000)]]), { condiciones: ['Comprueba la edad al hacer cada gasto. Si cambiaste de tramo, la AEAT indica que se aplica el límite más alto. Si tenías 30 años, confirma el tramo con tu asesor.'] }),
   'asturias/contbuytes-trasladen-domlio-fiscal-motivos-cientifico': pago('Gastos del traslado que cuentan', en([[2022], [pc('especial', '', 15, 2000)]], [[2023], [pc('general', 'Caso general', 15, 1000), pc('especial', 'Trabajo especialmente cualificado de investigación', 15, 2000)]]), { nota: CADA_UNO }),
   'asturias/contbuytes-trasladen-domlio-fiscal-motivos-laborales': pago('Gastos del traslado que cuentan', en([DESDE24, [pc('general', 'Caso general', 15, 1000), pc('especial', 'Trabajo especialmente cualificado de investigación', 15, 2000)]]), { nota: CADA_UNO }),
@@ -567,17 +588,17 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'castilla-la-mancha/gastos-intereses-financiacion-ajena': pago(INTERESES, en([TODOS, [pc('baja', 'Base imponible de hasta 12.500 € (25.000 € en conjunta)', 100, 150), pc('media', 'De hasta 27.000 € (36.000 € en conjunta)', 100, 100)]]), { nota: CADA_UNO }),
   'castilla-la-mancha/traslado-vivienda-habitual': fija(en([TODOS, fijo(500)]), { condiciones: [TRABAJO_CUOTA], ...POR_PERSONA }),
   'castilla-la-mancha/residencia-habitual-zonas-rurales': deCuota('integra', en([TODOS, CLM_RURAL]), { condiciones: ['En conjunta, si solo uno vivía allí, cuenta solo su parte.'] }),
-  'castilla-y-leon/fomento-movilidad-sostenible': pago('Lo que pagaste por el vehículo, menos las ayudas', en([TODOS, uno(15, 4000)]), { condiciones: [{ anios: DESDE24, texto: 'Si tienes derecho a la deducción estatal por vehículos eléctricos, su importe se resta de los 4.000 € de máximo.' }], nota: 'La cuenta es por un solo vehículo.' }),
+  'castilla-y-leon/fomento-movilidad-sostenible': pago('Lo que pagaste por el vehículo, menos las ayudas', en([TODOS, uno(15, 4000)]), { condiciones: [{ anios: [2024], texto: 'Si tienes derecho a la deducción estatal por vehículos eléctricos, su importe se resta de los 4.000 € de máximo. No se resta si se matriculó antes del 15 de mayo de 2024.' }, { anios: [2025], texto: 'Si tienes derecho a la deducción estatal por vehículos eléctricos, su importe se resta de los 4.000 € de máximo.' }], nota: 'La cuenta es por un solo vehículo.' }),
   'cataluna/pago-intereses-prestamos': pago('Intereses del préstamo que pagaste ese año', en([TODOS, uno(100)])),
   'cataluna/rehabilitacion-vivienda-habitual': pago('Lo que pagaste ese año por la rehabilitación', en([TODOS, sobre(1.5, 9040)])),
-  'comunitat-valenciana/cantidades-destinadas-abonos-culturales': pago('Lo que pagaste por el abono cultural', en([TODOS, sobre(21, 165)])),
+  'comunitat-valenciana/cantidades-destinadas-abonos-culturales': pago('Lo que pagaste por el abono cultural', en([TODOS, sobre(21, 165)]), { condiciones: [RENTA_CV_ABONOS] }),
   'comunitat-valenciana/obtencion-rentas-derivadas-arrendamientos-vivienda': pago('Lo que cobraste de alquiler ese año', en([TODOS, sobre(5, 3300)])),
   'comunitat-valenciana/contratar-manera-indefinida-personas-afiliadas': pago(CUOTAS, en([TODOS, [pc('m1', 'Para cuidar a un menor de 5 años', 50, 660), pc('m2', 'A dos o más, o en familia monoparental', 50, 1100), pc('a1', 'A un ascendiente', 50, 330), pc('a2', 'A dos o más ascendientes', 50, 550),
     // Los máximos se suman: ejemplo del manual, 1.100 + 330.
     pc('m1a1', 'A un menor de 5 años y a un ascendiente', 50, 990), pc('m1a2', 'A un menor de 5 años y a dos o más ascendientes', 50, 1210),
     pc('m2a1', 'A dos o más menores, o en familia monoparental, y a un ascendiente', 50, 1430), pc('m2a2', 'A dos o más menores, o en familia monoparental, y a dos o más ascendientes', 50, 1650)]]), { reparto: 'limite', condiciones: [RENTA_CV] }),
   'comunitat-valenciana/incremento-costes-financiacion-ajena': pago('Intereses de la hipoteca que pagaste de más respecto al año anterior', en([TODOS, uno(50, 100)]), { condiciones: [RENTA_CV, 'Si firmaste la hipoteca el año anterior, los intereses se comparan en proporción a los días y saldrá menos.'] }),
-  'comunitat-valenciana/destinar-cantidades-paliar-danos-materiales-habitual': pago('Lo que pagaste por la reparación, menos ayudas y seguro', en([DESDE24, uno(100, 2000)]), { reparto: 'limite', arrastre: { 2024: CUATRO, 2025: CUATRO }, condiciones: ['Baja si tu base liquidable supera 40.000 € en individual o 55.000 € en conjunta.'] }),
+  'comunitat-valenciana/destinar-cantidades-paliar-danos-materiales-habitual': pago('Lo que pagaste por la reparación, menos ayudas y seguro', en([DESDE24, uno(100, 2000)]), { reparto: 'limite', arrastre: { 2024: CUATRO, 2025: CUATRO }, condiciones: [RENTA_CV_DANA] }),
   'comunitat-valenciana/contribuyentes-dos-descendientes': deCuota('liquida', en([TODOS, uno(10)]), { condiciones: ['Si además recuperas otras deducciones, esta baja: se calcula sobre lo que queda de cuota.'] }),
   'extremadura/arrendadores-viviendas-vacias': pago('Rendimiento neto reducido de ese alquiler', en([[2024], [no('unico', '')]], [[2025], uno(100, 1200)])),
   'extremadura/intereses-financiacion-ajena': pago(INTERESES, en([TODOS, sobre(25, 1000)])),
@@ -629,16 +650,35 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'castilla-y-leon/adquisicion-rehabilitacion-vivienda-jovenes-nucleos-rurales': pago(COMPRA, en([[2022], sobre(15, 9040)], [DESDE23, sobre(15, 10000)])),
   'castilla-y-leon/inversion-instalaciones-medioambientales-adaptacion': pago('Lo que pagaste por las obras, menos las ayudas (desde 2024, también lo de años anteriores)', en([TODOS, sobre(15, 20000)])),
   'castilla-y-leon/inversion-rehabilitacion-viviendas-destinadas-alquiler-rurales': pago(OBRAS, en([TODOS, sobre(15, 20000)])),
-  'castilla-y-leon/partos-adopciones-multiples': fija(en([TODOS, [fx('despues', 'Fue en uno de los dos años anteriores', 901), { ...fx('mitad', 'Fue en uno de esos dos años, y tu cónyuge no tiene derecho o no residió en Castilla y León', 450.5), sinReparto: true }, no('mismo', 'Fue ese mismo año')]]), { reparto: 'importe', arrastre: ARRASTRE_CYL }),
-  'comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos': pago(SIN_INTERESES, en([TODOS, uno(5)]), { condiciones: [RENTA_CV] }),
-  'comunitat-valenciana/adquisicion-vivienda-habitual-personas-discapacidad': pago(SIN_INTERESES, en([TODOS, uno(5)]), { condiciones: [RENTA_CV] }),
+  'castilla-y-leon/partos-adopciones-multiples': fija(en(...([[HASTA24, 'no tiene derecho o no residió'], [[2025], 'no residió']] as [Anios, string][]).map(([as, por]): [Anios, Caso[]] => [as, [fx('despues', 'Fue en uno de los dos años anteriores', 901), { ...fx('mitad', `Fue en uno de esos dos años, y tu cónyuge ${por} en Castilla y León`, 450.5), sinReparto: true }, no('mismo', 'Fue ese mismo año')]])), { reparto: 'importe', arrastre: ARRASTRE_CYL }),
+  'comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos': pago(SIN_INTERESES, en([TODOS, uno(5)]), { condiciones: [RENTA_CV_IMPORTE] }),
+  'comunitat-valenciana/adquisicion-vivienda-habitual-personas-discapacidad': pago(SIN_INTERESES, en([TODOS, uno(5)]), { condiciones: [RENTA_CV_IMPORTE] }),
   'comunitat-valenciana/cantidades-invertidas-instalaciones-autoconsumo-generacion-termica': pago(INSTALACION, en([DESDE23, AUTOCONSUMO]), { reparto: 'limite', nota: 'Si en 2022 o antes pasaste del máximo, puede quedarte algo por aplicar.', condiciones: [VARIOS_DUENOS], arrastre: { 2023: CUATRO, 2024: CUATRO, 2025: CUATRO } }),
   'comunitat-valenciana/inversiones-instalaciones-autoconsumo-energia-electrica': pago(INSTALACION, en([[2022], AUTOCONSUMO]), { reparto: 'limite', nota: 'Lo que pagaste por encima de 8.800 € se puede aplicar en los cuatro años siguientes.', condiciones: [VARIOS_DUENOS] }),
-  'comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___': pago(OBRAS, en([TODOS, [pb('general', 'Obras en general', 20, 5500), pb('accesibilidad', 'Accesibilidad de una persona con discapacidad', 50, 5500)]]), { reparto: 'limite', condiciones: [RENTA_CV, VARIOS_DUENOS], nota: 'Si hiciste obras de los dos tipos, el máximo es uno solo para todas.' }),
-  'comunitat-valenciana/adquisicion-vehiculos-nuevos-pertenecientes-categorias-2020': pago('Precio que pagaste por el vehículo, sin restar las ayudas', en([HASTA24, bicis(750)], [[2025], bicis(770)]), { reparto: 'limite', resta: { texto: 'Ayudas públicas para comprarlo', deBase: true }, condiciones: [RENTA_CV] }),
+  'comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___': pago(OBRAS, en([TODOS, [pb('general', 'Obras en general', 20, 5500), pb('accesibilidad', 'Accesibilidad de una persona con discapacidad', 50, 5500)]]), { reparto: 'limite', condiciones: [RENTA_CV_IMPORTE, VARIOS_DUENOS], nota: 'Si hiciste obras de los dos tipos, el máximo es uno solo para todas.' }),
+  'comunitat-valenciana/adquisicion-vehiculos-nuevos-pertenecientes-categorias-2020': pago('Precio que pagaste por el vehículo, sin restar las ayudas', en([HASTA24, bicis(750)], [[2025], bicis(770)]), { reparto: 'limite', resta: { texto: 'Ayudas públicas para comprarlo', deBase: true }, condiciones: [RENTA_CV_IMPORTE] }),
   'extremadura/adquisicion-rehabilitacion-vivienda-zonas-rurales': pago(`${COMPRA}, menos las ayudas de la Junta`, en([TODOS, sobre(10, 9040)]), { nota: TOTAL_180 }),
   'extremadura/adquisicion-rehabilitacion-vivienda-habitual-jovenes': pago(SIN_INTERESES, en([TODOS, [pb('general', 'Caso general', 3, 9040), pb('rural', 'Municipio de menos de 3.000 habitantes', 5, 9040)]])),
   'extremadura/inversiones-rehabilitacion-viviendas-zonas-rurales-alquiler': pago('Lo que pagaste ese año por las obras, con el préstamo y sus intereses, menos las ayudas', en([[2024], SOLO_REMITE], [[2025], sobre(15, 9040)]), { condiciones: ['Si la vivienda es de varios, a ti te toca según tu parte.'], nota: 'Entre todos los años solo cuentan 180.000 € por persona y vivienda, o lo que costaron las obras si fue menos.' }),
+  // Inversiones: el porcentaje y el máximo son claros. Que se mantengan los años que pide la ficha no lo sabe nadie al declarar.
+  empresaNueva: pago(INVERTIDO, en([[2022], [pc('general', 'Sociedad anónima o limitada', 30, 6000), pc('social', 'Sociedad laboral, cooperativa, o de una universidad o centro de investigación', 50, 12000)]], [DESDE23, [pc('general', 'Sociedad anónima o limitada', 40, 9279), pc('social', 'Sociedad laboral, cooperativa, o de una universidad o centro de investigación', 50, 12372)]]), { condiciones: [INVERSION], nota: VARIAS_INVERSIONES }),
+  empresaExpansion: pago(INVERTIDO, en([[2022], uno(20, 10000)], [DESDE23, uno(20, 10310)]), { condiciones: [INVERSION] }),
+  'andalucia/inversion-adquisicion-acciones-participaciones-sociales': pago(INVERTIDO, en([TODOS, [pc('general', 'Caso general', 20, 4000), pc('universidad', 'Sociedad de una universidad o centro de investigación', 50, 12000)]]), { condiciones: [INVERSION], nota: VARIAS_INVERSIONES }),
+  'aragon/inversion-acciones-entidades-cotizan-mercado-bursatil': pago(INVERTIDO, en([TODOS, uno(20, 10000)]), { condiciones: [INVERSION] }),
+  'aragon/inversion-entidades-economia-social': pago(INVERTIDO, en([TODOS, uno(20, 4000)]), { condiciones: [INVERSION] }),
+  'asturias/inversion-adquisicion-acciones-participaciones-sociales-creacion': pago(INVERTIDO, en([DESDE24, uno(30, 6000)]), { condiciones: [INVERSION], nota: CADA_UNO }),
+  'canarias/inversion-adquisicion-acciones-participaciones-sociales': pago(INVERTIDO, en([[2025], [pc('general', 'Sociedad anónima o limitada', 20, 4000), pc('social', 'Sociedad laboral, cooperativa, o de una universidad o centro de investigación', 30, 6000)]]), { condiciones: [INVERSION], nota: VARIAS_INVERSIONES }),
+  'cantabria/inversion-adquisicion-acciones-particip-nuevas-reciente': pago(INVERTIDO, en([TODOS, uno(15, 1000)]), { condiciones: [INVERSION] }),
+  'castilla-la-mancha/inversion-adquisicion-acciones-participaciones': pago(INVERTIDO, en([TODOS, uno(20, 4000)]), { condiciones: [INVERSION], nota: CADA_UNO }),
+  'castilla-la-mancha/inversion-entidades-economia-social': pago(INVERTIDO, en([TODOS, uno(20, 4000)]), { condiciones: [INVERSION], nota: CADA_UNO }),
+  'cataluna/inversion-sociedades-cooperativas': pago(INVERTIDO, en([[2025], uno(20, 3000)]), { condiciones: [INVERSION], nota: CADA_UNO, arrastre: { 2025: 'Lo que no quepa en tu cuota se puede aplicar en años siguientes.' } }),
+  'extremadura/inversion-adquisicion-acciones-participaciones-sociales': pago(INVERTIDO, en([TODOS, uno(20, 4000)]), { condiciones: [INVERSION] }),
+  'galicia/inversion-adquisicion-acciones-participaciones-sociales': pago(INVERTIDO, en([TODOS, [pc('general', 'Caso general', 30, 6000), pc('innovadora', 'Pyme innovadora, de base tecnológica, o participada por una universidad u organismo de investigación', 45, 9000)]]), { condiciones: [INVERSION], nota: VARIAS_INVERSIONES }),
+  'murcia/inversion-acciones-entidades-que-cotizan-segmento___': pago(INVERTIDO, en([TODOS, uno(20, 10000)]), { condiciones: [INVERSION] }),
+  'murcia/inversion-adquisicion-acciones-participaciones-sociales': pago(INVERTIDO, en([TODOS, uno(20, 4000)]), { condiciones: [INVERSION] }),
+  'murcia/inversion-entidades-economia-social': pago(INVERTIDO, en([[2025], uno(20, 4000)]), { condiciones: [INVERSION] }),
+  'castilla-y-leon/cantidades-invertidas-recuperacion-patrimonio-historico-natural': pago('Lo que pagaste ese año por las obras o la actuación', en([TODOS, uno(15)]), { topeBase: 10, condiciones: ['El límite del 10 % de la base liquidable es conjunto con las deducciones por donaciones a fundaciones y por investigación.'] }),
+  'comunitat-valenciana/cantidades-destinadas-adquisicion-rehabilitacion-vivienda': fija(en([TODOS, fijo(112)]), { ...POR_PERSONA, condiciones: ['Si la ayuda se cobra en varios años, los 112 € se reparten entre ellos.'], nota: 'Si pagaste más impuesto autonómico por la ayuda, puedes elegir esa cantidad en lugar de los 112 €.' }),
   'galicia/nacimiento-adopcion-hijos': fija(en([TODOS, [
     fx('h1', 'Primer hijo, renta de hasta 22.000 €', 360), fx('h2', 'Segundo hijo, renta de hasta 22.000 €', 1200), fx('h3', 'Tercer hijo o posterior, renta de hasta 22.000 €', 2400),
     fx('alta', 'Renta de más de 22.000 € (hasta 31.000 € si nació en los dos años anteriores)', 300), fx('multiple', 'Parto múltiple ese año, renta de más de 22.000 €', 360),
@@ -646,7 +686,7 @@ export const CALCULO: Record<string, ReglaCalculo> = {
     fx('ralta', 'Municipio pequeño y nacido ese año: renta de más de 22.000 €', 360), fx('rmultiple', 'Municipio pequeño y parto múltiple ese año: renta de más de 22.000 €', 432), no('discapacidad', 'El hijo tiene una discapacidad del 33 % o más')]]), { reparto: 'importe', nota: 'La renta es la suma de las casillas 0435 y 0460, menos la 0520. La cuenta es por un solo hijo: si hay varios de ese año o de los dos anteriores, será más.' }),
   'galicia/adquisicion-rehabilitacion-viviendas-proyectos-aldeas-modelo': pago(COMPRA, en([TODOS, [pb('habitual', 'Es tu vivienda habitual', 15, 9000), pb('otra', 'Es otra vivienda', 15, 4500)]])),
   'galicia/gastos-derivados-adecuacion-inmueble-vacio-vivienda': pago('Todo lo que pagaste para poder alquilarla, si el contrato es de 2025', en([[2025], [pb('una', 'Una vivienda', 15, 3000), pb('varias', 'Dos o tres viviendas', 15, 6000)]]), { condiciones: [VARIOS_DUENOS, 'Cada vivienda tiene un máximo de 3.000 € al año.'], arrastre: { 2025: 'Lo que no quepa en tu cuota se puede aplicar en los cuatro años siguientes, si la vivienda sigue alquilada.' } }),
-  'galicia/obras-mejora-eficiencia-energetica-edificios-viviendas': pago('Lo que pagaste por las obras, contadas el año en que terminaron', en([TODOS, sobre(15, 9000)]), { condiciones: ['Si la vivienda es de varios, solo cuenta tu parte.'], nota: 'Falta sumar el coste del certificado y su registro, hasta 150 €. No lo contamos.' }),
+  'galicia/obras-mejora-eficiencia-energetica-edificios-viviendas': pago('Lo que pagaste por las obras, contadas el año en que terminaron', en([TODOS, sobre(15, 9000)]), { condiciones: ['Si la vivienda es de varios, solo cuenta tu parte.'], suma: { texto: 'Tu parte de lo que costaron el certificado energético y su registro', pct: 100, max: 150, nota: 'Falta sumar el coste del certificado y su registro, hasta 150 €.', anios: TODOS } }),
   'galicia/rehabilitacion-bienes-inmuebles-situados-centros-historicos': pago(OBRAS, en([TODOS, uno(15, 9000)]), { condiciones: ['Si es de varios, solo cuenta hasta tu parte de la propiedad, aunque pagaras más.'] }),
   'la-rioja/cantidades-invertidas-adquisicion-construccion___': pago(COMPRA, en([TODOS, [pb('general', 'Caso general', 3, 9040), pb('baja', 'Ingresos bajos', 5, 9040)]]), { condiciones: [RESTA_ESTATAL, RIOJA_VIVIENDAS, 'En conjunta, solo cuenta lo que pagó quien no ha cumplido 36 años.'] }),
   'la-rioja/inversion-vivienda-habitual-jovenes-menores-anos': pago(COMPRA, en([TODOS, sobre(15, 9000)])),
@@ -730,6 +770,13 @@ export const INCOMPATIBLES: readonly (readonly string[])[] = [
   ['la-rioja/inversion-vivienda-habitual-jovenes-menores-anos', 'la-rioja/cantidades-invertidas-adquisicion-construccion___'],
   ['la-rioja/inversion-vivienda-habitual-jovenes-menores-anos', 'la-rioja/cantidades-invertidas-obras-rehabilitacion'],
   ['murcia/adquisicion-ampliacion-vivienda-habitual-familias-numerosas', 'murcia/inversion-vivienda-habitual-jovenes-edad-anos'],
+  // Inversiones, por el mismo dinero
+  ['empresaNueva', 'empresaExpansion', 'llegadaExtranjero'],
+  ['aragon/inversion-acciones-entidades-cotizan-mercado-bursatil', 'aragon/inversion-entidades-economia-social', 'aragon/inversion-acciones-participaciones-entidades-nuevas-creacion'],
+  ['cantabria/inversion-adquisicion-acciones-particip-nuevas-reciente', 'cantabria/inversiones-donaciones-entidades-economia-social'],
+  ['castilla-la-mancha/inversion-adquisicion-acciones-participaciones', 'castilla-la-mancha/inversion-entidades-economia-social'],
+  ['galicia/inversion-adquisicion-acciones-participaciones-sociales', 'galicia/inversion-adquisicion-acciones-participaciones', 'galicia/inversion-acciones-entidades-que-cotizan-segmento', 'galicia/inversion-empresas-que-desarrollen-actividades-agrarias', 'galicia/inversion-adquisicion-acciones-participaciones-sociales-interes'],
+  ['murcia/inversion-acciones-entidades-que-cotizan-segmento___', 'murcia/inversion-adquisicion-acciones-participaciones-sociales', 'murcia/inversion-entidades-economia-social'],
 ];
 /** Chocan en unos años y en otros no. */
 export const SOLO_EN: Record<string, readonly Anio[]> = {

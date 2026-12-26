@@ -109,7 +109,8 @@
      "limite": [
       22000,
       22000
-     ]
+     ],
+     "menorDe": 36
     }
    }
   },
@@ -158,6 +159,14 @@
     "ayuda"
    ],
    "anios": {
+    "2023": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/ayudas-recibidas-personas-afectadas-talidomida-1985.html",
+     "como": 2025
+    },
+    "2024": {
+     "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/ayudas-recibidas-personas-afectadas-talidomida-1985.html",
+     "como": 2025
+    },
     "2025": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/ayudas-recibidas-personas-afectadas-talidomida-1985.html",
      "cuantia": "Compensa el impuesto que pagaste por esa ayuda",
@@ -782,8 +791,16 @@
     },
     "2024": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-galicia/nacimiento-adopcion-hijos.html",
-     "como": 2025,
-     "sigue": 2
+     "sigue": 2,
+     "cuantia": "Hasta 360 € por el primer hijo, 1.200 € por el segundo y 2.400 € por el tercero y siguientes si tu base imponible menos el mínimo personal y familiar es de 22.000 € o menos; a partir de 22.000,01 € son 300 € por hijo (360 € en caso de parto múltiple). En los dos años siguientes: 360 €, 1.200 € y 2.400 € hasta 22.000 €; 300 € por hijo entre 22.000,01 y 31.000 €; y 0 € por encima de 31.000 €. El año del nacimiento suben un 20 % en municipios de menos de 5.000 habitantes. Todas se duplican si el hijo tiene un grado de discapacidad igual o superior al 33 %",
+     "requisitos": [
+      "Que hayas tenido o adoptado un hijo ese año, o en 2022 o 2023.",
+      "Que el hijo conviva contigo al final de cada año en que apliques la deducción.",
+      "Para los dos años siguientes: que tus bases imponibles, restado el mínimo personal y familiar, no pasen de 31.000 € (el año del nacimiento no hay tope de renta).",
+      "Para las cuantías mayores del primero, segundo o tercer hijo: que esa renta no pase de 22.000 €.",
+      "Para el 20 % más, solo el año del nacimiento o la adopción: que residas en un municipio de menos de 5.000 habitantes o resultante de una fusión o incorporación.",
+      "Para el doble: que el hijo tenga reconocida una discapacidad del 33 % o más."
+     ]
     },
     "2025": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-galicia/nacimiento-adopcion-hijos.html",

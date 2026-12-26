@@ -1,5 +1,5 @@
 // Cuánto se podría recuperar con lo que la persona ha anotado. Las cifras están en data/calculo.ts; aquí solo la cuenta.
-import { CALCULO, chocan, type Caso, type ReglaCalculo } from '../data/calculo.ts';
+import { CALCULO, chocan, type Caso, type Condicion, type ReglaCalculo } from '../data/calculo.ts';
 import type { Anio } from '../data/madrid.ts';
 import { MOTIVO, PENDIENTES } from '../data/pendientes.ts';
 import { enumerar, euros, type Resultado, type ResultadoAnio } from './motor.ts';
@@ -24,6 +24,8 @@ export function reglaDe(r: Pick<Resultado, 'regla' | 'fijo'>, anio: Anio): { reg
 export interface Declaracion {
   /** Base liquidable: casillas 0500 y 0510. */
   base?: number;
+  /** Cómo se declaró. Se elige con los ingresos, no aquí. */
+  modalidad?: 'individual' | 'conjunta';
   /** Cuota íntegra autonómica: 0546. */
   integra?: number;
   /** Cuotas líquidas, estatal (0570) y autonómica (0571): lo que aún se puede rebajar. */
@@ -136,7 +138,7 @@ function porFija(regla: ReglaCalculo, caso: Caso, a: Anotacion, anio: Anio): Par
   const v = caso.importe! * n * parte;
   const max = caso.max ?? Infinity;
   const mas = regla.extra?.anios.includes(anio) ? (a.extra ?? 0) * regla.extra.importe * parte : 0;
-  return { bruto: Math.min(v, max) + mas, texto: `${n > 1 ? `${n} × ` : ''}${euros(caso.importe!)}${regla.meses ? ` al año, por ${a.meses} ${a.meses === 1 ? 'mes' : 'meses'}` : ''}${v > max ? `, con el máximo de ${euros(max)}` : ''}${mas ? `, más ${euros(centimos(mas))} por ${a.extra} ${a.extra === 1 ? 'hijo' : 'hijos'}` : ''}` };
+  return { bruto: Math.min(v, max) + mas, texto: `${n > 1 ? `${n} × ` : ''}${euros(caso.importe!)}${regla.meses ? ` al año, por ${a.meses} ${a.meses === 1 ? 'mes' : 'meses'}` : ''}${v > max ? `, con el máximo de ${euros(max)}` : ''}${mas ? `, más ${euros(centimos(mas))} por ${a.extra} ${(regla.extra!.unidad ?? ['hijo', 'hijos'])[a.extra === 1 ? 0 : 1]}` : ''}` };
 }
 
 function porSueldo(caso: Caso, a: Anotacion): Parcial | Falta {
@@ -156,16 +158,44 @@ function porCuota(regla: ReglaCalculo, caso: Caso, a: Anotacion, d: Declaracion)
   return { bruto: Math.min(sinTope, max), texto: `el ${pct(caso.pct!)} de tu cuota ${cual} autonómica (${euros(centimos(de))})${sinTope > max ? `, con el máximo de ${euros(max)}` : ''}` };
 }
 
+/** Qué parte queda con la rebaja por renta: 1 si no baja, 0 si no corresponde, null si faltan datos. */
+function queda({ desde, hasta }: NonNullable<Condicion['baja']>, d: Declaracion): number | null {
+  if (d.base === undefined) return null;
+  const parte = (i: 0 | 1) => (d.base! >= hasta[i] ? 0 : d.base! <= desde[i] ? 1 : 1 - (d.base! - desde[i]) / (hasta[i] - desde[i]));
+  if (d.modalidad) return parte(d.modalidad === 'conjunta' ? 1 : 0);
+  // Sin saber cómo se declaró, solo vale lo que daría lo mismo de las dos formas.
+  return parte(0) === parte(1) ? parte(0) : null;
+}
+const rebajar = (caso: Caso, f: number): Caso => ({
+  ...caso,
+  ...(caso.max === undefined ? {} : { max: caso.max * f }), ...(caso.maxTotal === undefined ? {} : { maxTotal: caso.maxTotal * f }),
+  ...(caso.importe === undefined ? {} : { importe: caso.importe * f }), ...(caso.base === undefined ? {} : { base: caso.base * f }),
+  ...(caso.etapas ? { etapas: caso.etapas.map((e) => (e.max === undefined ? e : { ...e, max: e.max * f })) } : {}),
+});
+
 /** Lo que correspondería ese año en total, sin mirar lo ya declarado ni si cabe en la cuota; o por qué no se puede decir. */
 export function calcular(r: Pick<Resultado, 'regla' | 'fijo' | 'estado'>, anio: Anio, a: Anotacion, d: Declaracion = {}): Cuenta | Falta {
   const x = reglaDe(r, anio);
   if (!x) return { falta: `No la calculamos${Object.hasOwn(PENDIENTES, r.regla) ? `: ${MOTIVO[PENDIENTES[r.regla]!]}` : ''}. Mira la cuantía y la ficha oficial.` };
   const { regla, casos } = x;
-  const caso = casos.length === 1 ? casos[0]! : casos.find((c) => c.id === a.caso);
+  let caso = casos.length === 1 ? casos[0]! : casos.find((c) => c.id === a.caso);
   if (!caso) return { falta: 'Para calcularla, elige tu caso.' };
   if (caso.sinCalcular) return { falta: 'Ese caso no lo calculamos. Mira la cuantía y la ficha oficial.' };
   const entre = regla.reparto && !caso.sinReparto ? (a.entre ?? 1) : 1;
-  const condiciones = (regla.condiciones ?? []).flatMap((c) => (typeof c === 'string' ? [c] : c.anios.includes(anio) ? [c.texto] : []));
+  const condiciones: string[] = [];
+  let parte = 1, sobreImporte = 1;
+  for (const c of regla.condiciones ?? []) {
+    if (typeof c === 'string') { condiciones.push(c); continue; }
+    if (!c.anios.includes(anio) || (c.caso && c.caso !== caso.id)) continue;
+    const f = c.baja ? queda(c.baja, d) : null;
+    if (f === null) condiciones.push(c.texto);
+    else if (f === 0) return { bruto: 0, texto: 'con tu base liquidable no corresponde', condiciones: [] };
+    else if (f < 1) {
+      parte = f;
+      if (c.baja!.sobre === 'importe') sobreImporte = f;
+      else caso = rebajar(caso, f);
+    }
+  }
   const avisar = (t: string) => { if (!condiciones.includes(t)) condiciones.push(t); };
   if (regla.reparto === 'proporcional' && entre > 1) avisar('Confirma que ambos podéis aplicar la deducción y cómo se atribuyen los gastos comunes.');
   const p = regla.tipo === 'hijos' ? porHijos(regla, caso, a, entre, avisar)
@@ -176,12 +206,20 @@ export function calcular(r: Pick<Resultado, 'regla' | 'fijo' | 'estado'>, anio: 
     : porPorcentaje(regla, caso, a, d, entre);
   if ('falta' in p) return p;
   let { bruto, texto } = p;
+  bruto *= sobreImporte;
+  if (parte < 1) texto += `, con ${sobreImporte < 1 ? 'el importe rebajado' : 'el máximo rebajado'} al ${pct(centimos(parte * 100))} por tu base liquidable`;
   const quita = regla.resta && (!regla.resta.caso || regla.resta.caso === caso.id) ? regla.resta.texto : regla.ayudas === 'total' ? 'Becas y ayudas para lo mismo' : null;
   if (quita) {
     if (a.resta === undefined) avisar(`Hay que restar: ${quita.charAt(0).toLowerCase()}${quita.slice(1)}.`);
     else if (a.resta && !regla.resta?.deBase) { bruto = Math.max(0, bruto - a.resta); texto += `, menos ${euros(a.resta)}`; }
   }
   if (regla.reparto === 'importe' && entre > 1) { bruto /= entre; texto += `, entre ${entre}`; }
+  const suma = regla.suma?.anios.includes(anio) ? regla.suma : null;
+  if (suma && a.suma) {
+    const mas = Math.min(a.suma * suma.pct / 100, suma.max);
+    bruto += mas;
+    texto += `, más ${euros(centimos(mas))} (el ${pct(suma.pct)} de ${euros(a.suma)}${a.suma * suma.pct / 100 > suma.max ? ', con su máximo' : ''})`;
+  }
   if (regla.baseSegun && d.imponible === undefined) avisar(regla.baseSegun.texto);
   if (regla.topeBase && d.base === undefined) avisar(`Solo cuenta lo donado hasta el ${pct(regla.topeBase)} de tu base liquidable.`);
   if (regla.topeCuota) {
@@ -193,7 +231,11 @@ export function calcular(r: Pick<Resultado, 'regla' | 'fijo' | 'estado'>, anio: 
   }
   if (regla.reparto && !caso.sinReparto && a.entre === undefined) avisar('Si hay que repartirla con otra persona, te tocará menos.');
   if (r.estado === 'comprobar') avisar('Antes hay que aclarar la duda que se indica arriba.');
-  const nota = regla.extra?.anios.includes(anio) && !a.extra ? regla.extra.nota : regla.nota;
+  const nota = [
+    regla.extra?.anios.includes(anio) && !a.extra ? regla.extra.nota : null,
+    suma && a.suma === undefined ? suma.nota : null,
+    typeof regla.nota === 'string' ? regla.nota : regla.nota?.find((n) => n.anios.includes(anio))?.texto,
+  ].filter(Boolean).join(' ');
   return { bruto: centimos(bruto), texto, condiciones, ...(nota ? { nota } : {}) };
 }
 

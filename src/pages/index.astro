@@ -138,12 +138,21 @@ import { caducidad } from '../lib/motor.ts';
             <div id="ahorro" hidden>
               <h3>Estimación del ahorro</h3>
               <p class="ayuda">«Calculado» significa que hemos podido hacer la cuenta con tus datos. No confirma el derecho a la deducción ni garantiza una devolución.</p>
+              <figure id="barras" hidden aria-hidden="true">
+                <figcaption><span class="clave calculada"></span>Calculado <span class="clave condicionada"></span>Condicionado</figcaption>
+                <div id="barras-anios"></div>
+              </figure>
               <table>
                 <caption class="solo-lector">Ahorro posible en cada Renta</caption>
                 <thead><tr><th scope="col">Renta</th><th scope="col">Calculado</th><th scope="col">Condicionado</th><th scope="col">Sin calcular</th></tr></thead>
                 <tbody id="ahorro-anios"></tbody>
               </table>
               <div id="ahorro-avisos"></div>
+              <div id="mayores" hidden>
+                <h3>Las que más pesan</h3>
+                <p class="ayuda">De las que has podido calcular. Empieza por ellas.</p>
+                <ol id="lista-mayores"></ol>
+              </div>
               <details id="limites">
                 <summary>Comprobar los límites con tu declaración</summary>
                 <p class="ayuda">Casi todas las deducciones bajan tu cuota hasta cero y no más. Copia estas casillas de la declaración que presentaste y descontaremos lo que no quepa. Rellena solo los años que te interesen.</p>
@@ -164,13 +173,20 @@ import { caducidad } from '../lib/motor.ts';
                 ))}
               </details>
             </div>
+            <details id="papeles">
+              <summary>Papeles que conviene reunir</summary>
+              <ul id="lista-papeles"></ul>
+              <p class="ayuda">Además, tu declaración de cada año. Los requisitos de cada deducción pueden pedir algo más.</p>
+            </details>
             <label class="casilla"><input type="checkbox" id="guardar" aria-describedby="ayuda-guardar" /><span>Guardar en este dispositivo para seguir otro día</span></label>
             <p class="ayuda" id="ayuda-guardar">Tus respuestas se guardan en este navegador y no salen de él. No lo marques si el dispositivo es compartido. Para borrarlas, desmárcalo.</p>
           </section>
           <div class="acciones">
             <button type="button" class="boton suave" id="imprimir">Imprimir o guardar en PDF</button>
             <button type="button" class="boton suave" id="copiar">Copiar resumen</button>
+            <button type="button" class="boton suave" id="para-asesor" aria-describedby="ayuda-asesor">Informe para tu asesor</button>
           </div>
+          <p class="ayuda" id="ayuda-asesor">El informe se crea en tu dispositivo. Lleva lo que has contado y, en cada deducción, la norma, la casilla, la cuenta y los requisitos que faltan. No lleva tu nombre ni tu NIF.</p>
           <textarea id="texto-copia" readonly rows="8" aria-label="Resumen para copiar" hidden></textarea>
         </div>
         <section class="siguiente">

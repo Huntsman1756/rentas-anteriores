@@ -3,7 +3,7 @@ import casillas from '../data/casillas.json';
 import { nombreComunidad } from '../data/comunidades.ts';
 import type { Anio } from '../data/madrid.ts';
 import { CALCULO } from '../data/calculo.ts';
-import { frases, LIMITES, NIVEL, revisar, type Declaraciones } from './ahorro.ts';
+import { frases, LIMITES, NIVEL, revisar, type Declaraciones, type Nivel, type Revision } from './ahorro.ts';
 import { enumerar, euros, type Estado, type Resultado, type ResultadoAnio } from './motor.ts';
 import { MARCAS, clave, marcaDe, type Anotaciones } from './seguimiento.ts';
 
@@ -30,6 +30,7 @@ export function documentos(regla: string): string {
   if (/dona|partidos/.test(regla)) return 'el certificado de la entidad con lo que donaste';
   if (r?.tipo === 'sueldo') return 'el certificado de retenciones de tu empresa';
   if (r?.tipo === 'hijos') return 'las facturas, los justificantes de pago y lo que recibiste en becas o ayudas';
+  if (/mudanza|traslado|despobla|residir|residencia-|zonas?-rural/i.test(regla) && r?.tipo === 'fija') return 'el certificado de empadronamiento con sus fechas y lo que pruebe el resto, como el contrato de trabajo';
   if (r?.tipo === 'cuota') return 'el certificado de empadronamiento o el documento que demuestre tu situación';
   if (r?.tipo === 'fija') return 'los documentos que demuestren tu situación, como el libro de familia, el título de familia numerosa o el certificado de discapacidad';
   if (/obras|rehabilitacion-vivienda|adquisicion|inversion-vivienda/.test(regla)) return 'las facturas, los justificantes de pago y, si compraste, la escritura y el certificado del banco';
@@ -95,6 +96,28 @@ export function porDeduccion(anios: ResultadoAnio[]): { mirar: Deduccion[]; desc
   }
   const mejor = (d: Deduccion) => Math.min(...d.tramos.map((t) => ORDEN[t.estado]));
   return { mirar: [...mirar.values()].sort((a, b) => mejor(a) - mejor(b)), descartadas: [...descartadas.values()] };
+}
+
+export interface Papel { documento: string; para: { nombre: string; anios: Anio[] }[] }
+/** Qué papeles hay que reunir y para qué. Lo que ya se aplicó no cuenta. */
+export function papeles(anios: ResultadoAnio[], as: Anotaciones): Papel[] {
+  const m = new Map<string, Map<string, Anio[]>>();
+  for (const r of utiles(anios)) {
+    if (marcaDe(as, r.regla, r.anio) === 'si') continue;
+    const d = documentos(r.regla);
+    const para = m.get(d) ?? new Map<string, Anio[]>();
+    m.set(d, para.set(r.nombre, [...(para.get(r.nombre) ?? []), r.anio]));
+  }
+  return [...m].map(([d, para]) => ({ documento: d.charAt(0).toUpperCase() + d.slice(1), para: [...para].map(([nombre, xs]) => ({ nombre, anios: xs })) }))
+    .sort((a, b) => b.para.length - a.para.length);
+}
+export interface Mayor { nombre: string; anio: Anio; importe: number; nivel: Nivel }
+/** Las pendientes que más suman, de las que se han podido calcular. */
+export function mayores(anios: ResultadoAnio[], lineas: Revision['lineas'], cuantas = 3): Mayor[] {
+  return anios.filter((a) => a.abierto).flatMap((a) => utiles([a])).flatMap((r) => {
+    const l = lineas[clave(r.regla, r.anio)];
+    return l?.importe ? [{ nombre: r.nombre, anio: r.anio, importe: l.importe, nivel: l.nivel }] : [];
+  }).sort((a, b) => b.importe - a.importe).slice(0, cuantas);
 }
 
 /** Primer año, anterior al de `r`, en el que ya se piden exactamente los mismos requisitos. */

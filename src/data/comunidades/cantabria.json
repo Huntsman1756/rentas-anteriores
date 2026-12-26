@@ -202,6 +202,7 @@
    "id": "cuidado-familiares",
    "nombre": "Cuidado de familiares",
    "situaciones": [
+    "nacimiento",
     "ascendientes",
     "discapacidad"
    ],
@@ -214,6 +215,10 @@
       "Que conviva contigo más de 183 días al año (no se exige a menores de tres años).",
       "Que, si es ascendiente o descendiente sin discapacidad, sus rentas brutas no superen 6.000 €.",
       "Que, si tiene discapacidad, sus rentas no superen 1,5 veces el IPREM."
+     ],
+     "sigue": 2,
+     "siguen": [
+      "nacimiento"
      ]
     },
     "2023": {
@@ -223,12 +228,20 @@
       "Que cuides a una de estas personas: descendiente menor de 3 años; ascendiente mayor de 70; o ascendiente, descendiente, cónyuge o hermano con discapacidad del 65 % o más (vale por sangre o afinidad).",
       "Que conviva contigo más de 183 días al año (no se exige a menores de tres años).",
       "Que, si es ascendiente o descendiente sin discapacidad, sus rentas brutas no superen 6.000 €.",
-      "Que, si tiene discapacidad, sus rentas no superen 1,5 veces el IPREM (8.400 € en 2023)."
+      "Que, si tiene discapacidad, sus rentas no superen 1,5 veces el IPREM, que en 2023 era de 8.400 € al año."
+     ],
+     "sigue": 2,
+     "siguen": [
+      "nacimiento"
      ]
     },
     "2024": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-cantabria/cuidado-familiares.html",
-     "como": 2025
+     "como": 2025,
+     "sigue": 2,
+     "siguen": [
+      "nacimiento"
+     ]
     },
     "2025": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-cantabria/cuidado-familiares.html",
@@ -237,8 +250,12 @@
       "Que cuides a una de estas personas: descendiente menor de 3 años; ascendiente mayor de 70; o ascendiente, descendiente, cónyuge o hermano con discapacidad del 65 % o más (vale por sangre o afinidad).",
       "Que conviva contigo más de 183 días al año (no se exige a menores de tres años).",
       "Que, si es ascendiente o descendiente sin discapacidad, sus rentas brutas no superen 6.000 €.",
-      "Que, si tiene discapacidad, sus rentas no superen 1,5 veces el IPREM (8.400 €).",
+      "Que, si tiene discapacidad, sus rentas no superen 1,5 veces el IPREM, que es de 8.400 € al año.",
       "Que no apliques por el mismo hijo la deducción por nacimiento o adopción (salvo menor de 3 años con discapacidad del 65 % o más)."
+     ],
+     "sigue": 2,
+     "siguen": [
+      "nacimiento"
      ]
     }
    }
