@@ -253,6 +253,30 @@ describe('Renta WEB Open', () => {
   ])('%s', (_, regla, nota, d, importe) => {
     expect(calcular({ regla, estado: 'mirar' }, 2025, { marca: 'no', entre: 1, ...nota }, d)).toMatchObject({ bruto: importe });
   });
+  test.each<[string, string, Anio, Nota, Declaracion, number]>([
+    ['14 · C. Valenciana, bici eléctrica de 700 € con base de 28.500 €: baja el máximo', 'comunitat-valenciana/adquisicion-vehiculos-nuevos-pertenecientes-categorias-2020', 2025, { caso: 'electrica', gasto: 700, resta: 0 }, individual(28500), 70],
+    ['15 · Galicia, alquiler con dos hijos y discapacidad: 40 %', 'galicia/alquiler-vivienda-habitual', 2025, { caso: 'hijosd', gasto: 2500 }, {}, 1000],
+    ['16 · Cantabria 2022, madre de 75 años con discapacidad', 'cantabria/cuidado-familiares', 2022, { unidades: 1, extra: 1 }, {}, 300],
+    ['25 · Aragón, guardería el año en que cumple 3', 'aragon/gastos-guarderia-hijos-menores-3-anos', 2025, { caso: 'general', hijos: [{ etapa: 'cumple', gastos: { guarderia: 1200 } }] }, {}, 125],
+    ['26 · Aragón, tercer hijo con la renta baja tras restar los mínimos', 'aragon/nacimiento-adopcion-tercer-hijo-sucesivos', 2025, { caso: 'baja', unidades: 1 }, {}, 600],
+    ['31 · Extremadura, pueblo pequeño: 15 % de la cuota íntegra', 'extremadura/residir-habitualmente-municipios-menos-3000-habitantes', 2025, {}, { integra: 2107 }, 316.05],
+    ['31 · Extremadura, mudanza: 50 % de la misma cuota íntegra', 'extremadura/contribuyentes-que-trasladen-residencia-habitual-extremadura', 2025, { caso: 'general' }, { integra: 2107 }, 1053.5],
+  ])('%s', (_, regla, anio, nota, d, importe) => {
+    expect(calcular({ regla, estado: 'mirar' }, anio, { marca: 'no', entre: 1, ...nota }, d)).toMatchObject({ bruto: importe });
+  });
+  // En estos importa además que la deducción salga con esa renta o esa edad.
+  const en2025 = (vive: string, marca: string, nacimiento: number, base: number, hijos: Hijo[] = []): Persona => ({ marca: [marca], anio: 2025, vive, nacimiento, hijos, ingresos: { modalidad: 'individual', base } });
+  const vitales = 'asturias/gastos-vitales-que-incurran-contribuyentes-anos';
+  test.each<[string, Persona, string, Nota, number]>([
+    ['24 · Aragón, guardería con 35.500 € de base imponible y 34.000 € de liquidable', en2025('aragon', 'guarderia', 1990, 35500, [{ nacimiento: 2024 }]), 'aragon/gastos-guarderia-hijos-menores-3-anos', { caso: 'general', hijos: [{ etapa: 'menor', gastos: { guarderia: 1200 } }] }, 180],
+    ['27 · Asturias, alquiler el año en que cumple 36', en2025('asturias', 'alquiler', 1989, 25000), 'asturias/arrendamiento-vivienda-habitual', { caso: 'especial', gasto: 6000 }, 1500],
+    ['28 · Asturias, gastos vitales el año en que cumple 36', en2025('asturias', 'alquiler', 1989, 25000), vitales, { caso: 'a35', gasto: 1200 }, 1000],
+    ['29 · Asturias, gastos vitales el año en que cumple 31', en2025('asturias', 'alquiler', 1994, 25000), vitales, { caso: 'a30', gasto: 2000 }, 1500],
+    ['30 · Cataluña, alquiler con 35.000 € de base imponible', en2025('cataluna', 'alquiler', 1995, 35000), 'cataluna/alquiler-vivienda-habitual', { caso: 'general', gasto: 8000 }, 500],
+    ['32 · La Rioja, luz con 18.030 € exactos de base liquidable', { ...en2025('la-rioja', 'suministros', 1995, 18030), casillas: { base: 18030 } }, 'la-rioja/suministro-luz-gas-uso-domestico-emancipados', { caso: 'general', gasto: 800 }, 120],
+  ])('%s', (_, p, regla, nota, importe) => {
+    expect(sale(p, regla, { entre: 1, ...nota })).toBe(importe);
+  });
   test('11 · Murcia, idiomas con una base de 25.000 € exactos: no hay derecho', () => {
     const idiomas = (base: number) => responder({ marca: ['idiomas'], anio: 2025, vive: 'murcia', hijos: [{ nacimiento: 2015 }], ingresos: { modalidad: 'individual', base } }, {})
       .anios[0]!.resultados.find((r) => r.regla === 'murcia/gastos-ensenanza-idiomas')?.estado;
