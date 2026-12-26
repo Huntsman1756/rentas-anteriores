@@ -11,8 +11,7 @@ Escrito el 26-12-2026. Bórralo o actualízalo cuando deje de ser verdad.
 ## Qué toca
 
 1. **Preparar más casos** de 2022 a 2024: casi todos los comparados son de 2025 y no queda ninguno pendiente. Todas las comunidades tienen ya alguno. Los perfiles de `tests/perfiles-fichas.json` sirven para elegirlos.
-2. **Imprimir el informe para el asesor** y mirar cómo queda en papel. Solo se ha visto en pantalla.
-3. **Comunitat Valenciana:** releer línea a línea las condiciones de las fichas. Solo la renta se comparó en todas.
+2. **Comunitat Valenciana:** releer línea a línea las condiciones de las fichas. Solo la renta se comparó en todas.
 
 ## Cómo se compara un caso
 

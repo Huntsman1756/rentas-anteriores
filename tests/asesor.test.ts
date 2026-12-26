@@ -49,6 +49,11 @@ describe('informe para el asesor', () => {
     expect(t).toContain('Vivía de alquiler &lt;b&gt;');
     expect(t).not.toMatch(/undefined|NaN|null|<script/);
   });
+  test('impreso, los títulos no se quedan solos y el aviso se distingue sin el fondo', () => {
+    const impreso = informe().split('@media print')[1]!.split('</style>')[0];
+    expect(impreso).toContain('h2{break-after:avoid}h2+p{break-inside:avoid}');
+    expect(impreso).toContain('.aviso{border:');
+  });
   test('todas las deducciones y años tienen su norma, y no sobra ninguna', async () => {
     const datos = await cargar(COMUNIDADES.map(([id]) => id));
     const hay = [
