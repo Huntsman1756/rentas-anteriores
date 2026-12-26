@@ -82,4 +82,11 @@ export const CORRECCIONES: Correccion[] = [
   c('canarias/donaciones-finalidad-ecologica', [2022, 2023, 2024], 'sobraba', 'La nota decía que en conjunta el máximo es por persona. Eso es solo desde 2025.'),
   c('canarias/donaciones-rehabilitacion-conservacion-patrimonio-historico-canarias', [2022, 2023, 2024], 'sobraba', 'La nota decía que en conjunta el máximo es por persona. Eso es solo desde 2025.'),
   c('canarias/gasto-enfermedad', TODOS, 'sobraba', 'La nota decía que en conjunta el máximo es por persona. Solo lo es el de 150 € para rentas altas, desde 2024.'),
+  // Al comparar con Renta WEB Open los casos de 2022 a 2024
+  c('cataluna/alquiler-vivienda-habitual', [2022, 2023], 'menos', 'En conjunta el máximo es de 600 €, igual que en 2024. La cuenta daba 300 €. Si la habías anotado, elige otra vez tu caso.'),
+  c('andalucia/contribuyentes-discapacidad', [2022, 2023, 2024], 'faltaba', 'No salía por el cónyuge ni por un hijo con discapacidad en declaración conjunta. Por el hijo se sumaba a la de asistencia.'),
+  c('andalucia/contribuyentes-discapacidad', [2025], 'menos', 'Tampoco salía por el cónyuge con discapacidad en declaración conjunta.'),
+  c('canarias/inversion-vivienda-habitual', [2022, 2023], 'menos', 'No se calculaba. El máximo es el de la deducción estatal: 9.040 € al año.'),
+  c('castilla-y-leon/familia-numerosa', [2022], 'menos', 'No se calculaba con cuatro o más descendientes: son 820 € más por cada uno a partir del cuarto.'),
+  c('galicia/familia-numerosa', [2023, 2024, 2025], 'menos', 'No se calculaba con más de dos hijos: hay 250 € más por cada uno a partir del tercero.'),
 ];

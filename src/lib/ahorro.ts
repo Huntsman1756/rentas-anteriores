@@ -137,7 +137,7 @@ function porFija(regla: ReglaCalculo, caso: Caso, a: Anotacion, anio: Anio): Par
   const parte = regla.meses ? a.meses! / 12 : 1;
   const v = caso.importe! * n * parte;
   const max = caso.max ?? Infinity;
-  const cada = typeof regla.extra?.importe === 'object' ? regla.extra.importe[anio] ?? 0 : regla.extra?.importe ?? 0;
+  const cada = regla.extra?.segunCaso?.[caso.id] ?? (typeof regla.extra?.importe === 'object' ? regla.extra.importe[anio] ?? 0 : regla.extra?.importe ?? 0);
   const mas = regla.extra?.anios.includes(anio) ? (a.extra ?? 0) * cada * parte : 0;
   return { bruto: Math.min(v, max) + mas, texto: `${n > 1 ? `${n} × ` : ''}${euros(caso.importe!)}${regla.meses ? ` al año, por ${a.meses} ${a.meses === 1 ? 'mes' : 'meses'}` : ''}${v > max ? `, con el máximo de ${euros(max)}` : ''}${mas ? `, más ${euros(centimos(mas))} por ${a.extra} ${(regla.extra!.unidad ?? ['hijo', 'hijos'])[a.extra === 1 ? 0 : 1]}` : ''}` };
 }

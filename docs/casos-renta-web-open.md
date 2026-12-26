@@ -69,44 +69,38 @@ Renta 2025. «Base» es la imponible (0435 + 0460), salvo que se diga otra cosa.
 | 31 | Extremadura | Nacida en 1985, se mudó en enero de 2025 a un pueblo de menos de 3.000 habitantes. Base de 25.000 €; casilla 0546: 2.107 € | 316,05 € (1105) y 1.053,50 € (2009) | Las dos se calculan sobre la cuota íntegra, no sobre lo que queda |
 | 32 | La Rioja | Nacida en 1995, contrato nuevo de luz: 800 €. Base liquidable general de 18.030 € exactos, sin ahorro | 120 € | Con la cifra exacta sí hay derecho |
 
-## Pendientes de comparar
+## De 2022 a 2024 (33 a 48)
 
-De 2022 a 2024, elegidos con cinco agentes y comprobados después con la ficha de su año y el motor. Cada uno distingue entre dos lecturas. «Base» es la imponible (0435 + 0460) y quien declara no tiene pareja, salvo que se diga otra cosa. Hijos sin discapacidad que viven solo con esa persona, salvo que se diga otra cosa.
+«Base» es la imponible (0435 + 0460) y quien declara no tiene pareja, salvo que se diga otra cosa. Todos se calculan en una ventana o salen solos; en ninguno se puede escribir la deducción a mano.
 
 Simulador de cada año: <https://www2.agenciatributaria.gob.es/wlpl/PARE-RW24/OPEN/index.zul?TACCESO=COLAB&EJER=2024>, cambiando el año en los dos sitios (`RW23` y `2023`, `RW22` y `2022`).
 
-### Renta 2022
-
-| # | Comunidad | Datos | La web da | La otra lectura | Qué aclara |
+| # | Comunidad y año | Datos | La web daba | Renta WEB Open | Qué se hizo |
 |---|---|---|---|---|---|
-| 33 | Castilla y León | Nacida en 1980, base de 36.000 €. Cuatro hijos, de 2010, 2012, 2015 y 2018. Título de familia numerosa | No lo calcula | 1.320 € (500 + 820) | Cómo se suma el cuarto hijo |
+| 33 | Castilla y León 2022 | Base de 36.000 €. Cuatro hijos, familia numerosa | No lo calculaba | 1.320 € | Ya se calcula: 500 + 820 |
+| 34 | Illes Balears 2023 | Base de 25.000 €. Hijo que vive con los dos. Libros: 600 €, la mitad cada uno | 110 € | 110 € | Coincide: el máximo se reparte |
+| 35 | Illes Balears 2023 | Base de 30.000 €. Dos hijos. Idiomas: 1.000 € del primero | 110 € | 110 € con un hijo, 150 € con dos | **Sin resolver:** el número de hijos se escribe a mano. Se avisa en la cuenta |
+| 36 | Canarias 2023 | Base de 25.000 €. Dos hijos. Libros: 400 € del primero | 120 € | 120 € | Coincide, dejando vacío el segundo hijo |
+| 37 | Canarias 2023 | Base de 32.000 €. Vivienda de 2011. Hipoteca: 10.000 € | No lo calculaba | 316,40 € | Ya se calcula, con el máximo estatal de 9.040 € |
+| 38 | Asturias 2023 | Base de 20.000 €. Hijo de 2022 que vive con los dos. Guardería: 4.000 €, la mitad cada uno | 250 € | 250 € | Coincide: el máximo se reparte |
+| 39 | Aragón 2023 | Base de 20.000 €. Tres hijos, familia numerosa. Libros: 40 € de cada uno | 120 € | 120 € | Coincide: los 75 € son un máximo |
+| 40 | Cataluña 2023 | Matrimonio en conjunta, de 1995, base de 30.000 €. Alquiler: 8.000 € | 300 € | 600 € | Corregida, también en 2022, que tiene la misma ficha |
+| 41 | Galicia 2023 | Base de 20.000 €, municipio de menos de 5.000 habitantes. Hijo de 2022 | 360 € | 360 € | Coincide: el 20 % más es solo para el año del nacimiento |
+| 42 | Galicia 2023 | Cinco hijos, familia numerosa especial | No lo calculaba | 1.150 € (1.000 € en general) | Ya se calcula, también en 2024 y 2025 |
+| 43 | C. Valenciana 2023 | Base liquidable de 40.000 €, municipio en riesgo. Hijo de 2023 | 462 € | 462 € | Coincide: el hijo cuenta si no se cobra por él la de nacimiento. La ventana no lo comprueba, solo lo dice en una nota |
+| 44 | Andalucía 2024 | Matrimonio en conjunta, base de 24.000 €. Hijo con discapacidad del 33 % | 100 € | 100 € (0858) + 150 € (0856) | Corregida, también en 2022 y 2023, con aviso del cambio de criterio de 2025 |
+| 45 | Castilla y León 2024 | Nacida en 1996, base de 20.000 €. Alquiler: 3.600 €. Ayudas: 3.000 € | 459 € | 459 € | Coincide con la corrección hecha antes de comparar |
+| 46 | Cantabria 2024 | Nacida en 1995, base de 35.000 €. Alquiler: 6.000 € | 300 € | 300 €, también con 50.000 € | Coincide: ya no hay límite de renta |
+| 47 | Castilla-La Mancha 2024 | Base de 20.000 €. Hijo de 2021 que vive con los dos. Guardería: 600 € cada uno | 125 € | 125 € | Coincide: el máximo de 250 € se reparte |
+| 48 | Madrid 2024 | Base de 30.000 €. Hijo de 2021 que cambia de ciclo en septiembre. Escolaridad: 7.000 € | 1.031 € | 1.031 € | Coincide: la casilla dice «total o parcialmente» |
 
-### Renta 2023
+Las ventanas de 34, 35, 36, 38, 39, 41 y 42 no comprueban los hijos de los datos personales: confirman la cuenta, no el derecho.
 
-| # | Comunidad | Datos | La web da | La otra lectura | Qué aclara |
-|---|---|---|---|---|---|
-| 34 | Illes Balears | Nacida en 1985, casada, individual, base de 25.000 €. Hijo de 2014 que vive con los dos. Libros de texto: 600 €, la mitad cada uno | 110 € | 220 € | La ficha dice en un párrafo que el máximo se reparte y en otro que no |
-| 35 | Illes Balears | Nacida en 1985, base de 30.000 €. Hijos de 2012 y 2014. Idiomas extraescolares: 1.000 € del primero y nada del segundo | 110 € | 150 € | Si el máximo conjunto cuenta también al hijo sin gasto |
-| 36 | Canarias | Nacida en 1985, base de 25.000 €. Hijos de 2014 y 2016, en primaria. Libros y material: 400 € del primero y nada del segundo | 120 € | 180 € | Lo mismo, con los 60 € del segundo hijo |
-| 37 | Canarias | Nacida en 1980, base de 32.000 €. Vivienda comprada en 2011, con deducción antes de 2013. Hipoteca pagada: 10.000 €. Apunta solo la autonómica | No lo calcula | 316,40 € con máximo de 9.040 €; 350 € sin él | Qué máximo tiene |
-| 38 | Asturias | Nacida en 1990, sin casar, base de 20.000 €. Hijo de marzo de 2022 que vive con los dos progenitores. Guardería: 4.000 €, la mitad cada uno. Concejo sin riesgo de despoblación | 250 € | 300 € | Si se reparte el máximo de 500 € o solo el gasto |
-| 39 | Aragón | Nacida en 1980, base de 20.000 €. Hijos de 2011, 2013 y 2015, familia numerosa general. Libros: 40 € de cada uno | 120 € | 225 € | Si los 75 € por hijo son una cantidad fija o un máximo |
-| 40 | Cataluña | Matrimonio en conjunta, los dos de 1995 y en el contrato, base de 30.000 €. Alquiler: 8.000 € | 300 € | 600 € | La ficha de 2024 dobla el máximo en conjunta; la de 2023 no lo dice |
-| 41 | Galicia | Nacida en 1990, base de 20.000 €, municipio de menos de 5.000 habitantes. Hijo de 2022 | 360 € | 432 € | Si el 20 % más vale también los dos años siguientes al nacimiento |
-| 42 | Galicia | Nacida en 1980, base de 60.000 €. Cinco hijos, de 2009, 2011, 2013, 2015 y 2018. Familia numerosa especial | No lo calcula | 1.150 €, 1.000 € o 1.650 € | Desde qué cantidad y por qué hijos se suman 250 € |
-| 43 | C. Valenciana | Nacida en 1990, base liquidable de 40.000 €, municipio en riesgo de despoblamiento. Hijo de 2023 | 462 € | 330 € | Si cuenta el hijo cuando la renta impide cobrar la de nacimiento |
+## Pendientes de comparar
 
-### Renta 2024
-
-| # | Comunidad | Datos | La web da | La otra lectura | Qué aclara |
-|---|---|---|---|---|---|
-| 44 | Andalucía | Matrimonio en conjunta, los dos de 1980, base de 24.000 €. Hijo de 2014 con discapacidad del 33 %. Apunta por separado «contribuyentes con discapacidad» y «asistencia» | Solo 100 € de asistencia | 100 € + 150 € | Si en 2024 se sumaban las dos por un hijo |
-| 45 | Castilla y León | Nacida en 1996, base de 20.000 €, municipio de más de 10.000 habitantes. Alquiler: 3.600 €. Ayudas de 2024: 3.000 € | 459 € (hasta hoy daba 120 €) | 120 € | Si las ayudas se restan antes o solo limitan el resultado |
-| 46 | Cantabria | Nacida en 1995, base imponible y liquidable de 35.000 €, municipio sin riesgo. Alquiler: 6.000 € | 300 € | 0 € | Si desapareció el límite de renta de 2023, que la ficha de 2024 no cita |
-| 47 | Castilla-La Mancha | Nacida en 1990, sin casar, base de 20.000 €. Hijo de 2021 que vive con los dos progenitores. Guardería: 600 € cada uno | 125 € | 180 € | Si se reparte el máximo de 250 € del año en que cumple 3 |
-| 48 | Madrid | Nacida en 1988, base de 30.000 €. Hijo de 2021: hasta junio, primer ciclo de infantil; desde septiembre, segundo. Escolaridad en centro privado sin precio público: 7.000 € | 1.031 € | 927,90 € | Qué máximo toca el año en que cambia de ciclo |
-
-Si hay poco tiempo, los que afectan a más gente: 34, 38, 40, 44, 46 y 37.
+- **Canarias 2023, vivienda (37), con una base de 40.000 €:** la ficha corta en 33.000 € y el simulador, según lo anotado, en 45.500 €. Si diera algo con 40.000 €, el límite estaría mal.
+- **Castilla y León 2024, alquiler (45), con 36 años (nacida en 1988):** la ficha pide menos de 36 y lo anotado dice «≤ 36».
+- **Illes Balears 2023, idiomas (35):** qué dice exactamente el texto de la casilla del número de hijos.
 
 Al apuntar un resultado, di si el simulador pidió el dato o dejó escribir el importe a mano. Si se escribe a mano, no comprueba nada y el caso no sirve.
 

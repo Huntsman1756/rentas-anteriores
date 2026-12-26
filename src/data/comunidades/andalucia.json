@@ -146,16 +146,17 @@
    "id": "contribuyentes-discapacidad",
    "nombre": "Contribuyentes con discapacidad",
    "situaciones": [
-    "discapacidadPropia"
+    "discapacidadPropia",
+    "discapacidad"
    ],
    "anios": {
     "2022": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2022/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/contribuyentes-discapacidad.html",
      "cuantia": "150 € por cada contribuyente con discapacidad",
      "requisitos": [
-      "Que tengas una discapacidad del 33 % o más, o una pensión de la Seguridad Social por incapacidad permanente total, absoluta o gran invalidez, o de clases pasivas por incapacidad o inutilidad, o una incapacidad declarada por un juez antes de 2022.",
+      "Que tú, tu cónyuge en declaración conjunta o un hijo vuestro en declaración conjunta tengáis una discapacidad del 33 % o más, o una pensión de la Seguridad Social por incapacidad permanente total, absoluta o gran invalidez, o de clases pasivas por incapacidad o inutilidad, o una incapacidad declarada por un juez antes de 2022.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
-      "Que tengas en cuenta que, en declaración conjunta por un hijo con discapacidad, las fichas posteriores ya no la admiten: Hacienda puede aplicar ese criterio también a años anteriores."
+      "Si es por un hijo: que tributéis en conjunta y sea de vuestra unidad familiar. Entonces se sumaba a la de asistencia a personas con discapacidad, pero Andalucía cambió después de criterio y Hacienda podría discutirla."
      ],
      "limite": [
       25000,
@@ -166,9 +167,9 @@
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunidad-autonoma-andalucia/contribuyentes-discapacidad.html",
      "cuantia": "150 € por cada contribuyente con discapacidad",
      "requisitos": [
-      "Que tengas una discapacidad del 33 % o más, o una pensión de la Seguridad Social por incapacidad permanente total, absoluta o gran invalidez, o de clases pasivas por incapacidad o inutilidad, o una incapacidad declarada por un juez antes de 2022.",
+      "Que tú, tu cónyuge en declaración conjunta o un hijo vuestro en declaración conjunta tengáis una discapacidad del 33 % o más, o una pensión de la Seguridad Social por incapacidad permanente total, absoluta o gran invalidez, o de clases pasivas por incapacidad o inutilidad, o una incapacidad declarada por un juez antes de 2022.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
-      "Que tengas en cuenta que, en declaración conjunta por un hijo con discapacidad, las fichas posteriores ya no la admiten: Hacienda puede aplicar ese criterio también a años anteriores."
+      "Si es por un hijo: que tributéis en conjunta y sea de vuestra unidad familiar. Entonces se sumaba a la de asistencia a personas con discapacidad, pero Andalucía cambió después de criterio y Hacienda podría discutirla."
      ],
      "limite": [
       25000,
@@ -179,9 +180,9 @@
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunidad-autonoma-andalucia/contribuyentes-discapacidad.html",
      "cuantia": "150 € por cada contribuyente con discapacidad",
      "requisitos": [
-      "Que tengas una discapacidad del 33 % o más, o una pensión de la Seguridad Social por incapacidad permanente total, absoluta o gran invalidez, o de clases pasivas por incapacidad o inutilidad, o una incapacidad declarada por un juez antes de 2022.",
+      "Que tú, tu cónyuge en declaración conjunta o un hijo vuestro en declaración conjunta tengáis una discapacidad del 33 % o más, o una pensión de la Seguridad Social por incapacidad permanente total, absoluta o gran invalidez, o de clases pasivas por incapacidad o inutilidad, o una incapacidad declarada por un juez antes de 2022.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
-      "Que tengas en cuenta que, en declaración conjunta por un hijo con discapacidad, las fichas posteriores ya no la admiten: Hacienda puede aplicar ese criterio también a años anteriores."
+      "Si es por un hijo: que tributéis en conjunta y sea de vuestra unidad familiar. Entonces se sumaba a la de asistencia a personas con discapacidad, pero Andalucía cambió después de criterio y Hacienda podría discutirla."
      ],
      "limite": [
       25000,
@@ -192,7 +193,7 @@
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-andalucia/contribuyentes-discapacidad.html",
      "cuantia": "150 € por cada contribuyente con discapacidad",
      "requisitos": [
-      "Que tengas una discapacidad del 33 % o más, o una pensión de la Seguridad Social por incapacidad permanente total, absoluta o gran invalidez, o de clases pasivas por incapacidad o inutilidad, o una incapacidad declarada por un juez antes de 2022.",
+      "Que tú, o tu cónyuge en declaración conjunta, tengáis una discapacidad del 33 % o más, o una pensión de la Seguridad Social por incapacidad permanente total, absoluta o gran invalidez, o de clases pasivas por incapacidad o inutilidad, o una incapacidad declarada por un juez antes de 2022.",
       "Que la suma de tus bases imponibles general y del ahorro no supere 25.000 € en individual o 30.000 € en conjunta.",
       "Que, si tributáis en conjunta, no sea por un hijo con discapacidad: por él solo vale la deducción por asistencia a personas con discapacidad."
      ],

@@ -281,6 +281,37 @@ describe('Renta WEB Open', () => {
   ])('%s', (_, regla, anio, nota, d, importe) => {
     expect(calcular({ regla, estado: 'mirar' }, anio, { marca: 'no', entre: 1, ...nota }, d)).toMatchObject({ bruto: importe });
   });
+  // De 2022 a 2024. El 35 no está: el simulador deja escribir cuántos hijos cuentan, así que no aclara nada.
+  const de = (vive: string, anio: Anio, marca: string[], nacimiento: number, base: number, hijos: number[] = [], modalidad: 'individual' | 'conjunta' = 'individual'): Persona => ({ marca, anio, vive, nacimiento, hijos: hijos.map((n) => ({ nacimiento: n })), ingresos: { modalidad, base } });
+  const gastos = (...xs: Record<string, number>[]) => xs.map((g) => ({ gastos: g }));
+  const catalana = 'cataluna/alquiler-vivienda-habitual', gallega = 'galicia/familia-numerosa';
+  test.each<[string, Persona, string, Nota, number]>([
+    ['33 · Castilla y León 2022, cuatro hijos', de('castilla-y-leon', 2022, ['titulo'], 1980, 36000, [2010, 2012, 2015, 2018]), 'castilla-y-leon/familia-numerosa', { caso: 'general', extra: 1 }, 1320],
+    ['34 · Illes Balears 2023, libros entre dos', de('illes-balears', 2023, ['libros'], 1985, 25000, [2014]), 'illes-balears/gastos-adquisicion-libros-texto', { caso: 'general', entre: 2, hijos: gastos({ libros: 600 }) }, 110],
+    ['36 · Canarias 2023, estudios con un hijo sin gasto', de('canarias', 2023, ['libros'], 1985, 25000, [2014, 2016]), 'canarias/gastos-estudios-educacion-infantil-primaria-gm', { hijos: gastos({ estudios: 400 }, { estudios: 0 }) }, 120],
+    ['37 · Canarias 2023, vivienda de 2011', de('canarias', 2023, ['compraCasa', 'casaAntigua'], 1980, 32000), 'canarias/inversion-vivienda-habitual', { caso: 'alta', gasto: 10000 }, 316.4],
+    ['38 · Asturias 2023, guardería entre dos', de('asturias', 2023, ['guarderia'], 1990, 20000, [2022]), 'asturias/gastos-descendientes-centros-cero-tres-anos', { caso: 'general', entre: 2, hijos: [{ etapa: 'menor', gastos: { guarderia: 4000 } }] }, 250],
+    ['39 · Aragón 2023, libros en familia numerosa', de('aragon', 2023, ['libros', 'titulo'], 1980, 20000, [2011, 2013, 2015]), 'aragon/adquisicion-libros-texto-material-escolar', { caso: 'ni', hijos: gastos({ libros: 40 }, { libros: 40 }, { libros: 40 }) }, 120],
+    ['40 · Cataluña 2023, alquiler en conjunta', de('cataluna', 2023, ['alquiler'], 1995, 30000, [], 'conjunta'), catalana, { caso: 'especial', gasto: 8000 }, 600],
+    ['41 · Galicia 2023, pueblo pequeño el año siguiente al nacimiento', de('galicia', 2023, ['nacimiento', 'vivirPueblo'], 1990, 20000, [2022]), 'galicia/nacimiento-adopcion-hijos', { caso: 'h1' }, 360],
+    ['42 · Galicia 2023, cinco hijos, especial', de('galicia', 2023, ['titulo'], 1980, 60000, [2009, 2011, 2013, 2015, 2018]), gallega, { caso: 'especial', extra: 3 }, 1150],
+    ['42 · Galicia 2023, cinco hijos, general', de('galicia', 2023, ['titulo'], 1980, 60000, [2009, 2011, 2013, 2015, 2018]), gallega, { caso: 'general', extra: 3 }, 1000],
+    ['43 · C. Valenciana 2023, hijo que no da derecho a la de nacimiento', de('comunitat-valenciana', 2023, ['vivirPueblo'], 1990, 40000, [2023]), 'comunitat-valenciana/residir-habitualmente-municipio-riesgo-despoblamiento', { caso: 'h1' }, 462],
+    ['44 · Andalucía 2024, hijo con discapacidad en conjunta', de('andalucia', 2024, ['discapacidad'], 1980, 24000, [2014], 'conjunta'), 'andalucia/contribuyentes-discapacidad', { unidades: 1 }, 150],
+    ['44 · Andalucía 2024, la de asistencia por el mismo hijo', de('andalucia', 2024, ['discapacidad'], 1980, 24000, [2014], 'conjunta'), 'andalucia/asistencia-personas-discapacidad', { unidades: 1, suma: 0 }, 100],
+    ['45 · Castilla y León 2024, alquiler con ayudas', de('castilla-y-leon', 2024, ['alquiler'], 1996, 20000), 'castilla-y-leon/alquiler-vivienda-habitual-jovenes', { caso: 'general', gasto: 3600, resta: 3000 }, 459],
+    ['46 · Cantabria 2024, alquiler sin límite de renta', de('cantabria', 2024, ['alquiler'], 1995, 50000), 'cantabria/arrendamiento-vivienda-habitual-jovenes-mayores-discapacidad', { caso: 'individual', gasto: 6000 }, 300],
+    ['47 · Castilla-La Mancha 2024, guardería al cumplir 3 entre dos', de('castilla-la-mancha', 2024, ['guarderia'], 1990, 20000, [2021]), 'castilla-la-mancha/gastos-guarderia', { entre: 2, hijos: [{ etapa: 'cumple', gastos: { guarderia: 600 } }] }, 125],
+    ['48 · Madrid 2024, cambio de ciclo de infantil', de('madrid', 2024, ['colegio'], 1988, 30000, [2021]), 'educacion', { hijos: [{ etapa: 'cambio', gastos: { escolaridad: 7000 } }] }, 1031],
+  ])('%s', (_, p, regla, nota, importe) => {
+    expect(sale(p, regla, { entre: 1, ...nota })).toBe(importe);
+  });
+  test('por analogía con los comparados, según la ficha: Cataluña 2022 y Galicia con discapacidad', () => {
+    const da = (regla: string, anio: Anio, nota: Nota) => calcular({ regla, estado: 'mirar' }, anio, { marca: 'no', entre: 1, ...nota });
+    expect(da(catalana, 2022, { caso: 'especial', gasto: 8000 })).toMatchObject({ bruto: 600 });
+    expect(da(gallega, 2025, { caso: 'generald', extra: 1 })).toMatchObject({ bruto: 1000 });
+    expect(da(gallega, 2022, { caso: 'general', extra: 1 })).toMatchObject({ bruto: 250 });
+  });
   // En estos importa además que la deducción salga con esa renta o esa edad.
   const en2025 = (vive: string, marca: string, nacimiento: number, base: number, hijos: Hijo[] = []): Persona => ({ marca: [marca], anio: 2025, vive, nacimiento, hijos, ingresos: { modalidad: 'individual', base } });
   const vitales = 'asturias/gastos-vitales-que-incurran-contribuyentes-anos';
