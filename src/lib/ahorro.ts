@@ -226,7 +226,14 @@ export function calcular(r: Pick<Resultado, 'regla' | 'fijo' | 'estado'>, anio: 
   if (parte < 1) texto += `, con ${sobreImporte < 1 ? 'el importe rebajado' : 'el máximo rebajado'} al ${pct(centimos(parte * 100))} por tu base liquidable`;
   const quita = regla.resta && (!regla.resta.caso || regla.resta.caso === caso.id) ? regla.resta.texto : regla.ayudas === 'total' ? 'Becas y ayudas para lo mismo' : null;
   if (quita) {
-    if (a.resta === undefined) avisar(`Hay que restar: ${quita.charAt(0).toLowerCase()}${quita.slice(1)}.`);
+    if (regla.resta?.techo) {
+      if (a.resta === undefined) avisar('No puede pasar de lo que pagaste menos las ayudas públicas que tuviste.');
+      else {
+        const max = Math.max(0, a.gasto! - a.resta);
+        if (bruto > max) { bruto = max; texto += `, sin pasar de ${euros(centimos(max))}: lo que pagaste menos las ayudas`; }
+      }
+    }
+    else if (a.resta === undefined) avisar(`Hay que restar: ${quita.charAt(0).toLowerCase()}${quita.slice(1)}.`);
     else if (a.resta && !regla.resta?.deBase) { bruto = Math.max(0, bruto - a.resta); texto += `, menos ${euros(a.resta)}`; }
   }
   if (regla.reparto === 'importe' && entre > 1) { bruto /= entre; texto += `, entre ${entre}`; }

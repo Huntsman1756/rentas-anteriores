@@ -134,7 +134,7 @@
       "Que sea el alquiler de tu vivienda habitual, ocupada por ti, y lo pagues como arrendatario.",
       "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
       "Que el contrato sea posterior al 23 de abril de 1998 y dure un año o más.",
-      "Que durante al menos la mitad del año ni tú ni tu unidad familiar tengáis otra vivienda (en propiedad o usufructo) a menos de 50 km, salvo que una resolución os impida usarla.",
+      "Que durante al menos la mitad del año ni tú ni tu unidad familiar tengáis, solos o conjuntamente, la totalidad de la propiedad o de un derecho de uso o disfrute de otra vivienda a menos de 50 km, salvo que una resolución os impida usarla.",
       "Que no tengas derecho ese año a ninguna deducción por inversión en vivienda habitual.",
       "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta."
      ]
@@ -200,7 +200,7 @@
       "Que pagues el alquiler (o cesión de uso en vivienda colaborativa) de tu vivienda habitual, ocupada por ti.",
       "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
       "Que el contrato sea posterior al 23 de abril de 1998 y dure un año o más.",
-      "Que durante al menos la mitad del año ni tú ni tu unidad familiar tengáis otra vivienda (en propiedad o usufructo) a menos de 50 km, salvo que una resolución os impida usarla.",
+      "Que durante al menos la mitad del año ni tú ni tu unidad familiar tengáis, solos o conjuntamente, la totalidad de la propiedad o de un derecho de uso o disfrute de otra vivienda a menos de 50 km, salvo que una resolución os impida usarla.",
       "Que no tengas derecho ese año a ninguna deducción por inversión en vivienda habitual.",
       "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
       "Que, si es cesión de uso, el recibo detalle aparte lo que corresponde a ese concepto."
@@ -213,7 +213,7 @@
       "Que pagues el alquiler (o cesión de uso en vivienda colaborativa) de tu vivienda habitual, ocupada por ti.",
       "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
       "Que el contrato sea posterior al 23 de abril de 1998 y dure un año o más.",
-      "Que durante al menos la mitad del año ni tú ni tu unidad familiar tengáis otra vivienda (en propiedad o usufructo) a menos de 50 km, salvo que una resolución os impida usarla.",
+      "Que durante al menos la mitad del año ni tú ni tu unidad familiar tengáis, solos o conjuntamente, la totalidad de la propiedad o de un derecho de uso o disfrute de otra vivienda a menos de 50 km, salvo que una resolución os impida usarla.",
       "Que no tengas derecho ese año a ninguna deducción por inversión en vivienda habitual.",
       "Que pagues con tarjeta, transferencia, cheque nominativo o ingreso en cuenta.",
       "Que, si es cesión de uso, el recibo detalle aparte lo que corresponde a ese concepto."
@@ -236,6 +236,7 @@
       "Que haya convivido contigo al menos la mitad del año (cuenta si depende de ti y está internado en un centro especializado).",
       "Que no tenga rentas anuales superiores a 8.000 €, sin contar las exentas.",
       "Que no presente declaración del IRPF con rentas superiores a 1.800 €.",
+      "Que no haya otro pariente más cercano con derecho (un hijo va antes que un nieto), salvo que ese pariente no gane más de 8.000 € al año.",
       "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
       "Que no apliques la deducción por contratar de forma indefinida a un empleado de hogar para cuidados."
      ]
@@ -248,6 +249,7 @@
       "Que haya convivido contigo al menos la mitad del año (cuenta si depende de ti y está internado en un centro especializado).",
       "Que no tenga rentas anuales superiores a 8.000 €, sin contar las exentas.",
       "Que no presente declaración del IRPF con rentas superiores a 1.800 €.",
+      "Que no haya otro pariente más cercano con derecho (un hijo va antes que un nieto), salvo que ese pariente no gane más de 8.000 € al año.",
       "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
       "Que no apliques la deducción por contratar de forma indefinida a un empleado de hogar para cuidados."
      ]
@@ -260,6 +262,7 @@
       "Que haya convivido contigo al menos la mitad del año (cuenta si depende de ti y está internado en un centro especializado).",
       "Que no tenga rentas anuales superiores a 8.000 €, sin contar las exentas.",
       "Que no presente declaración del IRPF con rentas superiores a 1.800 €.",
+      "Que no haya otro pariente más cercano con derecho (un hijo va antes que un nieto), salvo que ese pariente no gane más de 8.000 € al año.",
       "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
       "Que no apliques la deducción por contratar de forma indefinida a un empleado de hogar para cuidados."
      ]
@@ -272,6 +275,7 @@
       "Que haya convivido contigo al menos la mitad del año (cuenta si depende de ti y está internado en un centro especializado).",
       "Que no tenga rentas anuales superiores a 8.000 €, sin contar las exentas.",
       "Que no presente declaración del IRPF con rentas superiores a 1.800 €.",
+      "Que no haya otro pariente más cercano con derecho (un hijo va antes que un nieto), salvo que ese pariente no gane más de 8.000 € al año.",
       "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
       "Que no apliques la deducción por contratar de forma indefinida a un empleado de hogar para cuidados."
      ]
@@ -1090,9 +1094,9 @@
    "anios": {
     "2023": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2023/c17-deducciones-autonomicas-cuota/comunitat-valenciana/cantidades-satisfechas-determinados-gastos-salud.html",
-     "cuantia": "Hasta 100 € por los gastos en enfermedades crónicas de alta complejidad y raras, daño cerebral adquirido o alzhéimer (150 € si eres familia numerosa o monoparental). Además, el 30 % de lo pagado en salud bucodental no estética (máx. 150 €), salud mental (máx. 150 €) y lentes graduadas o de contacto (máx. 100 €)",
+     "cuantia": "Hasta 100 € por los gastos en enfermedades crónicas de alta complejidad y raras, daño cerebral adquirido o alzhéimer (150 € si eres familia numerosa o monoparental). Además, el 30 % de lo pagado en salud bucodental no estética (máx. 150 €), salud mental (máx. 150 €) y cristales graduados, lentillas y sus líquidos (máx. 100 €; la montura no cuenta)",
      "requisitos": [
-      "Que el gasto sea de enfermedad rara o crónica compleja, daño cerebral adquirido, alzhéimer, salud dental no estética, salud mental, gafas o lentillas.",
+      "Que el gasto sea de enfermedad rara o crónica compleja, daño cerebral adquirido, alzhéimer, salud dental no estética, salud mental, cristales graduados o lentillas.",
       "Que sea para ti, tu cónyuge o quienes te den derecho al mínimo por descendientes o ascendientes.",
       "Que tu base liquidable general más la del ahorro no supere 32.000 € en individual o 48.000 € en conjunta.",
       "Que, si tu base liquidable supera 29.000 € en individual o 45.000 € en conjunta pero no los límites anteriores, los límites se reduzcan proporcionalmente hasta desaparecer.",
@@ -1104,9 +1108,9 @@
     },
     "2024": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2024-deducciones-autonomicas/comunitat-valenciana/cantidades-satisfechas-determinados-gastos-salud.html",
-     "cuantia": "Hasta 100 € por los gastos en enfermedades crónicas de alta complejidad y raras, daño cerebral adquirido o alzhéimer (150 € si eres familia numerosa o monoparental). Además, el 30 % de lo pagado en salud bucodental no estética (máx. 150 €), salud mental (máx. 150 €) y lentes graduadas o de contacto (máx. 100 €)",
+     "cuantia": "Hasta 100 € por los gastos en enfermedades crónicas de alta complejidad y raras, daño cerebral adquirido o alzhéimer (150 € si eres familia numerosa o monoparental). Además, el 30 % de lo pagado en salud bucodental no estética (máx. 150 €), salud mental (máx. 150 €) y cristales graduados, lentillas y sus líquidos (máx. 100 €; la montura no cuenta)",
      "requisitos": [
-      "Que el gasto sea de enfermedad rara o crónica compleja, daño cerebral adquirido, alzhéimer, salud dental no estética, salud mental, gafas o lentillas.",
+      "Que el gasto sea de enfermedad rara o crónica compleja, daño cerebral adquirido, alzhéimer, salud dental no estética, salud mental, cristales graduados o lentillas.",
       "Que sea para ti, tu cónyuge o quienes te den derecho al mínimo por descendientes o ascendientes.",
       "Que tu base liquidable general más la del ahorro no supere 32.000 € en individual o 48.000 € en conjunta; entre 29.000 y 32.000 € en individual, o entre 45.000 y 48.000 € en conjunta, los límites se reducen de forma progresiva.",
       "Que los tratamientos los presten centros o profesionales sanitarios registrados.",
@@ -1191,7 +1195,8 @@
    "id": "nacimiento-adopcion-acogimiento-delegacion-guarda-discapacidad",
    "nombre": "Hijo con discapacidad nacido, adoptado o acogido",
    "situaciones": [
-    "nacimiento&discapacidad"
+    "nacimiento&discapacidad",
+    "acogerMenores&discapacidad"
    ],
    "anios": {
     "2025": {
@@ -1363,7 +1368,7 @@
    "id": "aportaciones-fondos-propios-entidades-que-economicas",
    "nombre": "Invertir en empresas de la zona afectada por la dana",
    "situaciones": [
-    "empresa&catastrofe"
+    "empresa"
    ],
    "anios": {
     "2024": {
@@ -1372,7 +1377,7 @@
     },
     "2025": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunitat-valenciana/dirigidas-personas-afectadas-dana/aportaciones-fondos-propios-entidades-que-economicas.html",
-     "cuantia": "45 % de lo invertido, con un máximo de 9.900 €",
+     "cuantia": "45 % de lo invertido, con un máximo de 9.900 €. Lo que no quepa en tu cuota autonómica se aplica en los tres años siguientes",
      "requisitos": [
       "Que invirtieras entre el 13 de noviembre de 2024 y el 31 de diciembre de 2025, al crear la entidad, en una ampliación de capital o como aportación a una cooperativa.",
       "Que la entidad tenga su domicilio social y fiscal en la zona afectada y lo mantenga tres años.",
@@ -1540,7 +1545,8 @@
      "requisitos": [
       "Que hayas tenido o adoptado un hijo ese año o en los dos anteriores, o tengas un menor en acogimiento familiar de urgencia, temporal o permanente.",
       "Que te dé derecho al mínimo por descendientes del IRPF.",
-      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta."
+      "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
+      "Que no apliques por el mismo hijo o menor el importe adicional por vivir en un municipio en riesgo de despoblamiento."
      ],
      "sigue": 2,
      "siguen": [
@@ -1564,7 +1570,7 @@
       "Que hayas tenido o adoptado un hijo ese año o en los dos anteriores, o tengas un menor en acogimiento familiar o en guarda con fines de adopción.",
       "Que te dé derecho al mínimo por descendientes del IRPF.",
       "Que tu base liquidable general más la del ahorro no supere 30.000 € en individual o 47.000 € en conjunta.",
-      "Para acogimiento o guarda: que la persona haya estado contigo más de ciento ochenta y tres días del año.",
+      "Para los importes de segundo o tercer acogimiento o guarda: que cada persona que cuentes haya estado contigo más de ciento ochenta y tres días del año. La cantidad se reparte por los días que duró.",
       "Que no apliques por el mismo hijo o menor el importe adicional por vivir en un municipio en riesgo de despoblamiento."
      ],
      "sigue": 2,

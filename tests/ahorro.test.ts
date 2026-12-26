@@ -144,6 +144,13 @@ describe('la cuenta de cada una', () => {
     expect(bruto('extremadura/arrendamiento-vivienda-habitual', 2022, { gasto: 9000, caso: 'rural' })).toBe(400);
     expect(bruto('extremadura/arrendamiento-vivienda-habitual', 2023, { gasto: 9000, caso: 'rural' })).toBe(1500);
   });
+  test('Castilla y León, alquiler: las ayudas limitan el resultado, no se restan antes', () => {
+    const k = 'castilla-y-leon/alquiler-vivienda-habitual-jovenes';
+    const da = (gasto: number, resta?: number) => bruto(k, 2024, { gasto, caso: 'general', ...(resta === undefined ? {} : { resta }) });
+    expect([da(3600), da(3600, 0), da(3600, 3000), da(3600, 3300), da(3600, 3600), da(3600, 4000)]).toEqual([459, 459, 459, 300, 0, 0]);
+    const c = calcular(res(k, 2024), 2024, { marca: 'no', gasto: 3600, caso: 'general', entre: 1 });
+    expect('condiciones' in c && c.condiciones.join()).toContain('menos las ayudas públicas');
+  });
   test('si la ley limita la base, el máximo sale de ella', () => {
     expect(bruto('aragon/arrendamiento-vivienda-habitual-vinculado-operaciones-pago', 2024, { gasto: 9000 })).toBe(480);
   });

@@ -10,8 +10,10 @@ Escrito el 26-12-2026. Bórralo o actualízalo cuando deje de ser verdad.
 
 ## Qué toca
 
-1. **Preparar más casos** de 2022 a 2024: casi todos los comparados son de 2025 y no queda ninguno pendiente. Todas las comunidades tienen ya alguno. Los perfiles de `tests/perfiles-fichas.json` sirven para elegirlos.
-2. **Comunitat Valenciana:** releer línea a línea las condiciones de las fichas. Solo la renta se comparó en todas.
+1. **Comparar los casos 33 a 48**, de 2022 a 2024. Están en `casos-renta-web-open.md`, por año. Los mete una persona en el simulador.
+2. **Con lo que den:** calcular los que hoy no se calculan (33, 37 y 42) y corregir los que no coincidan, mirando si la misma duda está en otros años.
+
+La Comunitat Valenciana ya está releída línea a línea. Extremadura, La Rioja y las estatales no dieron ningún caso dudoso; en Asturias e Illes Balears quedaron diferencias entre años sin revisar.
 
 ## Cómo se compara un caso
 

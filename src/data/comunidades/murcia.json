@@ -146,8 +146,7 @@
      "limite": [
       20000,
       40000
-     ],
-     "limiteExcluido": true
+     ]
     },
     "2025": {
      "url": "https://sede.agenciatributaria.gob.es/Sede/ayuda/manuales-videos-folletos/manuales-practicos/irpf-2025-deducciones-autonomicas/comunidad-autonoma-region-murcia/gastos-ensenanza-idiomas.html",
@@ -1066,7 +1065,7 @@
       "Que tus hijos o descendientes estén en segundo ciclo de infantil, primaria o ESO.",
       "Que te den derecho al mínimo por descendientes.",
       "Que hayas pagado tú los libros de texto y el material escolar.",
-      "Que restes de la deducción las becas y ayudas públicas que hayan cubierto esos gastos."
+      "Que restes de la deducción de cada hijo las becas y ayudas públicas que haya tenido para esos gastos."
      ],
      "limite": [
       33000,

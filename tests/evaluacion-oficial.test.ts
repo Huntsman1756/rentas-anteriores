@@ -176,6 +176,23 @@ describe('autonómicas', () => {
 });
 
 // La regla es la de la consulta o la resolución; las cantidades son nuestras.
+describe('condiciones que cambian de un año a otro', () => {
+  const nota = (regla: string, anio: Anio, n: Nota = {}) => { const c = calcular({ regla, estado: 'mirar' }, anio, { marca: 'no', entre: 1, ...n }); return 'bruto' in c ? [...c.condiciones, c.nota ?? ''].join(' ') : c.falta; };
+  test('Murcia, idiomas: 20.000 € exactos valen en 2024 y no en 2025 con 25.000 €', () => {
+    const estado = (anio: Anio, base: number) => responder({ marca: ['idiomas'], anio, vive: 'murcia', hijos: [{ nacimiento: 2014 }], ingresos: { modalidad: 'individual', base } }, {})
+      .anios[0]!.resultados.find((x) => x.regla === 'murcia/gastos-ensenanza-idiomas')?.estado ?? 'no';
+    expect([estado(2024, 20000), estado(2024, 20000.01), estado(2025, 24999.99), estado(2025, 25000)].map((x) => x !== 'no')).toEqual([true, false, true, false]);
+  });
+  test('Canarias: el máximo por persona en conjunta', () => {
+    for (const k of ['canarias/donaciones-finalidad-ecologica', 'canarias/donaciones-rehabilitacion-conservacion-patrimonio-historico-canarias'])
+      expect(([2022, 2023, 2024, 2025] as const).map((a) => nota(k, a, { gasto: 100 }).includes('por persona'))).toEqual([false, false, false, true]);
+    expect(['i', 'c', 'alta'].map((caso) => nota('canarias/gasto-enfermedad', 2024, { gasto: 100, caso }).includes('por persona'))).toEqual([false, false, true]);
+  });
+  test('Cantabria: la mitad aunque el otro progenitor no tenga derecho, desde 2024', () => {
+    expect(([2023, 2024, 2025] as const).map((a) => nota('cantabria/nacimiento-adopcion-hijos', a, { unidades: 1 }).includes('la mitad a cada progenitor'))).toEqual([false, true, true]);
+  });
+});
+
 describe('doctrina de la DGT y del TEAC', () => {
   test('V1565-26: los primeros 250 € de los donativos son para el conjunto, no para cada entidad', () => {
     expect(sale({ marca: ['ong'], anio: 2024 }, 'donativosOng', { gastos: { general: 400 } })).toBe(250 * 0.8 + 150 * 0.4);
