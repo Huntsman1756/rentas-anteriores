@@ -306,6 +306,36 @@ describe('Renta WEB Open', () => {
   ])('%s', (_, p, regla, nota, importe) => {
     expect(sale(p, regla, { entre: 1, ...nota })).toBe(importe);
   });
+  // Muestra al azar de 2022, comparada a ciegas: los importes de la web se guardaron antes de ver los del simulador.
+  test.each<[string, Persona, string, Nota, number]>([
+    ['49 · andalucia', de('andalucia', 2022, ['ong'], 1980, 30000, []), 'andalucia/donativos-finalidad-ecologica-nueva', { gasto: 1000 }, 100],
+    ['50 · aragon', de('aragon', 2022, ['ong'], 1980, 35000, []), 'aragon/donaciones-finalidad-ecologica-investi-desarrollo-tecnico', { gasto: 1000 }, 200],
+    ['51 · asturias', de('asturias', 2022, ['titulo'], 1980, 45000, [2008, 2010, 2012, 2015, 2018]), 'asturias/familias-numerosas', { caso: 'especial' }, 2000],
+    ['52 · canarias', de('canarias', 2022, ['discapacidad'], 1975, 30000, []), 'canarias/familiares-dependientes-discapacidad', { unidades: 1 }, 600],
+    ['53 · cantabria', de('cantabria', 2022, ['guarderia', 'vivirPueblo'], 1990, 25000, [2021]), 'cantabria/gastos-guarderia-contribytes-residencia-zonas-riesgo', { hijos: [{ gastos: { guarderia: 2500 } }] }, 750],
+    ['54 · castilla-la-mancha', de('castilla-la-mancha', 2022, ['libros'], 1985, 8500, [2014]), 'castilla-la-mancha/gastos-adquisicion-libros-texto-ensenanza-idiomas', { caso: 'i1', resta: 0, hijos: [{ gastos: { libros: 150 } }] }, 100],
+    ['55 · castilla-y-leon', de('castilla-y-leon', 2022, ['nacimiento'], 1985, 30000, [2016, 2019, 2022]), 'castilla-y-leon/nacimiento-adopcion-hijos', { caso: 'r3' }, 3300],
+    ['56 · cataluna', de('cataluna', 2022, ['ong'], 1980, 35000, []), 'cataluna/donativos-entidades-que-fomentan-investigacion', { gasto: 500 }, 125],
+    ['57 · comunitat-valenciana', { ...de('comunitat-valenciana', 2022, ['ascendientes'], 1970, 28500, []), casillas: { base: 28500, modalidad: 'individual' } }, 'comunitat-valenciana/ascendientes-mayores-75-anos-mayores-discapacidad', { unidades: 1 }, 98.5],
+    ['58 · extremadura', de('extremadura', 2022, ['guarderia'], 1985, 22000, [2017]), 'extremadura/cuidado-hijos-menores-hasta-14-inclusive', { gasto: 3000 }, 300],
+    ['59 · galicia', de('galicia', 2022, ['obras'], 1975, 35000, []), 'galicia/obras-mejora-eficiencia-energetica-edificios-viviendas', { gasto: 6000, suma: 100 }, 1000],
+    ['60 · illes-balears', de('illes-balears', 2022, ['guarderia'], 1988, 30000, [2020]), 'illes-balears/gastos-descendientes-acogidos-menores-seis-conciliacion', { gasto: 1500 }, 600],
+    ['61 · la-rioja', de('la-rioja', 2022, ['guarderia', 'vivirPueblo'], 1990, 17000, [2021]), 'la-rioja/gastos-escuelas-infantiles-centros-infantiles-contratado', { hijos: [{ gastos: { guarderia: 1500 } }] }, 450],
+    ['62 · murcia', de('murcia', 2022, ['libros'], 1982, 18000, [2012, 2015]), 'murcia/gastos-adquisicion-material-escolar-libros-texto', { unidades: 2, resta: 0 }, 240],
+    ['63 · comunitat-valenciana', { ...de('comunitat-valenciana', 2022, ['nacimiento', 'discapacidad'], 1988, 25000, [2018, 2022]), casillas: { base: 25000, modalidad: 'individual' } }, 'comunitat-valenciana/nacimiento-adopcion-hijos-discapacidad', { caso: 'mas' }, 303],
+    ['64 · castilla-la-mancha', de('castilla-la-mancha', 2022, ['alquiler', 'titulo'], 1982, 20000, [2010, 2013, 2016]), 'castilla-la-mancha/arrendamiento-vivienda-habitual-familias-numerosas', { gasto: 2400 }, 360],
+    ['65 · illes-balears', de('illes-balears', 2022, ['discapacidadPropia'], 1975, 25000, []), 'illes-balears/declarantes-discapacidad-descendientes-condicion', { caso: 'f33', unidades: 1 }, 88],
+    ['66 · castilla-y-leon', { ...de('castilla-y-leon', 2022, ['ong'], 1980, 30000, []), casillas: { base: 30000, modalidad: 'individual' } }, 'castilla-y-leon/cantidades-donadas-fomento-investigacion-desarrollo-innov_', { gasto: 800 }, 120],
+    ['67 · castilla-y-leon', de('castilla-y-leon', 2022, ['alquiler'], 1995, 20000, []), 'castilla-y-leon/alquiler-vivienda-habitual-jovenes', { caso: 'general', gasto: 2000, resta: 0 }, 400],
+    ['68 · cantabria', de('cantabria', 2022, ['obras'], 1970, 35000, []), 'cantabria/obras-mejora', { caso: 'd1', gasto: 12000 }, 1500],
+    ['69 · comunitat-valenciana', { ...de('comunitat-valenciana', 2022, ['compraCasa', 'discapacidadPropia'], 1980, 25000, []), casillas: { base: 25000, modalidad: 'individual' } }, 'comunitat-valenciana/adquisicion-vivienda-habitual-personas-discapacidad', { gasto: 5000 }, 250],
+    ['70 · illes-balears', de('illes-balears', 2022, ['ong'], 1980, 30000, []), 'illes-balears/donaciones-entidades-tercer-sector', { gasto: 300 }, 41.25],
+    ['71 · comunitat-valenciana', de('comunitat-valenciana', 2022, ['obras'], 1975, 40000, []), 'comunitat-valenciana/inversiones-instalaciones-autoconsumo-energia-electrica', { caso: 'habitual', gasto: 6000 }, 2400],
+    ['72 · canarias', de('canarias', 2022, ['titulo'], 1980, 35000, [2010, 2013, 2016]), 'canarias/familia-numerosa', { caso: 'general' }, 540],
+    ['73 · madrid', de('madrid', 2022, ['colegio'], 1985, 30000, [2012]), 'educacion', { hijos: [{ etapa: 'colegio', gastos: { escolaridad: 3000, uniforme: 200 } }] }, 460],
+  ])('muestra de 2022: %s', (_, p, regla, nota, importe) => {
+    expect(sale(p, regla, { entre: 1, ...nota })).toBe(importe);
+  });
   test('por analogía con los comparados, según la ficha: Cataluña 2022 y Galicia con discapacidad', () => {
     const da = (regla: string, anio: Anio, nota: Nota) => calcular({ regla, estado: 'mirar' }, anio, { marca: 'no', entre: 1, ...nota });
     expect(da(catalana, 2022, { caso: 'especial', gasto: 8000 })).toMatchObject({ bruto: 600 });

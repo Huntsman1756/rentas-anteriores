@@ -5,13 +5,13 @@ Escrito el 26-12-2026. Bórralo o actualízalo cuando deje de ser verdad.
 ## Cómo está
 
 - Las fases 3, 4, 6, 7 y 8 del plan están hechas: auditoría de todas las combinaciones, contraste con la ley, casos sin calcular, mejoras de utilidad y mantenimiento.
-- La fase 5 está a medias: 54 casos comparados con Renta WEB Open, de los 100 que se querían.
+- La fase 5 está a medias: 79 casos comparados con Renta WEB Open, de los 100 que se querían. La muestra al azar de 2022 (49 a 73) coincide entera.
 - Se calculan 1.215 de 1.322 fichas (92 %). Las demás, con su motivo, en `cobertura.md`.
 
 ## Qué toca
 
 1. **Tres comprobaciones cortas en el simulador**, al final de `casos-renta-web-open.md`: Canarias, Castilla y León e Illes Balears.
-2. **Muestra al azar de 2022 (casos 49 a 73).** Los datos, en `casos-renta-web-open.md`. Lo que da la web, en `trabajo/muestra-2022/`: no lo mires antes de comparar. Siguen sin calcularse casos de familia numerosa con discapacidad en Castilla y León y Galicia.
+2. **Otra muestra al azar, de 2023 a 2025 o de las estatales.** La de 2022 ya está. El sorteo y el cálculo, en `trabajo/muestra-2022/`: guarda lo que da la web antes de pedir los resultados. Siguen sin calcularse casos de familia numerosa con discapacidad en Castilla y León y Galicia.
 
 La Comunitat Valenciana ya está releída línea a línea. Extremadura, La Rioja y las estatales no dieron ningún caso dudoso; en Asturias e Illes Balears quedaron diferencias entre años sin revisar.
 
