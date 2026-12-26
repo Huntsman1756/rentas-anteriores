@@ -79,7 +79,7 @@ Simulador de cada año: <https://www2.agenciatributaria.gob.es/wlpl/PARE-RW24/OP
 |---|---|---|---|---|---|
 | 33 | Castilla y León 2022 | Base de 36.000 €. Cuatro hijos, familia numerosa | No lo calculaba | 1.320 € | Ya se calcula: 500 + 820 |
 | 34 | Illes Balears 2023 | Base de 25.000 €. Hijo que vive con los dos. Libros: 600 €, la mitad cada uno | 110 € | 110 € | Coincide: el máximo se reparte |
-| 35 | Illes Balears 2023 | Base de 30.000 €. Dos hijos. Idiomas: 1.000 € del primero | 110 € | 110 € con un hijo, 150 € con dos | Coincide: la ventana pide los hijos «que originan el gasto», y aquí es uno |
+| 35 | Illes Balears 2023 | Base de 30.000 €. Dos hijos. Idiomas: 1.000 € del primero | 110 € | 110 € con un hijo, 150 € con dos | Se mantiene 110 € y se avisa: la ventana de 2023 pide los hijos «que originan el gasto», pero el manual (pág. 1447) habla de un límite global para los hijos con derecho al mínimo |
 | 36 | Canarias 2023 | Base de 25.000 €. Dos hijos. Libros: 400 € del primero | 120 € | 120 € | Coincide, dejando vacío el segundo hijo |
 | 37 | Canarias 2023 | Base de 32.000 €. Vivienda de 2011. Hipoteca: 10.000 € | No lo calculaba | 316,40 € | Ya se calcula, con el máximo estatal de 9.040 € |
 | 38 | Asturias 2023 | Base de 20.000 €. Hijo de 2022 que vive con los dos. Guardería: 4.000 €, la mitad cada uno | 250 € | 250 € | Coincide: el máximo se reparte |
@@ -145,7 +145,7 @@ Nada por ahora. Las tres dudas que quedaban se comprobaron el 26-12-2026:
 
 - **Canarias 2023, vivienda (37):** con 32.999 € da 316,40 €; con 33.000 € y con 40.000 €, nada. El límite es el de la ficha, menos de 33.000 €, y no los 45.500 € anotados antes.
 - **Castilla y León 2024, alquiler (45):** nacida en 1988, nada; en 1989, 459 €. Hay que tener menos de 36 años, como dice la ficha.
-- **Illes Balears 2023, idiomas (35):** la ventana pide el «número de hijos que originan el gasto». Un hijo sin gasto no sube el máximo.
+- **Illes Balears 2023, idiomas (35):** la ventana pide el «número de hijos que originan el gasto», pero el manual de 2023 (pág. 1447) dice que el límite puede aplicarse de forma global al conjunto de hijos con derecho al mínimo. Se mantiene el cálculo prudente (solo hijos con gasto) y se deja aviso para confirmarlo.
 
 Al apuntar un resultado, di si el simulador pidió el dato o dejó escribir el importe a mano. Si se escribe a mano, no comprueba nada y el caso no sirve.
 
