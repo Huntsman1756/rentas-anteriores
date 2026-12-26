@@ -2,6 +2,12 @@
   "name": "rentas-anteriores",
   "version": "0.1.0",
   "private": true,
+  "description": "Qué deducciones de la Renta pudiste olvidar de 2022 a 2025 y si aún puedes pedirlas",
+  "homepage": "https://rentas.h1756.es/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Huntsman1756/rentas-anteriores.git"
+  },
   "type": "module",
   "license": "MIT",
   "engines": {
