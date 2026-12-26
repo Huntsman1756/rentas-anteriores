@@ -10,7 +10,7 @@ Escrito el 26-12-2026. Bórralo o actualízalo cuando deje de ser verdad.
 
 ## Qué toca
 
-1. **Que la prueben 3 a 5 personas con su propia renta de 2022**, sin ayudarlas. El cálculo está contrastado; no se sabe si se entienden las preguntas. El guion, en `prueba-con-personas.md`.
+1. **Que la prueben 3 a 5 personas con su propia renta de 2022**, sin ayudarlas. No se sabe si se entienden las preguntas. El guion, en `prueba-con-personas.md`.
 2. **Corregir lo que salga de esas pruebas.** Hasta entonces, ninguna función nueva.
 3. **Más comparaciones con Renta WEB Open**, empezando por las deducciones más frecuentes y de más importe que no estén en la lista de contrastadas de `cobertura.md` (72 de 1.322 fichas). Guarda lo que da la web antes de pedir los resultados; el sorteo y el cálculo de 2022 están en `trabajo/muestra-2022/`.
 4. **Que un asesor fiscal revise** las 10 o 15 más comunes.
