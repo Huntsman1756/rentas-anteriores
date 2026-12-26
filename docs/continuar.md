@@ -10,7 +10,7 @@ Escrito el 26-12-2026. Bórralo o actualízalo cuando deje de ser verdad.
 
 ## Qué toca
 
-1. **Tres comprobaciones cortas en el simulador**, al final de `casos-renta-web-open.md`: Canarias, Castilla y León e Illes Balears.
+1. **Que la prueben 3 a 5 personas con su propia renta de 2022**, sin ayudarlas. El cálculo está contrastado; no se sabe si se entienden las preguntas.
 2. **Otra muestra al azar, de 2023 a 2025 o de las estatales.** La de 2022 ya está. El sorteo y el cálculo, en `trabajo/muestra-2022/`: guarda lo que da la web antes de pedir los resultados. Siguen sin calcularse casos de familia numerosa con discapacidad en Castilla y León y Galicia.
 
 La Comunitat Valenciana ya está releída línea a línea. Extremadura, La Rioja y las estatales no dieron ningún caso dudoso; en Asturias e Illes Balears quedaron diferencias entre años sin revisar.

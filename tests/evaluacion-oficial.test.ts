@@ -336,6 +336,18 @@ describe('Renta WEB Open', () => {
   ])('muestra de 2022: %s', (_, p, regla, nota, importe) => {
     expect(sale(p, regla, { entre: 1, ...nota })).toBe(importe);
   });
+  test('los cortes comprobados: vivienda en Canarias desde 33.000 € y alquiler en Castilla y León con 36 años', () => {
+    const estado = (p: Persona, regla: string) => responder(p, {}).anios[0]!.resultados.find((r) => r.regla === regla)?.estado;
+    const canaria = (base: number) => estado(de('canarias', 2023, ['compraCasa', 'casaAntigua'], 1980, base), 'canarias/inversion-vivienda-habitual');
+    expect([32999, 33000, 40000].map(canaria)).toEqual(['mirar', 'no', 'no']);
+    const joven = (nacimiento: number) => estado(de('castilla-y-leon', 2024, ['alquiler'], nacimiento, 20000), 'castilla-y-leon/alquiler-vivienda-habitual-jovenes');
+    expect([1988, 1989].map(joven)).toEqual(['no', 'mirar']);
+  });
+  test('35 · Illes Balears 2023, idiomas: solo sube el máximo por los hijos con gasto', () => {
+    const da = (...idiomas: number[]) => sale(de('illes-balears', 2023, ['idiomas'], 1985, 30000, [2012, 2014]), 'illes-balears/gastos-aprendizaje-extraescolar-idiomas-extranjeros', { entre: 1, hijos: gastos(...idiomas.map((n) => ({ idiomas: n }))) });
+    expect(da(1000, 0)).toBe(110);
+    expect(da(1000, 100)).toBe(165);
+  });
   test('por analogía con los comparados, según la ficha: Cataluña 2022 y Galicia con discapacidad', () => {
     const da = (regla: string, anio: Anio, nota: Nota) => calcular({ regla, estado: 'mirar' }, anio, { marca: 'no', entre: 1, ...nota });
     expect(da(catalana, 2022, { caso: 'especial', gasto: 8000 })).toMatchObject({ bruto: 600 });
