@@ -11,7 +11,7 @@ Escrito el 26-12-2026. Bórralo o actualízalo cuando deje de ser verdad.
 ## Qué toca
 
 1. **Tres comprobaciones cortas en el simulador**, al final de `casos-renta-web-open.md`: Canarias, Castilla y León e Illes Balears.
-2. **Otra tanda de casos.** De 2022 hay muy pocos comparados. Siguen sin calcularse casos de familia numerosa con discapacidad en Castilla y León y Galicia.
+2. **Muestra al azar de 2022 (casos 49 a 73).** Los datos, en `casos-renta-web-open.md`. Lo que da la web, en `trabajo/muestra-2022/`: no lo mires antes de comparar. Siguen sin calcularse casos de familia numerosa con discapacidad en Castilla y León y Galicia.
 
 La Comunitat Valenciana ya está releída línea a línea. Extremadura, La Rioja y las estatales no dieron ningún caso dudoso; en Asturias e Illes Balears quedaron diferencias entre años sin revisar.
 

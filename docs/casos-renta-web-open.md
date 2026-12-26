@@ -102,6 +102,40 @@ Las ventanas de 34, 35, 36, 38, 39, 41 y 42 no comprueban los hijos de los datos
 - **Castilla y León 2024, alquiler (45), con 36 años (nacida en 1988):** la ficha pide menos de 36 y lo anotado dice «≤ 36».
 - **Illes Balears 2023, idiomas (35):** qué dice exactamente el texto de la casilla del número de hijos.
 
+### Muestra al azar de 2022 (49 a 73)
+
+Sirve para estimar cuánto falla la web, no para resolver dudas. Son 24 deducciones sorteadas entre las 149 corrientes que se calculan en 2022, al menos una por comunidad, más una de Madrid añadida a mano. **Se comparan a ciegas:** aquí no se dice lo que da la web hasta tener el resultado del simulador.
+
+Renta 2022, persona sin pareja, declaración individual. «Base» es la imponible (0435 + 0460), y los hijos viven solo con ella y sin discapacidad, salvo que se diga otra cosa. Apunta lo que calcula la ventana aunque luego no quepa en la cuota.
+
+| # | Comunidad | Datos | Deducción | Renta WEB Open | Qué comprueba la ventana |
+|---|---|---|---|---|---|
+| 49 | Andalucía | Nacida en 1980, base de 30.000 €. Dona 1.000 € a una entidad dedicada solo a defender el medio ambiente | Donativos con finalidad ecológica | | |
+| 50 | Aragón | Nacida en 1980, base de 35.000 €. Dona 1.000 € a una entidad de investigación científica | Donaciones con finalidad ecológica y en investigación | | |
+| 51 | Asturias | Nacida en 1980, base de 45.000 €. Cinco hijos, de 2008, 2010, 2012, 2015 y 2018. Familia numerosa especial | Familias numerosas | | |
+| 52 | Canarias | Nacida en 1975, base de 30.000 €. Su madre, de 1945, vive con ella todo el año, sin rentas y con discapacidad del 65 % | Familiares dependientes con discapacidad | | |
+| 53 | Cantabria | Nacida en 1990, base imponible y liquidable de 25.000 €. Vive en un municipio en riesgo de despoblamiento. Hijo de 2021. Guardería: 2.500 € | Gastos de guardería en zonas rurales en riesgo | | |
+| 54 | Castilla-La Mancha | Nacida en 1985, base de 8.500 €. Hijo de 2014. Libros de texto: 150 €, sin becas | Gastos en libros de texto e idiomas | | |
+| 55 | Castilla y León | Nacida en 1985, base de 30.000 €. Vive en un municipio de menos de 5.000 habitantes. Hijos de 2016, 2019 y 2022 | Nacimiento o adopción de hijos | | |
+| 56 | Cataluña | Nacida en 1980, base de 35.000 €. Dona 500 € a un centro de investigación de una universidad catalana | Donativos para investigación científica | | |
+| 57 | C. Valenciana | Nacida en 1970, base **liquidable** de 28.500 €. Su madre, de 1942, vive con ella todo el año, sin rentas ni discapacidad | Ascendientes mayores de 75 años | | |
+| 58 | Extremadura | Nacida en 1985, con sueldo, base de 22.000 €. Hijo de 2017. Ludoteca y campamento urbano autorizados: 3.000 € | Cuidado de hijos menores de hasta 14 años | | |
+| 59 | Galicia | Nacida en 1975, base de 35.000 €. Obras de eficiencia energética en su casa, terminadas en 2022: 6.000 €. Certificado y registro: 100 € | Obras de mejora de eficiencia energética | | |
+| 60 | Illes Balears | Nacida en 1988, con sueldo, base de 30.000 €. Hijo de 2020. Escuela infantil: 1.500 €, sin ayudas | Gastos por descendientes menores de seis años (conciliación) | | |
+| 61 | La Rioja | Nacida en 1990, con sueldo, base liquidable general de 17.000 €, sin ahorro. Vive en un pequeño municipio de la lista. Hijo de 2021. Escuela infantil: 1.500 €, sin ayudas | Escuelas infantiles en pequeños municipios | | |
+| 62 | Murcia | Nacida en 1982, base de 18.000 €. Hijos de 2012 y 2015, en primaria. Compra los libros y el material, sin becas | Material escolar y libros de texto | | |
+| 63 | C. Valenciana | Nacida en 1988, base **liquidable** de 25.000 €. Hijos de 2018 y 2022, los dos con discapacidad física del 65 % | Nacimiento o adopción de hijos con discapacidad | | |
+| 64 | Castilla-La Mancha | Nacida en 1982, base de 20.000 €. Hijos de 2010, 2013 y 2016. Familia numerosa. Alquiler de todo el año: 2.400 € | Arrendamiento de vivienda por familias numerosas | | |
+| 65 | Illes Balears | Nacida en 1975, base de 25.000 €. Tiene una discapacidad física del 40 % | Declarantes con discapacidad | | |
+| 66 | Castilla y León | Nacida en 1980, base imponible y liquidable de 30.000 €. Dona 800 € a una universidad pública de la comunidad | Donaciones para investigación, desarrollo e innovación | | |
+| 67 | Castilla y León | Nacida en 1995, base de 20.000 €, municipio de más de 10.000 habitantes. Alquiler: 2.000 €, sin ayudas | Alquiler de vivienda habitual para jóvenes | | |
+| 68 | Cantabria | Nacida en 1970, con discapacidad del 65 %, base de 35.000 €. Obras de accesibilidad en su casa: 12.000 €. Nada pendiente de años anteriores | Obras de mejora | | |
+| 69 | C. Valenciana | Nacida en 1980, con discapacidad física del 65 %, base **liquidable** de 25.000 €. Paga 5.000 € por comprar su vivienda habitual, sin contar intereses | Adquisición de vivienda habitual por personas con discapacidad | | |
+| 70 | Illes Balears | Nacida en 1980, base de 30.000 €. Dona 300 € a una entidad inscrita del tercer sector | Donaciones a entidades del tercer sector | | |
+| 71 | C. Valenciana | Nacida en 1975, base de 40.000 €. Placas solares en su vivienda habitual: 6.000 €, sin ayudas y con certificado del IVACE | Instalaciones de autoconsumo de energía eléctrica | | |
+| 72 | Canarias | Nacida en 1980, base de 35.000 €. Hijos de 2010, 2013 y 2016. Familia numerosa general, sin discapacidad | Familia numerosa | | |
+| 73 | Madrid | Nacida en 1985, base de 30.000 €. Hijo de 2012, en un colegio privado sin concierto. Escolaridad: 3.000 €. Uniforme: 200 € | Gastos educativos | | |
+
 Al apuntar un resultado, di si el simulador pidió el dato o dejó escribir el importe a mano. Si se escribe a mano, no comprueba nada y el caso no sirve.
 
 Lo que coincida se añade a `tests/evaluacion-oficial.test.ts`, en «Renta WEB Open», con la fecha. Si algo no coincide, se corrige la regla y se añade a `src/data/correcciones.ts`.
