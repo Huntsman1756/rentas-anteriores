@@ -54,4 +54,7 @@ export const CORRECCIONES: Correccion[] = [
   c('andalucia/nacimiento-adopcion-acogimiento', TODOS, 'menos', 'Ya se suman 200 € por hijo en partos, adopciones y acogimientos múltiples.'),
   c('canarias/familiares-dependientes-discapacidad', [2024, 2025], 'menos', 'Ya se puede sumar el 20 % de las cuotas de la empleada, hasta 500 €.'),
   c('galicia/obras-mejora-eficiencia-energetica-edificios-viviendas', TODOS, 'menos', 'Ya se puede sumar el coste del certificado y su registro, hasta 150 €.'),
+  // Al comparar con Renta WEB Open
+  c('galicia/alquiler-vivienda-habitual', TODOS, 'menos', 'Con una discapacidad del 33 % o más se duplica también el porcentaje, no solo el máximo.'),
+  c('comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___', TODOS, 'menos', 'Con una renta intermedia baja el máximo, no la deducción entera. La cuenta restaba de más si habías gastado menos del máximo.'),
 ];

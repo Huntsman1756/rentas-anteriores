@@ -4,7 +4,7 @@
 import { describe, expect, test } from 'vitest';
 import { COMUNIDADES, cargar } from '../src/data/comunidades.ts';
 import { ANIOS, type Anio } from '../src/data/madrid.ts';
-import { revisar, type Declaracion, type Linea } from '../src/lib/ahorro.ts';
+import { calcular, revisar, type Declaracion, type Linea } from '../src/lib/ahorro.ts';
 import { conAutonomicas } from '../src/lib/autonomicas.ts';
 import { evaluar, type Hijo, type Ingresos } from '../src/lib/motor.ts';
 import { aMarcas, aRespuestas, type Estado } from '../src/lib/respuestas.ts';
@@ -216,5 +216,32 @@ describe('Renta WEB Open', () => {
   test('alquiler en Andalucía de 4.500 €: el máximo, 600 €', () => {
     const p: Persona = { marca: ['alquiler'], anio: 2024, vive: 'andalucia', nacimiento: 1995, casillas: { estatal: 3000, autonomica: 3000 } };
     expect(suma(p, { 'andalucia/cantidades-invertidas-alquiler-vivienda-habitual': { caso: 'general', gasto: 4500 } })).toBeCloseTo(600, 2);
+  });
+
+  // Casos de docs/casos-renta-web-open.md, anotados el 26-12-2026: el importe de la casilla de cada deducción.
+  const individual = (base: number): Declaracion => ({ base, modalidad: 'individual' });
+  const alquilerCV = 'comunitat-valenciana/arrendamiento-pago-cesion-uso-vivienda-habitual';
+  test.each<[string, string, Anio, Nota, Declaracion, number]>([
+    ['1 · Galicia, alquiler de 4.000 € con discapacidad: 20 %', 'galicia/alquiler-vivienda-habitual', 2025, { caso: 'generald', gasto: 4000 }, {}, 600],
+    ['2 · C. Valenciana, obras de 3.000 € con base de 28.500 €: baja el máximo', 'comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___', 2025, { caso: 'general', gasto: 3000 }, individual(28500), 550],
+    ['3 · Cantabria 2022, hijo de 1 año con discapacidad', 'cantabria/cuidado-familiares', 2022, { unidades: 1, extra: 1 }, {}, 300],
+    ['3 · Cantabria 2022, hijo de 1 año sin discapacidad', 'cantabria/cuidado-familiares', 2022, { unidades: 1 }, {}, 150],
+    ['4 · C. Valenciana, alquiler de 9.000 € con base de 28.500 €', alquilerCV, 2025, { caso: 'c0', gasto: 9000 }, individual(28500), 400],
+    ['5 · C. Valenciana, el mismo con base de 30.000 €', alquilerCV, 2025, { caso: 'c0', gasto: 9000 }, individual(30000), 0],
+    ['6 · C. Valenciana, familia numerosa especial con base de 33.000 €', 'comunitat-valenciana/familia-numerosa-monoparental', 2025, { caso: 'especial' }, individual(33000), 330],
+    ['7 · Andalucía, mellizos', 'andalucia/nacimiento-adopcion-acogimiento', 2025, { caso: 'general', unidades: 2, extra: 2 }, {}, 800],
+    ['9 · Galicia, obras de 10.000 € y certificado de 200 €', 'galicia/obras-mejora-eficiencia-energetica-edificios-viviendas', 2025, { gasto: 10000, suma: 200 }, {}, 1500],
+    ['10 · Cantabria 2025, hijo de 1 año con discapacidad', 'cantabria/cuidado-familiares', 2025, { unidades: 1, extra: 1 }, {}, 200],
+    ['10 · Cantabria 2025, hijo de 1 año sin discapacidad', 'cantabria/cuidado-familiares', 2025, { unidades: 1 }, {}, 100],
+    ['12 · Canarias, madre con discapacidad y 3.000 € de cuotas', 'canarias/familiares-dependientes-discapacidad', 2025, { unidades: 1, suma: 3000 }, {}, 1100],
+    ['13 · Castilla-La Mancha, 10.000 € en una empresa nueva', 'castilla-la-mancha/inversion-adquisicion-acciones-participaciones', 2025, { gasto: 10000 }, {}, 2000],
+  ])('%s', (_, regla, anio, nota, d, importe) => {
+    expect(calcular({ regla, estado: 'mirar' }, anio, { marca: 'no', entre: 1, ...nota }, d)).toMatchObject({ bruto: importe });
+  });
+  test('11 · Murcia, idiomas con una base de 25.000 € exactos: no hay derecho', () => {
+    const idiomas = (base: number) => responder({ marca: ['idiomas'], anio: 2025, vive: 'murcia', hijos: [{ nacimiento: 2015 }], ingresos: { modalidad: 'individual', base } }, {})
+      .anios[0]!.resultados.find((r) => r.regla === 'murcia/gastos-ensenanza-idiomas')?.estado;
+    expect(idiomas(25000)).toBe('no');
+    expect(idiomas(24999.99)).toBe('mirar');
   });
 });

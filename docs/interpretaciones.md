@@ -18,12 +18,15 @@ Qué hemos decidido donde la ficha oficial no lo deja claro o donde la cuenta es
    - Añadido: los 600 € por hijo de más en familia numerosa, los 150 € de maternidad por alta después del parto y los hijos en los pueblos valencianos en riesgo de despoblación.
    - En Extremadura se reproduce el reparto del cuidado de hijos según el gasto atribuido a cada progenitor (261,54 € y 138,46 € en el ejemplo). Si se comparte entre dos y falta el gasto de la otra persona, no se puede estimar la parte; se recomienda revisar el reparto con un asesor fiscal.
    - No se calcula: en los pueblos valencianos, los hijos que también cuentan en la declaración de otra persona (495 € y 396 €), y la estatal por inversión en empresas nuevas.
-4. Seis casos se han comparado con Renta WEB Open, el simulador de Hacienda, y coinciden al céntimo: tramos y límite de los donativos, tope de cada cuota, varias deducciones a la vez y una autonómica fuera de Madrid. Están en `tests/evaluacion-oficial.test.ts`.
+4. Diecinueve casos se han comparado con Renta WEB Open, el simulador de Hacienda. Están en `tests/evaluacion-oficial.test.ts`, menos el último de esta lista:
+   - Los seis primeros coincidieron al céntimo: tramos y límite de los donativos, tope de cada cuota, varias deducciones a la vez y una autonómica fuera de Madrid.
+   - De los trece de `casos-renta-web-open.md` coincidieron nueve. Tres obligaron a cambiar la regla: alquiler con discapacidad en Galicia, obras en la Comunitat Valenciana y menores de 3 años con discapacidad en Cantabria en 2022.
+   - En uno se mantiene la diferencia: material escolar en Galicia. Está explicado en «Discrepancias».
 5. Las 1.341 casillas de `casillas.json` (2022 a 2025) se cruzaron el 25-12-2026 con el diccionario de datos que publica la AEAT para cada Renta (`diccionarioXSD_<año>.properties`): existen todas y están en la sección de su comunidad. Las que solo dicen «Importe de la deducción» se miraron por contexto.
 6. Los límites de ingresos de las otras comunidades se cotejaron con la ficha de cada año y con la ley autonómica.
 
 7. El 26-12-2026 se auditaron todas las combinaciones de deducción y año. Varios modelos de IA, uno por comunidad o pareja de comunidades, compararon ficha, regla y ley autonómica. Una revisión central comprobó cada propuesta en la ficha antes de aceptarla. Lo corregido está en `src/data/correcciones.ts` y lo rechazado, en «Propuestas rechazadas». En la Comunitat Valenciana la renta se comparó en todas las fichas y el resto de condiciones no se leyó línea a línea en todas.
-8. `tests/perfiles-fichas.json` guarda más de cien perfiles inventados sacados de las fichas. **No están comparados con Renta WEB Open.** Los comparados siguen siendo los seis del punto 4.
+8. `tests/perfiles-fichas.json` guarda más de cien perfiles inventados sacados de las fichas. **No están comparados con Renta WEB Open.** Los comparados son los del punto 4.
 
 ## Asturias. Gastos vitales de jóvenes
 
@@ -46,7 +49,7 @@ El [artículo 14 sexdecies](https://www.boe.es/buscar/act.php?id=BOE-A-2015-945)
 - Si la ficha da una sola cifra y no aclara cómo se mira en conjunta, solo se descarta en individual.
 - «Inferior a» y «no superior a» se distinguen: con la cifra exacta solo hay derecho en el segundo caso.
 - En conjunta, la edad de quien responde no descarta. Algunas fichas dicen que basta con un cónyuge (La Rioja, Galicia, Cantabria, Aragón). Las de Madrid no lo aclaran: se deja «por aclarar».
-- Comunitat Valenciana: el límite es sobre la base liquidable (casillas 0500 y 0510), así que la imponible no descarta. En la cuenta, si se copian esas casillas, se aplica la fórmula de la ficha: 1 − (base − inicio) / tramo. Se rebaja el máximo o el importe según lo que diga cada ficha. Donde dice «importe o límite» (obras y vehículos) se rebaja el importe, que es lo más prudente.
+- Comunitat Valenciana: el límite es sobre la base liquidable (casillas 0500 y 0510), así que la imponible no descarta. En la cuenta, si se copian esas casillas, se aplica la fórmula de la ficha: 1 − (base − inicio) / tramo. Se rebaja el máximo o el importe según lo que diga cada ficha. Donde dice «importe o límite», en obras se rebaja el máximo, como hace Renta WEB Open. En vehículos la frase es casi la misma, pero no se ha comparado: se rebaja el importe, que es lo más prudente.
 - Canarias, traslado a otra isla: el límite de renta es el del año del traslado, también en la deducción del año siguiente.
 - Extremadura 2023: a las personas fallecidas antes del 15 de septiembre se les aplican las cuantías de 2022. No se contemplan.
 - Illes Balears, 2022 y 2025: las personas fallecidas antes de cierta fecha tienen otros topes. No se contemplan.
@@ -104,15 +107,16 @@ La auditoría propuso también esto y no se ha aplicado:
 |---|---|
 | Asturias, emancipación de 2022: descartar a los 35 años | La ficha se contradice: el título dice «hasta 35 años» y el requisito, «menos de 35». Se deja y se avisa |
 | Asturias, fincas de 2022: limitar el gasto al 10 % | La ficha limita la deducción, no el gasto. Sigue sin calcular |
-| Cantabria 2022, menor de 3 años con discapacidad: 200 € | La misma ficha da 150 € por familiar y, para este caso, 100 + 100. No cuadra: ese caso no se calcula en 2022 |
 | Castilla-La Mancha: importe entero para cada progenitor si los dos cumplen la renta | La ficha remite a las normas del mínimo por descendientes, que ya reparten a medias |
 | Comunitat Valenciana: descartar con la base imponible por encima de 30.000 € | El límite es de base liquidable, que es menor. Quitaría derechos |
 | Murcia, guardería y renovables: no dividir entre dos | La web ya pide el gasto de todos antes de dividir |
 | Murcia, vivienda: dejar sumar jóvenes y familia numerosa | La excepción es para el régimen transitorio, no para la de jóvenes |
-| Galicia, alquiler con discapacidad: duplicar también el porcentaje | La ficha dice que se duplican «las cuantías», sin aclarar cuáles. Se duplica el máximo y se avisa |
 
-## Discrepancias entre la ley y la ficha
+## Discrepancias
 
+- Galicia, material escolar (2025): con 800 € de material y ningún libro, Renta WEB Open da 105 € y la web, 45 €. El simulador pide un solo importe, sin separar libros y material. La ficha limita el gasto en material a 300 €, y el 15 % son 45 €. Se sigue la ficha: quien declara tiene que aplicar ese límite antes de escribir el importe.
+- Cantabria 2022, menor de 3 años con discapacidad: la ficha da 150 € por familiar y, para este caso, 100 + 100. Renta WEB Open da 300 € y es lo que se sigue. Con los mayores de 70 años se hace igual, porque la ficha los trata «de forma análoga», pero no se ha comparado.
+- Galicia, alquiler con discapacidad: la ficha dice que se duplican «las cuantías», sin aclarar cuáles. Renta WEB Open duplica el porcentaje y el máximo en el caso general de 2025. Con dos o más hijos y en los otros años se hace igual, porque la frase es la misma, pero no se ha comparado.
 - Comunitat Valenciana, hijos con discapacidad psíquica (2022 a 2024): una viñeta de la ficha dice «superior al 33 %»; la ley y el resto de la ficha, «igual o superior». Se sigue la ley.
 - Galicia, talidomida: las fichas de 2023 y 2024 no la recogen. La de 2025 dice que vale desde 2023 y da la casilla 1038 para rectificar esos años. Se sigue la de 2025.
 - Castilla y León, nacimiento, partos múltiples y familia numerosa: hasta 2024 la ficha reparte por mitades entre cónyuges aunque solo uno tenga derecho. La de 2025 solo lo mantiene si el otro no residió allí. Se sigue la de cada año.

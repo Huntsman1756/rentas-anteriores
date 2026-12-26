@@ -74,7 +74,6 @@ Cada casilla cuenta deducciones de ese ejercicio: las que se calculan (enteras o
 | Ámbito | Deducción | Casos que no se calculan |
 |---|---|---|
 | Canarias | Nacimiento o adopción de hijos | El hijo tiene una discapacidad del 65 % o más |
-| Cantabria | Cuidado de familiares | Menor de 3 años o ascendiente con discapacidad del 65 % o más |
 | Cantabria | Gastos de enfermedad, dentista y embarazo | Con discapacidad del 65 % o más |
 | Castilla y León | Familia numerosa | Cuatro o más descendientes; Seis o más, o discapacidad del 65 % en la familia |
 | Castilla y León | Nacimiento o adopción de hijos | El hijo tiene una discapacidad del 33 % o más |
