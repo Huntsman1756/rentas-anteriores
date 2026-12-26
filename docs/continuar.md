@@ -11,7 +11,9 @@ Escrito el 26-12-2026. Bórralo o actualízalo cuando deje de ser verdad.
 ## Qué toca
 
 1. **Que la prueben 3 a 5 personas con su propia renta de 2022**, sin ayudarlas. El cálculo está contrastado; no se sabe si se entienden las preguntas. El guion, en `prueba-con-personas.md`.
-2. **Otra muestra al azar, de 2023 a 2025 o de las estatales.** La de 2022 ya está. El sorteo y el cálculo, en `trabajo/muestra-2022/`: guarda lo que da la web antes de pedir los resultados. Siguen sin calcularse casos de familia numerosa con discapacidad en Castilla y León y Galicia.
+2. **Corregir lo que salga de esas pruebas.** Hasta entonces, ninguna función nueva.
+3. **Más comparaciones con Renta WEB Open**, empezando por las deducciones más frecuentes y de más importe que no estén en la lista de contrastadas de `cobertura.md` (72 de 1.322 fichas). Guarda lo que da la web antes de pedir los resultados; el sorteo y el cálculo de 2022 están en `trabajo/muestra-2022/`.
+4. **Que un asesor fiscal revise** las 10 o 15 más comunes.
 
 La Comunitat Valenciana ya está releída línea a línea. Extremadura, La Rioja y las estatales no dieron ningún caso dudoso; en Asturias e Illes Balears quedaron diferencias entre años sin revisar.
 
@@ -27,7 +29,8 @@ La Comunitat Valenciana ya está releída línea a línea. Extremadura, La Rioja
 - Antes de cada commit: `npm test`, `npm run tipos`, `npm run build` y `npm run recorrido`. Si cambian reglas, también `node scripts/cobertura.mjs` y `node scripts/ejercicios.mjs`.
 - Después del push, esperar a la ejecución llamada «Pruebas»: `gh run list --workflow Pruebas`. Las de Dependabot no cuentan.
 - Publicar con `bash deploy/publicar.sh <alias>`. Al acabar dice cómo volver a otra versión. Durante unos segundos la web puede dar 503: espera un poco antes de comprobarla.
-- Última versión publicada: `20261226154413`. La anterior: `20261226120435`.
+- Última versión publicada: `20261226161023`, etiquetada como `v1.0.0`. La anterior: `20261226154413`, con la fuga de la comunidad: no volver a ella.
+- Al publicar, sube la versión de `package.json` y etiqueta ese mismo commit (`git tag -a vX.Y.Z`) después de comprobar que la web coincide con `dist`.
 
 ## Material de trabajo
 
