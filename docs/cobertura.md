@@ -76,10 +76,9 @@ Cada casilla cuenta deducciones de ese ejercicio: las que se calculan (enteras o
 | Canarias | Nacimiento o adopción de hijos | El hijo tiene una discapacidad del 65 % o más |
 | Cantabria | Gastos de enfermedad, dentista y embarazo | Con discapacidad del 65 % o más |
 | Castilla y León | Familia numerosa | Cuatro o más descendientes; Seis o más, o discapacidad del 65 % en la familia |
-| Castilla y León | Nacimiento o adopción de hijos | El hijo tiene una discapacidad del 33 % o más |
-| Castilla y León | Partos múltiples o adopciones simultáneas | Fue ese mismo año |
+| Castilla y León | Nacimiento o adopción de hijos | Tres o más a la vez, o dos y alguno con discapacidad |
+| Castilla y León | Partos múltiples o adopciones simultáneas | Fue ese mismo año, en otro caso |
 | Comunitat Valenciana | Residir en un municipio en riesgo de despoblamiento | Con hijos que también cuentan en la declaración de otra persona |
 | Galicia | Familia numerosa | Discapacidad del 65 % o más en la familia; Más de dos hijos, o un hijo con discapacidad del 65 % o más |
 | Galicia | Nacimiento o adopción de hijos | El hijo tiene una discapacidad del 33 % o más |
-| Illes Balears | Plazas de difícil cobertura en las islas Baleares | Policía Nacional o Guardia Civil |
 | Región de Murcia | Empleada del hogar para cuidar de hijos menores o de mayores de 65 años | Para las dos cosas |

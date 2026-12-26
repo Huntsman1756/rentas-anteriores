@@ -5,13 +5,13 @@ Escrito el 26-12-2026. Bórralo o actualízalo cuando deje de ser verdad.
 ## Cómo está
 
 - Las fases 3, 4, 6, 7 y 8 del plan están hechas: auditoría de todas las combinaciones, contraste con la ley, casos sin calcular, mejoras de utilidad y mantenimiento.
-- La fase 5 está a medias: 19 casos comparados con Renta WEB Open, de los 100 que se querían.
+- La fase 5 está a medias: 26 casos comparados con Renta WEB Open, de los 100 que se querían.
 - Se calculan 1.213 de 1.322 fichas (92 %). Las demás, con su motivo, en `cobertura.md`.
 
 ## Qué toca
 
-1. **Comparar los tres casos pendientes** de `casos-renta-web-open.md`: bici eléctrica en la Comunitat Valenciana, alquiler en Galicia con discapacidad y dos hijos, y mayor de 70 con discapacidad en Cantabria en 2022.
-2. **Preparar otra tanda** con las comunidades que no tienen ningún caso: Aragón, Asturias, Illes Balears, Castilla y León, Cataluña, Extremadura y La Rioja. Después, más casos de 2022 a 2024: casi todos los comparados son de 2025. Los perfiles de `tests/perfiles-fichas.json` sirven para elegirlos.
+1. **Comparar los casos pendientes** de `casos-renta-web-open.md`: del 14 al 16 y del 24 al 32.
+2. **Preparar más casos** de 2022 a 2024: casi todos los comparados y casi todos los pendientes son de 2025. Los perfiles de `tests/perfiles-fichas.json` sirven para elegirlos.
 3. **Imprimir el informe para el asesor** y mirar cómo queda en papel. Solo se ha visto en pantalla.
 4. **Comunitat Valenciana:** releer línea a línea las condiciones de las fichas. Solo la renta se comparó en todas.
 

@@ -52,6 +52,8 @@ export interface Condicion {
   caso?: string;
   /** [individual, conjunta]. Entre `desde` y `hasta` baja en proporción; desde `hasta`, nada. */
   baja?: { sobre: 'limite' | 'importe'; desde: [number, number]; hasta: [number, number] };
+  /** [individual, conjunta] de base imponible. Por encima queda `queda`. Con familia numerosa o monoparental el tope es `ampliado`; en los casos `nunca` no puede serlo. */
+  tope?: { hasta: [number, number]; ampliado: [number, number]; nunca: string[]; queda: number };
 }
 export interface ReglaCalculo {
   /** porcentaje de un gasto · cantidad fija · gastos de cada hijo · varios porcentajes a la vez · porcentaje de la cuota · cantidad que baja según el sueldo */
@@ -177,6 +179,12 @@ const fija = (anios: ReglaCalculo['anios'], mas: Partial<ReglaCalculo> = {}): Re
 const porHijo = (anios: ReglaCalculo['anios'], mas: Partial<ReglaCalculo> = {}): ReglaCalculo => ({ tipo: 'hijos', anios, ...mas });
 const escala = (anios: ReglaCalculo['anios'], mas: Partial<ReglaCalculo> = {}): ReglaCalculo => ({ tipo: 'escala', anios, ...mas });
 const deCuota = (de: 'integra' | 'liquida', anios: ReglaCalculo['anios'], mas: Partial<ReglaCalculo> = {}): ReglaCalculo => ({ tipo: 'cuota', de, anios, ...mas });
+/** Dos hijos a la vez, según los que ya había. `total` recibe la suma de lo que toca por cada uno. */
+const dosALaVez = (pre: string, donde: string, [a, b, c]: [number, number, number], total: (suma: number) => number): Caso[] => [
+  fx(`${pre}12`, `Dos hijos a la vez: el primero y el segundo${donde}`, total(a + b)),
+  fx(`${pre}23`, `Dos hijos a la vez: el segundo y el tercero${donde}`, total(b + c)),
+  fx(`${pre}33`, `Dos hijos a la vez: del tercero en adelante${donde}`, total(c + c)),
+];
 const orden = (...xs: number[]): Caso[] => xs.map((n, i) => fx(`h${i + 1}`, `${['Primer', 'Segundo', 'Tercer', 'Cuarto', 'Quinto'][i]} hijo${i === xs.length - 1 ? ' o posterior' : ''}`, n));
 
 /** Guardería: un solo gasto por hijo, con el máximo entero o el del año en que cumple 3. */
@@ -315,7 +323,10 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'cantabria/nacimiento-adopcion-hijos': fija(en([[2022], fijo(150)], [[2023], fijo(100)], [[2024, 2025], fijo(1400)]), { unidad: 'Hijos por los que te toca ese año', reparto: 'importe' }),
   'castilla-la-mancha/nacimiento-adopcion-hijos': fija(en([TODOS, [fx('uno', 'Parto o adopción de un hijo', 100), fx('dos', 'De dos hijos a la vez', 500), fx('tres', 'De tres o más a la vez', 900)]]), { reparto: 'importe', nota: `La cuenta es por un solo parto o adopción. ${REPARTO_CLM}` }),
   'castilla-y-leon/nacimiento-adopcion-hijos': fija(en([TODOS, [...orden(1010, 1475, 2351),
-    fx('r1', 'Primer hijo, en un municipio pequeño', 1420), fx('r2', 'Segundo hijo, en un municipio pequeño', 2070), fx('r3', 'Tercer hijo o posterior, en un municipio pequeño', 3300), no('discapacidad', 'El hijo tiene una discapacidad del 33 % o más')]]), { reparto: 'importe', arrastre: ARRASTRE_CYL, nota: [{ anios: HASTA24, texto: `${UN_HIJO} ${CASADOS_CYL}` }, { anios: [2025], texto: `${UN_HIJO} ${CASADOS_CYL_2025}` }] }),
+    fx('r1', 'Primer hijo, en un municipio pequeño', 1420), fx('r2', 'Segundo hijo, en un municipio pequeño', 2070), fx('r3', 'Tercer hijo o posterior, en un municipio pequeño', 3300), ...orden(1010, 1475, 2351).map((x) => ({ ...x, id: `d${x.id}`, nombre: `${x.nombre}, con discapacidad del 33 % o más`, importe: x.importe! * 2 })),
+    fx('dr1', 'Primer hijo, con discapacidad y en un municipio pequeño', 2840), fx('dr2', 'Segundo hijo, con discapacidad y en un municipio pequeño', 4140), fx('dr3', 'Tercer hijo o posterior, con discapacidad y en un municipio pequeño', 6600),
+    ...dosALaVez('g', '', [1010, 1475, 2351], (n) => n), ...dosALaVez('rg', ', en un municipio pequeño', [1420, 2070, 3300], (n) => n),
+    no('discapacidad', 'Tres o más a la vez, o dos y alguno con discapacidad')]]), { reparto: 'importe', arrastre: ARRASTRE_CYL, nota: [{ anios: HASTA24, texto: CASADOS_CYL }, { anios: [2025], texto: CASADOS_CYL_2025 }] }),
   'castilla-y-leon/gastos-adopcion': fija(en([TODOS, [fx('nacional', 'Adopción nacional', 784), fx('internacional', 'Adopción internacional', 3625)]]), { unidad: 'Adopciones de ese año', reparto: 'importe', arrastre: ARRASTRE_CYL }),
   'cataluna/nacimiento-adopcion-hijo': { ...CATALUNA_NACIMIENTO, anios: en([[2022, 2023], CATALUNA_NACIMIENTO.anios[2022]!]) },
   'cataluna/nacimiento-adopcion-hijo-hija': { ...CATALUNA_NACIMIENTO, anios: en([[2024], CATALUNA_NACIMIENTO.anios[2024]!]) },
@@ -324,9 +335,11 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'comunitat-valenciana/nacimiento-adopcion-delegacion-guarda-acogimiento-familiar': fija(en([[2025], [...orden(600, 750, 900).map((c) => ({ ...c, nombre: `${c.nombre}, de 2025` })), fx('antes', 'Hijo de 2023 o 2024', 300)]]), { reparto: 'importe', condiciones: [RENTA_CV, DESPOBLACION_CV], nota: 'La cuenta es por un solo hijo.' }),
   'comunitat-valenciana/nacimiento-adopcion-multiples': fija(en([TODOS, fijo(246)]), { reparto: 'importe', condiciones: [RENTA_CV, DESPOBLACION_CV] }),
   'extremadura/partos-multiples': fija(en([TODOS, fijo(300)]), { unidad: 'Hijos nacidos en ese parto múltiple', reparto: 'importe' }),
-  'illes-balears/nacimiento': fija(en([DESDE23, BALEARES_HIJO]), { reparto: 'importe', condiciones: ['Hay límites de renta: si los pasas puede quedarse en la mitad, o en nada en 2023.'], arrastre: BALEARES_ABONO, nota: UN_HIJO }),
+  'illes-balears/nacimiento': fija(en([DESDE23, BALEARES_HIJO]), { reparto: 'importe', condiciones: [
+    { anios: [2023], texto: 'Hay límites de renta: si los pasas, no corresponde.' },
+    { anios: DESDE24, texto: 'Si tu renta pasa del límite, te toca la mitad.', tope: { hasta: [52800, 84480], ampliado: [63360, 101376], nunca: ['h1'], queda: 0.5 } }], arrastre: BALEARES_ABONO, nota: UN_HIJO }),
   'illes-balears/adopcion': fija(en([DESDE23, BALEARES_HIJO]), { reparto: 'importe', arrastre: BALEARES_ABONO, nota: UN_HIJO }),
-  'la-rioja/nacimiento-adopcion-hijos': fija(en([TODOS, orden(600, 750, 900)]), { reparto: 'importe', nota: UN_HIJO }),
+  'la-rioja/nacimiento-adopcion-hijos': fija(en([TODOS, [...orden(600, 750, 900), ...dosALaVez('g', '', [600, 750, 900], (n) => n + 60 * 2)]]), { reparto: 'importe', nota: 'La cuenta es por un hijo o por dos a la vez. Si llegaron más, será más.' }),
   'murcia/nacimiento-adopcion': fija(en([TODOS, orden(100, 200, 300)]), { reparto: 'importe', nota: UN_HIJO }),
 
   // ------------------------------------------ Familia numerosa y monoparental
@@ -528,7 +541,7 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'comunitat-valenciana/residir-habitualmente-municipio-riesgo-despoblamiento': fija(en([TODOS, [fx('sin', 'Sin hijos que cuenten', 330), fx('h1', 'Un hijo, solo a tu cargo o en declaración conjunta', 462), fx('h2', 'Dos hijos, solo a tu cargo o en conjunta', 528), fx('h3', 'Tres o más, solo a tu cargo o en conjunta', 594), no('con', 'Con hijos que también cuentan en la declaración de otra persona')]]), { condiciones: [DESPOBLACION_CV] }),
   'extremadura/acogimiento-menores': fija(en([TODOS, [fx('entero', '183 días o más ese año', 250), fx('medio', 'Más de 90 días y menos de 183', 125)]]), { unidad: 'Menores en ese caso', reparto: 'importe' }),
   'extremadura/cuidado-familiares-discapacidad': fija(en([TODOS, [fx('general', 'Caso general', 150), fx('espera', 'Con ayuda a la dependencia reconocida y sin cobrar', 220)]]), { unidad: 'Familiares en ese caso', reparto: 'importe' }),
-  'extremadura/destinada-enfermos-esclerosis-lateral-amiotrofica-familiares': fija(en([[2025], [{ ...fx('enfermo', 'Eres la persona enferma', 2000), sinReparto: true }, fx('familiar', 'Eres su familiar', 2000)]]), { reparto: 'importe', nota: 'Si te toca por las dos cosas, se suman. Aquí solo se cuenta una.' }),
+  'extremadura/destinada-enfermos-esclerosis-lateral-amiotrofica-familiares': fija(en([[2025], [{ ...fx('enfermo', 'Eres la persona enferma', 2000), sinReparto: true }, fx('familiar', 'Eres su familiar', 2000), { ...fx('ambos', 'Tienes ELA y además un familiar tuyo también, y nadie más tiene derecho por esa persona', 4000), sinReparto: true }]]), { reparto: 'importe', nota: 'Si tienes ELA y compartes con otra persona el derecho por un familiar, se suman 2.000 € y tu parte de los otros 2.000 €.' }),
   'extremadura/trabajo-dependiente': fija(en([TODOS, fijo(75)]), { ...POR_PERSONA }),
   'extremadura/contribuyentes-viudos': fija(en([TODOS, [fx('general', 'Sin descendientes a cargo', 100), fx('hijos', 'Con descendientes a cargo', 200)]])),
   'galicia/acogimiento-menores': fija(en([HASTA23, [fx('entero', '183 días o más ese año', 300), fx('medio', 'Más de 90 días y menos de 183', 150)]], [DESDE24, [fx('entero', '', 300)]]), { unidad: 'Menores en ese caso', reparto: 'importe' }),
@@ -608,7 +621,8 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'illes-balears/fomento-autoocupacion': fija(en([DESDE24, fijo(1000)]), { ...POR_PERSONA }),
   'illes-balears/arrendamiento-bienes-inmuebles-otros-gastos': pago('Gastos del alquiler que cuentan, pagados ese año', en([DESDE24, [pc('general', 'Caso general', 50, 1500), pc('publico', 'Alquilas a la Administración balear', 50, 1800)]]), { condiciones: [UNA_VEZ] }),
   'illes-balears/determinadas-inversiones-mejora-sostenibilidad-vivienda-habitual': pago('Lo que pagaste ese año, según tu parte de la vivienda', en([TODOS, sobre(50, 10000)])),
-  'illes-balears/ocupacion-plazas-declaradas-dificil-cobertura-balears': pago('Gastos que cuentan, pagados ese año', en([DESDE24, [pc('baja', 'Renta de hasta 33.000 € (52.800 € en conjunta)', 40, 2000), pc('alta', 'Renta más alta', 40, 1000), no('policia', 'Policía Nacional o Guardia Civil')]])),
+  'illes-balears/ocupacion-plazas-declaradas-dificil-cobertura-balears': pago('Gastos que cuentan, pagados ese año', en([DESDE24, [pc('baja', 'Renta de hasta 33.000 € (52.800 € en conjunta)', 40, 2000), pc('alta', 'Renta más alta', 40, 1000), pc('mallorcabaja', 'Policía o Guardia Civil en Mallorca, renta de hasta 33.000 € (52.800 € en conjunta)', 40, 1400), pc('mallorcaalta', 'Policía o Guardia Civil en Mallorca, renta más alta', 40, 700),
+    pc('formenterabaja', 'Policía o Guardia Civil en Formentera, renta de hasta 33.000 € (52.800 € en conjunta)', 40, 2600), pc('formenteraalta', 'Policía o Guardia Civil en Formentera, renta más alta', 40, 1300)]]), { nota: 'Si eres policía o guardia civil en Menorca o Ibiza, usa las dos primeras opciones. Si estuviste destinado en varias islas, el máximo se reparte por días.' }),
   'illes-balears/compensar-incremento-coste-prestamos-tipo-variable': pago('Intereses que pagaste de más que en 2021', en([[2022], uno(100, 250)], [[2023, 2024], uno(100, 400)]), { nota: CADA_UNO, condiciones: ['No vale si aplicaste la deducción estatal por la compra de tu vivienda antes de 2013.'] }),
   'illes-balears/compensar-gastos-derivados-vivienda-ocupada-ilegalmente': pago('Gastos de la vivienda por el tiempo que estuvo ocupada', en([[2025], uno(40, 500)])),
   'la-rioja/acceso-internet-jovenes-emancipados': pago('Lo que pagaste ese año por internet', en([TODOS, [pc('general', 'Caso general', 30), pc('especial', 'Familia monoparental o pequeño municipio', 40)]]), { reparto: 'importe', condiciones: [UNA_VEZ] }),
@@ -650,7 +664,8 @@ export const CALCULO: Record<string, ReglaCalculo> = {
   'castilla-y-leon/adquisicion-rehabilitacion-vivienda-jovenes-nucleos-rurales': pago(COMPRA, en([[2022], sobre(15, 9040)], [DESDE23, sobre(15, 10000)])),
   'castilla-y-leon/inversion-instalaciones-medioambientales-adaptacion': pago('Lo que pagaste por las obras, menos las ayudas (desde 2024, también lo de años anteriores)', en([TODOS, sobre(15, 20000)])),
   'castilla-y-leon/inversion-rehabilitacion-viviendas-destinadas-alquiler-rurales': pago(OBRAS, en([TODOS, sobre(15, 20000)])),
-  'castilla-y-leon/partos-adopciones-multiples': fija(en(...([[HASTA24, 'no tiene derecho o no residió'], [[2025], 'no residió']] as [Anios, string][]).map(([as, por]): [Anios, Caso[]] => [as, [fx('despues', 'Fue en uno de los dos años anteriores', 901), { ...fx('mitad', `Fue en uno de esos dos años, y tu cónyuge ${por} en Castilla y León`, 450.5), sinReparto: true }, no('mismo', 'Fue ese mismo año')]])), { reparto: 'importe', arrastre: ARRASTRE_CYL }),
+  'castilla-y-leon/partos-adopciones-multiples': fija(en(...([[HASTA24, 'no tiene derecho o no residió'], [[2025], 'no residió']] as [Anios, string][]).map(([as, por]): [Anios, Caso[]] => [as, [fx('despues', 'Fue en uno de los dos años anteriores', 901), { ...fx('mitad', `Fue en uno de esos dos años, y tu cónyuge ${por} en Castilla y León`, 450.5), sinReparto: true }, ...dosALaVez('g', ', ese mismo año', [1010, 1475, 2351], (n) => n / 2), ...dosALaVez('rg', ', ese mismo año y en un municipio pequeño', [1420, 2070, 3300], (n) => n / 2),
+    no('mismo', 'Fue ese mismo año, en otro caso')]])), { reparto: 'importe', arrastre: ARRASTRE_CYL, nota: [{ anios: HASTA24, texto: CASADOS_CYL }, { anios: [2025], texto: CASADOS_CYL_2025 }] }),
   'comunitat-valenciana/primera-adquisicion-vivienda-habitual-igual-anos': pago(SIN_INTERESES, en([TODOS, uno(5)]), { condiciones: [RENTA_CV_IMPORTE] }),
   'comunitat-valenciana/adquisicion-vivienda-habitual-personas-discapacidad': pago(SIN_INTERESES, en([TODOS, uno(5)]), { condiciones: [RENTA_CV_IMPORTE] }),
   'comunitat-valenciana/cantidades-invertidas-instalaciones-autoconsumo-generacion-termica': pago(INSTALACION, en([DESDE23, AUTOCONSUMO]), { reparto: 'limite', nota: 'Si en 2022 o antes pasaste del máximo, puede quedarte algo por aplicar.', condiciones: [VARIOS_DUENOS], arrastre: { 2023: CUATRO, 2024: CUATRO, 2025: CUATRO } }),

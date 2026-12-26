@@ -167,6 +167,14 @@ function queda({ desde, hasta }: NonNullable<Condicion['baja']>, d: Declaracion)
   // Sin saber cómo se declaró, solo vale lo que daría lo mismo de las dos formas.
   return parte(0) === parte(1) ? parte(0) : null;
 }
+/** Qué parte queda según la base imponible: 1, la de `queda`, o null si con los datos no se sabe. */
+function trasTope({ hasta, ampliado, nunca, queda: resto }: NonNullable<Condicion['tope']>, caso: Caso, d: Declaracion): number | null {
+  const base = d.imponible;
+  if (base === undefined) return null;
+  const parte = (i: 0 | 1) => (base <= hasta[i] ? 1 : nunca.includes(caso.id) || base > ampliado[i] ? resto : null);
+  if (d.modalidad) return parte(d.modalidad === 'conjunta' ? 1 : 0);
+  return parte(0) === parte(1) ? parte(0) : null;
+}
 const rebajar = (caso: Caso, f: number): Caso => ({
   ...caso,
   ...(caso.max === undefined ? {} : { max: caso.max * f }), ...(caso.maxTotal === undefined ? {} : { maxTotal: caso.maxTotal * f }),
@@ -184,10 +192,16 @@ export function calcular(r: Pick<Resultado, 'regla' | 'fijo' | 'estado'>, anio: 
   if (caso.sinCalcular) return { falta: 'Ese caso no lo calculamos. Mira la cuantía y la ficha oficial.' };
   const entre = regla.reparto && !caso.sinReparto ? (a.entre ?? 1) : 1;
   const condiciones: string[] = [];
-  let parte = 1, sobreImporte = 1;
+  let parte = 1, sobreImporte = 1, trasLimite = 1;
   for (const c of regla.condiciones ?? []) {
     if (typeof c === 'string') { condiciones.push(c); continue; }
     if (!c.anios.includes(anio) || (c.caso && c.caso !== caso.id)) continue;
+    if (c.tope) {
+      const q = trasTope(c.tope, caso, d);
+      if (q === null) condiciones.push(c.texto);
+      else trasLimite = q;
+      continue;
+    }
     const f = c.baja ? queda(c.baja, d) : null;
     if (f === null) condiciones.push(c.texto);
     else if (f === 0) return { bruto: 0, texto: 'con tu base liquidable no corresponde', condiciones: [] };
@@ -207,7 +221,8 @@ export function calcular(r: Pick<Resultado, 'regla' | 'fijo' | 'estado'>, anio: 
     : porPorcentaje(regla, caso, a, d, entre);
   if ('falta' in p) return p;
   let { bruto, texto } = p;
-  bruto *= sobreImporte;
+  bruto *= sobreImporte * trasLimite;
+  if (trasLimite < 1) texto += `, y solo el ${pct(trasLimite * 100)} porque tu base imponible pasa del límite`;
   if (parte < 1) texto += `, con ${sobreImporte < 1 ? 'el importe rebajado' : 'el máximo rebajado'} al ${pct(centimos(parte * 100))} por tu base liquidable`;
   const quita = regla.resta && (!regla.resta.caso || regla.resta.caso === caso.id) ? regla.resta.texto : regla.ayudas === 'total' ? 'Becas y ayudas para lo mismo' : null;
   if (quita) {

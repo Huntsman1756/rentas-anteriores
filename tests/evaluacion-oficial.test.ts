@@ -238,6 +238,21 @@ describe('Renta WEB Open', () => {
   ])('%s', (_, regla, anio, nota, d, importe) => {
     expect(calcular({ regla, estado: 'mirar' }, anio, { marca: 'no', entre: 1, ...nota }, d)).toMatchObject({ bruto: importe });
   });
+  test.each<[string, string, Nota, Declaracion, number]>([
+    ['17 · Castilla y León, mellizos: nacimiento', 'castilla-y-leon/nacimiento-adopcion-hijos', { caso: 'g12' }, {}, 2485],
+    ['17 · Castilla y León, mellizos: parto múltiple', 'castilla-y-leon/partos-adopciones-multiples', { caso: 'g12' }, {}, 1242.5],
+    ['18 · Castilla y León, primer hijo con discapacidad', 'castilla-y-leon/nacimiento-adopcion-hijos', { caso: 'dh1' }, {}, 2020],
+    ['19 · Cataluña, paga 6.000 € de un alquiler entre dos', 'cataluna/alquiler-vivienda-habitual', { caso: 'general', gasto: 6000, entre: 2 }, {}, 500],
+    ['19 · Cataluña, paga 3.000 € de un alquiler entre dos', 'cataluna/alquiler-vivienda-habitual', { caso: 'general', gasto: 3000, entre: 2 }, {}, 300],
+    ['20 · Illes Balears, primer hijo con base de 60.000 €: la mitad', 'illes-balears/nacimiento', { caso: 'h1' }, { modalidad: 'individual', imponible: 60000 }, 400],
+    ['21 · Illes Balears, guardia civil en Menorca', 'illes-balears/ocupacion-plazas-declaradas-dificil-cobertura-balears', { caso: 'baja', gasto: 6000 }, {}, 2000],
+    ['22 · La Rioja, mellizos', 'la-rioja/nacimiento-adopcion-hijos', { caso: 'g12' }, {}, 1470],
+    ['22 · La Rioja, mellizos que viven con los dos', 'la-rioja/nacimiento-adopcion-hijos', { caso: 'g12', entre: 2 }, {}, 735],
+    ['23 · Extremadura, ELA propia y de la madre', 'extremadura/destinada-enfermos-esclerosis-lateral-amiotrofica-familiares', { caso: 'ambos' }, {}, 4000],
+    ['23 · Extremadura, solo la de la madre', 'extremadura/destinada-enfermos-esclerosis-lateral-amiotrofica-familiares', { caso: 'familiar' }, {}, 2000],
+  ])('%s', (_, regla, nota, d, importe) => {
+    expect(calcular({ regla, estado: 'mirar' }, 2025, { marca: 'no', entre: 1, ...nota }, d)).toMatchObject({ bruto: importe });
+  });
   test('11 · Murcia, idiomas con una base de 25.000 € exactos: no hay derecho', () => {
     const idiomas = (base: number) => responder({ marca: ['idiomas'], anio: 2025, vive: 'murcia', hijos: [{ nacimiento: 2015 }], ingresos: { modalidad: 'individual', base } }, {})
       .anios[0]!.resultados.find((r) => r.regla === 'murcia/gastos-ensenanza-idiomas')?.estado;

@@ -18,10 +18,11 @@ Qué hemos decidido donde la ficha oficial no lo deja claro o donde la cuenta es
    - Añadido: los 600 € por hijo de más en familia numerosa, los 150 € de maternidad por alta después del parto y los hijos en los pueblos valencianos en riesgo de despoblación.
    - En Extremadura se reproduce el reparto del cuidado de hijos según el gasto atribuido a cada progenitor (261,54 € y 138,46 € en el ejemplo). Si se comparte entre dos y falta el gasto de la otra persona, no se puede estimar la parte; se recomienda revisar el reparto con un asesor fiscal.
    - No se calcula: en los pueblos valencianos, los hijos que también cuentan en la declaración de otra persona (495 € y 396 €), y la estatal por inversión en empresas nuevas.
-4. Diecinueve casos se han comparado con Renta WEB Open, el simulador de Hacienda. Están en `tests/evaluacion-oficial.test.ts`, menos el último de esta lista:
+4. Veintiséis casos se han comparado con Renta WEB Open, el simulador de Hacienda. Están en `tests/evaluacion-oficial.test.ts`, menos el del material escolar en Galicia:
    - Los seis primeros coincidieron al céntimo: tramos y límite de los donativos, tope de cada cuota, varias deducciones a la vez y una autonómica fuera de Madrid.
-   - De los trece de `casos-renta-web-open.md` coincidieron nueve. Tres obligaron a cambiar la regla: alquiler con discapacidad en Galicia, obras en la Comunitat Valenciana y menores de 3 años con discapacidad en Cantabria en 2022.
+   - De los trece siguientes (1 a 13 en `casos-renta-web-open.md`) coincidieron nueve. Tres obligaron a cambiar la regla: alquiler con discapacidad en Galicia, obras en la Comunitat Valenciana y menores de 3 años con discapacidad en Cantabria en 2022.
    - En uno se mantiene la diferencia: material escolar en Galicia. Está explicado en «Discrepancias».
+   - Los siete últimos (17 a 23) son de comunidades que no tenían ninguno. Uno coincidió (Cataluña), uno daba de más (nacimiento en Illes Balears con renta alta) y en cinco la web no calculaba el caso o se quedaba corta. Con lo que dio el simulador se han añadido. Los otros importes de esas tablas (tercer hijo, municipios pequeños, Mallorca, Formentera) y los años anteriores salen de la ficha y no se han comparado.
 5. Las 1.341 casillas de `casillas.json` (2022 a 2025) se cruzaron el 25-12-2026 con el diccionario de datos que publica la AEAT para cada Renta (`diccionarioXSD_<año>.properties`): existen todas y están en la sección de su comunidad. Las que solo dicen «Importe de la deducción» se miraron por contexto.
 6. Los límites de ingresos de las otras comunidades se cotejaron con la ficha de cada año y con la ley autonómica.
 
@@ -84,8 +85,9 @@ El [artículo 14 sexdecies](https://www.boe.es/buscar/act.php?id=BOE-A-2015-945)
 ## Hijos
 
 - Galicia, nacimiento: el 20 % más de los municipios pequeños es solo para el año del nacimiento o la adopción. La ficha no lo deja claro; sí el artículo 5.Dos del Decreto Legislativo 1/2011 (BOE-A-2011-18161), que lo pone en el apartado de ese año y no en el de los dos siguientes.
-- Castilla y León, partos múltiples: se calculan los 901 € de los dos años siguientes. El año del parto depende de lo que salga en la deducción por nacimiento y no se calcula.
+- Castilla y León, partos múltiples: se calculan los 901 € de los dos años siguientes. El año del parto se calcula si son dos hijos nacidos ese mismo año: la mitad de lo que toca por los dos nacimientos. Con tres o más, con alguna discapacidad o si uno nació el año anterior, no se calcula.
 
+- Illes Balears, nacimiento (2024 y 2025): por encima del límite toca la mitad. Con el primer hijo el límite es el general. Con más hijos puede valer el de familia numerosa o monoparental: entre los dos límites se avisa y no se rebaja.
 - Madrid, año en que se pasa del primer al segundo ciclo de infantil: el máximo es el del primer ciclo, porque la ficha lo fija para quien lo curse «durante el ejercicio».
 - Castilla-La Mancha, libros: el máximo es el de cada hijo por el número de hijos con derecho, aplicado al total. Lo dice expresamente la ficha. Un hijo sin gastos no suma máximo.
 - Asturias, libros: se reparte lo pagado y cada progenitor conserva su máximo entero.
@@ -117,6 +119,7 @@ La auditoría propuso también esto y no se ha aplicado:
 - Galicia, material escolar (2025): con 800 € de material y ningún libro, Renta WEB Open da 105 € y la web, 45 €. El simulador pide un solo importe, sin separar libros y material. La ficha limita el gasto en material a 300 €, y el 15 % son 45 €. Se sigue la ficha: quien declara tiene que aplicar ese límite antes de escribir el importe.
 - Cantabria 2022, menor de 3 años con discapacidad: la ficha da 150 € por familiar y, para este caso, 100 + 100. Renta WEB Open da 300 € y es lo que se sigue. Con los mayores de 70 años se hace igual, porque la ficha los trata «de forma análoga», pero no se ha comparado.
 - Galicia, alquiler con discapacidad: la ficha dice que se duplican «las cuantías», sin aclarar cuáles. Renta WEB Open duplica el porcentaje y el máximo en el caso general de 2025. Con dos o más hijos y en los otros años se hace igual, porque la frase es la misma, pero no se ha comparado.
+- Cataluña, alquiler entre varios: la ficha dice que cada uno aplica el 10 % del gasto total, o el máximo, dividido entre quienes tienen derecho. Renta WEB Open solo pregunta lo que pagó el titular y cuántos son, y divide solo el máximo. Con 6.000 € de un alquiler de 8.000 € entre dos da 500 €; según la ficha serían 400 €. Se sigue el simulador. Si todos pagan lo mismo, da igual.
 - Comunitat Valenciana, hijos con discapacidad psíquica (2022 a 2024): una viñeta de la ficha dice «superior al 33 %»; la ley y el resto de la ficha, «igual o superior». Se sigue la ley.
 - Galicia, talidomida: las fichas de 2023 y 2024 no la recogen. La de 2025 dice que vale desde 2023 y da la casilla 1038 para rectificar esos años. Se sigue la de 2025.
 - Castilla y León, nacimiento, partos múltiples y familia numerosa: hasta 2024 la ficha reparte por mitades entre cónyuges aunque solo uno tenga derecho. La de 2025 solo lo mantiene si el otro no residió allí. Se sigue la de cada año.

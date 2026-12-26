@@ -57,4 +57,10 @@ export const CORRECCIONES: Correccion[] = [
   // Al comparar con Renta WEB Open
   c('galicia/alquiler-vivienda-habitual', TODOS, 'menos', 'Con una discapacidad del 33 % o más se duplica también el porcentaje, no solo el máximo.'),
   c('comunitat-valenciana/obras-conservacion-mejora-calidad-sostenibilidad___', TODOS, 'menos', 'Con una renta intermedia baja el máximo, no la deducción entera. La cuenta restaba de más si habías gastado menos del máximo.'),
+  c('illes-balears/nacimiento', [2024, 2025], 'sobraba', 'Si tu base imponible pasa del límite, toca la mitad. La cuenta lo avisaba, pero daba el importe entero.'),
+  c('illes-balears/ocupacion-plazas-declaradas-dificil-cobertura-balears', [2024, 2025], 'faltaba', 'La pregunta no nombraba a policías y guardias civiles, que tienen derecho sin cobrar el complemento. Ya se calcula también para ellos.'),
+  c('castilla-y-leon/nacimiento-adopcion-hijos', TODOS, 'menos', 'Ya se calculan dos hijos a la vez, y el doble si el hijo tiene una discapacidad del 33 % o más.'),
+  c('castilla-y-leon/partos-adopciones-multiples', TODOS, 'menos', 'Ya se calcula el año del parto o la adopción de dos hijos: la mitad de lo que toca por nacimiento.'),
+  c('extremadura/destinada-enfermos-esclerosis-lateral-amiotrofica-familiares', [2025], 'menos', 'Ya se suman los 2.000 € por tener ELA y los 2.000 € por un familiar.'),
+  c('la-rioja/nacimiento-adopcion-hijos', TODOS, 'menos', 'Ya se calculan dos hijos a la vez, con los 60 € más por cada uno.'),
 ];

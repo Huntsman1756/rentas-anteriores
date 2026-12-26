@@ -235,6 +235,20 @@ describe('meses y personas', () => {
     expect(bruto('murcia/contribuyentes-discapacidad', 2025, { unidades: 2 })).toBe(300);
     expect([3, 4].map((n) => bruto('aragon/acogimiento-personas-familias-ucranianas-desplazadas-conflicto', 2022, { unidades: n }))).toEqual([900, 1000]);
   });
+  test('Illes Balears, nacimiento: la mitad solo si es seguro que se pasa del límite', () => {
+    const n = (c: string, anio: Anio, d: Declaracion) => {
+      const r = calcular({ regla: 'illes-balears/nacimiento', estado: 'mirar' }, anio, { marca: 'no', caso: c, entre: 1 }, d);
+      return 'bruto' in r ? [r.bruto, r.condiciones.length] : r.falta;
+    };
+    const ind = (imponible: number): Declaracion => ({ modalidad: 'individual', imponible });
+    expect(n('h1', 2025, ind(52800))).toEqual([800, 0]);
+    expect(n('h1', 2025, ind(52800.01))).toEqual([400, 0]);
+    // Con más hijos puede valer el límite de familia numerosa: entre los dos límites solo se avisa.
+    expect([n('h2', 2025, ind(60000)), n('h2', 2025, ind(63360.01))]).toEqual([[1000, 1], [500, 0]]);
+    // Sin saber cómo se declaró, solo si da lo mismo de las dos formas.
+    expect([n('h1', 2025, { imponible: 60000 }), n('h1', 2025, { imponible: 90000 }), n('h1', 2025, {})]).toEqual([[800, 1], [400, 0], [800, 1]]);
+    expect(n('h1', 2023, ind(30000))).toEqual([800, 1]);
+  });
   test('un caso que no se reparte', () => {
     const f = (c: string) => bruto('extremadura/destinada-enfermos-esclerosis-lateral-amiotrofica-familiares', 2025, { caso: c, entre: 2 });
     expect([f('enfermo'), f('familiar')]).toEqual([2000, 1000]);

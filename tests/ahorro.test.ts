@@ -42,8 +42,14 @@ const DERIVADAS: Record<string, number[]> = {
   // Un menor o varios, más un ascendiente o varios.
   'comunitat-valenciana/contratar-manera-indefinida-personas-afiliadas': [660 + 330, 660 + 550, 1100 + 330, 1100 + 550],
   'comunitat-valenciana/residir-habitualmente-municipio-riesgo-despoblamiento': [330 + 132, 330 + 198, 330 + 264],
-  // La mitad.
-  'castilla-y-leon/partos-adopciones-multiples': [901 / 2],
+  // La mitad, y la mitad de lo que toca por dos nacimientos.
+  'castilla-y-leon/partos-adopciones-multiples': [901 / 2, (1010 + 1475) / 2, (1475 + 2351) / 2, 2351, (1420 + 2070) / 2, (2070 + 3300) / 2, 3300],
+  // El doble, con discapacidad, y dos hijos a la vez.
+  'castilla-y-leon/nacimiento-adopcion-hijos': [2020, 2950, 4702, 2840, 4140, 6600, 1010 + 1475, 1475 + 2351, 1420 + 2070, 2070 + 3300],
+  // Dos hijos a la vez, con 60 € más por cada uno.
+  'la-rioja/nacimiento-adopcion-hijos': [600 + 750 + 120, 750 + 900 + 120, 900 + 900 + 120],
+  // Por tener la enfermedad y por un familiar.
+  'extremadura/destinada-enfermos-esclerosis-lateral-amiotrofica-familiares': [2000 + 2000],
   // El 20 % más de los municipios pequeños.
   'galicia/nacimiento-adopcion-hijos': [360 * 1.2, 1200 * 1.2, 2400 * 1.2] /* 432 también en el parto múltiple */,
   // El doble, con discapacidad.
